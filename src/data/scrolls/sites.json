@@ -1,0 +1,446 @@
+{
+  "id": "sites",
+  "name": "Cities and places",
+  "scrolls": [
+    {
+      "id": "hezekiah-tunnel",
+      "title": "Hezekiah's tunnel",
+      "reference": "2 Chronicles 32:30",
+      "note": "A rock-cut water tunnel runs from the Gihon spring to the Pool of Siloam, a little over five hundred meters long. The inscription inside dates the work to Hezekiah's age. Visitors still walk the channel the builders described.",
+      "sources": "City of David, Jerusalem; the Siloam tunnel, still walkable.",
+      "free": false
+    },
+    {
+      "id": "gihon",
+      "title": "The Gihon spring",
+      "reference": "1 Kings 1:33",
+      "note": "Jerusalem's permanent spring is the Gihon, in the Kidron valley below the City of David. Kings were anointed there, and the city's water plans all start from it. The spring is a place, not a legend about a place.",
+      "sources": "City of David archaeological park.",
+      "free": false
+    },
+    {
+      "id": "pool-siloam",
+      "title": "The Pool of Siloam",
+      "reference": "John 9:7",
+      "note": "A large stepped pool at the south end of the City of David was cleared in 2004 and fits the Second Temple period. John says Jesus sent a blind man to wash in the Pool of Siloam. The ancient pool is no longer only a Byzantine guess on the map.",
+      "sources": "Israel Antiquities Authority; Reich and Shukron's excavation, 2004.",
+      "free": true
+    },
+    {
+      "id": "broad-wall",
+      "title": "Hezekiah's broad wall",
+      "reference": "Isaiah 22:10",
+      "note": "A very thick wall in the Jewish Quarter was built in Hezekiah's reign as the city spread west. Houses were taken down to make room, which is the kind of hurry Isaiah describes. The wall is a civic fact of the Assyrian crisis.",
+      "sources": "Jewish Quarter excavations, Nahman Avigad.",
+      "free": false
+    },
+    {
+      "id": "stepped-stone",
+      "title": "The stepped stone structure",
+      "reference": "2 Samuel 5:9",
+      "note": "A huge stepped ramp holds up the slope of the City of David. Parts of it are Iron Age, and scholars still debate how much belongs to David's time and how much is later. The debate is about dates, not about whether the stones are there.",
+      "sources": "City of David; Kathleen Kenyon and later excavations.",
+      "free": false
+    },
+    {
+      "id": "burnt-house",
+      "title": "The Burnt House",
+      "reference": "Luke 19:43",
+      "note": "A house in the upper city of Jerusalem was burned in the Roman destruction of AD 70. Ash, broken dishes, and a weight with a priestly name were found on the floor. It is one family's end, not a metaphor.",
+      "sources": "Jewish Quarter, the Burnt House Museum.",
+      "free": false
+    },
+    {
+      "id": "southern-steps",
+      "title": "The southern steps",
+      "reference": "Psalm 122:1",
+      "note": "A wide stair of Herodian stones leads up to the double and triple gates of the temple platform. Pilgrims in the first century used stairs like these. The steps are the approach to the temple, not the temple building itself.",
+      "sources": "Jerusalem Archaeological Park, the southern wall of the Temple Mount.",
+      "free": true
+    },
+    {
+      "id": "robinsons-arch",
+      "title": "Robinson's Arch",
+      "reference": "Mark 13:1",
+      "note": "A massive springing stone on the western wall once carried a stair up to the temple platform. Edward Robinson noticed it in the nineteenth century, and excavation has traced the street below. It is Herod's engineering.",
+      "sources": "Jerusalem Archaeological Park.",
+      "free": false
+    },
+    {
+      "id": "western-wall",
+      "title": "The Western Wall",
+      "reference": "1 Kings 6:1",
+      "note": "The famous wall is a retaining wall of Herod's temple platform, not a wall of Solomon's building. Its huge stones have the dressed margins typical of Herodian work. People have prayed there for centuries because it is the closest open place to the old sanctuary.",
+      "sources": "The Western Wall, Jerusalem; Herodian masonry studies.",
+      "free": false
+    },
+    {
+      "id": "holy-sepulchre",
+      "title": "The Church of the Holy Sepulchre",
+      "reference": "John 19:41",
+      "note": "The church stands over a quarry and tombs outside the first-century city wall, on a site Christians have venerated since the fourth century. Constantine's builders cut away the hillside to isolate one tomb. It is the historic focus of pilgrimage; archaeology can show an old tomb area, not a label that says whose tomb it was.",
+      "sources": "Church of the Holy Sepulchre, Jerusalem; late Roman and Constantinian remains under the church.",
+      "free": true
+    },
+    {
+      "id": "garden-tomb",
+      "title": "The Garden Tomb",
+      "reference": "John 19:41",
+      "note": "The Garden Tomb is a quiet ancient tomb that a nineteenth-century British general proposed as Jesus' grave. Most archaeologists date the tomb earlier than Jesus and do not identify it as his. It is a peaceful place, and it is not the stronger historical candidate.",
+      "sources": "The Garden Tomb Association, Jerusalem; surveys of the tomb's date.",
+      "free": true
+    },
+    {
+      "id": "bethesda",
+      "title": "The Pool of Bethesda",
+      "reference": "John 5:2",
+      "note": "John mentions a pool by the Sheep Gate with five covered walkways. Excavation found a large double pool in that part of the city, with later cures associated with it. The layout helps readers picture the story; it does not prove each conversation.",
+      "sources": "Church of Saint Anne, Jerusalem; the excavated twin pools.",
+      "free": true
+    },
+    {
+      "id": "lithostrotos",
+      "title": "The pavement under Ecce Homo",
+      "reference": "John 19:13",
+      "note": "A stone pavement under the Ecce Homo arch is often shown as the place of Jesus' trial. The stones are widely dated to Hadrian's second-century rebuilding. They are impressive Roman work, and they are probably later than the Gospel scene.",
+      "sources": "Convent of the Sisters of Zion, Jerusalem; dating of the paving stones.",
+      "free": true
+    },
+    {
+      "id": "antonia",
+      "title": "The Antonia fortress",
+      "reference": "Acts 21:34",
+      "note": "Herod's Antonia fortress overlooked the temple courts, and Acts says Paul was taken into the barracks. The exact lines of the fort are argued, because later buildings reused the spot. The relationship of fort and temple is not in doubt.",
+      "sources": "Northwestern corner of the Temple Mount; Josephus and the remaining rock scarp.",
+      "free": false
+    },
+    {
+      "id": "herodian-street",
+      "title": "A street of AD 70",
+      "reference": "Luke 21:6",
+      "note": "Under the Herodian street along the western wall, excavators found collapsed stones and coins from the revolt that ended in AD 70. The street was the temple's main approach. The destruction layer is dated by those coins, not by a guess.",
+      "sources": "Western Wall tunnel and the City of David drainage channel.",
+      "free": false
+    },
+    {
+      "id": "jericho-debate",
+      "title": "Jericho and a real debate",
+      "reference": "Joshua 6:20",
+      "note": "Tell es-Sultan has massive early walls and a famous fallen stretch. Kenyon dated that destruction centuries before a common date for Joshua, and many archaeologists still follow her. Some scholars redate the pottery or the conquest; the disagreement should be stated, not smoothed over.",
+      "sources": "Kathleen Kenyon's Jericho reports; later discussions by Bryant Wood and others.",
+      "free": false
+    },
+    {
+      "id": "hazor",
+      "title": "Hazor",
+      "reference": "Joshua 11:10",
+      "note": "Hazor was the largest Canaanite city in the land, and the Bible calls it the head of those kingdoms. The upper and lower cities show a fiery end in the late Bronze Age. Which campaign caused it, and whether it was Joshua's, is discussed rather than settled.",
+      "sources": "Hebrew University excavations at Hazor, from Yigael Yadin onward.",
+      "free": false
+    },
+    {
+      "id": "megiddo",
+      "title": "Megiddo",
+      "reference": "1 Kings 9:15",
+      "note": "Megiddo guards the pass from the coast to the Jezreel valley. Monumental gates and stables have been dated by some to Solomon and by others to kings a century later. The city is certain; the Solomon label on each building is the debated part.",
+      "sources": "Tel Aviv University and earlier Oriental Institute excavations at Megiddo.",
+      "free": false
+    },
+    {
+      "id": "gezer-gate",
+      "title": "Gezer's gate",
+      "reference": "1 Kings 9:17",
+      "note": "Gezer has a six-chambered gate like the ones at Hazor and Megiddo. Yadin took the set as Solomon's building program from 1 Kings 9. Later work has pushed some of the gates later, so the parallel is real and the date is not unanimous.",
+      "sources": "Hebrew Union College excavations at Gezer.",
+      "free": false
+    },
+    {
+      "id": "samaria-ivories",
+      "title": "Samaria ivories",
+      "reference": "1 Kings 22:39",
+      "note": "Fine ivory inlays from Samaria match the luxury the Bible attributes to Ahab's house. They belong to the Israelite monarchy, in Phoenician style. They are furniture, not a portrait of the king.",
+      "sources": "Rockefeller Museum and the Harvard Samaria expedition; the Samaria ivories.",
+      "free": false
+    },
+    {
+      "id": "dan-gate",
+      "title": "The gate at Dan",
+      "reference": "1 Kings 12:29",
+      "note": "Jeroboam's northern shrine was at Dan, and the mound has a massive Israelite gate and a high place. A bronze plaque and the later Greek inscription even use the city's name. The golden calf itself was not waiting in the soil.",
+      "sources": "Tel Dan excavations, Hebrew Union College.",
+      "free": false
+    },
+    {
+      "id": "beersheba-altar",
+      "title": "An altar at Beersheba",
+      "reference": "2 Kings 23:8",
+      "note": "Horned altar stones were found reused in a wall at Beersheba, taken out of service in the monarchic period. Josiah's reform demolished local high places. The horns match the shape of Israelite altars, and they had been dismantled on purpose.",
+      "sources": "Israel Museum; the horned altar from Tel Beersheba.",
+      "free": false
+    },
+    {
+      "id": "arad-temple",
+      "title": "The temple at Arad",
+      "reference": "2 Kings 23:8",
+      "note": "A small Judahite fort contained a shrine with a courtyard, a holy room, and standing stones, later carefully buried. It shows worship of Israel's God outside Jerusalem. The burial of the shrine may belong to a royal reform, though the exact reign is discussed.",
+      "sources": "Tel Arad, Israel; the sanctuary and its ostraca.",
+      "free": false
+    },
+    {
+      "id": "lachish-siege-ramp",
+      "title": "The ramp at Lachish",
+      "reference": "2 Chronicles 32:9",
+      "note": "A huge earth ramp still leans against Lachish, matching the kind of siege the palace reliefs depict. Arrowheads and armor scales were found in the fight layer. The city fell; Jerusalem's survival is a different question.",
+      "sources": "Tel Lachish excavations; the Assyrian siege ramp.",
+      "free": false
+    },
+    {
+      "id": "nineveh",
+      "title": "Nineveh",
+      "reference": "Jonah 1:2",
+      "note": "Nineveh's palaces, libraries, and walls were excavated from the 1840s onward. The city was Assyria's last great capital, destroyed in 612 BC. Jonah's Nineveh was this place, long before the archaeologists.",
+      "sources": "British Museum and the mounds of Kuyunjik and Nebi Yunus, Mosul.",
+      "free": false
+    },
+    {
+      "id": "babylon-site",
+      "title": "The city of Babylon",
+      "reference": "2 Kings 25:7",
+      "note": "Babylon's processional way, palaces, and stamped bricks are the city that took Judah captive. The 'hanging gardens' are much less secure than the bricks and the gates. The exile's destination is not a symbol only.",
+      "sources": "Babylon, Iraq; German excavations and the site museum.",
+      "free": false
+    },
+    {
+      "id": "susa",
+      "title": "Susa, the citadel",
+      "reference": "Esther 1:2",
+      "note": "Esther's story is set in the citadel of Susa, a Persian capital excavated in brick and glazed relief. The palace was real. The book of Esther's exact historical fit is still discussed, and the city is not.",
+      "sources": "Louvre and the site of Susa, Iran; French excavations.",
+      "free": false
+    },
+    {
+      "id": "persepolis",
+      "title": "Persepolis",
+      "reference": "Ezra 4:9",
+      "note": "Stairways at Persepolis show delegations from many nations bringing tribute to the Persian king. Judah was a small province in that world. The reliefs are the empire Ezra's readers lived under.",
+      "sources": "Persepolis, Iran; the Apadana reliefs.",
+      "free": false
+    },
+    {
+      "id": "elephantine-site",
+      "title": "A Jewish fort in Egypt",
+      "reference": "Jeremiah 43:7",
+      "note": "Jews lived on Elephantine island in the Persian period and wrote about their own temple. Jeremiah also speaks of Judeans going down to Egypt. The papyri are the direct evidence; the temple there was irregular by Jerusalem's rules.",
+      "sources": "Aswan region; the Elephantine papyri and the island's Persian-period remains.",
+      "free": false
+    },
+    {
+      "id": "masada",
+      "title": "Masada",
+      "reference": "Luke 21:20",
+      "note": "Herod's desert palace became the last rebel stronghold in the Jewish revolt. Excavation found the Roman ramp, storerooms, a synagogue, and fragments of Scripture. Josephus's story of the final speech cannot be checked line by line in the soil.",
+      "sources": "Yigael Yadin's Masada excavations; the site national park.",
+      "free": false
+    },
+    {
+      "id": "herodium",
+      "title": "Herodium",
+      "reference": "Matthew 2:1",
+      "note": "Herod built a palace-fortress on a made hill and was buried nearby. Netzer's team identified a broken mausoleum as his tomb; some details remain discussed. The king's building program is not in doubt.",
+      "sources": "Herodium excavations, Ehud Netzer; the site south of Bethlehem.",
+      "free": false
+    },
+    {
+      "id": "caesarea-harbor",
+      "title": "Caesarea's harbor",
+      "reference": "Acts 10:1",
+      "note": "Herod built a great artificial harbor at Caesarea, the Roman capital of Judea. Acts has Peter, Philip, and Paul pass through the city. Breakwaters and warehouses are still there, partly under the sea.",
+      "sources": "Caesarea Maritima excavations, including the underwater harbor survey.",
+      "free": false
+    },
+    {
+      "id": "caesarea-phippi",
+      "title": "Caesarea Philippi",
+      "reference": "Matthew 16:13",
+      "note": "At the springs of Banias, Herod's son Philip built Caesarea Philippi beside a sanctuary of Pan. The rock cliff and the caves are the setting of Peter's confession in Matthew. The Gospel does not say Jesus entered the pagan shrine.",
+      "sources": "Banias excavations, Israel Nature and Parks Authority.",
+      "free": false
+    },
+    {
+      "id": "omrit",
+      "title": "A temple near Banias",
+      "reference": "Matthew 16:13",
+      "note": "A Roman temple at Omrit, near Banias, has been suggested as Herod Philip's Augusteum. The identification is attractive and not unanimous. It belongs in the same landscape as Matthew 16, with that caution.",
+      "sources": "Omrit excavations, associated with the Caesarea Philippi region.",
+      "free": false
+    },
+    {
+      "id": "sepphoris",
+      "title": "Sepphoris",
+      "reference": "Matthew 2:23",
+      "note": "Sepphoris was a major city a short walk from Nazareth, with fine houses and, later, a famous mosaic. The idea that Jesus worked there is a hypothesis, not an inscription. The city shows what Galilee's capital looked like in his century and after.",
+      "sources": "Sepphoris excavations, Duke University and the Hebrew University.",
+      "free": false
+    },
+    {
+      "id": "nazareth",
+      "title": "Nazareth in the first century",
+      "reference": "Luke 1:26",
+      "note": "Nazareth was a small Jewish village in the early Roman period, with tombs, cisterns, and agricultural installations. No inscription says 'Jesus lived here.' The archaeology fits a modest village, which is what the Gospels describe.",
+      "sources": "Nazareth excavations, including farm installations and tombs under the modern city.",
+      "free": true
+    },
+    {
+      "id": "capernaum-houses",
+      "title": "Houses at Capernaum",
+      "reference": "Mark 1:21",
+      "note": "The first-century houses at Capernaum were basalt rooms around courtyards, close to the synagogue and the lake. One house later received special honor and an octagonal church. The town plan is clear; the name of each family is not.",
+      "sources": "Capernaum, Franciscan excavations of the insula.",
+      "free": true
+    },
+    {
+      "id": "capernaum-synagogue",
+      "title": "Capernaum's synagogue",
+      "reference": "Luke 4:31",
+      "note": "The white limestone synagogue visitors walk through is late Roman or Byzantine, centuries after Jesus. Under it are black basalt walls of an earlier public building. The town is not in doubt; the date of each course of stone is the careful part.",
+      "sources": "Capernaum synagogue, Franciscan custody; dating studies of the limestone building.",
+      "free": true
+    },
+    {
+      "id": "peter-house",
+      "title": "A venerated house",
+      "reference": "Mark 1:29",
+      "note": "Under the octagonal church is a first-century house that later Christians set apart. Graffiti and the church show early honor. The link with Peter is that tradition, not a stone that spells his name.",
+      "sources": "Capernaum, the house under the octagonal church; graffiti studies.",
+      "free": true
+    },
+    {
+      "id": "magdala",
+      "title": "The Magdala stone",
+      "reference": "Luke 8:2",
+      "note": "A first-century synagogue at Magdala, on the Sea of Galilee, contained a carved stone with a menorah and temple imagery. It was in use before the temple fell. Magdala is Mary Magdalene's town, and the stone is about Jewish worship, not a portrait of her.",
+      "sources": "Magdala excavations, Israel Antiquities Authority; the synagogue stone.",
+      "free": true
+    },
+    {
+      "id": "galilee-boat",
+      "title": "The Galilee boat",
+      "reference": "Mark 4:37",
+      "note": "A fishing boat from the first century BC or AD was recovered from the mud of the Sea of Galilee in 1986. It held about fifteen people and was mended many times. It is the kind of boat the Gospels assume, not a boat with a passenger list.",
+      "sources": "Yigal Allon Museum, Ginosar; the Kinneret boat.",
+      "free": true
+    },
+    {
+      "id": "bethsaida",
+      "title": "Looking for Bethsaida",
+      "reference": "John 1:44",
+      "note": "Et-Tell and el-Araj are both serious candidates for Bethsaida, and both have been dug. The Gospel town's exact mound is still discussed. That kind of uncertainty is normal when a text names a place and no milestone repeats the name.",
+      "sources": "Excavations at et-Tell and at el-Araj.",
+      "free": false
+    },
+    {
+      "id": "kursi",
+      "title": "Kursi",
+      "reference": "Mark 5:1",
+      "note": "A Byzantine church and monastery at Kursi mark the traditional place of the swine story on the lake's eastern shore. The Gospel's 'region of the Gerasenes' has textual variants, so the shoreline site is traditional rather than labeled. The later church shows how early Christians located the story.",
+      "sources": "Kursi National Park; the Byzantine monastery and earlier remains.",
+      "free": false
+    },
+    {
+      "id": "hippos",
+      "title": "Hippos of the Decapolis",
+      "reference": "Mark 5:20",
+      "note": "Hippos was a Greek-style city of the Decapolis on the ridge above the lake. Its streets, churches, and earlier Roman layers have been excavated. It is one of the Gentile towns in the Gospels' landscape.",
+      "sources": "Hippos-Sussita excavations above the Sea of Galilee.",
+      "free": false
+    },
+    {
+      "id": "beth-shean",
+      "title": "Beth Shean",
+      "reference": "1 Samuel 31:10",
+      "note": "The high tell has an Egyptian garrison town, and below it the Roman city of Scythopolis spreads in marble streets. The Philistines hung Saul's body on the wall of Beth Shean. Visitors see more than one era at once, which is why the signs matter.",
+      "sources": "Beth Shean National Park; the tell and the Roman city of Scythopolis.",
+      "free": false
+    },
+    {
+      "id": "gadara",
+      "title": "Gadara",
+      "reference": "Mark 5:1",
+      "note": "Gadara was a Decapolis city with a theater, a street, and a view to the Sea of Galilee. One textual tradition places the swine story in its region. The city is well excavated; the exact hillside of the story is not marked.",
+      "sources": "Umm Qais, Jordan; the excavations of Gadara.",
+      "free": false
+    },
+    {
+      "id": "jerash",
+      "title": "Gerasa",
+      "reference": "Mark 5:20",
+      "note": "Gerasa's oval plaza and colonnaded street are among the best-preserved Decapolis remains. The city flourished after the New Testament as well as during it. It shows the Greek cities that ringed Jewish Galilee.",
+      "sources": "Jerash, Jordan; the Roman city of Gerasa.",
+      "free": false
+    },
+    {
+      "id": "petra",
+      "title": "Petra and the Nabateans",
+      "reference": "2 Corinthians 11:32",
+      "note": "Paul mentions the ethnarch of Aretas, a Nabatean king. Petra was their capital, cut into red cliffs and rich from the incense road. The famous facade is a tomb, not a palace, and the kingdom Paul names was real.",
+      "sources": "Petra, Jordan; Nabatean inscriptions and the treasury tombs.",
+      "free": false
+    },
+    {
+      "id": "ephesus",
+      "title": "Ephesus",
+      "reference": "Acts 19:29",
+      "note": "The theater where the silversmiths shouted for Artemis could hold tens of thousands, and the temple was one of the ancient wonders. Acts 19 fits a city that lived on that cult. The later Library of Celsus is beautiful and second-century, so it is not Paul's library.",
+      "sources": "Ephesus excavations, Turkey; the theater and the Artemis temple.",
+      "free": false
+    },
+    {
+      "id": "philippi",
+      "title": "Philippi",
+      "reference": "Acts 16:12",
+      "note": "Philippi was a Roman colony on the Via Egnatia, with a forum Paul would have recognized in kind. The traditional 'prison' shown to visitors is a later identification. The colony and the road are the solid part.",
+      "sources": "Philippi excavations, Greece; the forum and the Via Egnatia.",
+      "free": false
+    },
+    {
+      "id": "corinth-bema",
+      "title": "The bema at Corinth",
+      "reference": "Acts 18:12",
+      "note": "The forum at Corinth has a stone platform, the bema, where a Roman official could hear cases. Acts says Gallio sat to judge Paul. This platform is the right kind of place; no inscription says the hearing happened on this exact stone.",
+      "sources": "Ancient Corinth, the forum and bema.",
+      "free": false
+    },
+    {
+      "id": "athens-areopagus",
+      "title": "The Areopagus",
+      "reference": "Acts 17:22",
+      "note": "Paul's speech is set on the Areopagus, the old council hill below the Acropolis. The hill is not an excavation surprise; it has always been there. What archaeology adds nearby is the Agora Paul would have walked through on the way.",
+      "sources": "The Areopagus hill and the later marble court remains, Athens.",
+      "free": false
+    },
+    {
+      "id": "miletus",
+      "title": "Miletus",
+      "reference": "Acts 20:17",
+      "note": "Paul called the Ephesian elders to Miletus. The city's theater and its once-great harbor have been excavated, and the harbor has since silted up. A later synagogue inscription shows Jews in the city as well.",
+      "sources": "Miletus excavations; the theater inscription and the harbor.",
+      "free": false
+    },
+    {
+      "id": "pergamum",
+      "title": "Pergamum",
+      "reference": "Revelation 2:12",
+      "note": "Revelation writes to Pergamum, a royal city with a vast altar and a famous library. The altar was taken to Berlin in the nineteenth century. The letter's 'throne of Satan' is an image; the city's imperial cult is the historical background.",
+      "sources": "Pergamon, Turkey; the altar in the Pergamon Museum, Berlin.",
+      "free": false
+    },
+    {
+      "id": "sardis-synagogue",
+      "title": "The synagogue at Sardis",
+      "reference": "Revelation 3:1",
+      "note": "A huge synagogue in the gymnasium complex at Sardis shows a wealthy Jewish community in a city Revelation addresses. The building visitors see is mainly late Roman. It is evidence of Jewish life in Asia Minor, not of the first readers' exact meeting room.",
+      "sources": "Sardis excavations, Harvard and Cornell; the synagogue.",
+      "free": false
+    }
+  ]
+}

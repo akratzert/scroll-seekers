@@ -57,6 +57,12 @@ export type Verse = {
   section: string;
   /** Shrine ids this verse belongs to. A verse may stand in more than one. */
   topics: string[];
+  /** Question or cue shown on the door. The stored text is the answer. */
+  prompt?: string;
+  /** A boss portion, not an ordinary door. */
+  portion?: boolean;
+  /** Bible verses omit this. Charter and deuterocanon items set it. */
+  collection?: "bible" | "charter" | "deuterocanon";
 };
 
 export type VersePack = {

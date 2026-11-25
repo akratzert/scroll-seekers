@@ -2,7 +2,7 @@ import type { ContentPack } from "../data/contentTypes.ts";
 import type { Tier, Verse } from "../scoring/types.ts";
 import type { Progress } from "./mastery.ts";
 
-export type PuzzleKind = "word-lock" | "fill-gaps" | "first-letter" | "reference-match" | "boss";
+export type PuzzleKind = "word-lock" | "fill-gaps" | "first-letter" | "reference-match" | "boss" | "answer";
 
 export type WordChip = { id: string; text: string };
 
@@ -36,12 +36,15 @@ export type BossPuzzle = {
   verses: Verse[];
 };
 
+export type AnswerPuzzle = { kind: "answer" };
+
 export type PuzzleSpec =
   | WordLockPuzzle
   | FillGapsPuzzle
   | FirstLetterPuzzle
   | ReferencePuzzle
-  | BossPuzzle;
+  | BossPuzzle
+  | AnswerPuzzle;
 
 export type RoomKind = "entrance" | "chamber" | "alcove" | "sanctum";
 
@@ -83,10 +86,14 @@ export type Run = {
   createdAt: number;
   completed: boolean;
   scope?: ExpeditionScope;
+  /** A rare archaeology scroll hidden somewhere on this expedition. */
+  scrollOffer?: { placeId: string; scrollId: string } | null;
+  scrollClaimed?: boolean;
+  lootedRooms?: string[];
 };
 
 export type ExpeditionScope = {
-  mode: "road" | "shrine" | "wander";
+  mode: "road" | "shrine" | "wander" | "charter";
   title: string;
   detail: string;
   bookId?: string;

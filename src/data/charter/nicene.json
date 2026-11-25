@@ -1,0 +1,555 @@
+{
+  "id": "nicene",
+  "name": "The Council Stone",
+  "translation": "public-domain",
+  "source": "Nicene Creed from the 1662 Book of Common Prayer, transcribed on Wikisource from the 1892 manuscript edition of Holy Communion, including the Filioque ('and the Son'). Same orthographic normalization as the Apostles' Creed. Wording is not paraphrased.",
+  "verses": [
+    {
+      "id": "charter-nicene-1",
+      "reference": "Nicene Creed · 1",
+      "text": "I believe in one God the Father Almighty, Maker of heaven and earth, and of all things visible, and invisible:",
+      "clues": [
+        "A memorizable line of the Nicene Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-nicene-1-1",
+          "label": "Believe One God Father",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "believe",
+              "one",
+              "god",
+              "father"
+            ]
+          ]
+        },
+        {
+          "id": "charter-nicene-1-2",
+          "label": "Almighty Maker Heaven Earth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "almighty",
+              "maker",
+              "heaven",
+              "earth"
+            ]
+          ]
+        },
+        {
+          "id": "charter-nicene-1-3",
+          "label": "Things Visible Invisible",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "things",
+              "visible",
+              "invisible"
+            ]
+          ]
+        }
+      ],
+      "bookId": "nicene",
+      "book": "Nicene Creed",
+      "section": "nicene-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How does the Nicene Creed begin?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-nicene-2",
+      "reference": "Nicene Creed · 2",
+      "text": "And in one Lord Jesus Christ, the only begotten Son of God, Begotten of his Father before all Worlds, God of God, Light of Light, Very God of very God, Begotten not made, Being of one substance with the Father, By whom all things were made:",
+      "clues": [
+        "A memorizable line of the Nicene Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-nicene-2-1",
+          "label": "One Lord Jesus Christ",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "lord",
+              "jesus",
+              "christ"
+            ]
+          ]
+        },
+        {
+          "id": "charter-nicene-2-2",
+          "label": "Begotten Son God Begotten",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "begotten",
+              "son",
+              "god",
+              "begotten"
+            ]
+          ]
+        },
+        {
+          "id": "charter-nicene-2-3",
+          "label": "Father Before Worlds God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "father",
+              "before",
+              "worlds",
+              "god"
+            ]
+          ]
+        }
+      ],
+      "bookId": "nicene",
+      "book": "Nicene Creed",
+      "section": "nicene-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Nicene Creed, what line follows “of all things visible, and invisible:”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-nicene-3",
+      "reference": "Nicene Creed · 3",
+      "text": "Who for us men, and for our Salvation came down from heaven, And was incarnate by the Holy Ghost of the Virgin Mary, And was made man, And was crucified also for us under Pontius Pilate.",
+      "clues": [
+        "A memorizable line of the Nicene Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-nicene-3-1",
+          "label": "Men Salvation Came Down",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "men",
+              "salvation",
+              "came",
+              "down"
+            ]
+          ]
+        },
+        {
+          "id": "charter-nicene-3-2",
+          "label": "Heaven Incarnate Holy Ghost",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "heaven",
+              "incarnate",
+              "holy",
+              "ghost"
+            ]
+          ]
+        },
+        {
+          "id": "charter-nicene-3-3",
+          "label": "Virgin Mary Made Man",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "virgin",
+              "mary",
+              "made",
+              "man"
+            ]
+          ]
+        }
+      ],
+      "bookId": "nicene",
+      "book": "Nicene Creed",
+      "section": "nicene-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Nicene Creed, what line follows “By whom all things were made:”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-nicene-4",
+      "reference": "Nicene Creed · 4",
+      "text": "He suffered and was buried, And the third day he rose again according to the Scriptures, And ascended into heaven, And sitteth on the right hand of the Father.",
+      "clues": [
+        "A memorizable line of the Nicene Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-nicene-4-1",
+          "label": "Suffered Buried Third Day",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "suffered",
+              "buried",
+              "third",
+              "day"
+            ]
+          ]
+        },
+        {
+          "id": "charter-nicene-4-2",
+          "label": "Rose Again According Scriptures",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "rose",
+              "again",
+              "according",
+              "scriptures"
+            ]
+          ]
+        },
+        {
+          "id": "charter-nicene-4-3",
+          "label": "Ascended Heaven Sitteth Right",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ascended",
+              "heaven",
+              "sitteth",
+              "right"
+            ]
+          ]
+        }
+      ],
+      "bookId": "nicene",
+      "book": "Nicene Creed",
+      "section": "nicene-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Nicene Creed, what line follows “also for us under Pontius Pilate.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-nicene-5",
+      "reference": "Nicene Creed · 5",
+      "text": "And he shall come again with glory to judge both the quick and the dead:",
+      "clues": [
+        "A memorizable line of the Nicene Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-nicene-5-1",
+          "label": "Come Again Glory",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "come",
+              "again",
+              "glory"
+            ]
+          ]
+        },
+        {
+          "id": "charter-nicene-5-2",
+          "label": "Judge Both Quick",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "judge",
+              "both",
+              "quick"
+            ]
+          ]
+        }
+      ],
+      "bookId": "nicene",
+      "book": "Nicene Creed",
+      "section": "nicene-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Nicene Creed, what line follows “the right hand of the Father.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-nicene-6",
+      "reference": "Nicene Creed · 6",
+      "text": "Whose kingdom shall have no end.",
+      "clues": [
+        "A memorizable line of the Nicene Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-nicene-6-1",
+          "label": "Whose Kingdom End",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whose",
+              "kingdom",
+              "end"
+            ]
+          ]
+        }
+      ],
+      "bookId": "nicene",
+      "book": "Nicene Creed",
+      "section": "nicene-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Nicene Creed, what line follows “both the quick and the dead:”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-nicene-7",
+      "reference": "Nicene Creed · 7",
+      "text": "And I believe in the Holy Ghost, The Lord and giver of life, who proceedeth from the Father and the Son, who with the Father and the Son together is worshipped and glorified, who spake by the prophets.",
+      "clues": [
+        "A memorizable line of the Nicene Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-nicene-7-1",
+          "label": "Believe Holy Ghost Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "believe",
+              "holy",
+              "ghost",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "charter-nicene-7-2",
+          "label": "Giver Life Proceedeth Father",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "giver",
+              "life",
+              "proceedeth",
+              "father"
+            ]
+          ]
+        },
+        {
+          "id": "charter-nicene-7-3",
+          "label": "Son Father Son Together",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "son",
+              "father",
+              "son",
+              "together"
+            ]
+          ]
+        }
+      ],
+      "bookId": "nicene",
+      "book": "Nicene Creed",
+      "section": "nicene-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Nicene Creed, what line follows “Whose kingdom shall have no end.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-nicene-8",
+      "reference": "Nicene Creed · 8",
+      "text": "And I believe one Catholick and Apostolick Church.",
+      "clues": [
+        "A memorizable line of the Nicene Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-nicene-8-1",
+          "label": "Believe One Catholick",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "believe",
+              "one",
+              "catholick"
+            ]
+          ]
+        },
+        {
+          "id": "charter-nicene-8-2",
+          "label": "Apostolick Church",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "apostolick",
+              "church"
+            ]
+          ]
+        }
+      ],
+      "bookId": "nicene",
+      "book": "Nicene Creed",
+      "section": "nicene-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Nicene Creed, what line follows “glorified, who spake by the prophets.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-nicene-9",
+      "reference": "Nicene Creed · 9",
+      "text": "I acknowledge one Baptism for the remission of Sins, And I look for the Resurrection of the dead, And the life of the world to come. Amen.",
+      "clues": [
+        "A memorizable line of the Nicene Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-nicene-9-1",
+          "label": "Acknowledge One Baptism Remission",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "acknowledge",
+              "one",
+              "baptism",
+              "remission"
+            ]
+          ]
+        },
+        {
+          "id": "charter-nicene-9-2",
+          "label": "Sins Look Resurrection Dead",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sins",
+              "look",
+              "resurrection",
+              "dead"
+            ]
+          ]
+        },
+        {
+          "id": "charter-nicene-9-3",
+          "label": "Life World Come Amen",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "life",
+              "world",
+              "come",
+              "amen"
+            ]
+          ]
+        }
+      ],
+      "bookId": "nicene",
+      "book": "Nicene Creed",
+      "section": "nicene-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Nicene Creed, what line follows “believe one Catholick and Apostolick Church.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-nicene-portion",
+      "reference": "Nicene Creed",
+      "text": "I believe in one God the Father Almighty, Maker of heaven and earth, and of all things visible, and invisible: And in one Lord Jesus Christ, the only begotten Son of God, Begotten of his Father before all Worlds, God of God, Light of Light, Very God of very God, Begotten not made, Being of one substance with the Father, By whom all things were made: Who for us men, and for our Salvation came down from heaven, And was incarnate by the Holy Ghost of the Virgin Mary, And was made man, And was crucified also for us under Pontius Pilate. He suffered and was buried, And the third day he rose again according to the Scriptures, And ascended into heaven, And sitteth on the right hand of the Father. And he shall come again with glory to judge both the quick and the dead: Whose kingdom shall have no end. And I believe in the Holy Ghost, The Lord and giver of life, who proceedeth from the Father and the Son, who with the Father and the Son together is worshipped and glorified, who spake by the prophets. And I believe one Catholick and Apostolick Church. I acknowledge one Baptism for the remission of Sins, And I look for the Resurrection of the dead, And the life of the world to come. Amen.",
+      "clues": [
+        "The whole Nicene Creed, as one portion."
+      ],
+      "ideas": [
+        {
+          "id": "charter-nicene-portion-1",
+          "label": "Believe One God Father",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "believe",
+              "one",
+              "god",
+              "father"
+            ]
+          ]
+        },
+        {
+          "id": "charter-nicene-portion-2",
+          "label": "Almighty Maker Heaven Earth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "almighty",
+              "maker",
+              "heaven",
+              "earth"
+            ]
+          ]
+        },
+        {
+          "id": "charter-nicene-portion-3",
+          "label": "Things Visible Invisible One",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "things",
+              "visible",
+              "invisible",
+              "one"
+            ]
+          ]
+        }
+      ],
+      "bookId": "nicene",
+      "book": "Nicene Creed",
+      "section": "nicene-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Recite the Nicene Creed.",
+      "portion": true,
+      "collection": "charter"
+    }
+  ]
+}

@@ -40,7 +40,11 @@ export function BossDoor({ verses, initialPeeked, onSeal, onOpen }: Props) {
         verse={verse}
         initialPeeked={initialPeeked}
         offerScaffold={false}
-        help="No letters are left on the stone unless you ask for them. Meaning opens the seal. The exact King James line earns a pure seal."
+        help={
+          verse.prompt
+            ? "The question is on the stone. Speak the answer. Meaning opens the seal, and the stored words earn a pure seal."
+            : "No letters are left on the stone unless you ask for them. Meaning opens the seal. The exact King James line earns a pure seal."
+        }
         submitLabel="Speak the seal"
         onGraded={(view) => {
           onSeal(verse.id, view);

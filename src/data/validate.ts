@@ -133,7 +133,7 @@ export function parseVersePack(value: unknown): ParseResult<VersePack> {
     }
     const clues = entry.clues === undefined ? [] : stringList(entry.clues, `${entry.reference} clues`);
     if (typeof clues === "string") return { ok: false, error: clues };
-    verses.push({
+    const verse: Verse = {
       id: entry.id,
       reference: entry.reference,
       text: entry.text,
@@ -143,7 +143,13 @@ export function parseVersePack(value: unknown): ParseResult<VersePack> {
       book: entry.book,
       section: entry.section,
       topics,
-    });
+    };
+    if (typeof entry.prompt === "string" && entry.prompt.trim()) verse.prompt = entry.prompt.trim();
+    if (entry.portion === true) verse.portion = true;
+    if (entry.collection === "bible" || entry.collection === "charter" || entry.collection === "deuterocanon") {
+      verse.collection = entry.collection;
+    }
+    verses.push(verse);
   }
   return {
     ok: true,

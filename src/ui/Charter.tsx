@@ -1,0 +1,113 @@
+import { useState } from "react";
+import { charterAtlas, charterSection } from "../data/charter.ts";
+import { charterGate, LOCKED_NOTE } from "../game/access.ts";
+import type { Progress } from "../game/mastery.ts";
+import { masteryLabel } from "../game/mastery.ts";
+import { UNAVAILABLE_NOTE, type Selection } from "../game/selection.ts";
+import type { Verse } from "../scoring/types.ts";
+import type { ExpeditionScope } from "../game/types.ts";
+
+type Props = {
+  items: Verse[];
+  progress: Progress;
+  selection: Selection;
+  fullVersion: boolean;
+  onBack: () => void;
+  onUpgrade: () => void;
+  onStart: (pool: Verse[], scope: ExpeditionScope, seed?: string) => void;
+};
+
+export function CharterScreen({ items, progress, selection, fullVersion, onBack, onUpgrade, onStart }: Props) {
+  const [sectionId, setSectionId] = useState<string | null>(null);
+  const [seed, setSeed] = useState("");
+  const picked = sectionId ? charterSection(sectionId) : undefined;
+  const members = picked ? items.filter((item) => item.section === picked.section.id && !item.portion) : [];
+  const gate = picked ? charterGate(members, selection, fullVersion) : undefined;
+  return (
+    <div className="road-screen" data-screen="charter">
+      <div className="screen-top">
+        <button type="button" className="btn btn-ghost" onClick={onBack}>Roads</button>
+      </div>
+      <p className="kicker">{charterAtlas.mode.kicker}</p>
+      <h1>{charterAtlas.mode.name}</h1>
+      <p className="lede">{charterAtlas.mode.blurb}</p>
+      {charterAtlas.documents.map((document) => (
+        <section key={document.id}>
+          <h2>{document.name}</h2>
+          <p className="quiet">{document.work}. {document.blurb}</p>
+          <ul className="book-path">
+            {document.sections.map((section) => {
+              const sectionMembers = items.filter((item) => item.section === section.id && !item.portion);
+              const sectionGate = charterGate(sectionMembers, selection, fullVersion);
+              const opened = sectionMembers.filter((item) => (progress.verses[item.id]?.successes ?? 0) > 0).length;
+              return (
+                <li key={section.id}>
+                  <button
+                    type="button"
+                    className={sectionGate.gate === "open" ? "book-stop" : "book-stop is-locked"}
+                    onClick={() => (sectionGate.gate === "locked" ? onUpgrade() : setSectionId(section.id))}
+                    disabled={sectionGate.gate === "unavailable"}
+                  >
+                    <strong>{section.name}</strong>
+                    <span className="quiet">
+                      {sectionGate.gate === "locked"
+                        ? LOCKED_NOTE
+                        : sectionGate.gate === "unavailable"
+                          ? UNAVAILABLE_NOTE
+                          : `${opened} of ${sectionMembers.length} opened`}
+                    </span>
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))}
+      {picked && gate && (
+        <section className="panel" data-screen="charter-path">
+          <h2>{picked.document.name}</h2>
+          <p>{picked.section.name}. {picked.section.blurb}</p>
+          <ol className="verse-path">
+            {members.map((item, index) => (
+              <li key={item.id} className="verse-stop">
+                <span className="atlas-index">{index + 1}</span>
+                <span>
+                  <strong>{item.reference}</strong>
+                  <span className="quiet">{masteryLabel(progress.verses[item.id])}</span>
+                  <span className="shelf-excerpt">{item.prompt}</span>
+                </span>
+              </li>
+            ))}
+          </ol>
+          {gate.gate === "open" ? (
+            <form
+              className="seed-form"
+              onSubmit={(event) => {
+                event.preventDefault();
+                const withPortion = items.filter((item) => item.section === picked.section.id && item.portion);
+                onStart([...gate.pool, ...withPortion], {
+                  mode: "charter",
+                  title: picked.document.name,
+                  detail: picked.section.blurb,
+                  sectionId: picked.section.id,
+                  bookId: picked.document.id,
+                }, seed);
+              }}
+            >
+              <label htmlFor="charter-seed">Seed, or leave it blank</label>
+              <div className="seed-row">
+                <input id="charter-seed" value={seed} onChange={(event) => setSeed(event.target.value)} placeholder="optional seed" />
+                <button type="submit" className="btn btn-primary">Begin this path</button>
+              </div>
+            </form>
+          ) : (
+            <p className="pack-note">{gate.gate === "locked" ? LOCKED_NOTE : UNAVAILABLE_NOTE}</p>
+          )}
+          {gate.gate === "locked" && (
+            <button type="button" className="btn btn-primary" onClick={onUpgrade}>Unlock the full expedition</button>
+          )}
+        </section>
+      )}
+    </div>
+  );
+}

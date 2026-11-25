@@ -1,0 +1,2405 @@
+{
+  "id": "deuterocanon",
+  "name": "The Hidden Archive",
+  "translation": "KJV",
+  "source": "King James Version Apocrypha (the deuterocanonical books printed with the 1611 Bible), public domain. Verses copied from the KJV text mirrored by wldeh/bible-api and checked against the Wikisource transcription of the King James Apocrypha where the two were compared (Tobit 4, Wisdom of Solomon, and Ecclesiasticus/Sirach). Sirach 6:14, 6:16, and 6:37 follow the Wikisource reading where the mirror had typos ('faithfull', 'owns desire'). Verse text is stored, not generated. Labeled here as deuterocanonical books (Catholic/Orthodox canon). Chapter and verse numbers follow this KJV arrangement: the Letter of Jeremiah is Baruch 6; the Song of the Three, Susanna, and Bel and the Dragon are separate books; the Additions to Esther use the Greek Esther chapter numbers.",
+  "verses": [
+    {
+      "id": "deut-tobit-4-15",
+      "reference": "Tobit 4:15",
+      "text": "Do that to no man which thou hatest: drink not wine to make thee drunken: neither let drunkenness go with thee in thy journey.",
+      "clues": [
+        "A father's rule about what you would not want done to you."
+      ],
+      "ideas": [
+        {
+          "id": "deut-tobit-4-15-1",
+          "label": "Man Thou Hatest Drink",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "man",
+              "thou",
+              "hatest",
+              "drink"
+            ]
+          ]
+        },
+        {
+          "id": "deut-tobit-4-15-2",
+          "label": "Wine Make Thee Drunken",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "wine",
+              "make",
+              "thee",
+              "drunken"
+            ]
+          ]
+        },
+        {
+          "id": "deut-tobit-4-15-3",
+          "label": "Neither Drunkenness Thee Thy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "neither",
+              "drunkenness",
+              "thee",
+              "thy"
+            ]
+          ]
+        }
+      ],
+      "bookId": "tobit",
+      "book": "Tobit",
+      "section": "deuterocanon",
+      "topics": [
+        "character"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-tobit-4-7",
+      "reference": "Tobit 4:7",
+      "text": "Give alms of thy substance; and when thou givest alms, let not thine eye be envious, neither turn thy face from any poor, and the face of God shall not be turned away from thee.",
+      "clues": [
+        "Counsel about giving, and a face not turned away."
+      ],
+      "ideas": [
+        {
+          "id": "deut-tobit-4-7-1",
+          "label": "Give Alms Thy Substance",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "give",
+              "alms",
+              "thy",
+              "substance"
+            ]
+          ]
+        },
+        {
+          "id": "deut-tobit-4-7-2",
+          "label": "Thou Givest Alms Thine",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thou",
+              "givest",
+              "alms",
+              "thine"
+            ]
+          ]
+        },
+        {
+          "id": "deut-tobit-4-7-3",
+          "label": "Eye Envious Neither Turn",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "eye",
+              "envious",
+              "neither",
+              "turn"
+            ]
+          ]
+        }
+      ],
+      "bookId": "tobit",
+      "book": "Tobit",
+      "section": "deuterocanon",
+      "topics": [
+        "character"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-tobit-12-8",
+      "reference": "Tobit 12:8",
+      "text": "Prayer is good with fasting and alms and righteousness. A little with righteousness is better than much with unrighteousness. It is better to give alms than to lay up gold:",
+      "clues": [
+        "Prayer, fasting, and alms set side by side."
+      ],
+      "ideas": [
+        {
+          "id": "deut-tobit-12-8-1",
+          "label": "Prayer Good Fasting Alms",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "prayer",
+              "good",
+              "fasting",
+              "alms"
+            ]
+          ]
+        },
+        {
+          "id": "deut-tobit-12-8-2",
+          "label": "Righteousness Little Righteousness Better",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "righteousness",
+              "little",
+              "righteousness",
+              "better"
+            ]
+          ]
+        },
+        {
+          "id": "deut-tobit-12-8-3",
+          "label": "Much Unrighteousness Better Give",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "much",
+              "unrighteousness",
+              "better",
+              "give"
+            ]
+          ]
+        }
+      ],
+      "bookId": "tobit",
+      "book": "Tobit",
+      "section": "deuterocanon",
+      "topics": [
+        "prayer"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-tobit-12-15",
+      "reference": "Tobit 12:15",
+      "text": "I am Raphael, one of the seven holy angels, which present the prayers of the saints, and which go in and out before the glory of the Holy One.",
+      "clues": [
+        "An angel names himself among seven who carry prayers."
+      ],
+      "ideas": [
+        {
+          "id": "deut-tobit-12-15-1",
+          "label": "Raphael One Seven Holy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "raphael",
+              "one",
+              "seven",
+              "holy"
+            ]
+          ]
+        },
+        {
+          "id": "deut-tobit-12-15-2",
+          "label": "Angels Present Prayers Saints",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "angels",
+              "present",
+              "prayers",
+              "saints"
+            ]
+          ]
+        },
+        {
+          "id": "deut-tobit-12-15-3",
+          "label": "Out Before Glory Holy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "out",
+              "before",
+              "glory",
+              "holy"
+            ]
+          ]
+        }
+      ],
+      "bookId": "tobit",
+      "book": "Tobit",
+      "section": "deuterocanon",
+      "topics": [
+        "faith"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-tobit-13-1",
+      "reference": "Tobit 13:1",
+      "text": "Then Tobit wrote a prayer of rejoicing, and said, Blessed be God that liveth for ever, and blessed be his kingdom.",
+      "clues": [
+        "A short blessing of the God who lives for ever."
+      ],
+      "ideas": [
+        {
+          "id": "deut-tobit-13-1-1",
+          "label": "Tobit Wrote Prayer Rejoicing",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "tobit",
+              "wrote",
+              "prayer",
+              "rejoicing"
+            ]
+          ]
+        },
+        {
+          "id": "deut-tobit-13-1-2",
+          "label": "Said Blessed God Liveth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "said",
+              "blessed",
+              "god",
+              "liveth"
+            ]
+          ]
+        },
+        {
+          "id": "deut-tobit-13-1-3",
+          "label": "Ever Blessed Kingdom",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ever",
+              "blessed",
+              "kingdom"
+            ]
+          ]
+        }
+      ],
+      "bookId": "tobit",
+      "book": "Tobit",
+      "section": "deuterocanon",
+      "topics": [
+        "prayer"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-judith-8-16",
+      "reference": "Judith 8:16",
+      "text": "Do not bind the counsels of the Lord our God: for God is not as man, that he may be threatened; neither is he as the son of man, that he should be wavering.",
+      "clues": [
+        "A warning not to bind the counsel of God."
+      ],
+      "ideas": [
+        {
+          "id": "deut-judith-8-16-1",
+          "label": "Bind Counsels Lord God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "bind",
+              "counsels",
+              "lord",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "deut-judith-8-16-2",
+          "label": "God Man Threatened Neither",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "man",
+              "threatened",
+              "neither"
+            ]
+          ]
+        },
+        {
+          "id": "deut-judith-8-16-3",
+          "label": "Son Man Wavering",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "son",
+              "man",
+              "wavering"
+            ]
+          ]
+        }
+      ],
+      "bookId": "judith",
+      "book": "Judith",
+      "section": "deuterocanon",
+      "topics": [
+        "faith"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-judith-9-11",
+      "reference": "Judith 9:11",
+      "text": "For thy power standeth not in multitude nor thy might in strong men: for thou art a God of the afflicted, an helper of the oppressed, an upholder of the weak, a protector of the forlorn, a saviour of them that are without hope.",
+      "clues": [
+        "A prayer that power does not stand in a crowd."
+      ],
+      "ideas": [
+        {
+          "id": "deut-judith-9-11-1",
+          "label": "Thy Power Standeth Multitude",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thy",
+              "power",
+              "standeth",
+              "multitude"
+            ]
+          ]
+        },
+        {
+          "id": "deut-judith-9-11-2",
+          "label": "Thy Strong Men Thou",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thy",
+              "strong",
+              "men",
+              "thou"
+            ]
+          ]
+        },
+        {
+          "id": "deut-judith-9-11-3",
+          "label": "Art God Afflicted Helper",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "art",
+              "god",
+              "afflicted",
+              "helper"
+            ]
+          ]
+        }
+      ],
+      "bookId": "judith",
+      "book": "Judith",
+      "section": "deuterocanon",
+      "topics": [
+        "courage"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-judith-16-13",
+      "reference": "Judith 16:13",
+      "text": "I will sing unto the Lord a new song: O Lord, thou art great and glorious, wonderful in strength, and invincible.",
+      "clues": [
+        "A new song to the Lord."
+      ],
+      "ideas": [
+        {
+          "id": "deut-judith-16-13-1",
+          "label": "Sing Unto Lord New",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sing",
+              "unto",
+              "lord",
+              "new"
+            ]
+          ]
+        },
+        {
+          "id": "deut-judith-16-13-2",
+          "label": "Song Lord Thou Art",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "song",
+              "lord",
+              "thou",
+              "art"
+            ]
+          ]
+        },
+        {
+          "id": "deut-judith-16-13-3",
+          "label": "Great Glorious Wonderful Strength",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "great",
+              "glorious",
+              "wonderful",
+              "strength"
+            ]
+          ]
+        }
+      ],
+      "bookId": "judith",
+      "book": "Judith",
+      "section": "deuterocanon",
+      "topics": [
+        "prayer"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-judith-16-14",
+      "reference": "Judith 16:14",
+      "text": "Let all creatures serve thee: for thou spakest, and they were made, thou didst send forth thy spirit, and it created them, and there is none that can resist thy voice.",
+      "clues": [
+        "Creation by a word and a spirit."
+      ],
+      "ideas": [
+        {
+          "id": "deut-judith-16-14-1",
+          "label": "Creatures Serve Thee Thou",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "creatures",
+              "serve",
+              "thee",
+              "thou"
+            ]
+          ]
+        },
+        {
+          "id": "deut-judith-16-14-2",
+          "label": "Spakest Made Thou Didst",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "spakest",
+              "made",
+              "thou",
+              "didst"
+            ]
+          ]
+        },
+        {
+          "id": "deut-judith-16-14-3",
+          "label": "Send Forth Thy Spirit",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "send",
+              "forth",
+              "thy",
+              "spirit"
+            ]
+          ]
+        }
+      ],
+      "bookId": "judith",
+      "book": "Judith",
+      "section": "deuterocanon",
+      "topics": [
+        "creation"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-wisdom-solomon-3-1",
+      "reference": "Wisdom 3:1",
+      "text": "But the souls of the righteous are in the hand of God, and there shall no torment touch them.",
+      "clues": [
+        "The souls of the righteous, and a hand that holds them."
+      ],
+      "ideas": [
+        {
+          "id": "deut-wisdom-solomon-3-1-1",
+          "label": "Souls Righteous Hand",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "souls",
+              "righteous",
+              "hand"
+            ]
+          ]
+        },
+        {
+          "id": "deut-wisdom-solomon-3-1-2",
+          "label": "God Torment Touch",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "torment",
+              "touch"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wisdom-solomon",
+      "book": "Wisdom of Solomon",
+      "section": "deuterocanon",
+      "topics": [
+        "eternity",
+        "faith"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-wisdom-solomon-6-12",
+      "reference": "Wisdom 6:12",
+      "text": "Wisdom is glorious, and never fadeth away: yea, she is easily seen of them that love her, and found of such as seek her.",
+      "clues": [
+        "Wisdom is found by people who look for her."
+      ],
+      "ideas": [
+        {
+          "id": "deut-wisdom-solomon-6-12-1",
+          "label": "Wisdom Glorious Never Fadeth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "wisdom",
+              "glorious",
+              "never",
+              "fadeth"
+            ]
+          ]
+        },
+        {
+          "id": "deut-wisdom-solomon-6-12-2",
+          "label": "Away Yea Easily Seen",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "away",
+              "yea",
+              "easily",
+              "seen"
+            ]
+          ]
+        },
+        {
+          "id": "deut-wisdom-solomon-6-12-3",
+          "label": "Love Found Seek",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "love",
+              "found",
+              "seek"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wisdom-solomon",
+      "book": "Wisdom of Solomon",
+      "section": "deuterocanon",
+      "topics": [
+        "wisdom"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-wisdom-solomon-7-7",
+      "reference": "Wisdom 7:7",
+      "text": "Wherefore I prayed, and understanding was given me: I called upon God, and the spirit of wisdom came to me.",
+      "clues": [
+        "A prayer, and the spirit of wisdom that comes."
+      ],
+      "ideas": [
+        {
+          "id": "deut-wisdom-solomon-7-7-1",
+          "label": "Wherefore Prayed Understanding Given",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "wherefore",
+              "prayed",
+              "understanding",
+              "given"
+            ]
+          ]
+        },
+        {
+          "id": "deut-wisdom-solomon-7-7-2",
+          "label": "Called God Spirit Wisdom",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "called",
+              "god",
+              "spirit",
+              "wisdom"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wisdom-solomon",
+      "book": "Wisdom of Solomon",
+      "section": "deuterocanon",
+      "topics": [
+        "prayer",
+        "spirit"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-wisdom-solomon-7-26",
+      "reference": "Wisdom 7:26",
+      "text": "For she is the brightness of the everlasting light, the unspotted mirror of the power of God, and the image of his goodness.",
+      "clues": [
+        "Brightness, a mirror, and the image of goodness."
+      ],
+      "ideas": [
+        {
+          "id": "deut-wisdom-solomon-7-26-1",
+          "label": "Brightness Everlasting Light Unspotted",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "brightness",
+              "everlasting",
+              "light",
+              "unspotted"
+            ]
+          ]
+        },
+        {
+          "id": "deut-wisdom-solomon-7-26-2",
+          "label": "Mirror Power God Image",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "mirror",
+              "power",
+              "god",
+              "image"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wisdom-solomon",
+      "book": "Wisdom of Solomon",
+      "section": "deuterocanon",
+      "topics": [
+        "wisdom"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-wisdom-solomon-11-24",
+      "reference": "Wisdom 11:24",
+      "text": "For thou lovest all the things that are, and abhorrest nothing which thou hast made: for never wouldest thou have made any thing, if thou hadst hated it.",
+      "clues": [
+        "Love for everything that was made."
+      ],
+      "ideas": [
+        {
+          "id": "deut-wisdom-solomon-11-24-1",
+          "label": "Thou Lovest Things Abhorrest",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thou",
+              "lovest",
+              "things",
+              "abhorrest"
+            ]
+          ]
+        },
+        {
+          "id": "deut-wisdom-solomon-11-24-2",
+          "label": "Nothing Thou Hast Made",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "nothing",
+              "thou",
+              "hast",
+              "made"
+            ]
+          ]
+        },
+        {
+          "id": "deut-wisdom-solomon-11-24-3",
+          "label": "Never Wouldest Thou Made",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "never",
+              "wouldest",
+              "thou",
+              "made"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wisdom-solomon",
+      "book": "Wisdom of Solomon",
+      "section": "deuterocanon",
+      "topics": [
+        "creation",
+        "love"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-sirach-2-1",
+      "reference": "Sirach 2:1",
+      "text": "My son, if thou come to serve the Lord, prepare thy soul for temptation.",
+      "clues": [
+        "Serving the Lord, and a soul made ready."
+      ],
+      "ideas": [
+        {
+          "id": "deut-sirach-2-1-1",
+          "label": "Son Thou Come Serve",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "son",
+              "thou",
+              "come",
+              "serve"
+            ]
+          ]
+        },
+        {
+          "id": "deut-sirach-2-1-2",
+          "label": "Lord Prepare Thy Soul",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "prepare",
+              "thy",
+              "soul"
+            ]
+          ]
+        }
+      ],
+      "bookId": "sirach",
+      "book": "Sirach (Ecclesiasticus)",
+      "section": "deuterocanon",
+      "topics": [
+        "character"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-sirach-2-11",
+      "reference": "Sirach 2:11",
+      "text": "For the Lord is full of compassion and mercy, longsuffering, and very pitiful, and forgiveth sins, and saveth in time of affliction.",
+      "clues": [
+        "Compassion, mercy, and help in affliction."
+      ],
+      "ideas": [
+        {
+          "id": "deut-sirach-2-11-1",
+          "label": "Lord Full Compassion Mercy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "full",
+              "compassion",
+              "mercy"
+            ]
+          ]
+        },
+        {
+          "id": "deut-sirach-2-11-2",
+          "label": "Longsuffering Very Pitiful Forgiveth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "longsuffering",
+              "very",
+              "pitiful",
+              "forgiveth"
+            ]
+          ]
+        },
+        {
+          "id": "deut-sirach-2-11-3",
+          "label": "Sins Saveth Time Affliction",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sins",
+              "saveth",
+              "time",
+              "affliction"
+            ]
+          ]
+        }
+      ],
+      "bookId": "sirach",
+      "book": "Sirach (Ecclesiasticus)",
+      "section": "deuterocanon",
+      "topics": [
+        "grace"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-sirach-6-14",
+      "reference": "Sirach 6:14",
+      "text": "A faithful friend is a strong defence: and he that hath found such an one hath found a treasure.",
+      "clues": [
+        "A faithful friend compared with a treasure."
+      ],
+      "ideas": [
+        {
+          "id": "deut-sirach-6-14-1",
+          "label": "Faithful Friend Strong Defence",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "faithful",
+              "friend",
+              "strong",
+              "defence"
+            ]
+          ]
+        },
+        {
+          "id": "deut-sirach-6-14-2",
+          "label": "Hath Found One Hath",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "hath",
+              "found",
+              "one",
+              "hath"
+            ]
+          ]
+        },
+        {
+          "id": "deut-sirach-6-14-3",
+          "label": "Found Treasure",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "found",
+              "treasure"
+            ]
+          ]
+        }
+      ],
+      "bookId": "sirach",
+      "book": "Sirach (Ecclesiasticus)",
+      "section": "deuterocanon",
+      "topics": [
+        "love"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-sirach-6-16",
+      "reference": "Sirach 6:16",
+      "text": "A faithful friend is the medicine of life; and they that fear the Lord shall find him.",
+      "clues": [
+        "Friendship as a medicine, found by those who fear the Lord."
+      ],
+      "ideas": [
+        {
+          "id": "deut-sirach-6-16-1",
+          "label": "Faithful Friend Medicine",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "faithful",
+              "friend",
+              "medicine"
+            ]
+          ]
+        },
+        {
+          "id": "deut-sirach-6-16-2",
+          "label": "Life Fear Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "life",
+              "fear",
+              "lord"
+            ]
+          ]
+        }
+      ],
+      "bookId": "sirach",
+      "book": "Sirach (Ecclesiasticus)",
+      "section": "deuterocanon",
+      "topics": [
+        "love",
+        "wisdom"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-sirach-6-37",
+      "reference": "Sirach 6:37",
+      "text": "Let thy mind be upon the ordinances of the Lord, and meditate continually in his commandments: he shall establish thine heart, and give thee wisdom at thine own desire.",
+      "clues": [
+        "Meditation on the commandments, and a heart made steady."
+      ],
+      "ideas": [
+        {
+          "id": "deut-sirach-6-37-1",
+          "label": "Thy Mind Ordinances Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thy",
+              "mind",
+              "ordinances",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "deut-sirach-6-37-2",
+          "label": "Meditate Continually Commandments Establish",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "meditate",
+              "continually",
+              "commandments",
+              "establish"
+            ]
+          ]
+        },
+        {
+          "id": "deut-sirach-6-37-3",
+          "label": "Thine Heart Give Thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thine",
+              "heart",
+              "give",
+              "thee"
+            ]
+          ]
+        }
+      ],
+      "bookId": "sirach",
+      "book": "Sirach (Ecclesiasticus)",
+      "section": "deuterocanon",
+      "topics": [
+        "scripture",
+        "wisdom"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-baruch-3-9",
+      "reference": "Baruch 3:9",
+      "text": "Hear, Israel, the commandments of life: give ear to understand wisdom.",
+      "clues": [
+        "Israel is told to hear the commandments of life."
+      ],
+      "ideas": [
+        {
+          "id": "deut-baruch-3-9-1",
+          "label": "Hear Israel Commandments Life",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "hear",
+              "israel",
+              "commandments",
+              "life"
+            ]
+          ]
+        },
+        {
+          "id": "deut-baruch-3-9-2",
+          "label": "Give Ear Understand Wisdom",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "give",
+              "ear",
+              "understand",
+              "wisdom"
+            ]
+          ]
+        }
+      ],
+      "bookId": "baruch",
+      "book": "Baruch",
+      "section": "deuterocanon",
+      "topics": [
+        "wisdom",
+        "scripture"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-baruch-3-37",
+      "reference": "Baruch 3:37",
+      "text": "Afterward did he shew himself upon earth, and conversed with men.",
+      "clues": [
+        "Wisdom shown upon the earth."
+      ],
+      "ideas": [
+        {
+          "id": "deut-baruch-3-37-1",
+          "label": "Afterward Shew Himself",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "afterward",
+              "shew",
+              "himself"
+            ]
+          ]
+        },
+        {
+          "id": "deut-baruch-3-37-2",
+          "label": "Earth Conversed Men",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "earth",
+              "conversed",
+              "men"
+            ]
+          ]
+        }
+      ],
+      "bookId": "baruch",
+      "book": "Baruch",
+      "section": "deuterocanon",
+      "topics": [
+        "christ",
+        "wisdom"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-baruch-4-4",
+      "reference": "Baruch 4:4",
+      "text": "O Israel, happy are we: for things that are pleasing to God are made known unto us.",
+      "clues": [
+        "A happy people, because God's pleasure is made known."
+      ],
+      "ideas": [
+        {
+          "id": "deut-baruch-4-4-1",
+          "label": "Israel Happy Things Pleasing",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "israel",
+              "happy",
+              "things",
+              "pleasing"
+            ]
+          ]
+        },
+        {
+          "id": "deut-baruch-4-4-2",
+          "label": "God Made Known Unto",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "made",
+              "known",
+              "unto"
+            ]
+          ]
+        }
+      ],
+      "bookId": "baruch",
+      "book": "Baruch",
+      "section": "deuterocanon",
+      "topics": [
+        "scripture"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-baruch-6-6",
+      "reference": "Baruch 6:6",
+      "text": "But say ye in your hearts, O Lord, we must worship thee.",
+      "clues": [
+        "From the Letter of Jeremiah: worship spoken in the heart."
+      ],
+      "ideas": [
+        {
+          "id": "deut-baruch-6-6-1",
+          "label": "Say Hearts Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "say",
+              "hearts",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "deut-baruch-6-6-2",
+          "label": "Must Worship Thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "must",
+              "worship",
+              "thee"
+            ]
+          ]
+        }
+      ],
+      "bookId": "baruch",
+      "book": "Baruch",
+      "section": "deuterocanon",
+      "topics": [
+        "prayer"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-1-maccabees-2-50",
+      "reference": "1 Maccabees 2:50",
+      "text": "Now therefore, my sons, be ye zealous for the law, and give your lives for the covenant of your fathers.",
+      "clues": [
+        "A father tells his sons to be zealous for the law."
+      ],
+      "ideas": [
+        {
+          "id": "deut-1-maccabees-2-50-1",
+          "label": "Now Therefore Sons Zealous",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "now",
+              "therefore",
+              "sons",
+              "zealous"
+            ]
+          ]
+        },
+        {
+          "id": "deut-1-maccabees-2-50-2",
+          "label": "Law Give Lives Covenant",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "law",
+              "give",
+              "lives",
+              "covenant"
+            ]
+          ]
+        }
+      ],
+      "bookId": "1-maccabees",
+      "book": "1 Maccabees",
+      "section": "deuterocanon",
+      "topics": [
+        "courage",
+        "israel"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-1-maccabees-3-19",
+      "reference": "1 Maccabees 3:19",
+      "text": "For the victory of battle standeth not in the multitude of an host; but strength cometh from heaven.",
+      "clues": [
+        "Victory does not stand in the size of an army."
+      ],
+      "ideas": [
+        {
+          "id": "deut-1-maccabees-3-19-1",
+          "label": "Victory Battle Standeth Multitude",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "victory",
+              "battle",
+              "standeth",
+              "multitude"
+            ]
+          ]
+        },
+        {
+          "id": "deut-1-maccabees-3-19-2",
+          "label": "Host Strength Cometh Heaven",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "host",
+              "strength",
+              "cometh",
+              "heaven"
+            ]
+          ]
+        }
+      ],
+      "bookId": "1-maccabees",
+      "book": "1 Maccabees",
+      "section": "deuterocanon",
+      "topics": [
+        "courage",
+        "faith"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-1-maccabees-3-59",
+      "reference": "1 Maccabees 3:59",
+      "text": "For it is better for us to die in battle, than to behold the calamities of our people and our sanctuary.",
+      "clues": [
+        "A choice between dying in battle and watching the sanctuary fall."
+      ],
+      "ideas": [
+        {
+          "id": "deut-1-maccabees-3-59-1",
+          "label": "Better Die Battle",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "better",
+              "die",
+              "battle"
+            ]
+          ]
+        },
+        {
+          "id": "deut-1-maccabees-3-59-2",
+          "label": "Behold Calamities People",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "behold",
+              "calamities",
+              "people"
+            ]
+          ]
+        }
+      ],
+      "bookId": "1-maccabees",
+      "book": "1 Maccabees",
+      "section": "deuterocanon",
+      "topics": [
+        "courage"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-1-maccabees-4-36",
+      "reference": "1 Maccabees 4:36",
+      "text": "Then said Judas and his brethren, Behold, our enemies are discomfited: let us go up to cleanse and dedicate the sanctuary.",
+      "clues": [
+        "After the fight, a plan to cleanse the sanctuary."
+      ],
+      "ideas": [
+        {
+          "id": "deut-1-maccabees-4-36-1",
+          "label": "Said Judas Brethren Behold",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "said",
+              "judas",
+              "brethren",
+              "behold"
+            ]
+          ]
+        },
+        {
+          "id": "deut-1-maccabees-4-36-2",
+          "label": "Enemies Discomfited Cleanse Dedicate",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "enemies",
+              "discomfited",
+              "cleanse",
+              "dedicate"
+            ]
+          ]
+        }
+      ],
+      "bookId": "1-maccabees",
+      "book": "1 Maccabees",
+      "section": "deuterocanon",
+      "topics": [
+        "israel"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-2-maccabees-7-9",
+      "reference": "2 Maccabees 7:9",
+      "text": "And when he was at the last gasp, he said, Thou like a fury takest us out of this present life, but the King of the world shall raise us up, who have died for his laws, unto everlasting life.",
+      "clues": [
+        "A brother speaks of being raised by the King of the world."
+      ],
+      "ideas": [
+        {
+          "id": "deut-2-maccabees-7-9-1",
+          "label": "Last Gasp Said Thou",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "last",
+              "gasp",
+              "said",
+              "thou"
+            ]
+          ]
+        },
+        {
+          "id": "deut-2-maccabees-7-9-2",
+          "label": "Like Fury Takest Out",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "like",
+              "fury",
+              "takest",
+              "out"
+            ]
+          ]
+        },
+        {
+          "id": "deut-2-maccabees-7-9-3",
+          "label": "Present Life King World",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "present",
+              "life",
+              "king",
+              "world"
+            ]
+          ]
+        }
+      ],
+      "bookId": "2-maccabees",
+      "book": "2 Maccabees",
+      "section": "deuterocanon",
+      "topics": [
+        "eternity",
+        "faith"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-2-maccabees-7-28",
+      "reference": "2 Maccabees 7:28",
+      "text": "I beseech thee, my son, look upon the heaven and the earth, and all that is therein, and consider that God made them of things that were not; and so was mankind made likewise.",
+      "clues": [
+        "A mother points to heaven and earth made from nothing."
+      ],
+      "ideas": [
+        {
+          "id": "deut-2-maccabees-7-28-1",
+          "label": "Beseech Thee Son Look",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "beseech",
+              "thee",
+              "son",
+              "look"
+            ]
+          ]
+        },
+        {
+          "id": "deut-2-maccabees-7-28-2",
+          "label": "Heaven Earth Therein Consider",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "heaven",
+              "earth",
+              "therein",
+              "consider"
+            ]
+          ]
+        },
+        {
+          "id": "deut-2-maccabees-7-28-3",
+          "label": "God Made Things Mankind",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "made",
+              "things",
+              "mankind"
+            ]
+          ]
+        }
+      ],
+      "bookId": "2-maccabees",
+      "book": "2 Maccabees",
+      "section": "deuterocanon",
+      "topics": [
+        "creation"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-2-maccabees-12-44",
+      "reference": "2 Maccabees 12:44",
+      "text": "For if he had not hoped that they that were slain should have risen again, it had been superfluous and vain to pray for the dead.",
+      "clues": [
+        "Hope of rising, and prayer for the dead."
+      ],
+      "ideas": [
+        {
+          "id": "deut-2-maccabees-12-44-1",
+          "label": "Hoped Slain Risen Again",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "hoped",
+              "slain",
+              "risen",
+              "again"
+            ]
+          ]
+        },
+        {
+          "id": "deut-2-maccabees-12-44-2",
+          "label": "Superfluous Vain Pray Dead",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "superfluous",
+              "vain",
+              "pray",
+              "dead"
+            ]
+          ]
+        }
+      ],
+      "bookId": "2-maccabees",
+      "book": "2 Maccabees",
+      "section": "deuterocanon",
+      "topics": [
+        "prayer",
+        "eternity"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-2-maccabees-12-45",
+      "reference": "2 Maccabees 12:45",
+      "text": "And also in that he perceived that there was great favour laid up for those that died godly, it was an holy and good thought. Whereupon he made a reconciliation for the dead, that they might be delivered from sin.",
+      "clues": [
+        "A holy thought for those who died godly."
+      ],
+      "ideas": [
+        {
+          "id": "deut-2-maccabees-12-45-1",
+          "label": "Perceived Great Favour Laid",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "perceived",
+              "great",
+              "favour",
+              "laid"
+            ]
+          ]
+        },
+        {
+          "id": "deut-2-maccabees-12-45-2",
+          "label": "Those Died Godly Holy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "those",
+              "died",
+              "godly",
+              "holy"
+            ]
+          ]
+        },
+        {
+          "id": "deut-2-maccabees-12-45-3",
+          "label": "Good Thought Whereupon Made",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "good",
+              "thought",
+              "whereupon",
+              "made"
+            ]
+          ]
+        }
+      ],
+      "bookId": "2-maccabees",
+      "book": "2 Maccabees",
+      "section": "deuterocanon",
+      "topics": [
+        "prayer",
+        "faith"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-song-of-the-three-1-3",
+      "reference": "Song of the Three 1:3",
+      "text": "Blessed art thou, O Lord God of our fathers: thy name is worthy to be praised and glorified for evermore:",
+      "clues": [
+        "Azariah blesses the God of the fathers from the fire."
+      ],
+      "ideas": [
+        {
+          "id": "deut-song-of-the-three-1-3-1",
+          "label": "Blessed Art Thou Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "blessed",
+              "art",
+              "thou",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "deut-song-of-the-three-1-3-2",
+          "label": "God Fathers Thy Name",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "fathers",
+              "thy",
+              "name"
+            ]
+          ]
+        },
+        {
+          "id": "deut-song-of-the-three-1-3-3",
+          "label": "Worthy Praised Glorified Evermore",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "worthy",
+              "praised",
+              "glorified",
+              "evermore"
+            ]
+          ]
+        }
+      ],
+      "bookId": "song-of-the-three",
+      "book": "Song of the Three",
+      "section": "deuterocanon",
+      "topics": [
+        "prayer"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-song-of-the-three-1-6",
+      "reference": "Song of the Three 1:6",
+      "text": "For we have sinned and committed iniquity, departing from thee.",
+      "clues": [
+        "A confession of sin from the furnace."
+      ],
+      "ideas": [
+        {
+          "id": "deut-song-of-the-three-1-6-1",
+          "label": "Sinned Committed Iniquity",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sinned",
+              "committed",
+              "iniquity"
+            ]
+          ]
+        },
+        {
+          "id": "deut-song-of-the-three-1-6-2",
+          "label": "Departing Thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "departing",
+              "thee"
+            ]
+          ]
+        }
+      ],
+      "bookId": "song-of-the-three",
+      "book": "Song of the Three",
+      "section": "deuterocanon",
+      "topics": [
+        "repentance"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-song-of-the-three-1-35",
+      "reference": "Song of the Three 1:35",
+      "text": "O all ye works of the Lord, bless ye the Lord: praise and exalt him above all for ever,",
+      "clues": [
+        "All the works of the Lord are called to bless him."
+      ],
+      "ideas": [
+        {
+          "id": "deut-song-of-the-three-1-35-1",
+          "label": "Works Lord Bless Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "works",
+              "lord",
+              "bless",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "deut-song-of-the-three-1-35-2",
+          "label": "Praise Exalt Above Ever",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "praise",
+              "exalt",
+              "above",
+              "ever"
+            ]
+          ]
+        }
+      ],
+      "bookId": "song-of-the-three",
+      "book": "Song of the Three",
+      "section": "deuterocanon",
+      "topics": [
+        "creation",
+        "prayer"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-song-of-the-three-1-67",
+      "reference": "Song of the Three 1:67",
+      "text": "O give thanks unto the Lord, because he is gracious: for his mercy endureth for ever.",
+      "clues": [
+        "Thanks, because mercy endures."
+      ],
+      "ideas": [
+        {
+          "id": "deut-song-of-the-three-1-67-1",
+          "label": "Give Thanks Unto Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "give",
+              "thanks",
+              "unto",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "deut-song-of-the-three-1-67-2",
+          "label": "Because Gracious Mercy Endureth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "because",
+              "gracious",
+              "mercy",
+              "endureth"
+            ]
+          ]
+        }
+      ],
+      "bookId": "song-of-the-three",
+      "book": "Song of the Three",
+      "section": "deuterocanon",
+      "topics": [
+        "grace"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-susanna-1-23",
+      "reference": "Susanna 1:23",
+      "text": "It is better for me to fall into your hands, and not do it, than to sin in the sight of the Lord.",
+      "clues": [
+        "Susanna would rather fall into unjust hands than sin."
+      ],
+      "ideas": [
+        {
+          "id": "deut-susanna-1-23-1",
+          "label": "Better Fall Hands",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "better",
+              "fall",
+              "hands"
+            ]
+          ]
+        },
+        {
+          "id": "deut-susanna-1-23-2",
+          "label": "Sin Sight Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sin",
+              "sight",
+              "lord"
+            ]
+          ]
+        }
+      ],
+      "bookId": "susanna",
+      "book": "Susanna",
+      "section": "deuterocanon",
+      "topics": [
+        "character"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-susanna-1-45",
+      "reference": "Susanna 1:45",
+      "text": "Therefore when she was led to be put to death, the Lord raised up the holy spirit of a young youth whose name was Daniel:",
+      "clues": [
+        "As she is led to death, a young man is raised up."
+      ],
+      "ideas": [
+        {
+          "id": "deut-susanna-1-45-1",
+          "label": "Therefore Led Put Death",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "therefore",
+              "led",
+              "put",
+              "death"
+            ]
+          ]
+        },
+        {
+          "id": "deut-susanna-1-45-2",
+          "label": "Lord Raised Holy Spirit",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "raised",
+              "holy",
+              "spirit"
+            ]
+          ]
+        },
+        {
+          "id": "deut-susanna-1-45-3",
+          "label": "Young Youth Whose Name",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "young",
+              "youth",
+              "whose",
+              "name"
+            ]
+          ]
+        }
+      ],
+      "bookId": "susanna",
+      "book": "Susanna",
+      "section": "deuterocanon",
+      "topics": [
+        "faith"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-susanna-1-46",
+      "reference": "Susanna 1:46",
+      "text": "Who cried with a loud voice, I am clear from the blood of this woman.",
+      "clues": [
+        "A cry that he is clear of her blood."
+      ],
+      "ideas": [
+        {
+          "id": "deut-susanna-1-46-1",
+          "label": "Cried Loud Voice",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "cried",
+              "loud",
+              "voice"
+            ]
+          ]
+        },
+        {
+          "id": "deut-susanna-1-46-2",
+          "label": "Clear Blood Woman",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "clear",
+              "blood",
+              "woman"
+            ]
+          ]
+        }
+      ],
+      "bookId": "susanna",
+      "book": "Susanna",
+      "section": "deuterocanon",
+      "topics": [
+        "courage"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-susanna-1-62",
+      "reference": "Susanna 1:62",
+      "text": "And according to the law of Moses they did unto them in such sort as they maliciously intended to do to their neighbour: and they put them to death. Thus the innocent blood was saved the same day.",
+      "clues": [
+        "The law is applied, and innocent blood is spared."
+      ],
+      "ideas": [
+        {
+          "id": "deut-susanna-1-62-1",
+          "label": "According Law Moses Unto",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "according",
+              "law",
+              "moses",
+              "unto"
+            ]
+          ]
+        },
+        {
+          "id": "deut-susanna-1-62-2",
+          "label": "Sort Maliciously Intended Neighbour",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sort",
+              "maliciously",
+              "intended",
+              "neighbour"
+            ]
+          ]
+        },
+        {
+          "id": "deut-susanna-1-62-3",
+          "label": "Put Death Thus Innocent",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "put",
+              "death",
+              "thus",
+              "innocent"
+            ]
+          ]
+        }
+      ],
+      "bookId": "susanna",
+      "book": "Susanna",
+      "section": "deuterocanon",
+      "topics": [
+        "character"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-bel-1-5",
+      "reference": "Bel and the Dragon 1:5",
+      "text": "Who answered and said, Because I may not worship idols made with hands, but the living God, who hath created the heaven and the earth, and hath sovereignty over all flesh.",
+      "clues": [
+        "Daniel will not worship an idol made with hands."
+      ],
+      "ideas": [
+        {
+          "id": "deut-bel-1-5-1",
+          "label": "Answered Said Because Worship",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "answered",
+              "said",
+              "because",
+              "worship"
+            ]
+          ]
+        },
+        {
+          "id": "deut-bel-1-5-2",
+          "label": "Idols Made Hands Living",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "idols",
+              "made",
+              "hands",
+              "living"
+            ]
+          ]
+        },
+        {
+          "id": "deut-bel-1-5-3",
+          "label": "God Hath Created Heaven",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "hath",
+              "created",
+              "heaven"
+            ]
+          ]
+        }
+      ],
+      "bookId": "bel",
+      "book": "Bel and the Dragon",
+      "section": "deuterocanon",
+      "topics": [
+        "faith",
+        "creation"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-bel-1-25",
+      "reference": "Bel and the Dragon 1:25",
+      "text": "Then said Daniel unto the king, I will worship the Lord my God: for he is the living God.",
+      "clues": [
+        "He names the Lord as the living God."
+      ],
+      "ideas": [
+        {
+          "id": "deut-bel-1-25-1",
+          "label": "Said Daniel Unto King",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "said",
+              "daniel",
+              "unto",
+              "king"
+            ]
+          ]
+        },
+        {
+          "id": "deut-bel-1-25-2",
+          "label": "Worship Lord God Living",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "worship",
+              "lord",
+              "god",
+              "living"
+            ]
+          ]
+        }
+      ],
+      "bookId": "bel",
+      "book": "Bel and the Dragon",
+      "section": "deuterocanon",
+      "topics": [
+        "faith"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-bel-1-41",
+      "reference": "Bel and the Dragon 1:41",
+      "text": "Then cried the king with a loud voice, saying, Great art thou, O Lord God of Daniel, and there is none other beside thee.",
+      "clues": [
+        "The king cries out that there is none beside the Lord."
+      ],
+      "ideas": [
+        {
+          "id": "deut-bel-1-41-1",
+          "label": "Cried King Loud Voice",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "cried",
+              "king",
+              "loud",
+              "voice"
+            ]
+          ]
+        },
+        {
+          "id": "deut-bel-1-41-2",
+          "label": "Saying Great Art Thou",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "saying",
+              "great",
+              "art",
+              "thou"
+            ]
+          ]
+        },
+        {
+          "id": "deut-bel-1-41-3",
+          "label": "Lord God Daniel None",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "god",
+              "daniel",
+              "none"
+            ]
+          ]
+        }
+      ],
+      "bookId": "bel",
+      "book": "Bel and the Dragon",
+      "section": "deuterocanon",
+      "topics": [
+        "faith"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-esther-additions-14-3",
+      "reference": "Additions to Esther 14:3",
+      "text": "And she prayed unto the Lord God of Israel, saying, O my Lord, thou only art our King: help me, desolate woman, which have no helper but thee:",
+      "clues": [
+        "Esther prays to the Lord God of Israel."
+      ],
+      "ideas": [
+        {
+          "id": "deut-esther-additions-14-3-1",
+          "label": "Prayed Unto Lord God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "prayed",
+              "unto",
+              "lord",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "deut-esther-additions-14-3-2",
+          "label": "Israel Saying Lord Thou",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "israel",
+              "saying",
+              "lord",
+              "thou"
+            ]
+          ]
+        },
+        {
+          "id": "deut-esther-additions-14-3-3",
+          "label": "Art King Help Desolate",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "art",
+              "king",
+              "help",
+              "desolate"
+            ]
+          ]
+        }
+      ],
+      "bookId": "esther-additions",
+      "book": "Additions to Esther",
+      "section": "deuterocanon",
+      "topics": [
+        "prayer"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-esther-additions-14-12",
+      "reference": "Additions to Esther 14:12",
+      "text": "Remember, O Lord, make thyself known in time of our affliction, and give me boldness, O King of the nations, and Lord of all power.",
+      "clues": [
+        "She asks to be known in the time of affliction."
+      ],
+      "ideas": [
+        {
+          "id": "deut-esther-additions-14-12-1",
+          "label": "Remember Lord Make Thyself",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "remember",
+              "lord",
+              "make",
+              "thyself"
+            ]
+          ]
+        },
+        {
+          "id": "deut-esther-additions-14-12-2",
+          "label": "Known Time Affliction Give",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "known",
+              "time",
+              "affliction",
+              "give"
+            ]
+          ]
+        },
+        {
+          "id": "deut-esther-additions-14-12-3",
+          "label": "Boldness King Nations Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "boldness",
+              "king",
+              "nations",
+              "lord"
+            ]
+          ]
+        }
+      ],
+      "bookId": "esther-additions",
+      "book": "Additions to Esther",
+      "section": "deuterocanon",
+      "topics": [
+        "courage",
+        "prayer"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-esther-additions-14-14",
+      "reference": "Additions to Esther 14:14",
+      "text": "But deliver us with thine hand, and help me that am desolate, and which have no other help but thee.",
+      "clues": [
+        "A plea for deliverance from a woman with no other help."
+      ],
+      "ideas": [
+        {
+          "id": "deut-esther-additions-14-14-1",
+          "label": "Deliver Thine Hand Help",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "deliver",
+              "thine",
+              "hand",
+              "help"
+            ]
+          ]
+        },
+        {
+          "id": "deut-esther-additions-14-14-2",
+          "label": "Desolate Other Help Thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "desolate",
+              "other",
+              "help",
+              "thee"
+            ]
+          ]
+        }
+      ],
+      "bookId": "esther-additions",
+      "book": "Additions to Esther",
+      "section": "deuterocanon",
+      "topics": [
+        "prayer"
+      ],
+      "collection": "deuterocanon"
+    },
+    {
+      "id": "deut-esther-additions-10-4",
+      "reference": "Additions to Esther 10:4",
+      "text": "Then Mardocheus said, God hath done these things.",
+      "clues": [
+        "Mordecai says that God has done these things."
+      ],
+      "ideas": [
+        {
+          "id": "deut-esther-additions-10-4-1",
+          "label": "Mardocheus Said God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "mardocheus",
+              "said",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "deut-esther-additions-10-4-2",
+          "label": "Hath Done These",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "hath",
+              "done",
+              "these"
+            ]
+          ]
+        }
+      ],
+      "bookId": "esther-additions",
+      "book": "Additions to Esther",
+      "section": "deuterocanon",
+      "topics": [
+        "faith"
+      ],
+      "collection": "deuterocanon"
+    }
+  ]
+}

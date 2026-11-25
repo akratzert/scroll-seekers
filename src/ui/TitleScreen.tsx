@@ -13,18 +13,21 @@ type Props = {
   onProgress: () => void;
   onModes: () => void;
   onOptions: () => void;
+  onProfile: () => void;
+  onRelics: () => void;
   selectedCount: number;
 };
 
-export function TitleScreen({ progress, run, packNote, verseCount, selectedCount, onStart, onContinue, onProgress, onModes, onOptions }: Props) {
+export function TitleScreen({ progress, run, packNote, verseCount, selectedCount, onStart, onContinue, onProgress, onModes, onOptions, onProfile, onRelics }: Props) {
   const [seed, setSeed] = useState("");
   const dialog = useRef<HTMLDialogElement>(null);
   const practiced = Object.values(progress.verses).filter((record) => record.attempts > 0).length;
 
   return (
-    <div className="title-screen">
+    <div className="title-screen" data-screen="title">
       <p className="kicker">A family expedition</p>
-      <h1>Lintel</h1>
+      <h1>Scroll Seekers</h1>
+      <p className="store-line">Scripture Memory</p>
       <p className="tagline">Carry a lamp through a sealed library. Every door opens by heart.</p>
       <RuinHero />
       <div className="title-grid">
@@ -87,6 +90,12 @@ export function TitleScreen({ progress, run, packNote, verseCount, selectedCount
           </p>
           <button type="button" className="btn btn-ghost" onClick={onProgress}>
             Verse shelf
+          </button>
+          <button type="button" className="btn btn-ghost" onClick={onProfile}>
+            Profile
+          </button>
+          <button type="button" className="btn btn-ghost" onClick={onRelics}>
+            Relic hall
           </button>
           {packNote && <p className="pack-note">{packNote}</p>}
         </section>

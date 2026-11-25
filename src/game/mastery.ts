@@ -43,6 +43,7 @@ const MULTIPLIER: Record<string, number> = {
   "first-letter": 1.15,
   "reference-match": 0.85,
   boss: 1.3,
+  answer: 1.2,
   practice: 1.1,
 };
 

@@ -256,14 +256,20 @@ function pickBossVerses(used: Verse[], progress: Progress, rng: Rng): Verse[] {
 const PUZZLE_CYCLE: Array<Exclude<PuzzleKind, "boss">> = ["fill-gaps", "first-letter", "word-lock", "reference-match"];
 
 function kindForDoor(
-  verseId: string,
+  verse: Verse,
   mastery: number,
   wordCount: number,
   poolSize: number,
   rng: Rng,
   used: Map<string, Set<string>>,
 ): Exclude<PuzzleKind, "boss"> {
+  const verseId = verse.id;
   const prior = used.get(verseId) ?? new Set<string>();
+  if (verse.prompt) {
+    prior.add("answer");
+    used.set(verseId, prior);
+    return "answer";
+  }
   let kind = choosePuzzleKind(mastery, wordCount, rng);
   if (kind === "reference-match" && poolSize < 4) kind = "first-letter";
   if (prior.has(kind)) {
@@ -289,7 +295,10 @@ function chooseTopology(count: number, rng: Rng): Topology {
 export function generateRun(input: GenerateInput): Run {
   const rng = makeRng(input.seed);
   const content = input.content;
-  const topology = chooseTopology(input.verses.length, rng);
+  const portions = input.verses.filter((verse) => verse.portion);
+  const playable = input.verses.filter((verse) => !verse.portion);
+  const source = playable.length > 0 ? playable : input.verses;
+  const topology = chooseTopology(source.length, rng);
   const names = rng.shuffle(content.roomNames);
   const templates = rng.shuffle(content.descriptionTemplates);
   const rooms: Room[] = topology.rooms.map((spot, index) => {
@@ -309,10 +318,10 @@ export function generateRun(input: GenerateInput): Run {
   });
 
   const pathAndSide = topology.links.filter((link) => link.role !== "boss");
-  let pool = input.verses.slice();
+  let pool = source.slice();
   const assigned: Verse[] = [];
   for (let index = 0; index < pathAndSide.length; index++) {
-    if (pool.length === 0) pool = input.verses.slice();
+    if (pool.length === 0) pool = source.slice();
     const verse = weightedDraw(rng, pool, (item) => verseWeight(input.progress.verses[item.id]));
     pool = pool.filter((item) => item.id !== verse.id);
     assigned.push(verse);
@@ -323,7 +332,7 @@ export function generateRun(input: GenerateInput): Run {
     .filter((item) => item.link.role === "path")
     .map((item) => assigned[pathAndSide.indexOf(item.link)]!)
     .filter(Boolean);
-  const bossVerses = pickBossVerses(pathVerses, input.progress, rng);
+  const bossVerses = portions.length > 0 ? portions.slice(0, 1) : pickBossVerses(pathVerses, input.progress, rng);
 
   const usedKinds = new Map<string, Set<string>>();
   const links: DoorLink[] = topology.links.map((spec) => {
@@ -350,11 +359,12 @@ export function generateRun(input: GenerateInput): Run {
     const verse = assigned[pathAndSide.indexOf(spec)]!;
     const record = input.progress.verses[verse.id];
     const words = displayWords(verse.text);
-    const kind = kindForDoor(verse.id, record?.mastery ?? 0, words.length, input.verses.length, rng, usedKinds);
+    const kind = kindForDoor(verse, record?.mastery ?? 0, words.length, source.length, rng, usedKinds);
     let puzzle: PuzzleSpec;
     if (kind === "word-lock") puzzle = wordLock(verse, rng);
     else if (kind === "fill-gaps") puzzle = fillGaps(verse, record?.mastery ?? 0, rng);
-    else if (kind === "reference-match") puzzle = referenceMatch(verse, input.verses, rng);
+    else if (kind === "reference-match") puzzle = referenceMatch(verse, source, rng);
+    else if (kind === "answer") puzzle = { kind: "answer" };
     else puzzle = { kind: "first-letter" };
     const cracked = isReview(record);
     const crack = cracked ? `${rng.pick(content.crackedLines)} ` : "";

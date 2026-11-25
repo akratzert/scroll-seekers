@@ -1,0 +1,2966 @@
+{
+  "id": "athanasian",
+  "name": "The Long Tablet",
+  "translation": "public-domain",
+  "source": "Athanasian Creed from the 1662 Book of Common Prayer, transcribed on Wikisource from the 1892 manuscript edition (The Creed of St Athanasius), from 'Whosoever will be saved' through 'he cannot be saved.' Same orthographic normalization. Wording is not paraphrased.",
+  "verses": [
+    {
+      "id": "charter-athanasian-1",
+      "reference": "Athanasian Creed · 1",
+      "text": "Whosoever will be saved :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-1-1",
+          "label": "Whosoever Saved",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whosoever",
+              "saved"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How does the Athanasian Creed begin?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-2",
+      "reference": "Athanasian Creed · 2",
+      "text": "before all things it is necessary that he hold the Catholick Faith.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-2-1",
+          "label": "Before Things Necessary",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "before",
+              "things",
+              "necessary"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-2-2",
+          "label": "Hold Catholick Faith",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "hold",
+              "catholick",
+              "faith"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “Whosoever will be saved :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-3",
+      "reference": "Athanasian Creed · 3",
+      "text": "Which Faith, except every one do keep whole and undefiled :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-3-1",
+          "label": "Faith Except Every",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "faith",
+              "except",
+              "every"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-3-2",
+          "label": "One Keep Whole",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "keep",
+              "whole"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “that he hold the Catholick Faith.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-4",
+      "reference": "Athanasian Creed · 4",
+      "text": "without doubt he shall perish everlastingly.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-4-1",
+          "label": "Without Doubt Perish",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "without",
+              "doubt",
+              "perish"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “do keep whole and undefiled :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-5",
+      "reference": "Athanasian Creed · 5",
+      "text": "And the Catholick Faith is this :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-5-1",
+          "label": "Catholick Faith",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "catholick",
+              "faith"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “without doubt he shall perish everlastingly.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-6",
+      "reference": "Athanasian Creed · 6",
+      "text": "that we worship one God in Trinity, and Trinity in unity.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-6-1",
+          "label": "Worship One God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "worship",
+              "one",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-6-2",
+          "label": "Trinity Trinity Unity",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "trinity",
+              "trinity",
+              "unity"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “the Catholick Faith is this :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-7",
+      "reference": "Athanasian Creed · 7",
+      "text": "Neither confounding the persons :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-7-1",
+          "label": "Neither Confounding Persons",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "neither",
+              "confounding",
+              "persons"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “in Trinity, and Trinity in unity.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-8",
+      "reference": "Athanasian Creed · 8",
+      "text": "nor dividing the Substance.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-8-1",
+          "label": "Dividing Substance",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "dividing",
+              "substance"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “Neither confounding the persons :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-9",
+      "reference": "Athanasian Creed · 9",
+      "text": "For there is one person of the Father, another of the Son :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-9-1",
+          "label": "One Person Father",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "person",
+              "father"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-9-2",
+          "label": "Another Son",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "another",
+              "son"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “nor dividing the Substance.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-10",
+      "reference": "Athanasian Creed · 10",
+      "text": "and another of the Holy Ghost.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-10-1",
+          "label": "Another Holy Ghost",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "another",
+              "holy",
+              "ghost"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “Father, another of the Son :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-11",
+      "reference": "Athanasian Creed · 11",
+      "text": "But the Godhead of the Father, of the Son, and of the Holy Ghost is all one :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-11-1",
+          "label": "Godhead Father Son",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "godhead",
+              "father",
+              "son"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-11-2",
+          "label": "Holy Ghost One",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holy",
+              "ghost",
+              "one"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “and another of the Holy Ghost.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-12",
+      "reference": "Athanasian Creed · 12",
+      "text": "the glory equal, the Majesty coeternal.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-12-1",
+          "label": "Glory Equal Majesty",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "glory",
+              "equal",
+              "majesty"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “Holy Ghost is all one :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-13",
+      "reference": "Athanasian Creed · 13",
+      "text": "Such as the Father is, such is the Son :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-13-1",
+          "label": "Father Son",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "father",
+              "son"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “the glory equal, the Majesty coeternal.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-14",
+      "reference": "Athanasian Creed · 14",
+      "text": "and such is the Holy Ghost.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-14-1",
+          "label": "Holy Ghost",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holy",
+              "ghost"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “is, such is the Son :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-15",
+      "reference": "Athanasian Creed · 15",
+      "text": "The Father uncreate, the Son uncreate :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-15-1",
+          "label": "Father Uncreate Son",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "father",
+              "uncreate",
+              "son"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “and such is the Holy Ghost.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-16",
+      "reference": "Athanasian Creed · 16",
+      "text": "and the Holy Ghost uncreate.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-16-1",
+          "label": "Holy Ghost Uncreate",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holy",
+              "ghost",
+              "uncreate"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “Father uncreate, the Son uncreate :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-17",
+      "reference": "Athanasian Creed · 17",
+      "text": "The Father incomprehensible, the Son incomprehensible :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-17-1",
+          "label": "Father Incomprehensible Son",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "father",
+              "incomprehensible",
+              "son"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “and the Holy Ghost uncreate.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-18",
+      "reference": "Athanasian Creed · 18",
+      "text": "and the Holy Ghost incomprehensible.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-18-1",
+          "label": "Holy Ghost Incomprehensible",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holy",
+              "ghost",
+              "incomprehensible"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “Father incomprehensible, the Son incomprehensible :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-19",
+      "reference": "Athanasian Creed · 19",
+      "text": "The Father eternal, the Son eternal :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-19-1",
+          "label": "Father Eternal Son",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "father",
+              "eternal",
+              "son"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “and the Holy Ghost incomprehensible.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-20",
+      "reference": "Athanasian Creed · 20",
+      "text": "and the Holy Ghost eternal.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-20-1",
+          "label": "Holy Ghost Eternal",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holy",
+              "ghost",
+              "eternal"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “Father eternal, the Son eternal :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-21",
+      "reference": "Athanasian Creed · 21",
+      "text": "And yet they are not three eternals : but one eternal.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-21-1",
+          "label": "Yet Three Eternals",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "yet",
+              "three",
+              "eternals"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-21-2",
+          "label": "One Eternal",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "eternal"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “and the Holy Ghost eternal.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-22",
+      "reference": "Athanasian Creed · 22",
+      "text": "As also there are not three incomprehensibles, nor three uncreated, :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-22-1",
+          "label": "Three Incomprehensibles Three",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "three",
+              "incomprehensibles",
+              "three"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “three eternals : but one eternal.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-23",
+      "reference": "Athanasian Creed · 23",
+      "text": "but one uncreated, and one incomprehensible.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-23-1",
+          "label": "One Uncreated One",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "uncreated",
+              "one"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “three incomprehensibles, nor three uncreated, :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-24",
+      "reference": "Athanasian Creed · 24",
+      "text": "So likewise the Father is Almighty, the Son Almighty :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-24-1",
+          "label": "Likewise Father Almighty",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "likewise",
+              "father",
+              "almighty"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-24-2",
+          "label": "Son Almighty",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "son",
+              "almighty"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “but one uncreated, and one incomprehensible.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-25",
+      "reference": "Athanasian Creed · 25",
+      "text": "and the Holy Ghost Almighty.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-25-1",
+          "label": "Holy Ghost Almighty",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holy",
+              "ghost",
+              "almighty"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “is Almighty, the Son Almighty :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-26",
+      "reference": "Athanasian Creed · 26",
+      "text": "And yet they are not three Almighties : but one Almighty.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-26-1",
+          "label": "Yet Three Almighties",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "yet",
+              "three",
+              "almighties"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-26-2",
+          "label": "One Almighty",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "almighty"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “and the Holy Ghost Almighty.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-27",
+      "reference": "Athanasian Creed · 27",
+      "text": "So the Father is God, the Son is God :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-27-1",
+          "label": "Father God Son",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "father",
+              "god",
+              "son"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “three Almighties : but one Almighty.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-28",
+      "reference": "Athanasian Creed · 28",
+      "text": "and the Holy Ghost is God.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-28-1",
+          "label": "Holy Ghost God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holy",
+              "ghost",
+              "god"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “God, the Son is God :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-29",
+      "reference": "Athanasian Creed · 29",
+      "text": "And yet they are not three Gods : but one God.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-29-1",
+          "label": "Yet Three Gods",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "yet",
+              "three",
+              "gods"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-29-2",
+          "label": "One God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "god"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “and the Holy Ghost is God.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-30",
+      "reference": "Athanasian Creed · 30",
+      "text": "So likewise the Father is Lord, the Son Lord :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-30-1",
+          "label": "Likewise Father Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "likewise",
+              "father",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-30-2",
+          "label": "Son Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "son",
+              "lord"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “three Gods : but one God.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-31",
+      "reference": "Athanasian Creed · 31",
+      "text": "and the Holy Ghost Lord.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-31-1",
+          "label": "Holy Ghost Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holy",
+              "ghost",
+              "lord"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “is Lord, the Son Lord :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-32",
+      "reference": "Athanasian Creed · 32",
+      "text": "And yet not three Lords : but one Lord.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-32-1",
+          "label": "Yet Three Lords",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "yet",
+              "three",
+              "lords"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-32-2",
+          "label": "One Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "lord"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “and the Holy Ghost Lord.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-33",
+      "reference": "Athanasian Creed · 33",
+      "text": "For like as we are compelled by the Christian Verity :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-33-1",
+          "label": "Like Compelled Christian",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "like",
+              "compelled",
+              "christian"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “three Lords : but one Lord.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-34",
+      "reference": "Athanasian Creed · 34",
+      "text": "to acknowledge every person by himself to be God and Lord.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-34-1",
+          "label": "Acknowledge Every Person",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "acknowledge",
+              "every",
+              "person"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-34-2",
+          "label": "Himself God Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "himself",
+              "god",
+              "lord"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “compelled by the Christian Verity :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-35",
+      "reference": "Athanasian Creed · 35",
+      "text": "So are we forbidden by the Catholick religion :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-35-1",
+          "label": "Forbidden Catholick Religion",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "forbidden",
+              "catholick",
+              "religion"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “himself to be God and Lord.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-36",
+      "reference": "Athanasian Creed · 36",
+      "text": "to say there be three Gods, or three Lords.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-36-1",
+          "label": "Say Three Gods",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "say",
+              "three",
+              "gods"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-36-2",
+          "label": "Three Lords",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "three",
+              "lords"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “forbidden by the Catholick religion :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-37",
+      "reference": "Athanasian Creed · 37",
+      "text": "The Father is made of none :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-37-1",
+          "label": "Father Made None",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "father",
+              "made",
+              "none"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “be three Gods, or three Lords.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-38",
+      "reference": "Athanasian Creed · 38",
+      "text": "neither created nor begotten.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-38-1",
+          "label": "Neither Created Begotten",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "neither",
+              "created",
+              "begotten"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “Father is made of none :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-39",
+      "reference": "Athanasian Creed · 39",
+      "text": "The Son is of the Father alone :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-39-1",
+          "label": "Son Father Alone",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "son",
+              "father",
+              "alone"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “neither created nor begotten.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-40",
+      "reference": "Athanasian Creed · 40",
+      "text": "not made, nor created but begotten.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-40-1",
+          "label": "Made Created Begotten",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "made",
+              "created",
+              "begotten"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “is of the Father alone :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-41",
+      "reference": "Athanasian Creed · 41",
+      "text": "The Holy Ghost is of the Father, and of the Son :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-41-1",
+          "label": "Holy Ghost Father",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holy",
+              "ghost",
+              "father"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “not made, nor created but begotten.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-42",
+      "reference": "Athanasian Creed · 42",
+      "text": "neither made, nor created, nor begotten, but proceeding.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-42-1",
+          "label": "Neither Made Created",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "neither",
+              "made",
+              "created"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-42-2",
+          "label": "Begotten Proceeding",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "begotten",
+              "proceeding"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “Father, and of the Son :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-43",
+      "reference": "Athanasian Creed · 43",
+      "text": "So there is one Father, not three Fathers, one Son, not three Sons :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-43-1",
+          "label": "One Father Three Fathers",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "father",
+              "three",
+              "fathers"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-43-2",
+          "label": "One Son Three Sons",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "son",
+              "three",
+              "sons"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “nor created, nor begotten, but proceeding.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-44",
+      "reference": "Athanasian Creed · 44",
+      "text": "one Holy Ghost, not three holy Ghosts.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-44-1",
+          "label": "One Holy Ghost",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "holy",
+              "ghost"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-44-2",
+          "label": "Three Holy Ghosts",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "three",
+              "holy",
+              "ghosts"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “one Son, not three Sons :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-45",
+      "reference": "Athanasian Creed · 45",
+      "text": "And in this Trinity none is afore, or after other :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-45-1",
+          "label": "Trinity None Afore",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "trinity",
+              "none",
+              "afore"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-45-2",
+          "label": "After Other",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "after",
+              "other"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “Holy Ghost, not three holy Ghosts.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-46",
+      "reference": "Athanasian Creed · 46",
+      "text": "none is greater, or less than another.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-46-1",
+          "label": "None Greater Less",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "none",
+              "greater",
+              "less"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “is afore, or after other :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-47",
+      "reference": "Athanasian Creed · 47",
+      "text": "But the whole three persons are coeternal together : and coequal.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-47-1",
+          "label": "Whole Three Persons",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whole",
+              "three",
+              "persons"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-47-2",
+          "label": "Coeternal Together Coequal",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "coeternal",
+              "together",
+              "coequal"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “is greater, or less than another.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-48",
+      "reference": "Athanasian Creed · 48",
+      "text": "So that in all things, as is aforesaid :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-48-1",
+          "label": "Things Aforesaid",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "things",
+              "aforesaid"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “are coeternal together : and coequal.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-49",
+      "reference": "Athanasian Creed · 49",
+      "text": "the Unity in Trinity, and the Trinity in Unity is to be worshipped.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-49-1",
+          "label": "Unity Trinity Trinity",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "unity",
+              "trinity",
+              "trinity"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-49-2",
+          "label": "Unity Worshipped",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "unity",
+              "worshipped"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “all things, as is aforesaid :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-50",
+      "reference": "Athanasian Creed · 50",
+      "text": "He therefore that will be saved :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-50-1",
+          "label": "Therefore Saved",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "therefore",
+              "saved"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “in Unity is to be worshipped.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-51",
+      "reference": "Athanasian Creed · 51",
+      "text": "must thus think of the Trinity.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-51-1",
+          "label": "Must Thus Think",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "must",
+              "thus",
+              "think"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “therefore that will be saved :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-52",
+      "reference": "Athanasian Creed · 52",
+      "text": "Furthermore it is necessary to everlasting Salvation :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-52-1",
+          "label": "Furthermore Necessary Everlasting",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "furthermore",
+              "necessary",
+              "everlasting"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “must thus think of the Trinity.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-53",
+      "reference": "Athanasian Creed · 53",
+      "text": "that he also believe rightly the Incarnation of our Lord Jesus Christ.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-53-1",
+          "label": "Believe Rightly Incarnation",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "believe",
+              "rightly",
+              "incarnation"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-53-2",
+          "label": "Lord Jesus Christ",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "jesus",
+              "christ"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “is necessary to everlasting Salvation :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-54",
+      "reference": "Athanasian Creed · 54",
+      "text": "For the right Faith is that we believe, and confess :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-54-1",
+          "label": "Right Faith Believe",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "right",
+              "faith",
+              "believe"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “Incarnation of our Lord Jesus Christ.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-55",
+      "reference": "Athanasian Creed · 55",
+      "text": "that our Lord Jesus Christ the Son of God, is God and Man.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-55-1",
+          "label": "Lord Jesus Christ",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "jesus",
+              "christ"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-55-2",
+          "label": "Son God God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "son",
+              "god",
+              "god"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “that we believe, and confess :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-56",
+      "reference": "Athanasian Creed · 56",
+      "text": "God of the Substance of the Father, begotten before the Worlds :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-56-1",
+          "label": "God Substance Father",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "substance",
+              "father"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-56-2",
+          "label": "Begotten Before Worlds",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "begotten",
+              "before",
+              "worlds"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “of God, is God and Man.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-57",
+      "reference": "Athanasian Creed · 57",
+      "text": "and Man of the Substance of his mother, born in the world.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-57-1",
+          "label": "Man Substance Mother",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "man",
+              "substance",
+              "mother"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-57-2",
+          "label": "Born World",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "born",
+              "world"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “Father, begotten before the Worlds :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-58",
+      "reference": "Athanasian Creed · 58",
+      "text": "Perfect God, and perfect man :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-58-1",
+          "label": "Perfect God Perfect",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "perfect",
+              "god",
+              "perfect"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “his mother, born in the world.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-59",
+      "reference": "Athanasian Creed · 59",
+      "text": "of a reasonable soul, and human flesh subsisting.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-59-1",
+          "label": "Reasonable Soul Human",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "reasonable",
+              "soul",
+              "human"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-59-2",
+          "label": "Flesh Subsisting",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "flesh",
+              "subsisting"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “Perfect God, and perfect man :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-60",
+      "reference": "Athanasian Creed · 60",
+      "text": "Equal to the Father, as touching his Godhead :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-60-1",
+          "label": "Equal Father Touching",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "equal",
+              "father",
+              "touching"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “reasonable soul, and human flesh subsisting.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-61",
+      "reference": "Athanasian Creed · 61",
+      "text": "and inferior to the Father, as touching his manhood.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-61-1",
+          "label": "Inferior Father Touching",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "inferior",
+              "father",
+              "touching"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “Father, as touching his Godhead :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-62",
+      "reference": "Athanasian Creed · 62",
+      "text": "Who although he be God and man :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-62-1",
+          "label": "Although God Man",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "although",
+              "god",
+              "man"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “the Father, as touching his manhood.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-63",
+      "reference": "Athanasian Creed · 63",
+      "text": "yet he is not two, but one Christ.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-63-1",
+          "label": "Yet Two One",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "yet",
+              "two",
+              "one"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “he be God and man :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-64",
+      "reference": "Athanasian Creed · 64",
+      "text": "One, not by Conversion of the Godhead into Flesh :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-64-1",
+          "label": "One Conversion Godhead",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "conversion",
+              "godhead"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “is not two, but one Christ.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-65",
+      "reference": "Athanasian Creed · 65",
+      "text": "but by taking of the manhood into God.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-65-1",
+          "label": "Taking Manhood God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "taking",
+              "manhood",
+              "god"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “of the Godhead into Flesh :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-66",
+      "reference": "Athanasian Creed · 66",
+      "text": "One altogether, not by Confusion of Substance :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-66-1",
+          "label": "One Altogether Confusion",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "altogether",
+              "confusion"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “taking of the manhood into God.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-67",
+      "reference": "Athanasian Creed · 67",
+      "text": "but by Unity of person.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-67-1",
+          "label": "Unity Person",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "unity",
+              "person"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “not by Confusion of Substance :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-68",
+      "reference": "Athanasian Creed · 68",
+      "text": "For as the reasonable soul and Flesh is one man :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-68-1",
+          "label": "Reasonable Soul Flesh",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "reasonable",
+              "soul",
+              "flesh"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-68-2",
+          "label": "One Man",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "man"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “but by Unity of person.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-69",
+      "reference": "Athanasian Creed · 69",
+      "text": "So God and man is one Christ.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-69-1",
+          "label": "God Man One",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "man",
+              "one"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “and Flesh is one man :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-70",
+      "reference": "Athanasian Creed · 70",
+      "text": "Who suffered for our Salvation : descended into hell;",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-70-1",
+          "label": "Suffered Salvation Descended",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "suffered",
+              "salvation",
+              "descended"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “God and man is one Christ.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-71",
+      "reference": "Athanasian Creed · 71",
+      "text": "rose again the third day from the dead.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-71-1",
+          "label": "Rose Again Third",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "rose",
+              "again",
+              "third"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-71-2",
+          "label": "Day Dead",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "day",
+              "dead"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “our Salvation : descended into hell;”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-72",
+      "reference": "Athanasian Creed · 72",
+      "text": "He ascended into heaven, he sitteth on the right hand of the Father God Almighty :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-72-1",
+          "label": "Ascended Heaven Sitteth Right",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ascended",
+              "heaven",
+              "sitteth",
+              "right"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-72-2",
+          "label": "Hand Father God Almighty",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "hand",
+              "father",
+              "god",
+              "almighty"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “the third day from the dead.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-73",
+      "reference": "Athanasian Creed · 73",
+      "text": "from whence he shall come to judge the quick and the dead.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-73-1",
+          "label": "Whence Come Judge",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whence",
+              "come",
+              "judge"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-73-2",
+          "label": "Quick Dead",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "quick",
+              "dead"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “of the Father God Almighty :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-74",
+      "reference": "Athanasian Creed · 74",
+      "text": "At whose coming all men shall rise again with their Bodies :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-74-1",
+          "label": "Whose Coming Men",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whose",
+              "coming",
+              "men"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-74-2",
+          "label": "Rise Again Bodies",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "rise",
+              "again",
+              "bodies"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “judge the quick and the dead.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-75",
+      "reference": "Athanasian Creed · 75",
+      "text": "and shall give Account for their own Works.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-75-1",
+          "label": "Give Account Works",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "give",
+              "account",
+              "works"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “rise again with their Bodies :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-76",
+      "reference": "Athanasian Creed · 76",
+      "text": "And they that have done good, shall go into life everlasting :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-76-1",
+          "label": "Done Good Life",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "done",
+              "good",
+              "life"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “give Account for their own Works.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-77",
+      "reference": "Athanasian Creed · 77",
+      "text": "and they that have done evil into everlasting fire.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-77-1",
+          "label": "Done Evil Everlasting",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "done",
+              "evil",
+              "everlasting"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “shall go into life everlasting :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-78",
+      "reference": "Athanasian Creed · 78",
+      "text": "This is the Catholick Faith :",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-78-1",
+          "label": "Catholick Faith",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "catholick",
+              "faith"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “have done evil into everlasting fire.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-79",
+      "reference": "Athanasian Creed · 79",
+      "text": "which except a man believe faithfully he cannot be saved.",
+      "clues": [
+        "A memorizable line of the Athanasian Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-79-1",
+          "label": "Except Man Believe",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "except",
+              "man",
+              "believe"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-79-2",
+          "label": "Faithfully Cannot Saved",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "faithfully",
+              "cannot",
+              "saved"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Athanasian Creed, what line follows “This is the Catholick Faith :”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-athanasian-portion",
+      "reference": "Athanasian Creed",
+      "text": "Whosoever will be saved : before all things it is necessary that he hold the Catholick Faith. Which Faith, except every one do keep whole and undefiled : without doubt he shall perish everlastingly. And the Catholick Faith is this : that we worship one God in Trinity, and Trinity in unity. Neither confounding the persons : nor dividing the Substance. For there is one person of the Father, another of the Son : and another of the Holy Ghost. But the Godhead of the Father, of the Son, and of the Holy Ghost is all one : the glory equal, the Majesty coeternal. Such as the Father is, such is the Son : and such is the Holy Ghost. The Father uncreate, the Son uncreate : and the Holy Ghost uncreate. The Father incomprehensible, the Son incomprehensible : and the Holy Ghost incomprehensible. The Father eternal, the Son eternal : and the Holy Ghost eternal. And yet they are not three eternals : but one eternal. As also there are not three incomprehensibles, nor three uncreated, : but one uncreated, and one incomprehensible. So likewise the Father is Almighty, the Son Almighty : and the Holy Ghost Almighty. And yet they are not three Almighties : but one Almighty. So the Father is God, the Son is God : and the Holy Ghost is God. And yet they are not three Gods : but one God. So likewise the Father is Lord, the Son Lord : and the Holy Ghost Lord. And yet not three Lords : but one Lord. For like as we are compelled by the Christian Verity : to acknowledge every person by himself to be God and Lord. So are we forbidden by the Catholick religion : to say there be three Gods, or three Lords. The Father is made of none : neither created nor begotten. The Son is of the Father alone : not made, nor created but begotten. The Holy Ghost is of the Father, and of the Son : neither made, nor created, nor begotten, but proceeding. So there is one Father, not three Fathers, one Son, not three Sons : one Holy Ghost, not three holy Ghosts. And in this Trinity none is afore, or after other : none is greater, or less than another. But the whole three persons are coeternal together : and coequal. So that in all things, as is aforesaid : the Unity in Trinity, and the Trinity in Unity is to be worshipped. He therefore that will be saved : must thus think of the Trinity. Furthermore it is necessary to everlasting Salvation : that he also believe rightly the Incarnation of our Lord Jesus Christ. For the right Faith is that we believe, and confess : that our Lord Jesus Christ the Son of God, is God and Man. God of the Substance of the Father, begotten before the Worlds : and Man of the Substance of his mother, born in the world. Perfect God, and perfect man : of a reasonable soul, and human flesh subsisting. Equal to the Father, as touching his Godhead : and inferior to the Father, as touching his manhood. Who although he be God and man : yet he is not two, but one Christ. One, not by Conversion of the Godhead into Flesh : but by taking of the manhood into God. One altogether, not by Confusion of Substance : but by Unity of person. For as the reasonable soul and Flesh is one man : So God and man is one Christ. Who suffered for our Salvation : descended into hell; rose again the third day from the dead. He ascended into heaven, he sitteth on the right hand of the Father God Almighty : from whence he shall come to judge the quick and the dead. At whose coming all men shall rise again with their Bodies : and shall give Account for their own Works. And they that have done good, shall go into life everlasting : and they that have done evil into everlasting fire. This is the Catholick Faith : which except a man believe faithfully he cannot be saved.",
+      "clues": [
+        "The whole Athanasian Creed, as one portion."
+      ],
+      "ideas": [
+        {
+          "id": "charter-athanasian-portion-1",
+          "label": "Whosoever Saved Before Things",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whosoever",
+              "saved",
+              "before",
+              "things"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-portion-2",
+          "label": "Necessary Hold Catholick Faith",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "necessary",
+              "hold",
+              "catholick",
+              "faith"
+            ]
+          ]
+        },
+        {
+          "id": "charter-athanasian-portion-3",
+          "label": "Faith Except Every One",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "faith",
+              "except",
+              "every",
+              "one"
+            ]
+          ]
+        }
+      ],
+      "bookId": "athanasian",
+      "book": "Athanasian Creed",
+      "section": "athan-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Recite the Athanasian Creed.",
+      "portion": true,
+      "collection": "charter"
+    }
+  ]
+}

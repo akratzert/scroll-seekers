@@ -1,0 +1,234 @@
+{
+  "mode": {
+    "id": "charter",
+    "name": "The Charter Stones",
+    "kicker": "Creeds and catechisms",
+    "blurb": "Creeds and catechisms cut into standing stones. Each door asks the question. You answer from memory, and the stored words are shown after you try."
+  },
+  "documents": [
+    {
+      "id": "apostles",
+      "name": "The Old Shore",
+      "work": "Apostles' Creed",
+      "blurb": "The baptismal creed in the English of the 1662 prayer book.",
+      "sections": [
+        {
+          "id": "apostles-lines",
+          "name": "The creed",
+          "blurb": "Line by line, then the whole creed at the sanctum."
+        }
+      ]
+    },
+    {
+      "id": "nicene",
+      "name": "The Council Stone",
+      "work": "Nicene Creed",
+      "blurb": "The creed of the councils, with the words 'and the Son.'",
+      "sections": [
+        {
+          "id": "nicene-lines",
+          "name": "The creed",
+          "blurb": "Line by line, then the whole creed at the sanctum."
+        }
+      ]
+    },
+    {
+      "id": "athanasian",
+      "name": "The Long Tablet",
+      "work": "Athanasian Creed",
+      "blurb": "A long creed, kept whole. Walk it in lines. The sanctum asks for the opening through the warning.",
+      "sections": [
+        {
+          "id": "athan-lines",
+          "name": "The tablet",
+          "blurb": "Clauses of the Athanasian Creed."
+        }
+      ]
+    },
+    {
+      "id": "wsc",
+      "name": "The Assembly Questions",
+      "work": "Westminster Shorter Catechism",
+      "blurb": "All 107 questions and answers.",
+      "sections": [
+        {
+          "id": "wsc-001",
+          "name": "Questions 1–10",
+          "blurb": "Questions 1–10."
+        },
+        {
+          "id": "wsc-011",
+          "name": "Questions 11–20",
+          "blurb": "Questions 11–20."
+        },
+        {
+          "id": "wsc-021",
+          "name": "Questions 21–30",
+          "blurb": "Questions 21–30."
+        },
+        {
+          "id": "wsc-031",
+          "name": "Questions 31–40",
+          "blurb": "Questions 31–40."
+        },
+        {
+          "id": "wsc-041",
+          "name": "Questions 41–50",
+          "blurb": "Questions 41–50."
+        },
+        {
+          "id": "wsc-051",
+          "name": "Questions 51–60",
+          "blurb": "Questions 51–60."
+        },
+        {
+          "id": "wsc-061",
+          "name": "Questions 61–70",
+          "blurb": "Questions 61–70."
+        },
+        {
+          "id": "wsc-071",
+          "name": "Questions 71–80",
+          "blurb": "Questions 71–80."
+        },
+        {
+          "id": "wsc-081",
+          "name": "Questions 81–90",
+          "blurb": "Questions 81–90."
+        },
+        {
+          "id": "wsc-091",
+          "name": "Questions 91–100",
+          "blurb": "Questions 91–100."
+        },
+        {
+          "id": "wsc-101",
+          "name": "Questions 101–107",
+          "blurb": "Questions 101–107."
+        }
+      ]
+    },
+    {
+      "id": "heidelberg",
+      "name": "The Three Comforts",
+      "work": "Heidelberg Catechism",
+      "blurb": "Misery, deliverance, and gratitude. The traditional 'thy only comfort' English.",
+      "sections": [
+        {
+          "id": "hc-misery",
+          "name": "Misery",
+          "blurb": "Questions 1–11."
+        },
+        {
+          "id": "hc-deliverance",
+          "name": "Deliverance",
+          "blurb": "Questions 12–85."
+        },
+        {
+          "id": "hc-gratitude",
+          "name": "Gratitude",
+          "blurb": "Questions 86–129."
+        }
+      ]
+    },
+    {
+      "id": "keach",
+      "name": "The River Questions",
+      "work": "Keach's Catechism",
+      "blurb": "The Baptist Catechism, question by question.",
+      "sections": [
+        {
+          "id": "keach-001",
+          "name": "Questions 1–10",
+          "blurb": "Questions 1–10."
+        },
+        {
+          "id": "keach-011",
+          "name": "Questions 11–20",
+          "blurb": "Questions 11–20."
+        },
+        {
+          "id": "keach-021",
+          "name": "Questions 21–30",
+          "blurb": "Questions 21–30."
+        },
+        {
+          "id": "keach-031",
+          "name": "Questions 31–40",
+          "blurb": "Questions 31–40."
+        },
+        {
+          "id": "keach-041",
+          "name": "Questions 41–50",
+          "blurb": "Questions 41–50."
+        },
+        {
+          "id": "keach-051",
+          "name": "Questions 51–60",
+          "blurb": "Questions 51–60."
+        },
+        {
+          "id": "keach-061",
+          "name": "Questions 61–70",
+          "blurb": "Questions 61–70."
+        },
+        {
+          "id": "keach-071",
+          "name": "Questions 71–80",
+          "blurb": "Questions 71–80."
+        },
+        {
+          "id": "keach-081",
+          "name": "Questions 81–90",
+          "blurb": "Questions 81–90."
+        },
+        {
+          "id": "keach-091",
+          "name": "Questions 91–100",
+          "blurb": "Questions 91–100."
+        },
+        {
+          "id": "keach-101",
+          "name": "Questions 101–110",
+          "blurb": "Questions 101–110."
+        },
+        {
+          "id": "keach-111",
+          "name": "Questions 111–118",
+          "blurb": "Questions 111–118."
+        }
+      ]
+    },
+    {
+      "id": "lords-prayer",
+      "name": "The Prayer on the Stone",
+      "work": "The Lord's Prayer",
+      "blurb": "Matthew 6:9–13 in the King James Version.",
+      "sections": [
+        {
+          "id": "prayer-lines",
+          "name": "The prayer",
+          "blurb": "Each verse, then the whole prayer."
+        }
+      ]
+    },
+    {
+      "id": "ten-words",
+      "name": "The Ten Words",
+      "work": "The Ten Commandments",
+      "blurb": "Exodus 20:2–17 in the King James Version.",
+      "sections": [
+        {
+          "id": "commands-first",
+          "name": "The first table",
+          "blurb": "Exodus 20:2–11."
+        },
+        {
+          "id": "commands-second",
+          "name": "The second table",
+          "blurb": "Exodus 20:12–17."
+        }
+      ]
+    }
+  ]
+}

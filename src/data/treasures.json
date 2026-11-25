@@ -1,0 +1,215 @@
+{
+  "source": "Quotes copied verbatim from the public-domain KJV corpus (thiagobodruk/bible). Notes are original and do not claim that a real relic was recovered.",
+  "treasures": [
+    {
+      "id": "shekel",
+      "name": "Shekel of silver",
+      "rarity": "common",
+      "unique": false,
+      "free": true,
+      "reference": "Genesis 23:16",
+      "quote": "And Abraham hearkened unto Ephron; and Abraham weighed to Ephron the silver, which he had named in the audience of the sons of Heth, four hundred shekels of silver, current money with the merchant.",
+      "note": "Abraham weighs out silver for a burial field. A shekel was a weight of metal before it was a coin."
+    },
+    {
+      "id": "denarius",
+      "name": "Denarius",
+      "rarity": "common",
+      "unique": false,
+      "free": true,
+      "reference": "Matthew 22:19",
+      "quote": "Shew me the tribute money. And they brought unto him a penny.",
+      "note": "The KJV calls the tax coin a penny. It is the Roman denarius people brought to Jesus."
+    },
+    {
+      "id": "mite",
+      "name": "Widow's mite",
+      "rarity": "common",
+      "unique": false,
+      "free": true,
+      "reference": "Mark 12:42",
+      "quote": "And there came a certain poor widow, and she threw in two mites, which make a farthing.",
+      "note": "Two tiny copper coins. The KJV calls them mites, which make a farthing."
+    },
+    {
+      "id": "lamp",
+      "name": "Clay oil lamp",
+      "rarity": "common",
+      "unique": false,
+      "free": true,
+      "reference": "Psalm 119:105",
+      "quote": "Thy word is a lamp unto my feet, and a light unto my path.",
+      "note": "Household lamps in ancient Judah were small clay bowls of oil. Scripture also calls God's word a lamp."
+    },
+    {
+      "id": "potsherd",
+      "name": "Potsherd",
+      "rarity": "common",
+      "unique": false,
+      "free": true,
+      "reference": "Job 2:8",
+      "quote": "And he took him a potsherd to scrape himself withal; and he sat down among the ashes.",
+      "note": "A broken piece of pottery. Job uses one, and archaeologists still date ruins by sherds like it."
+    },
+    {
+      "id": "mustard",
+      "name": "Mustard seed",
+      "rarity": "common",
+      "unique": false,
+      "free": true,
+      "reference": "Matthew 17:20",
+      "quote": "And Jesus said unto them, Because of your unbelief: for verily I say unto you, If ye have faith as a grain of mustard seed, ye shall say unto this mountain, Remove hence to yonder place; and it shall remove; and nothing shall be impossible unto you.",
+      "note": "A very small seed from a garden plant, used as a picture of faith."
+    },
+    {
+      "id": "drachma",
+      "name": "Lost drachma",
+      "rarity": "uncommon",
+      "unique": false,
+      "free": false,
+      "reference": "Luke 15:8",
+      "quote": "Either what woman having ten pieces of silver, if she lose one piece, doth not light a candle, and sweep the house, and seek diligently till she find it ?",
+      "note": "A Greek silver coin. The KJV says 'pieces of silver' in the story of the woman who sweeps her house."
+    },
+    {
+      "id": "alabaster",
+      "name": "Alabaster jar",
+      "rarity": "uncommon",
+      "unique": false,
+      "free": false,
+      "reference": "Mark 14:3",
+      "quote": "And being in Bethany in the house of Simon the leper, as he sat at meat, there came a woman having an alabaster box of ointment of spikenard very precious; and she brake the box, and poured it on his head.",
+      "note": "A stone flask of perfume, broken open as a gift."
+    },
+    {
+      "id": "sling",
+      "name": "Shepherd's sling stone",
+      "rarity": "uncommon",
+      "unique": false,
+      "free": false,
+      "reference": "1 Samuel 17:40",
+      "quote": "And he took his staff in his hand, and chose him five smooth stones out of the brook, and put them in a shepherd’s bag which he had, even in a scrip; and his sling was in his hand: and he drew near to the Philistine.",
+      "note": "Smooth stones from a brook, the kind a shepherd kept in a bag."
+    },
+    {
+      "id": "scroll-fragment",
+      "name": "Scroll fragment",
+      "rarity": "uncommon",
+      "unique": false,
+      "free": false,
+      "reference": "Jeremiah 36:23",
+      "quote": "And it came to pass, that when Jehudi had read three or four leaves, he cut it with the penknife, and cast it into the fire that was on the hearth, until all the roll was consumed in the fire that was on the hearth.",
+      "note": "A cut piece of a writing. Jehoiakim's knife is one famous example of a scroll in pieces."
+    },
+    {
+      "id": "frankincense",
+      "name": "Frankincense",
+      "rarity": "uncommon",
+      "unique": false,
+      "free": false,
+      "reference": "Matthew 2:11",
+      "quote": "And when they were come into the house, they saw the young child with Mary his mother, and fell down, and worshipped him: and when they had opened their treasures, they presented unto him gifts; gold, and frankincense, and myrrh.",
+      "note": "Resin from southern trees, burned as incense and brought among the magi's gifts."
+    },
+    {
+      "id": "myrrh",
+      "name": "Myrrh",
+      "rarity": "uncommon",
+      "unique": false,
+      "free": false,
+      "reference": "John 19:39",
+      "quote": "And there came also Nicodemus, which at the first came to Jesus by night, and brought a mixture of myrrh and aloes, about an hundred pound weight .",
+      "note": "A bitter spice used for perfume and for burial."
+    },
+    {
+      "id": "ophir",
+      "name": "Gold of Ophir",
+      "rarity": "rare",
+      "unique": false,
+      "free": false,
+      "reference": "1 Kings 9:28",
+      "quote": "And they came to Ophir, and fetched from thence gold, four hundred and twenty talents, and brought it to king Solomon.",
+      "note": "A famous source of gold. The exact port of Ophir is still discussed; the gold in the story is not."
+    },
+    {
+      "id": "cedar",
+      "name": "Cedar of Lebanon",
+      "rarity": "rare",
+      "unique": false,
+      "free": false,
+      "reference": "Psalm 92:12",
+      "quote": "The righteous shall flourish like the palm tree: he shall grow like a cedar in Lebanon.",
+      "note": "Great cedars were cut in Lebanon and hauled for palaces and the temple."
+    },
+    {
+      "id": "onyx",
+      "name": "Ephod stone",
+      "rarity": "rare",
+      "unique": false,
+      "free": false,
+      "reference": "Exodus 28:9",
+      "quote": "And thou shalt take two onyx stones, and grave on them the names of the children of Israel:",
+      "note": "Onyx stones set on the high priest's garment, engraved with the names of the tribes."
+    },
+    {
+      "id": "talent",
+      "name": "Talent of silver",
+      "rarity": "rare",
+      "unique": false,
+      "free": false,
+      "reference": "Matthew 25:15",
+      "quote": "And unto one he gave five talents, to another two, and to another one; to every man according to his several ability; and straightway took his journey.",
+      "note": "A talent was a large weight of silver, not a skill. One talent was a fortune."
+    },
+    {
+      "id": "seal",
+      "name": "Centurion's seal",
+      "rarity": "rare",
+      "unique": false,
+      "free": false,
+      "reference": "Matthew 27:66",
+      "quote": "So they went, and made the sepulchre sure, sealing the stone, and setting a watch.",
+      "note": "A Roman seal on a stone meant the closure was official. The verse is about the tomb, not a relic we claim to hold."
+    },
+    {
+      "id": "pearl",
+      "name": "The Pearl of Great Price",
+      "rarity": "legendary",
+      "unique": true,
+      "free": false,
+      "reference": "Matthew 13:46",
+      "quote": "Who, when he had found one pearl of great price, went and sold all that he had, and bought it.",
+      "note": "One pearl, worth everything else. Only one of these can ever be found."
+    },
+    {
+      "id": "almond",
+      "name": "Almond blossom",
+      "rarity": "legendary",
+      "unique": true,
+      "free": false,
+      "reference": "Numbers 17:8",
+      "quote": "And it came to pass, that on the morrow Moses went into the tabernacle of witness; and, behold, the rod of Aaron for the house of Levi was budded, and brought forth buds, and bloomed blossoms, and yielded almonds.",
+      "note": "Aaron's staff budded. This is a picture of that sign, not a claim to own the staff."
+    },
+    {
+      "id": "jordan",
+      "name": "Stone from the Jordan",
+      "rarity": "legendary",
+      "unique": true,
+      "free": false,
+      "reference": "Joshua 4:20",
+      "quote": "And those twelve stones, which they took out of Jordan, did Joshua pitch in Gilgal.",
+      "note": "Joshua set up twelve stones as a memorial. This find stands for one of them, not a stone dug from the river today."
+    },
+    {
+      "id": "manna",
+      "name": "Jar of manna",
+      "rarity": "legendary",
+      "unique": true,
+      "free": false,
+      "reference": "Exodus 16:33",
+      "quote": "And Moses said unto Aaron, Take a pot, and put an omer full of manna therein, and lay it up before the LORD , to be kept for your generations.",
+      "note": "A jar kept as a memorial of bread in the wilderness. The game's jar is a picture, not the ark's contents."
+    }
+  ]
+}

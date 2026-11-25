@@ -1,0 +1,326 @@
+{
+  "id": "inscriptions",
+  "name": "Inscriptions and monuments",
+  "scrolls": [
+    {
+      "id": "tel-dan",
+      "title": "The Tel Dan stele",
+      "reference": "2 Samuel 7:16",
+      "note": "A broken Aramaic stone from Tel Dan says that a king struck the house of David. It is the clearest ancient inscription outside the Bible to use that phrase. The pieces were found in a wall reused later, so the original monument is a little older than the wall.",
+      "sources": "Israel Museum; the Tel Dan excavation, Avraham Biran.",
+      "free": false
+    },
+    {
+      "id": "mesha",
+      "title": "The Mesha Stele",
+      "reference": "2 Kings 3:4",
+      "note": "King Mesha of Moab boasts, in Moabite, of throwing off Israel and of taking vessels of the Lord. The stone was found at Dhiban in the nineteenth century and was damaged when it was broken apart. A proposed reading of 'house of David' on a worn line is still debated, so this note does not treat that phrase as settled.",
+      "sources": "Louvre, Paris, AO 5066, the Mesha Stele.",
+      "free": false
+    },
+    {
+      "id": "merneptah",
+      "title": "The Merneptah Stele",
+      "reference": "Exodus 1:9",
+      "note": "Pharaoh Merneptah's victory poem, around 1208 BC, lists a people called Israel in Canaan. It is the earliest known mention of the name Israel outside the Bible. It does not describe the exodus, and it does not say how large the people were.",
+      "sources": "Egyptian Museum, Cairo; the Israel stela of Merneptah.",
+      "free": false
+    },
+    {
+      "id": "kurkh",
+      "title": "The Kurkh Monolith",
+      "reference": "1 Kings 22:1",
+      "note": "Shalmaneser III lists Ahab the Israelite among kings who fought him at Qarqar. The numbers of chariots are royal boasting and should not be pressed too hard. The name Ahab of Israel on an Assyrian stone is the solid point.",
+      "sources": "British Museum, the Kurkh Monolith of Shalmaneser III.",
+      "free": false
+    },
+    {
+      "id": "black-obelisk",
+      "title": "The Black Obelisk",
+      "reference": "2 Kings 9:2",
+      "note": "A panel shows a man labeled Jehu, described as of the house of Omri, bowing and bringing tribute. Jehu was not Omri's son; Assyrian scribes often used 'house of Omri' as a name for Israel. The picture is propaganda, and the name is still historical.",
+      "sources": "British Museum, the Black Obelisk of Shalmaneser III.",
+      "free": false
+    },
+    {
+      "id": "taylor-prism",
+      "title": "Sennacherib's prism",
+      "reference": "2 Kings 18:13",
+      "note": "Sennacherib records shutting Hezekiah in Jerusalem 'like a bird in a cage' and taking many Judahite towns. He does not claim to have captured the city. That silence fits the biblical story that the city was besieged and not taken, without proving every detail of either account.",
+      "sources": "British Museum, the Taylor Prism; a similar prism is in the Oriental Institute, Chicago.",
+      "free": false
+    },
+    {
+      "id": "lachish-reliefs",
+      "title": "The Lachish reliefs",
+      "reference": "2 Kings 18:14",
+      "note": "Palace carvings show the Assyrian attack on Lachish: ramps, archers, and deportees. The city is named in the relief. They are the victors' artwork, and the archaeology of Lachish shows a real destruction in that period.",
+      "sources": "British Museum, the Lachish reliefs from Sennacherib's palace at Nineveh.",
+      "free": false
+    },
+    {
+      "id": "cyrus-cylinder",
+      "title": "The Cyrus Cylinder",
+      "reference": "Ezra 1:1",
+      "note": "Cyrus describes a policy of restoring temples and sending peoples home after Babylon fell. The cylinder does not contain the decree in the book of Ezra, and it does not mention Judah by name. It does show the kind of imperial policy Ezra and Isaiah describe.",
+      "sources": "British Museum, the Cyrus Cylinder.",
+      "free": false
+    },
+    {
+      "id": "babylonian-chronicle",
+      "title": "The Babylonian Chronicle",
+      "reference": "2 Kings 24:10",
+      "note": "A Babylonian year-by-year record says that Nebuchadnezzar captured Jerusalem and took its king. The tablet is dry and administrative. It is one of the strongest outside confirmations of the exile's beginning.",
+      "sources": "British Museum, the Babylonian Chronicle tablets.",
+      "free": false
+    },
+    {
+      "id": "jehoiachin-rations",
+      "title": "Jehoiachin's rations",
+      "reference": "2 Kings 25:30",
+      "note": "Babylonian lists record oil rations for Jehoiachin, king of Judah, and for his sons, living in Babylon. The Bible also says the exiled king was given a daily allowance. The tablets and the verse describe the same kind of court charity.",
+      "sources": "Vorderasiatisches Museum, Berlin; the Weidner tablets.",
+      "free": false
+    },
+    {
+      "id": "nebuchadnezzar-bricks",
+      "title": "Nebuchadnezzar's bricks",
+      "reference": "Daniel 4:30",
+      "note": "Bricks from Babylon are stamped with Nebuchadnezzar's name and titles. They show a king who really did rebuild his capital. They do not, by themselves, prove the stories told about him in Daniel.",
+      "sources": "British Museum and many collections; stamped bricks from Babylon.",
+      "free": false
+    },
+    {
+      "id": "ishtar-gate",
+      "title": "The Ishtar Gate",
+      "reference": "Jeremiah 51:58",
+      "note": "Babylon's processional gate was faced with glazed bricks of bulls and dragons. Museums rebuilt a large part of it from excavated pieces. It is the city Jeremiah condemned, seen from the street rather than from a sermon.",
+      "sources": "Vorderasiatisches Museum, Berlin; the reconstructed Ishtar Gate.",
+      "free": false
+    },
+    {
+      "id": "behistun",
+      "title": "The Behistun Inscription",
+      "reference": "Daniel 5:28",
+      "note": "Darius the Great cut the same royal text in three cuneiform languages high on a cliff. Comparing them unlocked Akkadian, the language of the Babylonian chronicles. Without that cliff, many tablets about Israel and Judah would still be unread.",
+      "sources": "Behistun mountain, Iran; copies in the British Museum helped the decipherment.",
+      "free": false
+    },
+    {
+      "id": "amarna",
+      "title": "The Amarna letters",
+      "reference": "Joshua 10:1",
+      "note": "Canaanite rulers wrote to Pharaoh in the fourteenth century BC. One city is called Urusalim, Jerusalem. The letters also mention habiru, a social term that is related to the word Hebrew but is not simply the biblical people.",
+      "sources": "British Museum, the Vorderasiatisches Museum, and the Egyptian Museum; the Amarna tablets.",
+      "free": false
+    },
+    {
+      "id": "shoshenq",
+      "title": "Shoshenq's campaign list",
+      "reference": "1 Kings 14:25",
+      "note": "Pharaoh Shoshenq I carved a list of places he claimed in Canaan. Many scholars connect him with the Shishak who took Jerusalem's treasures in 1 Kings. Some place names are damaged, so the match is strong but not a verse-by-verse map.",
+      "sources": "Karnak, Egypt; the Bubastite portal of Shoshenq I.",
+      "free": false
+    },
+    {
+      "id": "pilate-stone",
+      "title": "The Pilate Stone",
+      "reference": "Luke 3:1",
+      "note": "A Latin inscription from Caesarea names Pontius Pilate, prefect of Judea, and a dedication to Tiberius. It is the only ancient inscription that names Pilate. It confirms his office and his title, which in this text is prefect.",
+      "sources": "Israel Museum; found in the theater at Caesarea Maritima.",
+      "free": true
+    },
+    {
+      "id": "caiaphas",
+      "title": "The Caiaphas ossuary",
+      "reference": "John 18:13",
+      "note": "An ornate bone box from a Jerusalem tomb is inscribed Joseph son of Caiaphas. Many scholars identify him with the high priest in the Gospels, because the name, the date, and the rich tomb fit. The identification is widely held and still rests on the name rather than a title carved on the box.",
+      "sources": "Israel Museum; the Caiaphas family tomb in Jerusalem.",
+      "free": true
+    },
+    {
+      "id": "temple-warning",
+      "title": "The temple warning",
+      "reference": "Acts 21:28",
+      "note": "A Greek notice from Herod's temple warns foreigners not to pass the barrier, on pain of death. Josephus describes the same rule. The stone is the rule Paul was accused of breaking, written for anyone who could read Greek.",
+      "sources": "Istanbul Archaeology Museums, with a fragment in the Israel Museum.",
+      "free": false
+    },
+    {
+      "id": "theodotos",
+      "title": "The Theodotos inscription",
+      "reference": "Acts 6:9",
+      "note": "A Greek inscription from before AD 70 names Theodotos, a priest, who built a synagogue for reading the Law and for lodging strangers. It shows synagogues in Jerusalem while the temple still stood. It is not a church, and it is not a later legend.",
+      "sources": "Israel Museum; the Theodotos synagogue inscription from the City of David.",
+      "free": false
+    },
+    {
+      "id": "trumpeting",
+      "title": "The place of trumpeting",
+      "reference": "Joel 2:15",
+      "note": "A fallen stone reads, in Hebrew, 'to the place of trumpeting.' It had marked a priestly post at the corner of the temple platform. It is a street sign from the temple, not a musical instrument.",
+      "sources": "Israel Museum; the inscription from the southwest corner of the Temple Mount.",
+      "free": false
+    },
+    {
+      "id": "gallio",
+      "title": "Gallio at Delphi",
+      "reference": "Acts 18:12",
+      "note": "A letter of Emperor Claudius mentions Lucius Junius Gallio as proconsul of Achaia. The date falls in the early 50s AD. Acts says Paul was brought before Gallio in Corinth, so the inscription anchors that visit to a narrow range of years.",
+      "sources": "Delphi Museum; the Gallio inscription (SIG³ 801).",
+      "free": false
+    },
+    {
+      "id": "erastus",
+      "title": "Erastus at Corinth",
+      "reference": "Romans 16:23",
+      "note": "A Latin pavement at Corinth says that Erastus, a public official, laid it at his own expense. Paul greets an Erastus who is the city treasurer. Many scholars think they may be the same man, and the name is common enough that it is not certain.",
+      "sources": "Corinth excavations; the Erastus pavement inscription.",
+      "free": false
+    },
+    {
+      "id": "sergius-paullus",
+      "title": "Sergius Paulus",
+      "reference": "Acts 13:7",
+      "note": "Greek and Latin inscriptions from Cyprus name a proconsul Sergius Paulus in the first century. Acts gives that name to the governor Paul met. The inscriptions make the name and office plausible; they do not describe the meeting.",
+      "sources": "Cyprus and Roman inscriptions naming Sergius Paulus; see the discussion in standard Acts commentaries and the inscriptions from Soloi.",
+      "free": false
+    },
+    {
+      "id": "politarchs",
+      "title": "Politarchs in Thessalonica",
+      "reference": "Acts 17:6",
+      "note": "Luke calls the city officials of Thessalonica politarchs, a title once doubted because it was rare in literature. Inscriptions from the city use that exact title. Luke's civic vocabulary was local, not generic.",
+      "sources": "British Museum and the Archaeological Museum of Thessaloniki; politarch inscriptions.",
+      "free": false
+    },
+    {
+      "id": "nazareth-decree",
+      "title": "A decree about tombs",
+      "reference": "Matthew 27:64",
+      "note": "A Greek imperial edict, said to have come from Nazareth, forbids disturbing tombs. Its date and its exact find-spot are uncertain. It shows that grave robbery was a real legal issue; it is not evidence for the resurrection.",
+      "sources": "Cabinet des Médailles, Paris; the Nazareth inscription, with a debated provenance.",
+      "free": false
+    },
+    {
+      "id": "james-ossuary",
+      "title": "A disputed ossuary",
+      "reference": "Galatians 1:19",
+      "note": "A limestone bone box carries an Aramaic inscription, 'James son of Joseph,' and a second line, 'brother of Jesus,' whose authenticity is disputed. The owner was acquitted of forgery, which is not the same as a scholarly consensus that the second line is ancient. This scroll treats that line as unsettled, not as proof of a family tomb.",
+      "sources": "Israel Antiquities Authority reports and the 2012 Jerusalem district court judgment on the inscription.",
+      "free": false
+    },
+    {
+      "id": "yehohanan",
+      "title": "A crucified man's heel",
+      "reference": "John 19:18",
+      "note": "A first-century bone box from Jerusalem held a heel still pierced by an iron nail. The man was named Yehohanan, not Jesus. The find shows that Roman crucifixion in Judea could use nails, which some had doubted.",
+      "sources": "Israel Museum; the heel bone of Yehohanan son of Hagkol.",
+      "free": true
+    },
+    {
+      "id": "house-of-david-mesha-note",
+      "title": "Reading a damaged line",
+      "reference": "2 Samuel 5:7",
+      "note": "On the Mesha Stele a broken line has been restored by some epigraphers as 'house of David.' Other scholars think the letters will not bear that reading. Tel Dan remains the clear inscription; Mesha's line should be described as possible, not as fact.",
+      "sources": "Louvre, the Mesha Stele; André Lemaire's proposal and the later imaging debate.",
+      "free": false
+    },
+    {
+      "id": "royal-steward",
+      "title": "The royal steward's tomb",
+      "reference": "Isaiah 22:15",
+      "note": "A tomb lintel from Silwan names a man 'who is over the house,' the title of a royal steward, but the personal name is broken. It is often compared with Shebna in Isaiah 22. The office matches; the identification of the man does not.",
+      "sources": "British Museum; the Silwan royal steward inscription.",
+      "free": false
+    },
+    {
+      "id": "ekron",
+      "title": "The Ekron inscription",
+      "reference": "1 Samuel 5:10",
+      "note": "A seventh-century BC stone from Ekron names the Philistine city and a line of its kings, including Achish. The Bible also knows Ekron and a king Achish, in an earlier generation. The inscription confirms the city and the kind of royal name, not one particular story.",
+      "sources": "Israel Museum; the Ekron royal dedication from Tel Miqne.",
+      "free": false
+    },
+    {
+      "id": "tel-zayit",
+      "title": "The Tel Zayit abecedary",
+      "reference": "Judges 8:14",
+      "note": "A building stone from the Shephelah has the Hebrew alphabet scratched in an early order. It dates around the tenth century BC. Someone in a small town was learning letters, which matters for how early Israel could write.",
+      "sources": "Tel Zayit excavation; the abecedary published by Ron Tappy and colleagues.",
+      "free": false
+    },
+    {
+      "id": "izbet-sartah",
+      "title": "An early alphabet practice",
+      "reference": "Judges 5:14",
+      "note": "A potsherd from a small hill near Aphek carries an early practice alphabet. The letters are clumsy, as a student's would be. It is evidence of writing in the countryside, not of a royal library.",
+      "sources": "Izbet Sartah ostracon, Israel Antiquities Authority publications.",
+      "free": false
+    },
+    {
+      "id": "deir-alla",
+      "title": "Balaam at Deir Alla",
+      "reference": "Numbers 22:5",
+      "note": "Plaster at Deir Alla in the Jordan Valley, from about 800 BC, tells of a seer named Balaam son of Beor. The Bible knows a Balaam son of Beor. The stories are not the same, and the name is not a coincidence scholars invented.",
+      "sources": "Amman Museum; the Deir Alla plaster inscription.",
+      "free": false
+    },
+    {
+      "id": "kuntillet",
+      "title": "Kuntillet Ajrud",
+      "reference": "Exodus 20:3",
+      "note": "Hebrew writings from a remote way station mention 'Yahweh of Samaria and his asherah.' Scholars disagree whether asherah here is a goddess, a sacred pole, or a cult object. The find shows that popular practice could stray from the worship the prophets demanded.",
+      "sources": "Israel Museum; the Kuntillet Ajrud inscriptions.",
+      "free": false
+    },
+    {
+      "id": "khirbet-el-qom",
+      "title": "A tomb blessing",
+      "reference": "2 Kings 18:4",
+      "note": "A Judahite tomb inscription blesses a man by Yahweh and also mentions asherah. As at Kuntillet Ajrud, the word's exact meaning is debated. It is a window into household religion, not a second official creed.",
+      "sources": "Israel Antiquities Authority; the Khirbet el-Qom inscription.",
+      "free": false
+    },
+    {
+      "id": "silver-amulets-date",
+      "title": "How old are the silver scrolls?",
+      "reference": "Numbers 6:24",
+      "note": "The Ketef Hinnom plaques are dated by the tomb pottery and by the shape of the letters, not by a king's signature. Most place them in the late monarchic age, before the exile. A few scholars have argued for a later date, so 'around the seventh century BC' is the careful phrase.",
+      "sources": "Barkay and others, the Ketef Hinnom reports; paleography and the tomb's pottery.",
+      "free": false
+    },
+    {
+      "id": "rosetta",
+      "title": "The Rosetta Stone",
+      "reference": "Exodus 5:1",
+      "note": "The same decree in Greek and in two Egyptian scripts let Champollion read hieroglyphs. That skill is why Merneptah's stela and Shoshenq's list can be read at all. The stone is not a biblical manuscript; it is a key to the monuments around the Bible.",
+      "sources": "British Museum, the Rosetta Stone.",
+      "free": false
+    },
+    {
+      "id": "moabite-stone-context",
+      "title": "Dhiban, Mesha's city",
+      "reference": "Isaiah 15:2",
+      "note": "Dhiban in Jordan is ancient Dibon, Mesha's capital. The stele was found there in 1868. The town's ruins are modest, and the inscription is the reason visitors know the name.",
+      "sources": "Dhiban excavations; the Mesha Stele's stated origin.",
+      "free": false
+    },
+    {
+      "id": "sennacherib-annals-copies",
+      "title": "More than one prism",
+      "reference": "Isaiah 36:1",
+      "note": "Sennacherib's account of the Judah campaign was copied onto several clay prisms. They agree on the main claims, including the siege of Jerusalem. Repeating an official story does not make every sentence true, and it does show the story was the empire's public version.",
+      "sources": "British Museum Taylor Prism; Oriental Institute Museum prism; Israel Museum fragment.",
+      "free": false
+    },
+    {
+      "id": "hadrian-inscription",
+      "title": "Hadrian and Jerusalem",
+      "reference": "Luke 21:20",
+      "note": "After the Bar Kokhba revolt, Hadrian rebuilt Jerusalem as Aelia Capitolina and barred Jews from the city for a time. Coins and inscriptions use the new name. This is the generation after the New Testament, and it explains why the city Jesus knew was so thoroughly remade.",
+      "sources": "Several Latin inscriptions and coins of Aelia Capitolina; the arch and city plan of Roman Jerusalem.",
+      "free": false
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "id": "lords-prayer",
+  "name": "The Prayer on the Stone",
+  "translation": "public-domain",
+  "source": "The Lord's Prayer, King James Version, Matthew 6:9–13, copied from the public-domain KJV corpus (thiagobodruk/bible). Wording is stored, not generated.",
+  "verses": [
+    {
+      "id": "charter-prayer-9",
+      "reference": "Matthew 6:9",
+      "text": "After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name.",
+      "clues": [
+        "A line of the prayer Jesus taught, in the King James wording."
+      ],
+      "ideas": [
+        {
+          "id": "charter-prayer-9-1",
+          "label": "After Manner Therefore Pray",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "after",
+              "manner",
+              "therefore",
+              "pray"
+            ]
+          ]
+        },
+        {
+          "id": "charter-prayer-9-2",
+          "label": "Father Art Heaven Hallowed",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "father",
+              "art",
+              "heaven",
+              "hallowed"
+            ]
+          ]
+        },
+        {
+          "id": "charter-prayer-9-3",
+          "label": "Thy Name",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thy",
+              "name"
+            ]
+          ]
+        }
+      ],
+      "bookId": "lords-prayer",
+      "book": "The Lord's Prayer",
+      "section": "prayer-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Speak Matthew 6:9, from the Lord's Prayer.",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-prayer-10",
+      "reference": "Matthew 6:10",
+      "text": "Thy kingdom come. Thy will be done in earth, as it is in heaven.",
+      "clues": [
+        "A line of the prayer Jesus taught, in the King James wording."
+      ],
+      "ideas": [
+        {
+          "id": "charter-prayer-10-1",
+          "label": "Thy Kingdom Come",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thy",
+              "kingdom",
+              "come"
+            ]
+          ]
+        },
+        {
+          "id": "charter-prayer-10-2",
+          "label": "Thy Done Earth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thy",
+              "done",
+              "earth"
+            ]
+          ]
+        }
+      ],
+      "bookId": "lords-prayer",
+      "book": "The Lord's Prayer",
+      "section": "prayer-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Speak Matthew 6:10, from the Lord's Prayer.",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-prayer-11",
+      "reference": "Matthew 6:11",
+      "text": "Give us this day our daily bread.",
+      "clues": [
+        "A line of the prayer Jesus taught, in the King James wording."
+      ],
+      "ideas": [
+        {
+          "id": "charter-prayer-11-1",
+          "label": "Give Day Daily",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "give",
+              "day",
+              "daily"
+            ]
+          ]
+        }
+      ],
+      "bookId": "lords-prayer",
+      "book": "The Lord's Prayer",
+      "section": "prayer-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Speak Matthew 6:11, from the Lord's Prayer.",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-prayer-12",
+      "reference": "Matthew 6:12",
+      "text": "And forgive us our debts, as we forgive our debtors.",
+      "clues": [
+        "A line of the prayer Jesus taught, in the King James wording."
+      ],
+      "ideas": [
+        {
+          "id": "charter-prayer-12-1",
+          "label": "Forgive Debts Forgive",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "forgive",
+              "debts",
+              "forgive"
+            ]
+          ]
+        }
+      ],
+      "bookId": "lords-prayer",
+      "book": "The Lord's Prayer",
+      "section": "prayer-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Speak Matthew 6:12, from the Lord's Prayer.",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-prayer-13",
+      "reference": "Matthew 6:13",
+      "text": "And lead us not into temptation, but deliver us from evil: For thine is the kingdom, and the power, and the glory, for ever. Amen.",
+      "clues": [
+        "A line of the prayer Jesus taught, in the King James wording."
+      ],
+      "ideas": [
+        {
+          "id": "charter-prayer-13-1",
+          "label": "Lead Temptation Deliver Evil",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lead",
+              "temptation",
+              "deliver",
+              "evil"
+            ]
+          ]
+        },
+        {
+          "id": "charter-prayer-13-2",
+          "label": "Thine Kingdom Power Glory",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thine",
+              "kingdom",
+              "power",
+              "glory"
+            ]
+          ]
+        },
+        {
+          "id": "charter-prayer-13-3",
+          "label": "Ever Amen",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ever",
+              "amen"
+            ]
+          ]
+        }
+      ],
+      "bookId": "lords-prayer",
+      "book": "The Lord's Prayer",
+      "section": "prayer-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Speak Matthew 6:13, from the Lord's Prayer.",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-prayer-portion",
+      "reference": "Matthew 6:9–13",
+      "text": "After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name. Thy kingdom come. Thy will be done in earth, as it is in heaven. Give us this day our daily bread. And forgive us our debts, as we forgive our debtors. And lead us not into temptation, but deliver us from evil: For thine is the kingdom, and the power, and the glory, for ever. Amen.",
+      "clues": [
+        "The whole prayer, as one portion."
+      ],
+      "ideas": [
+        {
+          "id": "charter-prayer-portion-1",
+          "label": "After Manner Therefore Pray",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "after",
+              "manner",
+              "therefore",
+              "pray"
+            ]
+          ]
+        },
+        {
+          "id": "charter-prayer-portion-2",
+          "label": "Father Art Heaven Hallowed",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "father",
+              "art",
+              "heaven",
+              "hallowed"
+            ]
+          ]
+        },
+        {
+          "id": "charter-prayer-portion-3",
+          "label": "Thy Name Thy Kingdom",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thy",
+              "name",
+              "thy",
+              "kingdom"
+            ]
+          ]
+        }
+      ],
+      "bookId": "lords-prayer",
+      "book": "The Lord's Prayer",
+      "section": "prayer-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Recite the Lord's Prayer, Matthew 6:9–13.",
+      "portion": true,
+      "collection": "charter"
+    }
+  ]
+}

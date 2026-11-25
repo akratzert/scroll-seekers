@@ -1,10 +1,10 @@
 import { useState } from "react";
-import { atlas, bookById, sectionById, shrineById } from "../data/atlas.ts";
+import { atlas, atlasStops, findBook, findSection, shrineById } from "../data/atlas.ts";
+import { charterAtlas } from "../data/charter.ts";
+import { bibleGate, LOCKED_NOTE, shrineGate } from "../game/access.ts";
 import type { Progress } from "../game/mastery.ts";
 import { masteryLabel } from "../game/mastery.ts";
 import {
-  pathIsAvailable,
-  pathPool,
   selectionState,
   UNAVAILABLE_NOTE,
   type Selection,
@@ -17,8 +17,11 @@ type RoadProps = {
   verses: Verse[];
   progress: Progress;
   selection: Selection;
+  fullVersion: boolean;
+  showDeuterocanon: boolean;
   onTitle: () => void;
   onOptions: () => void;
+  onUpgrade: () => void;
 };
 
 function tally(verses: Verse[], progress: Progress) {
@@ -37,14 +40,16 @@ function Meter({ value }: { value: number }) {
   );
 }
 
-export function ModeScreen({ onRoad, onShrines, onWander, onTitle, onOptions, selectedCount, total }: {
+export function ModeScreen({ onRoad, onShrines, onCharter, onWander, onTitle, onOptions, selectedCount, total, fullVersion }: {
   onRoad: () => void;
   onShrines: () => void;
+  onCharter: () => void;
   onWander: () => void;
   onTitle: () => void;
   onOptions: () => void;
   selectedCount: number;
   total: number;
+  fullVersion: boolean;
 }) {
   return (
     <div className="road-screen">
@@ -53,7 +58,7 @@ export function ModeScreen({ onRoad, onShrines, onWander, onTitle, onOptions, se
         <button type="button" className="btn btn-ghost" onClick={onOptions}>Options</button>
       </div>
       <p className="kicker">Choose a road</p>
-      <h1>Two ways through the ruins</h1>
+      <h1>Roads through the ruins</h1>
       <p className="lede">
         {selectedCount} of {total} verses are on your list. Paths with none of their verses selected stay shut.
       </p>
@@ -67,6 +72,13 @@ export function ModeScreen({ onRoad, onShrines, onWander, onTitle, onOptions, se
           <p className="kicker">{atlas.shrinesMode.kicker}</p>
           <h2>{atlas.shrinesMode.name}</h2>
           <p>{atlas.shrinesMode.blurb}</p>
+          {!fullVersion && <span className="quiet">Part of the full expedition</span>}
+        </button>
+        <button type="button" className="mode-card" onClick={onCharter} data-screen="charter-card">
+          <p className="kicker">{charterAtlas.mode.kicker}</p>
+          <h2>{charterAtlas.mode.name}</h2>
+          <p>{charterAtlas.mode.blurb}</p>
+          {!fullVersion && <span className="quiet">Part of the full expedition</span>}
         </button>
       </div>
       <button type="button" className="btn btn-ghost" onClick={onWander} disabled={selectedCount === 0}>
@@ -77,7 +89,7 @@ export function ModeScreen({ onRoad, onShrines, onWander, onTitle, onOptions, se
   );
 }
 
-export function AtlasScreen({ verses, progress, selection, onTitle, onOptions, onSection, onModes }: RoadProps & {
+export function AtlasScreen({ verses, progress, selection, fullVersion, showDeuterocanon, onTitle, onOptions, onUpgrade, onSection, onModes }: RoadProps & {
   onSection: (id: string) => void;
   onModes: () => void;
 }) {
@@ -91,28 +103,30 @@ export function AtlasScreen({ verses, progress, selection, onTitle, onOptions, o
       <h1>{atlas.road.name}</h1>
       <p className="lede">{atlas.road.blurb}</p>
       <ol className="atlas">
-        {atlas.sections.map((section, index) => {
+        {atlasStops(showDeuterocanon).map((section, index) => {
           const members = verses.filter((verse) => verse.section === section.id);
-          const pool = pathPool(selection, members);
-          const open = pathIsAvailable(pool);
-          const stats = tally(pool, progress);
+          const gate = bibleGate(members, selection, fullVersion);
+          const stats = tally(gate.pool, progress);
           return (
             <li key={section.id}>
               <button
                 type="button"
-                className={open ? "atlas-stop" : "atlas-stop is-locked"}
+                className={gate.gate === "open" ? "atlas-stop" : "atlas-stop is-locked"}
                 style={{ borderColor: section.color }}
-                onClick={() => open && onSection(section.id)}
-                disabled={!open}
+                data-region={section.id}
+                onClick={() => (gate.gate === "locked" ? onUpgrade() : gate.gate === "open" && onSection(section.id))}
+                disabled={gate.gate === "unavailable"}
               >
                 <span className="atlas-index">{index + 1}</span>
                 <span>
                   <span className="kicker">{section.canon}</span>
                   <strong>{section.name}</strong>
                   <span className="quiet">
-                    {open
+                    {gate.gate === "open"
                       ? `${stats.opened} of ${stats.total} opened · ${section.books.length} books`
-                      : UNAVAILABLE_NOTE}
+                      : gate.gate === "locked"
+                        ? LOCKED_NOTE
+                        : UNAVAILABLE_NOTE}
                   </span>
                 </span>
               </button>
@@ -125,12 +139,12 @@ export function AtlasScreen({ verses, progress, selection, onTitle, onOptions, o
   );
 }
 
-export function SectionScreen({ verses, progress, selection, sectionId, onAtlas, onBook, onOptions }: RoadProps & {
+export function SectionScreen({ verses, progress, selection, fullVersion, sectionId, onAtlas, onBook, onOptions, onUpgrade }: RoadProps & {
   sectionId: string;
   onAtlas: () => void;
   onBook: (id: string) => void;
 }) {
-  const section = sectionById(sectionId);
+  const section = findSection(sectionId);
   if (!section) return null;
   return (
     <div className="road-screen">
@@ -144,17 +158,25 @@ export function SectionScreen({ verses, progress, selection, sectionId, onAtlas,
       <ul className="book-path">
         {section.books.map((book) => {
           const members = verses.filter((verse) => verse.bookId === book.id);
-          const pool = pathPool(selection, members);
-          const open = pathIsAvailable(pool);
-          const stats = tally(pool, progress);
+          const gate = bibleGate(members, selection, fullVersion);
+          const stats = tally(gate.pool, progress);
           return (
             <li key={book.id}>
-              <button type="button" className={open ? "book-stop" : "book-stop is-locked"} disabled={!open} onClick={() => onBook(book.id)}>
+              <button
+                type="button"
+                className={gate.gate === "open" ? "book-stop" : "book-stop is-locked"}
+                disabled={gate.gate === "unavailable"}
+                onClick={() => (gate.gate === "locked" ? onUpgrade() : onBook(book.id))}
+              >
                 <strong>{book.name}</strong>
                 <span className="quiet">
-                  {open ? `${stats.opened} of ${stats.total} verses opened` : UNAVAILABLE_NOTE}
+                  {gate.gate === "open"
+                    ? `${stats.opened} of ${stats.total} verses opened`
+                    : gate.gate === "locked"
+                      ? LOCKED_NOTE
+                      : UNAVAILABLE_NOTE}
                 </span>
-                {open && <Meter value={stats.average} />}
+                {gate.gate === "open" && <Meter value={stats.average} />}
               </button>
             </li>
           );
@@ -164,17 +186,18 @@ export function SectionScreen({ verses, progress, selection, sectionId, onAtlas,
   );
 }
 
-export function BookScreen({ verses, progress, selection, bookId, onSection, onStart, onOptions }: RoadProps & {
+export function BookScreen({ verses, progress, selection, fullVersion, bookId, onSection, onStart, onOptions, onUpgrade }: RoadProps & {
   bookId: string;
   onSection: () => void;
   onStart: (pool: Verse[], scope: ExpeditionScope, seed?: string) => void;
 }) {
-  const found = bookById(bookId);
+  const found = findBook(bookId);
   const [seed, setSeed] = useState("");
   if (!found) return null;
   const members = verses.filter((verse) => verse.bookId === bookId);
-  const pool = pathPool(selection, members);
-  const open = pathIsAvailable(pool);
+  const gate = bibleGate(members, selection, fullVersion);
+  const pool = gate.pool;
+  const open = gate.gate === "open";
   const stats = tally(pool, progress);
   return (
     <div className="road-screen">
@@ -187,7 +210,9 @@ export function BookScreen({ verses, progress, selection, bookId, onSection, onS
       <p className="lede">
         {open
           ? `${pool.length} verses on this path. ${stats.opened} opened so far. A run draws only from the ones you left selected.`
-          : UNAVAILABLE_NOTE}
+          : gate.gate === "locked"
+            ? LOCKED_NOTE
+            : UNAVAILABLE_NOTE}
       </p>
       <ol className="verse-path">
         {members.map((verse, index) => {
@@ -230,11 +255,14 @@ export function BookScreen({ verses, progress, selection, bookId, onSection, onS
           </div>
         </form>
       )}
+      {gate.gate === "locked" && (
+        <button type="button" className="btn btn-primary" onClick={onUpgrade}>Unlock the full expedition</button>
+      )}
     </div>
   );
 }
 
-export function ShrinesScreen({ verses, progress, selection, onModes, onOptions, onStart }: RoadProps & {
+export function ShrinesScreen({ verses, progress, selection, fullVersion, onModes, onOptions, onStart, onUpgrade }: RoadProps & {
   onModes: () => void;
   onStart: (pool: Verse[], scope: ExpeditionScope, seed?: string) => void;
 }) {
@@ -242,8 +270,9 @@ export function ShrinesScreen({ verses, progress, selection, onModes, onOptions,
   const [picked, setPicked] = useState<string | null>(null);
   const shrine = picked ? shrineById(picked) : undefined;
   const members = shrine ? verses.filter((verse) => verse.topics.includes(shrine.id)) : [];
-  const pool = shrine ? pathPool(selection, members) : [];
-  const open = shrine ? pathIsAvailable(pool) : false;
+  const gate = shrine ? shrineGate(members, selection, fullVersion) : undefined;
+  const pool = gate?.pool ?? [];
+  const open = gate?.gate === "open";
   return (
     <div className="road-screen">
       <div className="screen-top">
@@ -256,21 +285,26 @@ export function ShrinesScreen({ verses, progress, selection, onModes, onOptions,
       <ul className="shrine-grid">
         {atlas.shrines.map((item) => {
           const itemMembers = verses.filter((verse) => verse.topics.includes(item.id));
-          const itemPool = pathPool(selection, itemMembers);
-          const available = pathIsAvailable(itemPool);
-          const stats = tally(itemPool, progress);
+          const itemGate = shrineGate(itemMembers, selection, fullVersion);
+          const stats = tally(itemGate.pool, progress);
           return (
             <li key={item.id}>
               <button
                 type="button"
-                className={available ? "shrine-card" : "shrine-card is-locked"}
+                className={itemGate.gate === "open" ? "shrine-card" : "shrine-card is-locked"}
                 style={{ borderTopColor: item.color }}
-                disabled={!available}
-                onClick={() => setPicked(item.id)}
+                disabled={itemGate.gate === "unavailable"}
+                onClick={() => (itemGate.gate === "locked" ? onUpgrade() : setPicked(item.id))}
               >
                 <span className="kicker">{item.subject}</span>
                 <strong>{item.name}</strong>
-                <span className="quiet">{available ? `${stats.opened} of ${stats.total} opened` : UNAVAILABLE_NOTE}</span>
+                <span className="quiet">
+                  {itemGate.gate === "open"
+                    ? `${stats.opened} of ${stats.total} opened`
+                    : itemGate.gate === "locked"
+                      ? LOCKED_NOTE
+                      : UNAVAILABLE_NOTE}
+                </span>
               </button>
             </li>
           );
@@ -304,7 +338,7 @@ export function ShrinesScreen({ verses, progress, selection, onModes, onOptions,
               </div>
             </form>
           ) : (
-            <p className="pack-note">{UNAVAILABLE_NOTE}</p>
+            <p className="pack-note">{gate?.gate === "locked" ? LOCKED_NOTE : UNAVAILABLE_NOTE}</p>
           )}
         </section>
       )}

@@ -1,0 +1,6213 @@
+{
+  "id": "wsc",
+  "name": "The Assembly Questions",
+  "translation": "public-domain",
+  "source": "Westminster Shorter Catechism, public domain. Answers copied from the Wikisource transcription. Bracketed proof letters are omitted from the line to memorize; the sentences of the answer are not paraphrased.",
+  "verses": [
+    {
+      "id": "charter-wsc-1",
+      "reference": "Westminster Shorter Catechism 1",
+      "text": "Man's chief end is to glorify God, and to enjoy him for ever.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-1-1",
+          "label": "Man Chief End",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "man",
+              "chief",
+              "end"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-1-2",
+          "label": "Glorify God Enjoy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "glorify",
+              "god",
+              "enjoy"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the chief end of man?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-2",
+      "reference": "Westminster Shorter Catechism 2",
+      "text": "The Word of God, which is contained in the Scriptures of the Old and New Testaments, is the only rule to direct us how we may glorify and enjoy him.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-2-1",
+          "label": "Word God Contained Scriptures",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "word",
+              "god",
+              "contained",
+              "scriptures"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-2-2",
+          "label": "Old New Testaments Rule",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "old",
+              "new",
+              "testaments",
+              "rule"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-2-3",
+          "label": "Direct How Glorify Enjoy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "direct",
+              "how",
+              "glorify",
+              "enjoy"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What rule hath God given to direct us how we may glorify and enjoy him?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-3",
+      "reference": "Westminster Shorter Catechism 3",
+      "text": "The Scriptures principally teach what man is to believe concerning God, and what duty God requires of man .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-3-1",
+          "label": "Scriptures Principally Teach Man",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "scriptures",
+              "principally",
+              "teach",
+              "man"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-3-2",
+          "label": "Believe Concerning God Duty",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "believe",
+              "concerning",
+              "god",
+              "duty"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-3-3",
+          "label": "God Requires Man",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "requires",
+              "man"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What do the Scriptures principally teach?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-4",
+      "reference": "Westminster Shorter Catechism 4",
+      "text": "God is a Spirit , infinite , eternal , and unchangeable in his being , wisdom , power , holiness , justice , goodness , and truth .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-4-1",
+          "label": "God Spirit Infinite Eternal",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "spirit",
+              "infinite",
+              "eternal"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-4-2",
+          "label": "Unchangeable Being Wisdom Power",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "unchangeable",
+              "being",
+              "wisdom",
+              "power"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-4-3",
+          "label": "Holiness Justice Goodness Truth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holiness",
+              "justice",
+              "goodness",
+              "truth"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is God?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-5",
+      "reference": "Westminster Shorter Catechism 5",
+      "text": "There is but one only , the living and true God .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-5-1",
+          "label": "One Living True",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "living",
+              "true"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Are there more Gods than one?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-6",
+      "reference": "Westminster Shorter Catechism 6",
+      "text": "There are three persons in the Godhead; the Father, the Son, and the Holy Ghost ; and these three are one God, the same in substance, equal in power and glory.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-6-1",
+          "label": "Three Persons Godhead Father",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "three",
+              "persons",
+              "godhead",
+              "father"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-6-2",
+          "label": "Son Holy Ghost These",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "son",
+              "holy",
+              "ghost",
+              "these"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-6-3",
+          "label": "Three One God Same",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "three",
+              "one",
+              "god",
+              "same"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How many persons are there in the Godhead?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-7",
+      "reference": "Westminster Shorter Catechism 7",
+      "text": "The decrees of God are, his eternal purpose, according to the counsel of his will, whereby, for his own glory, he hath foreordained whatsoever comes to pass .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-7-1",
+          "label": "Decrees God Eternal Purpose",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "decrees",
+              "god",
+              "eternal",
+              "purpose"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-7-2",
+          "label": "According Counsel Whereby Glory",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "according",
+              "counsel",
+              "whereby",
+              "glory"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-7-3",
+          "label": "Hath Foreordained Whatsoever Comes",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "hath",
+              "foreordained",
+              "whatsoever",
+              "comes"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What are the decrees of God?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-8",
+      "reference": "Westminster Shorter Catechism 8",
+      "text": "God executeth his decrees in the works of creation and providence .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-8-1",
+          "label": "God Executeth Decrees",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "executeth",
+              "decrees"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-8-2",
+          "label": "Works Creation Providence",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "works",
+              "creation",
+              "providence"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How doth God execute his decrees?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-9",
+      "reference": "Westminster Shorter Catechism 9",
+      "text": "The work of creation is, God's making all things of nothing, by the word of his power , in the space of six days, and all very good.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-9-1",
+          "label": "Work Creation God Making",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "work",
+              "creation",
+              "god",
+              "making"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-9-2",
+          "label": "Things Nothing Word Power",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "things",
+              "nothing",
+              "word",
+              "power"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-9-3",
+          "label": "Space Six Days Very",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "space",
+              "six",
+              "days",
+              "very"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the work of creation?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-10",
+      "reference": "Westminster Shorter Catechism 10",
+      "text": "God created man male and female, after his own image , in knowledge , righteousness, and holiness , with dominion over the creatures .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-10-1",
+          "label": "God Created Man Male",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "created",
+              "man",
+              "male"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-10-2",
+          "label": "Female After Image Knowledge",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "female",
+              "after",
+              "image",
+              "knowledge"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-10-3",
+          "label": "Righteousness Holiness Dominion Over",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "righteousness",
+              "holiness",
+              "dominion",
+              "over"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How did God create man?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-11",
+      "reference": "Westminster Shorter Catechism 11",
+      "text": "God's works of providence are, his most holy , wise , and powerful preserving and governing all his creatures, and all their actions .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-11-1",
+          "label": "God Works Providence Most",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "works",
+              "providence",
+              "most"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-11-2",
+          "label": "Holy Wise Powerful Preserving",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holy",
+              "wise",
+              "powerful",
+              "preserving"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-11-3",
+          "label": "Governing Creatures Actions",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "governing",
+              "creatures",
+              "actions"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What are God's works of providence?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-12",
+      "reference": "Westminster Shorter Catechism 12",
+      "text": "When God had created man, he entered into a covenant of life with him, upon condition of perfect obedience; forbidding him to eat of the tree of the knowledge of good and evil, upon pain of death.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-12-1",
+          "label": "God Created Man Entered",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "created",
+              "man",
+              "entered"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-12-2",
+          "label": "Covenant Life Condition Perfect",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "covenant",
+              "life",
+              "condition",
+              "perfect"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-12-3",
+          "label": "Obedience Forbidding Eat Tree",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "obedience",
+              "forbidding",
+              "eat",
+              "tree"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What special act of providence did God exercise toward man in the estate wherein he was created?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-13",
+      "reference": "Westminster Shorter Catechism 13",
+      "text": "Our first parents, being left to the freedom of their own will, fell from the estate wherein they were created, by sinning against God .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-13-1",
+          "label": "First Parents Being Left",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "first",
+              "parents",
+              "being",
+              "left"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-13-2",
+          "label": "Freedom Fell Estate Wherein",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "freedom",
+              "fell",
+              "estate",
+              "wherein"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-13-3",
+          "label": "Created Sinning Against God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "created",
+              "sinning",
+              "against",
+              "god"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Did our first parents continue in the estate wherein they were created?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-14",
+      "reference": "Westminster Shorter Catechism 14",
+      "text": "Sin is any want of conformity unto, or transgression of, the law of God .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-14-1",
+          "label": "Sin Want Conformity",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sin",
+              "want",
+              "conformity"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-14-2",
+          "label": "Unto Transgression Law",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "unto",
+              "transgression",
+              "law"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is sin?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-15",
+      "reference": "Westminster Shorter Catechism 15",
+      "text": "The sin whereby our first parents fell from the estate wherein thy were created, was their eating the forbidden fruit .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-15-1",
+          "label": "Sin Whereby First Parents",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sin",
+              "whereby",
+              "first",
+              "parents"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-15-2",
+          "label": "Fell Estate Wherein Thy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fell",
+              "estate",
+              "wherein",
+              "thy"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-15-3",
+          "label": "Created Eating Forbidden Fruit",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "created",
+              "eating",
+              "forbidden",
+              "fruit"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What was the sin whereby our first parents fell from the estate wherein they were created?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-16",
+      "reference": "Westminster Shorter Catechism 16",
+      "text": "The covenant being made with Adam , not only for himself, but for his posterity; all mankind, descending from him by ordinary generation, sinned in him, and fell with him, in his first transgression .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-16-1",
+          "label": "Covenant Being Made Adam",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "covenant",
+              "being",
+              "made",
+              "adam"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-16-2",
+          "label": "Himself Posterity Mankind Descending",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "himself",
+              "posterity",
+              "mankind",
+              "descending"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-16-3",
+          "label": "Ordinary Generation Sinned Fell",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ordinary",
+              "generation",
+              "sinned",
+              "fell"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Did all mankind fall in Adam's first transgression?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-17",
+      "reference": "Westminster Shorter Catechism 17",
+      "text": "The fall brought mankind into an estate of sin and misery .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-17-1",
+          "label": "Fall Brought Mankind",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fall",
+              "brought",
+              "mankind"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-17-2",
+          "label": "Estate Sin Misery",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "estate",
+              "sin",
+              "misery"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Into what estate did the fall bring mankind?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-18",
+      "reference": "Westminster Shorter Catechism 18",
+      "text": "The sinfulness of that estate whereinto man fell, consists in the guilt of Adam's first sin , the want of original righteousness , and the corruption of his whole nature , which is commonly called original sin; together with all actual transgressions which proceed from it .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-18-1",
+          "label": "Sinfulness Estate Whereinto Man",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sinfulness",
+              "estate",
+              "whereinto",
+              "man"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-18-2",
+          "label": "Fell Consists Guilt Adam",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fell",
+              "consists",
+              "guilt",
+              "adam"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-18-3",
+          "label": "First Sin Want Original",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "first",
+              "sin",
+              "want",
+              "original"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Wherein consists the sinfulness of that estate whereinto man fell?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-19",
+      "reference": "Westminster Shorter Catechism 19",
+      "text": "All mankind by their fall lost communion with God , are under his wrath and curse , and so made liable to all miseries in this life , to death itself, and to the pains of hell for ever .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-19-1",
+          "label": "Mankind Fall Lost Communion",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "mankind",
+              "fall",
+              "lost",
+              "communion"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-19-2",
+          "label": "God Under Wrath Curse",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "under",
+              "wrath",
+              "curse"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-19-3",
+          "label": "Made Liable Miseries Life",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "made",
+              "liable",
+              "miseries",
+              "life"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the misery of that estate whereinto man fell?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-20",
+      "reference": "Westminster Shorter Catechism 20",
+      "text": "God having, out of his mere good pleasure, from all eternity, elected some to everlasting life [a,] did enter into a covenant of grace, to deliver them out of the estate of sin and misery, and to bring them into an estate of salvation by a Redeemer .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-20-1",
+          "label": "God Having Out Mere",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "having",
+              "out",
+              "mere"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-20-2",
+          "label": "Good Pleasure Eternity Elected",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "good",
+              "pleasure",
+              "eternity",
+              "elected"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-20-3",
+          "label": "Some Everlasting Life Enter",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "some",
+              "everlasting",
+              "life",
+              "enter"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Did God leave all mankind to perish in the estate of sin and misery?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-21",
+      "reference": "Westminster Shorter Catechism 21",
+      "text": "The only Redeemer of God's elect is the Lord Jesus Christ , who, being the eternal Son of God , became man and so was, and continueth to be, God and man in two distinct natures, and one person, forever .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-21-1",
+          "label": "Redeemer God Elect Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "redeemer",
+              "god",
+              "elect",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-21-2",
+          "label": "Jesus Christ Being Eternal",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "jesus",
+              "christ",
+              "being",
+              "eternal"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-21-3",
+          "label": "Son God Became Man",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "son",
+              "god",
+              "became",
+              "man"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Who is the Redeemer of God's elect?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-22",
+      "reference": "Westminster Shorter Catechism 22",
+      "text": "Christ, the Son of God, became man, by taking to himself a true body, and a reasonable soul , being conceived by the power of the Holy Ghost, in the womb of the virgin Mary, and born of her yet without sin .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-22-1",
+          "label": "Christ Son God Became",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "son",
+              "god",
+              "became"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-22-2",
+          "label": "Man Taking Himself True",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "man",
+              "taking",
+              "himself",
+              "true"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-22-3",
+          "label": "Body Reasonable Soul Being",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "body",
+              "reasonable",
+              "soul",
+              "being"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How did Christ, being the Son of God, become man?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-23",
+      "reference": "Westminster Shorter Catechism 23",
+      "text": "Christ, as our Redeemer, executeth the offices of a prophet , of a priest , and of a king , both in his estate of humiliation and exaltation.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-23-1",
+          "label": "Christ Redeemer Executeth Offices",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "redeemer",
+              "executeth",
+              "offices"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-23-2",
+          "label": "Prophet Priest King Both",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "prophet",
+              "priest",
+              "king",
+              "both"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-23-3",
+          "label": "Estate Humiliation Exaltation",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "estate",
+              "humiliation",
+              "exaltation"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What offices doth Christ execute as our Redeemer?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-24",
+      "reference": "Westminster Shorter Catechism 24",
+      "text": "Christ executeth the office of a prophet, in revealing to us, by his Word and Spirit [b,] the will of God for our salvation .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-24-1",
+          "label": "Christ Executeth Office Prophet",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "executeth",
+              "office",
+              "prophet"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-24-2",
+          "label": "Revealing Word Spirit God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "revealing",
+              "word",
+              "spirit",
+              "god"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How doth Christ execute the office of a prophet?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-25",
+      "reference": "Westminster Shorter Catechism 25",
+      "text": "Christ executeth the office of a priest, in his once offering up of himself a sacrifice to satisfy divine justice , and reconcile us to God ; and in making continual intercession for us .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-25-1",
+          "label": "Christ Executeth Office Priest",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "executeth",
+              "office",
+              "priest"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-25-2",
+          "label": "Once Offering Himself Sacrifice",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "once",
+              "offering",
+              "himself",
+              "sacrifice"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-25-3",
+          "label": "Satisfy Divine Justice Reconcile",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "satisfy",
+              "divine",
+              "justice",
+              "reconcile"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How doth Christ execute the office of a priest?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-26",
+      "reference": "Westminster Shorter Catechism 26",
+      "text": "Christ executeth the office of a king, in subduing us to himself, in ruling and defending us , and in restraining and conquering all his and our enemies .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-26-1",
+          "label": "Christ Executeth Office King",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "executeth",
+              "office",
+              "king"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-26-2",
+          "label": "Subduing Himself Ruling Defending",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "subduing",
+              "himself",
+              "ruling",
+              "defending"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-26-3",
+          "label": "Restraining Conquering Enemies",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "restraining",
+              "conquering",
+              "enemies"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How doth Christ execute the office of a king?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-27",
+      "reference": "Westminster Shorter Catechism 27",
+      "text": "Christ's humiliation consisted in his being born, and that in a low condition , made under the law , undergoing the miseries of this life , the wrath of God , and the cursed death of the cross ; in being buried, and continuing under the power of death for a time.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-27-1",
+          "label": "Christ Humiliation Consisted Being",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "humiliation",
+              "consisted",
+              "being"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-27-2",
+          "label": "Born Low Condition Made",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "born",
+              "low",
+              "condition",
+              "made"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-27-3",
+          "label": "Under Law Undergoing Miseries",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "under",
+              "law",
+              "undergoing",
+              "miseries"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Wherein did Christ's humiliation consist?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-28",
+      "reference": "Westminster Shorter Catechism 28",
+      "text": "Christ's exaltation consisteth in his rising again from the dead on the third day , in ascending up into heaven , in sitting at the right hand of God the Father, and in coming to judge the world at the last day .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-28-1",
+          "label": "Christ Exaltation Consisteth Rising",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "exaltation",
+              "consisteth",
+              "rising"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-28-2",
+          "label": "Again Dead Third Day",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "again",
+              "dead",
+              "third",
+              "day"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-28-3",
+          "label": "Ascending Heaven Sitting Right",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ascending",
+              "heaven",
+              "sitting",
+              "right"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Wherein consisteth Christ's exaltation?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-29",
+      "reference": "Westminster Shorter Catechism 29",
+      "text": "We are made partakers of the redemption purchased by Christ, by the effectual application of it to us by his Holy Spirit .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-29-1",
+          "label": "Made Partakers Redemption Purchased",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "made",
+              "partakers",
+              "redemption",
+              "purchased"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-29-2",
+          "label": "Christ Effectual Application Holy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "effectual",
+              "application",
+              "holy"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How are we made partakers of the redemption purchased by Christ?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-30",
+      "reference": "Westminster Shorter Catechism 30",
+      "text": "The Spirit applieth to us the redemption purchased by Christ, by working faith in us , and thereby uniting us to Christ in our effectual calling .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-30-1",
+          "label": "Spirit Applieth Redemption Purchased",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "spirit",
+              "applieth",
+              "redemption",
+              "purchased"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-30-2",
+          "label": "Christ Working Faith Thereby",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "working",
+              "faith",
+              "thereby"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-30-3",
+          "label": "Uniting Christ Effectual Calling",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "uniting",
+              "christ",
+              "effectual",
+              "calling"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How doth the Spirit apply to us the redemption purchased by Christ?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-31",
+      "reference": "Westminster Shorter Catechism 31",
+      "text": "Effectual calling is the work of God's Spirit, whereby, convincing us of our sin and misery, enlightening our minds in the knowledge of Christ , and renewing our wills , he doth persuade and enable us to embrace Jesus Christ , freely offered to us in the gospel .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-31-1",
+          "label": "Effectual Calling Work God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "effectual",
+              "calling",
+              "work",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-31-2",
+          "label": "Spirit Whereby Convincing Sin",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "spirit",
+              "whereby",
+              "convincing",
+              "sin"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-31-3",
+          "label": "Misery Enlightening Minds Knowledge",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "misery",
+              "enlightening",
+              "minds",
+              "knowledge"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is effectual calling?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-32",
+      "reference": "Westminster Shorter Catechism 32",
+      "text": "They that are effectually called do in this life partake of justification, adoption, and sanctification, and the several benefits which in this life do either accompany or flow from them .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-32-1",
+          "label": "Effectually Called Life Partake",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "effectually",
+              "called",
+              "life",
+              "partake"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-32-2",
+          "label": "Justification Adoption Sanctification Several",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "justification",
+              "adoption",
+              "sanctification",
+              "several"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-32-3",
+          "label": "Benefits Life Either Accompany",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "benefits",
+              "life",
+              "either",
+              "accompany"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What benefits do they that are effectually called partake of in this life?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-33",
+      "reference": "Westminster Shorter Catechism 33",
+      "text": "Justification is an act of God's free grace , wherein he pardoneth all our sins , and accepteth us as righteous in his sight , only for the righteousness of Christ imputed to us , and received by faith alone .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-33-1",
+          "label": "Justification Act God Free",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "justification",
+              "act",
+              "god",
+              "free"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-33-2",
+          "label": "Grace Wherein Pardoneth Sins",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "grace",
+              "wherein",
+              "pardoneth",
+              "sins"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-33-3",
+          "label": "Accepteth Righteous Sight Righteousness",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "accepteth",
+              "righteous",
+              "sight",
+              "righteousness"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is justification?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-34",
+      "reference": "Westminster Shorter Catechism 34",
+      "text": "Adoption is an act of God's free grace , whereby we are received into the number, and have a right to all the privileges, of the sons of God .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-34-1",
+          "label": "Adoption Act God Free",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "adoption",
+              "act",
+              "god",
+              "free"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-34-2",
+          "label": "Grace Whereby Received Number",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "grace",
+              "whereby",
+              "received",
+              "number"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-34-3",
+          "label": "Right Privileges Sons God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "right",
+              "privileges",
+              "sons",
+              "god"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is adoption?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-35",
+      "reference": "Westminster Shorter Catechism 35",
+      "text": "Sanctification is the work of God's free grace , whereby we are renewed in the whole man after the image of God , and are enabled more and more to die unto sin, and live unto righteousness .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-35-1",
+          "label": "Sanctification Work God Free",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sanctification",
+              "work",
+              "god",
+              "free"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-35-2",
+          "label": "Grace Whereby Renewed Whole",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "grace",
+              "whereby",
+              "renewed",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-35-3",
+          "label": "Man After Image God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "man",
+              "after",
+              "image",
+              "god"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is sanctification?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-36",
+      "reference": "Westminster Shorter Catechism 36",
+      "text": "The benefits which in this life do accompany or flow from justification, adoption, and sanctification, are, assurance of God's love , peace of conscience , joy in the Holy Ghost , increase of grace , and perseverance therein to the end .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-36-1",
+          "label": "Benefits Life Accompany Flow",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "benefits",
+              "life",
+              "accompany",
+              "flow"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-36-2",
+          "label": "Justification Adoption Sanctification Assurance",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "justification",
+              "adoption",
+              "sanctification",
+              "assurance"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-36-3",
+          "label": "God Love Peace Conscience",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "love",
+              "peace",
+              "conscience"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What are the benefits which in this life do accompany or flow from justification, adoption, and sanctification?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-37",
+      "reference": "Westminster Shorter Catechism 37",
+      "text": "The souls of believers are at their death made perfect in holiness , and do immediately pass into glory ; and their bodies, being still united to Christ , do rest in their graves till the resurrection .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-37-1",
+          "label": "Souls Believers Death Made",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "souls",
+              "believers",
+              "death",
+              "made"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-37-2",
+          "label": "Perfect Holiness Immediately Pass",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "perfect",
+              "holiness",
+              "immediately",
+              "pass"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-37-3",
+          "label": "Glory Bodies Being Still",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "glory",
+              "bodies",
+              "being",
+              "still"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What benefits do believers receive from Christ at death?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-38",
+      "reference": "Westminster Shorter Catechism 38",
+      "text": "At the resurrection, believers being raised up in glory , shall be openly acknowledged and acquitted in the day of judgment , and made perfectly blessed in the full enjoying of God to all eternity .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-38-1",
+          "label": "Resurrection Believers Being Raised",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "resurrection",
+              "believers",
+              "being",
+              "raised"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-38-2",
+          "label": "Glory Openly Acknowledged Acquitted",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "glory",
+              "openly",
+              "acknowledged",
+              "acquitted"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-38-3",
+          "label": "Day Judgment Made Perfectly",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "day",
+              "judgment",
+              "made",
+              "perfectly"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What benefits do believers receive from Christ at the resurrection?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-39",
+      "reference": "Westminster Shorter Catechism 39",
+      "text": "The duty which God requireth of man, is obedience to his revealed will .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-39-1",
+          "label": "Duty God Requireth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "duty",
+              "god",
+              "requireth"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-39-2",
+          "label": "Man Obedience Revealed",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "man",
+              "obedience",
+              "revealed"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the duty which God requireth of man?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-40",
+      "reference": "Westminster Shorter Catechism 40",
+      "text": "The rule which God at first revealed to man for his obedience, was the moral law .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-40-1",
+          "label": "Rule God First Revealed",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "rule",
+              "god",
+              "first",
+              "revealed"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-40-2",
+          "label": "Man Obedience Moral Law",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "man",
+              "obedience",
+              "moral",
+              "law"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What did God at first reveal to man for the rule of his obedience?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-41",
+      "reference": "Westminster Shorter Catechism 41",
+      "text": "The moral law is summarily comprehended in the ten commandments .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-41-1",
+          "label": "Moral Law Summarily",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "moral",
+              "law",
+              "summarily"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-41-2",
+          "label": "Comprehended Ten Commandments",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "comprehended",
+              "ten",
+              "commandments"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Wherein is the moral law summarily comprehended?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-42",
+      "reference": "Westminster Shorter Catechism 42",
+      "text": "The sum of the ten commandments is, To love the Lord our God with all our heart, with all our soul, with all our strength, and with all our mind; and our neighbour as ourselves .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-42-1",
+          "label": "Sum Ten Commandments Love",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sum",
+              "ten",
+              "commandments",
+              "love"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-42-2",
+          "label": "Lord God Heart Soul",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "god",
+              "heart",
+              "soul"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-42-3",
+          "label": "Strength Mind Neighbour Ourselves",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "strength",
+              "mind",
+              "neighbour",
+              "ourselves"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the sum of the ten commandments?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-43",
+      "reference": "Westminster Shorter Catechism 43",
+      "text": "The preface to the ten commandments is in these words, I am the Lord thy God, which have brought thee out of the land of Egypt, out of the house of bondage.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-43-1",
+          "label": "Preface Ten Commandments These",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "preface",
+              "ten",
+              "commandments",
+              "these"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-43-2",
+          "label": "Words Lord Thy God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "words",
+              "lord",
+              "thy",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-43-3",
+          "label": "Brought Thee Out Land",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "brought",
+              "thee",
+              "out",
+              "land"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the preface to the ten commandments?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-44",
+      "reference": "Westminster Shorter Catechism 44",
+      "text": "The preface to the ten commandments teacheth us, That because God is the Lord, and our God, and Redeemer, therefore we are bound to keep all his commandments .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-44-1",
+          "label": "Preface Ten Commandments Teacheth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "preface",
+              "ten",
+              "commandments",
+              "teacheth"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-44-2",
+          "label": "Because God Lord God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "because",
+              "god",
+              "lord",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-44-3",
+          "label": "Redeemer Therefore Bound Keep",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "redeemer",
+              "therefore",
+              "bound",
+              "keep"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What doth the preface to the ten commandments teach us?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-45",
+      "reference": "Westminster Shorter Catechism 45",
+      "text": "The first commandment is, Thou shalt have no other gods before me.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-45-1",
+          "label": "First Commandment Thou",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "first",
+              "commandment",
+              "thou"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-45-2",
+          "label": "Shalt Other Gods",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "shalt",
+              "other",
+              "gods"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the first commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-46",
+      "reference": "Westminster Shorter Catechism 46",
+      "text": "The first commandment requireth us to know and acknowledge God to be the only true God, and our God; and to worship and glorify him accordingly .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-46-1",
+          "label": "First Commandment Requireth Know",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "first",
+              "commandment",
+              "requireth",
+              "know"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-46-2",
+          "label": "Acknowledge God True God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "acknowledge",
+              "god",
+              "true",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-46-3",
+          "label": "God Worship Glorify Accordingly",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "worship",
+              "glorify",
+              "accordingly"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the first commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-47",
+      "reference": "Westminster Shorter Catechism 47",
+      "text": "The first commandment forbiddeth the denying , or not worshipping and glorifying the true God as God , and our God ; and the giving of that worship and glory to any other, which is due to him alone .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-47-1",
+          "label": "First Commandment Forbiddeth Denying",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "first",
+              "commandment",
+              "forbiddeth",
+              "denying"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-47-2",
+          "label": "Worshipping Glorifying True God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "worshipping",
+              "glorifying",
+              "true",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-47-3",
+          "label": "God God Giving Worship",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "god",
+              "giving",
+              "worship"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the first commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-48",
+      "reference": "Westminster Shorter Catechism 48",
+      "text": "These words, before me, in the first commandment teach us, that God, who seeth all things, taketh notice of, and is much displeased with, the sin of having any other God .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-48-1",
+          "label": "These Words Before First",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "these",
+              "words",
+              "before",
+              "first"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-48-2",
+          "label": "Commandment Teach God Seeth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "commandment",
+              "teach",
+              "god",
+              "seeth"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-48-3",
+          "label": "Things Taketh Notice Much",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "things",
+              "taketh",
+              "notice",
+              "much"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What are we specially taught by these words, \"before me,\" in the first commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-49",
+      "reference": "Westminster Shorter Catechism 49",
+      "text": "The second commandment is, Thou shalt not make unto thee any graven image, or any likeness of anything that is in heaven above, or that is in the earth beneath, or that is in the water under the earth: thou shalt not bow down thy self to them, nor serve them: for I the Lord thy God am a jealous God, visiting the iniquity of the fathers upon the children unto the third and fourth generation of them that hate me; and showing mercy unto thousands of them that love me, and keep my commandments.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-49-1",
+          "label": "Second Commandment Thou Shalt",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "second",
+              "commandment",
+              "thou",
+              "shalt"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-49-2",
+          "label": "Make Unto Thee Graven",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "make",
+              "unto",
+              "thee",
+              "graven"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-49-3",
+          "label": "Image Likeness Anything Heaven",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "image",
+              "likeness",
+              "anything",
+              "heaven"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the second commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-50",
+      "reference": "Westminster Shorter Catechism 50",
+      "text": "The second commandment requireth the receiving, observing, and keeping pure and entire, all such religious worship and ordinances as God hath appointed in his Word .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-50-1",
+          "label": "Second Commandment Requireth Receiving",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "second",
+              "commandment",
+              "requireth",
+              "receiving"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-50-2",
+          "label": "Observing Keeping Pure Entire",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "observing",
+              "keeping",
+              "pure",
+              "entire"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-50-3",
+          "label": "Religious Worship Ordinances God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "religious",
+              "worship",
+              "ordinances",
+              "god"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the second commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-51",
+      "reference": "Westminster Shorter Catechism 51",
+      "text": "The second commandment forbiddeth the worshipping of God by images , or any other way not appointed in his Word .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-51-1",
+          "label": "Second Commandment Forbiddeth Worshipping",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "second",
+              "commandment",
+              "forbiddeth",
+              "worshipping"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-51-2",
+          "label": "God Images Other Way",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "images",
+              "other",
+              "way"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-51-3",
+          "label": "Appointed Word",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "appointed",
+              "word"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the second commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-52",
+      "reference": "Westminster Shorter Catechism 52",
+      "text": "The reasons annexed to the second commandment are, God's sovereignty over us , his propriety in us , and the zeal he hath to his own worship .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-52-1",
+          "label": "Reasons Annexed Second Commandment",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "reasons",
+              "annexed",
+              "second",
+              "commandment"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-52-2",
+          "label": "God Sovereignty Over Propriety",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "sovereignty",
+              "over",
+              "propriety"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-52-3",
+          "label": "Zeal Hath Worship",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "zeal",
+              "hath",
+              "worship"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What are the reasons annexed to the second commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-53",
+      "reference": "Westminster Shorter Catechism 53",
+      "text": "The third commandment is, Thou shalt not take the name of the Lord thy God in vain; for the Lord will not hold him guiltless that taketh his name in vain.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-53-1",
+          "label": "Third Commandment Thou Shalt",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "third",
+              "commandment",
+              "thou",
+              "shalt"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-53-2",
+          "label": "Take Name Lord Thy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "take",
+              "name",
+              "lord",
+              "thy"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-53-3",
+          "label": "God Vain Lord Hold",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "vain",
+              "lord",
+              "hold"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the third commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-54",
+      "reference": "Westminster Shorter Catechism 54",
+      "text": "The third commandment requireth the holy and reverend use of God's names, titles , attributes , ordinances , Word , and works .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-54-1",
+          "label": "Third Commandment Requireth Holy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "third",
+              "commandment",
+              "requireth",
+              "holy"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-54-2",
+          "label": "Reverend Use God Names",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "reverend",
+              "use",
+              "god",
+              "names"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-54-3",
+          "label": "Titles Attributes Ordinances Word",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "titles",
+              "attributes",
+              "ordinances",
+              "word"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the third commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-55",
+      "reference": "Westminster Shorter Catechism 55",
+      "text": "The third commandment forbiddeth all profaning or abusing of anything whereby God maketh himself known .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-55-1",
+          "label": "Third Commandment Forbiddeth Profaning",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "third",
+              "commandment",
+              "forbiddeth",
+              "profaning"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-55-2",
+          "label": "Abusing Anything Whereby God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "abusing",
+              "anything",
+              "whereby",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-55-3",
+          "label": "Maketh Himself Known",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "maketh",
+              "himself",
+              "known"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the third commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-56",
+      "reference": "Westminster Shorter Catechism 56",
+      "text": "The reason annexed to the third commandment is, that however the breakers of this commandment may escape punishment from men, yet the Lord our God will not suffer them to escape his righteous judgment .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-56-1",
+          "label": "Reason Annexed Third Commandment",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "reason",
+              "annexed",
+              "third",
+              "commandment"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-56-2",
+          "label": "However Breakers Commandment Escape",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "however",
+              "breakers",
+              "commandment",
+              "escape"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-56-3",
+          "label": "Punishment Men Yet Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "punishment",
+              "men",
+              "yet",
+              "lord"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the reason annexed to the third commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-57",
+      "reference": "Westminster Shorter Catechism 57",
+      "text": "The fourth commandment is, Remember the sabbath day, to keep it holy. Six days shalt thou labor, and do all thy work; but the seventh day is the sabbath of the Lord thy God: in it thou shalt not do any work, thou, nor thy son, nor thy daughter, thy manservant, nor thy maidservant, nor thy cattle, nor thy stranger that is within thy gates. For in six days the Lord made heaven and earth, the sea, and all that in them is, and rested the seventh day: wherefore the Lord blessed the sabbath day, and hallowed it.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-57-1",
+          "label": "Fourth Commandment Remember Sabbath",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fourth",
+              "commandment",
+              "remember",
+              "sabbath"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-57-2",
+          "label": "Day Keep Holy Six",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "day",
+              "keep",
+              "holy",
+              "six"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-57-3",
+          "label": "Days Shalt Thou Labor",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "days",
+              "shalt",
+              "thou",
+              "labor"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the fourth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-58",
+      "reference": "Westminster Shorter Catechism 58",
+      "text": "The fourth commandment requireth the keeping holy to God such set times as he hath appointed in his Word; expressly one whole day in seven, to be a holy sabbath to himself .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-58-1",
+          "label": "Fourth Commandment Requireth Keeping",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fourth",
+              "commandment",
+              "requireth",
+              "keeping"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-58-2",
+          "label": "Holy God Set Times",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holy",
+              "god",
+              "set",
+              "times"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-58-3",
+          "label": "Hath Appointed Word Expressly",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "hath",
+              "appointed",
+              "word",
+              "expressly"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the fourth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-59",
+      "reference": "Westminster Shorter Catechism 59",
+      "text": "From the beginning of the world to the resurrection of Christ, God appointed the seventh day of the week to be the weekly sabbath ; and the first day of the week ever since, to continue to the end of the world, which is the Christian sabbath .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-59-1",
+          "label": "Beginning World Resurrection Christ",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "beginning",
+              "world",
+              "resurrection",
+              "christ"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-59-2",
+          "label": "God Appointed Seventh Day",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "appointed",
+              "seventh",
+              "day"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-59-3",
+          "label": "Week Weekly Sabbath First",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "week",
+              "weekly",
+              "sabbath",
+              "first"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which day of the seven hath God appointed to be the weekly sabbath?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-60",
+      "reference": "Westminster Shorter Catechism 60",
+      "text": "The sabbath is to be sanctified by a holy resting all that day, even from such worldly employments and recreations as are lawful on other days ; and spending the whole time in the public and private exercises of God's worship , except so much as is to be taken up in the works of necessity and mercy .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-60-1",
+          "label": "Sabbath Sanctified Holy Resting",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sabbath",
+              "sanctified",
+              "holy",
+              "resting"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-60-2",
+          "label": "Day Even Worldly Employments",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "day",
+              "even",
+              "worldly",
+              "employments"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-60-3",
+          "label": "Recreations Lawful Other Days",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "recreations",
+              "lawful",
+              "other",
+              "days"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How is the sabbath to be sanctified?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-61",
+      "reference": "Westminster Shorter Catechism 61",
+      "text": "The fourth commandment forbiddeth the omission or careless performance of the duties required, and the profaning the day by idleness, or doing that which is in itself sinful, or by unnecessary thoughts, words, or works, about our worldly employments or recreations .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-61-1",
+          "label": "Fourth Commandment Forbiddeth Omission",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fourth",
+              "commandment",
+              "forbiddeth",
+              "omission"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-61-2",
+          "label": "Careless Performance Duties Required",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "careless",
+              "performance",
+              "duties",
+              "required"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-61-3",
+          "label": "Profaning Day Idleness Doing",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "profaning",
+              "day",
+              "idleness",
+              "doing"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the fourth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-62",
+      "reference": "Westminster Shorter Catechism 62",
+      "text": "The reasons annexed to the fourth commandment are, God's allowing us six days of the week for our own employments , his challenging a special propriety in the seventh, his own example, and his blessing the sabbath day .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-62-1",
+          "label": "Reasons Annexed Fourth Commandment",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "reasons",
+              "annexed",
+              "fourth",
+              "commandment"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-62-2",
+          "label": "God Allowing Six Days",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "allowing",
+              "six",
+              "days"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-62-3",
+          "label": "Week Employments Challenging Special",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "week",
+              "employments",
+              "challenging",
+              "special"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What are the reasons annexed to the fourth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-63",
+      "reference": "Westminster Shorter Catechism 63",
+      "text": "The fifth commandment is, Honour thy father and thy mother; that thy days may be long upon the land which the Lord thy God giveth thee.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-63-1",
+          "label": "Fifth Commandment Honour Thy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fifth",
+              "commandment",
+              "honour",
+              "thy"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-63-2",
+          "label": "Father Thy Mother Thy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "father",
+              "thy",
+              "mother",
+              "thy"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-63-3",
+          "label": "Days Long Land Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "days",
+              "long",
+              "land",
+              "lord"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the fifth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-64",
+      "reference": "Westminster Shorter Catechism 64",
+      "text": "The fifth commandment requireth the preserving the honor, and performing the duties, belonging to everyone in their several places and relations, as superiors, inferiors, or equals .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-64-1",
+          "label": "Fifth Commandment Requireth Preserving",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fifth",
+              "commandment",
+              "requireth",
+              "preserving"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-64-2",
+          "label": "Honor Performing Duties Belonging",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "honor",
+              "performing",
+              "duties",
+              "belonging"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-64-3",
+          "label": "Everyone Several Places Relations",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "everyone",
+              "several",
+              "places",
+              "relations"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the fifth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-65",
+      "reference": "Westminster Shorter Catechism 65",
+      "text": "The fifth commandment forbiddeth the neglecting of, or doing anything against, the honor and duty which belongeth to everyone in their several places and relations .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-65-1",
+          "label": "Fifth Commandment Forbiddeth Neglecting",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fifth",
+              "commandment",
+              "forbiddeth",
+              "neglecting"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-65-2",
+          "label": "Doing Anything Against Honor",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "doing",
+              "anything",
+              "against",
+              "honor"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-65-3",
+          "label": "Duty Belongeth Everyone Several",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "duty",
+              "belongeth",
+              "everyone",
+              "several"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the fifth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-66",
+      "reference": "Westminster Shorter Catechism 66",
+      "text": "The reason annexed to the fifth commandment is, a promise of long life and prosperity (as far as it shall serve for God's glory and their own good) to all such as keep this commandment .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-66-1",
+          "label": "Reason Annexed Fifth Commandment",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "reason",
+              "annexed",
+              "fifth",
+              "commandment"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-66-2",
+          "label": "Promise Long Life Prosperity",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "promise",
+              "long",
+              "life",
+              "prosperity"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-66-3",
+          "label": "Far Serve God Glory",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "far",
+              "serve",
+              "god",
+              "glory"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the reason annexed to the fifth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-67",
+      "reference": "Westminster Shorter Catechism 67",
+      "text": "The sixth commandment is, Thou shalt not kill.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-67-1",
+          "label": "Sixth Commandment Thou",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sixth",
+              "commandment",
+              "thou"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-67-2",
+          "label": "Shalt Kill",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "shalt",
+              "kill"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the sixth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-68",
+      "reference": "Westminster Shorter Catechism 68",
+      "text": "The sixth commandment requireth all lawful endeavors to preserve our own life, and the life of others .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-68-1",
+          "label": "Sixth Commandment Requireth Lawful",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sixth",
+              "commandment",
+              "requireth",
+              "lawful"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-68-2",
+          "label": "Endeavors Preserve Life Life",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "endeavors",
+              "preserve",
+              "life",
+              "life"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the sixth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-69",
+      "reference": "Westminster Shorter Catechism 69",
+      "text": "The sixth commandment forbiddeth the taking away of our own life, or the life of our neighbour, unjustly, or whatsoever tendeth thereunto .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-69-1",
+          "label": "Sixth Commandment Forbiddeth Taking",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sixth",
+              "commandment",
+              "forbiddeth",
+              "taking"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-69-2",
+          "label": "Away Life Life Neighbour",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "away",
+              "life",
+              "life",
+              "neighbour"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-69-3",
+          "label": "Unjustly Whatsoever Tendeth Thereunto",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "unjustly",
+              "whatsoever",
+              "tendeth",
+              "thereunto"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the sixth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-70",
+      "reference": "Westminster Shorter Catechism 70",
+      "text": "The seventh commandment is, Thou shalt not commit adultery.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-70-1",
+          "label": "Seventh Commandment Thou",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "seventh",
+              "commandment",
+              "thou"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-70-2",
+          "label": "Shalt Commit Adultery",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "shalt",
+              "commit",
+              "adultery"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the seventh commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-71",
+      "reference": "Westminster Shorter Catechism 71",
+      "text": "The seventh commandment requireth the preservation of our own and our neighbour's chastity, in heart, speech, and behavior .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-71-1",
+          "label": "Seventh Commandment Requireth Preservation",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "seventh",
+              "commandment",
+              "requireth",
+              "preservation"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-71-2",
+          "label": "Neighbour Chastity Heart Speech",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "neighbour",
+              "chastity",
+              "heart",
+              "speech"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the seventh commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-72",
+      "reference": "Westminster Shorter Catechism 72",
+      "text": "The seventh commandment forbiddeth all unchaste thoughts, words, and actions .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-72-1",
+          "label": "Seventh Commandment Forbiddeth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "seventh",
+              "commandment",
+              "forbiddeth"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-72-2",
+          "label": "Unchaste Thoughts Words",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "unchaste",
+              "thoughts",
+              "words"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the seventh commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-73",
+      "reference": "Westminster Shorter Catechism 73",
+      "text": "The eighth commandment is, Thou shalt not steal.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-73-1",
+          "label": "Eighth Commandment Thou",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "eighth",
+              "commandment",
+              "thou"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-73-2",
+          "label": "Shalt Steal",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "shalt",
+              "steal"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the eighth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-74",
+      "reference": "Westminster Shorter Catechism 74",
+      "text": "The eighth commandment requireth the lawful procuring and furthering the wealth and outward estate of ourselves and others .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-74-1",
+          "label": "Eighth Commandment Requireth Lawful",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "eighth",
+              "commandment",
+              "requireth",
+              "lawful"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-74-2",
+          "label": "Procuring Furthering Wealth Outward",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "procuring",
+              "furthering",
+              "wealth",
+              "outward"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-74-3",
+          "label": "Estate Ourselves Others",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "estate",
+              "ourselves",
+              "others"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the eighth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-75",
+      "reference": "Westminster Shorter Catechism 75",
+      "text": "The eighth commandment forbiddeth whatsoever doth, or may, unjustly hinder our own, or our neighbour's, wealth or outward estate .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-75-1",
+          "label": "Eighth Commandment Forbiddeth Whatsoever",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "eighth",
+              "commandment",
+              "forbiddeth",
+              "whatsoever"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-75-2",
+          "label": "Doth Unjustly Hinder Neighbour",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "doth",
+              "unjustly",
+              "hinder",
+              "neighbour"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-75-3",
+          "label": "Wealth Outward Estate",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "wealth",
+              "outward",
+              "estate"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the eighth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-76",
+      "reference": "Westminster Shorter Catechism 76",
+      "text": "The ninth commandment is, Thou shalt not bear false witness against thy neighbour.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-76-1",
+          "label": "Ninth Commandment Thou Shalt",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ninth",
+              "commandment",
+              "thou",
+              "shalt"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-76-2",
+          "label": "Bear False Witness Against",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "bear",
+              "false",
+              "witness",
+              "against"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-76-3",
+          "label": "Thy Neighbour",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thy",
+              "neighbour"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the ninth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-77",
+      "reference": "Westminster Shorter Catechism 77",
+      "text": "The ninth commandment requireth the maintaining and promoting of truth between man and man, and of our own and our neighbour's good name , especially in witness bearing .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-77-1",
+          "label": "Ninth Commandment Requireth Maintaining",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ninth",
+              "commandment",
+              "requireth",
+              "maintaining"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-77-2",
+          "label": "Promoting Truth Between Man",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "promoting",
+              "truth",
+              "between",
+              "man"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-77-3",
+          "label": "Man Neighbour Good Name",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "man",
+              "neighbour",
+              "good",
+              "name"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the ninth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-78",
+      "reference": "Westminster Shorter Catechism 78",
+      "text": "The ninth commandment forbiddeth whatsoever is prejudicial to truth, or injurious to our own, or our neighbour's, good name .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-78-1",
+          "label": "Ninth Commandment Forbiddeth Whatsoever",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ninth",
+              "commandment",
+              "forbiddeth",
+              "whatsoever"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-78-2",
+          "label": "Prejudicial Truth Injurious Neighbour",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "prejudicial",
+              "truth",
+              "injurious",
+              "neighbour"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-78-3",
+          "label": "Good Name",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "good",
+              "name"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the ninth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-79",
+      "reference": "Westminster Shorter Catechism 79",
+      "text": "The tenth commandment is, Thou shalt not covet thy neighbour's house, thou shalt not covet thy neighbour's wife, nor his manservant, nor his maidservant, nor his ox, nor his ass, nor anything that is thy neighbour's.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-79-1",
+          "label": "Tenth Commandment Thou Shalt",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "tenth",
+              "commandment",
+              "thou",
+              "shalt"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-79-2",
+          "label": "Covet Thy Neighbour House",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "covet",
+              "thy",
+              "neighbour",
+              "house"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-79-3",
+          "label": "Thou Shalt Covet Thy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thou",
+              "shalt",
+              "covet",
+              "thy"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the tenth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-80",
+      "reference": "Westminster Shorter Catechism 80",
+      "text": "The tenth commandment requireth full contentment with our own condition , with a right and charitable frame of spirit toward our neighbour, and all that is his .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-80-1",
+          "label": "Tenth Commandment Requireth Full",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "tenth",
+              "commandment",
+              "requireth",
+              "full"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-80-2",
+          "label": "Contentment Condition Right Charitable",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "contentment",
+              "condition",
+              "right",
+              "charitable"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-80-3",
+          "label": "Frame Spirit Toward Neighbour",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "frame",
+              "spirit",
+              "toward",
+              "neighbour"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the tenth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-81",
+      "reference": "Westminster Shorter Catechism 81",
+      "text": "The tenth commandment forbiddeth all discontentment with our own estate , envying or grieving at the good of our neighbour, and all inordinate motions and affections to anything that is his .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-81-1",
+          "label": "Tenth Commandment Forbiddeth Discontentment",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "tenth",
+              "commandment",
+              "forbiddeth",
+              "discontentment"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-81-2",
+          "label": "Estate Envying Grieving Good",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "estate",
+              "envying",
+              "grieving",
+              "good"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-81-3",
+          "label": "Neighbour Inordinate Motions Affections",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "neighbour",
+              "inordinate",
+              "motions",
+              "affections"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the tenth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-82",
+      "reference": "Westminster Shorter Catechism 82",
+      "text": "No mere man, since the fall, is able in this life perfectly to keep the commandments of God, but doth daily break them in thought, word, and deed .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-82-1",
+          "label": "Mere Man Since Fall",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "mere",
+              "man",
+              "since",
+              "fall"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-82-2",
+          "label": "Able Life Perfectly Keep",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "able",
+              "life",
+              "perfectly",
+              "keep"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-82-3",
+          "label": "Commandments God Doth Daily",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "commandments",
+              "god",
+              "doth",
+              "daily"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Is any man able perfectly to keep the commandments of God?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-83",
+      "reference": "Westminster Shorter Catechism 83",
+      "text": "Some sins in themselves, and by reason of several aggravations, are more heinous in the sight of God than others .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-83-1",
+          "label": "Some Sins Themselves Reason",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "some",
+              "sins",
+              "themselves",
+              "reason"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-83-2",
+          "label": "Several Aggravations More Heinous",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "several",
+              "aggravations",
+              "more",
+              "heinous"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-83-3",
+          "label": "Sight God Others",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sight",
+              "god",
+              "others"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Are all transgressions of the law equally heinous?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-84",
+      "reference": "Westminster Shorter Catechism 84",
+      "text": "Every sin deserveth God's wrath and curse, both in this life, and that which is to come .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-84-1",
+          "label": "Every Sin Deserveth God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "every",
+              "sin",
+              "deserveth",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-84-2",
+          "label": "Wrath Curse Both Life",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "wrath",
+              "curse",
+              "both",
+              "life"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What doth every sin deserve?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-85",
+      "reference": "Westminster Shorter Catechism 85",
+      "text": "To escape the wrath and curse of God, due to us for sin, God requireth of us faith in Jesus Christ, repentance unto life [a, with the diligent use of all the outward means whereby Christ communi]cateth to us the benefits of redemption .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-85-1",
+          "label": "Escape Wrath Curse God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "escape",
+              "wrath",
+              "curse",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-85-2",
+          "label": "Due Sin God Requireth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "due",
+              "sin",
+              "god",
+              "requireth"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-85-3",
+          "label": "Faith Jesus Christ Repentance",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "faith",
+              "jesus",
+              "christ",
+              "repentance"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What doth God require of us, that we may escape his wrath and curse, due to us for sin?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-86",
+      "reference": "Westminster Shorter Catechism 86",
+      "text": "Faith in Jesus Christ is a saving grace , whereby we receive and rest upon him alone for salvation, as he is offered to us in the gospel .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-86-1",
+          "label": "Faith Jesus Christ Saving",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "faith",
+              "jesus",
+              "christ",
+              "saving"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-86-2",
+          "label": "Grace Whereby Receive Rest",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "grace",
+              "whereby",
+              "receive",
+              "rest"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-86-3",
+          "label": "Alone Salvation Offered Gospel",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "alone",
+              "salvation",
+              "offered",
+              "gospel"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is faith in Jesus Christ?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-87",
+      "reference": "Westminster Shorter Catechism 87",
+      "text": "Repentance unto life is a saving grace , whereby a sinner, out of a true sense of his sin, and apprehension of the mercy of God in Christ , doth, with grief and hatred of his sin, turn from it unto God , with full purpose of, and endeavour after, new obedience .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-87-1",
+          "label": "Repentance Unto Life Saving",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "repentance",
+              "unto",
+              "life",
+              "saving"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-87-2",
+          "label": "Grace Whereby Sinner Out",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "grace",
+              "whereby",
+              "sinner",
+              "out"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-87-3",
+          "label": "True Sense Sin Apprehension",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "true",
+              "sense",
+              "sin",
+              "apprehension"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is repentance unto life?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-88",
+      "reference": "Westminster Shorter Catechism 88",
+      "text": "The outward and ordinary means whereby Christ communicateth to us the benefits of redemption are, his ordinances, especially the Word, sacraments, and prayer; all which are made effectual to the elect for salvation .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-88-1",
+          "label": "Outward Ordinary Means Whereby",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "outward",
+              "ordinary",
+              "means",
+              "whereby"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-88-2",
+          "label": "Christ Communicateth Benefits Redemption",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "communicateth",
+              "benefits",
+              "redemption"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-88-3",
+          "label": "Ordinances Especially Word Sacraments",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ordinances",
+              "especially",
+              "word",
+              "sacraments"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What are the outward and ordinary means whereby Christ communicateth to us the benefits of redemption?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-89",
+      "reference": "Westminster Shorter Catechism 89",
+      "text": "The Spirit of God maketh the reading, but especially the preaching of the Word, an effectual means of convincing and converting sinners, and of building them up in holiness and comfort, through faith, unto salvation .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-89-1",
+          "label": "Spirit God Maketh Reading",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "spirit",
+              "god",
+              "maketh",
+              "reading"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-89-2",
+          "label": "Especially Preaching Word Effectual",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "especially",
+              "preaching",
+              "word",
+              "effectual"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-89-3",
+          "label": "Means Convincing Converting Sinners",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "means",
+              "convincing",
+              "converting",
+              "sinners"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How is the Word made effectual to salvation?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-90",
+      "reference": "Westminster Shorter Catechism 90",
+      "text": "That the Word may become effectual to salvation, we must attend thereunto with diligence, preparation, and prayer ; receive it with faith and love, lay it up in our hearts, and practice it in our lives .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-90-1",
+          "label": "Word Become Effectual Salvation",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "word",
+              "become",
+              "effectual",
+              "salvation"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-90-2",
+          "label": "Must Attend Thereunto Diligence",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "must",
+              "attend",
+              "thereunto",
+              "diligence"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-90-3",
+          "label": "Preparation Prayer Receive Faith",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "preparation",
+              "prayer",
+              "receive",
+              "faith"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How is the Word to be read and heard, that it may become effectual to salvation?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-91",
+      "reference": "Westminster Shorter Catechism 91",
+      "text": "The sacraments become effectual means of salvation, not from any virtue in them, or in him that doth administer them; but only by the blessing of Christ, and the working of his Spirit in them that by faith receive them .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-91-1",
+          "label": "Sacraments Become Effectual Means",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sacraments",
+              "become",
+              "effectual",
+              "means"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-91-2",
+          "label": "Salvation Virtue Doth Administer",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "salvation",
+              "virtue",
+              "doth",
+              "administer"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-91-3",
+          "label": "Blessing Christ Working Spirit",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "blessing",
+              "christ",
+              "working",
+              "spirit"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How do the sacraments become effectual means of salvation?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-92",
+      "reference": "Westminster Shorter Catechism 92",
+      "text": "A sacrament is an holy ordinance instituted by Christ ; wherein, by sensible signs, Christ, and the benefits of the new covenant, are represented, sealed, and applied to believers .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-92-1",
+          "label": "Sacrament Holy Ordinance Instituted",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sacrament",
+              "holy",
+              "ordinance",
+              "instituted"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-92-2",
+          "label": "Christ Wherein Sensible Signs",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "wherein",
+              "sensible",
+              "signs"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-92-3",
+          "label": "Christ Benefits New Covenant",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "benefits",
+              "new",
+              "covenant"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is a sacrament?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-93",
+      "reference": "Westminster Shorter Catechism 93",
+      "text": "The sacraments of the New Testament are, Baptism , and the Lord's Supper .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-93-1",
+          "label": "Sacraments New Testament",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sacraments",
+              "new",
+              "testament"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-93-2",
+          "label": "Baptism Lord Supper",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "baptism",
+              "lord",
+              "supper"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which are the sacraments of the New Testament?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-94",
+      "reference": "Westminster Shorter Catechism 94",
+      "text": "Baptism is a sacrament, wherein the washing with water in the name of the Father, and of the Son, and of the Holy Ghost , doth signify and seal our ingrafting into Christ, and partaking of the benefits of the covenant of grace, and our engagement to be the Lord's .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-94-1",
+          "label": "Baptism Sacrament Wherein Washing",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "baptism",
+              "sacrament",
+              "wherein",
+              "washing"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-94-2",
+          "label": "Water Name Father Son",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "water",
+              "name",
+              "father",
+              "son"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-94-3",
+          "label": "Holy Ghost Doth Signify",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holy",
+              "ghost",
+              "doth",
+              "signify"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is Baptism?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-95",
+      "reference": "Westminster Shorter Catechism 95",
+      "text": "Baptism is not to be administered to any that are out of the visible church, till they profess their faith in Christ, and obedience to him ; but the infants of such as are members of the visible church are to be baptized .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-95-1",
+          "label": "Baptism Administered Out Visible",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "baptism",
+              "administered",
+              "out",
+              "visible"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-95-2",
+          "label": "Church Till Profess Faith",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "church",
+              "till",
+              "profess",
+              "faith"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-95-3",
+          "label": "Christ Obedience Infants Members",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "obedience",
+              "infants",
+              "members"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "To whom is Baptism to be administered?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-96",
+      "reference": "Westminster Shorter Catechism 96",
+      "text": "The Lord's Supper is a sacrament, wherein, by giving and receiving bread and wine, according to Christ's appointment, his death is showed forth ; and the worthy receivers are, not after a corporal and carnal manner, but by faith, made partakers of his body and blood, with all his benefits, to their spiritual nourishment, and growth in grace .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-96-1",
+          "label": "Lord Supper Sacrament Wherein",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "supper",
+              "sacrament",
+              "wherein"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-96-2",
+          "label": "Giving Receiving Bread Wine",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "giving",
+              "receiving",
+              "bread",
+              "wine"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-96-3",
+          "label": "According Christ Appointment Death",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "according",
+              "christ",
+              "appointment",
+              "death"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the Lord's Supper?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-97",
+      "reference": "Westminster Shorter Catechism 97",
+      "text": "It is required of them that would worthily partake of the Lord's Supper, that they examine themselves of their knowledge to discern the Lord's body, of their faith to feed upon him, of their repentance, love, and new obedience; lest, coming unworthily, they eat and drink judgment to themselves .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-97-1",
+          "label": "Required Worthily Partake Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "required",
+              "worthily",
+              "partake",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-97-2",
+          "label": "Supper Examine Themselves Knowledge",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "supper",
+              "examine",
+              "themselves",
+              "knowledge"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-97-3",
+          "label": "Discern Lord Body Faith",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "discern",
+              "lord",
+              "body",
+              "faith"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required for the worthy receiving of the Lord's Supper?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-98",
+      "reference": "Westminster Shorter Catechism 98",
+      "text": "Prayer is an offering up of our desires unto God , for things agreeable to his will , in the name of Christ , with confession of our sins , and thankful acknowledgement of his mercies.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-98-1",
+          "label": "Prayer Offering Desires Unto",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "prayer",
+              "offering",
+              "desires",
+              "unto"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-98-2",
+          "label": "God Things Agreeable Name",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "things",
+              "agreeable",
+              "name"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-98-3",
+          "label": "Christ Confession Sins Thankful",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "confession",
+              "sins",
+              "thankful"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is prayer?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-99",
+      "reference": "Westminster Shorter Catechism 99",
+      "text": "The whole Word of God is of use to direct us in prayer ; but the special rule of direction is that form of prayer which Christ taught his disciples, commonly called The Lord's Prayer.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-99-1",
+          "label": "Whole Word God Use",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whole",
+              "word",
+              "god",
+              "use"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-99-2",
+          "label": "Direct Prayer Special Rule",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "direct",
+              "prayer",
+              "special",
+              "rule"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-99-3",
+          "label": "Direction Form Prayer Christ",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "direction",
+              "form",
+              "prayer",
+              "christ"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What rule hath God given for our direction in prayer?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-100",
+      "reference": "Westminster Shorter Catechism 100",
+      "text": "The preface of the Lord's Prayer, which is, Our Father which art in heaven, teacheth us to draw near to God with all holy reverence and confidence , as children to a father , able and ready to help us ; and that we should pray with and for others .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-100-1",
+          "label": "Preface Lord Prayer Father",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "preface",
+              "lord",
+              "prayer",
+              "father"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-100-2",
+          "label": "Art Heaven Teacheth Draw",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "art",
+              "heaven",
+              "teacheth",
+              "draw"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-100-3",
+          "label": "Near God Holy Reverence",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "near",
+              "god",
+              "holy",
+              "reverence"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What doth the preface of the Lord's Prayer teach us?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-101",
+      "reference": "Westminster Shorter Catechism 101",
+      "text": "In the first petition, which is, Hallowed be thy name, we pray, that God would enable us, and others, to glorify him in all that whereby he maketh himself known ; and that he would dispose all things to his own glory .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-101-1",
+          "label": "First Petition Hallowed Thy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "first",
+              "petition",
+              "hallowed",
+              "thy"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-101-2",
+          "label": "Name Pray God Enable",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "name",
+              "pray",
+              "god",
+              "enable"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-101-3",
+          "label": "Others Glorify Whereby Maketh",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "others",
+              "glorify",
+              "whereby",
+              "maketh"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What do we pray for in the first petition?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-102",
+      "reference": "Westminster Shorter Catechism 102",
+      "text": "In the second petition, which is, Thy kingdom come, we pray, that Satan's kingdom may be destroyed ; and that the kingdom of grace may be advanced , ourselves and others brought into it, and kept in it ; and that the kingdom of glory may be hastened .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-102-1",
+          "label": "Second Petition Thy Kingdom",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "second",
+              "petition",
+              "thy",
+              "kingdom"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-102-2",
+          "label": "Come Pray Satan Kingdom",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "come",
+              "pray",
+              "satan",
+              "kingdom"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-102-3",
+          "label": "Destroyed Kingdom Grace Advanced",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "destroyed",
+              "kingdom",
+              "grace",
+              "advanced"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What do we pray for in the second petition?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-103",
+      "reference": "Westminster Shorter Catechism 103",
+      "text": "In the third petition, which is, Thy will be done in earth, as it is in heaven, we pray, that God, by his grace, would make us able and willing to know, obey, and submit to his will in all things , as the angels do in heaven .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-103-1",
+          "label": "Third Petition Thy Done",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "third",
+              "petition",
+              "thy",
+              "done"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-103-2",
+          "label": "Earth Heaven Pray God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "earth",
+              "heaven",
+              "pray",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-103-3",
+          "label": "Grace Make Able Willing",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "grace",
+              "make",
+              "able",
+              "willing"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What do we pray for in the third petition?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-104",
+      "reference": "Westminster Shorter Catechism 104",
+      "text": "In the fourth petition, which is, Give us this day our daily bread, we pray that of God's free gift we may receive a competent portion of the good things of this life, and enjoy his blessing with them .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-104-1",
+          "label": "Fourth Petition Give Day",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fourth",
+              "petition",
+              "give",
+              "day"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-104-2",
+          "label": "Daily Bread Pray God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "daily",
+              "bread",
+              "pray",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-104-3",
+          "label": "Free Gift Receive Competent",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "free",
+              "gift",
+              "receive",
+              "competent"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What do we pray for in the fourth petition?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-105",
+      "reference": "Westminster Shorter Catechism 105",
+      "text": "In the fifth petition, which is, And forgive us our debts, as we forgive our debtors, we pray that God, for Christ's sake, would freely pardon all our sins ; which we are the rather encouraged to ask, because by his grace we are enabled from the heart to forgive others .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-105-1",
+          "label": "Fifth Petition Forgive Debts",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fifth",
+              "petition",
+              "forgive",
+              "debts"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-105-2",
+          "label": "Forgive Debtors Pray God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "forgive",
+              "debtors",
+              "pray",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-105-3",
+          "label": "Christ Sake Freely Pardon",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "sake",
+              "freely",
+              "pardon"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What do we pray for in the fifth petition?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-106",
+      "reference": "Westminster Shorter Catechism 106",
+      "text": "In the sixth petition, which is, And lead us not into temptation, but deliver us from evil, we pray, that God would either keep us from being tempted to sin , or support and deliver us when we are tempted .",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-106-1",
+          "label": "Sixth Petition Lead Temptation",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sixth",
+              "petition",
+              "lead",
+              "temptation"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-106-2",
+          "label": "Deliver Evil Pray God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "deliver",
+              "evil",
+              "pray",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-106-3",
+          "label": "Either Keep Being Tempted",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "either",
+              "keep",
+              "being",
+              "tempted"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What do we pray for in the sixth petition?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-wsc-107",
+      "reference": "Westminster Shorter Catechism 107",
+      "text": "The conclusion of the Lord's Prayer, which is, For thine is the kingdom, and the power, and the glory, for ever, Amen. teacheth us to take our encouragement in prayer from God only , and in our prayers to praise him, ascribing kingdom, power, and glory to him ; and, in testimony of our desire, and assurance to be heard, we say, Amen.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-wsc-107-1",
+          "label": "Conclusion Lord Prayer Thine",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "conclusion",
+              "lord",
+              "prayer",
+              "thine"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-107-2",
+          "label": "Kingdom Power Glory Ever",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "kingdom",
+              "power",
+              "glory",
+              "ever"
+            ]
+          ]
+        },
+        {
+          "id": "charter-wsc-107-3",
+          "label": "Amen Teacheth Take Encouragement",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "amen",
+              "teacheth",
+              "take",
+              "encouragement"
+            ]
+          ]
+        }
+      ],
+      "bookId": "wsc",
+      "book": "Westminster Shorter Catechism",
+      "section": "wsc-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What doth the conclusion of the Lord's Prayer teach us?",
+      "portion": false,
+      "collection": "charter"
+    }
+  ]
+}

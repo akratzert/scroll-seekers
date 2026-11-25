@@ -1,0 +1,334 @@
+{
+  "id": "manuscripts",
+  "name": "Manuscripts and writings",
+  "scrolls": [
+    {
+      "id": "great-isaiah",
+      "title": "The Great Isaiah Scroll",
+      "reference": "Isaiah 53:5",
+      "note": "The Great Isaiah Scroll is a Hebrew copy of Isaiah from about the second century BC, found in a cave near the Dead Sea. It is close to the later Masoretic text, with many small differences of spelling and a few of wording. It shows that Isaiah was already being copied as a book long before the Middle Ages.",
+      "sources": "Israel Museum, Jerusalem; scroll 1QIsaª from Qumran Cave 1.",
+      "free": false
+    },
+    {
+      "id": "dss-psalms",
+      "title": "A Psalms scroll from Qumran",
+      "reference": "Psalm 119:105",
+      "note": "One of the Dead Sea caves held a long scroll of psalms, including biblical psalms and a few other songs. The order is not always the same as a modern Bible. It is good evidence that psalms were collected and used in worship before the time of Jesus.",
+      "sources": "Israel Museum and the Shrine of the Book; the Cave 11 Psalms scroll (11QPsª).",
+      "free": false
+    },
+    {
+      "id": "community-rule",
+      "title": "The Community Rule",
+      "reference": "Deuteronomy 6:4",
+      "note": "The Community Rule describes a Jewish group that shared property, studied Scripture, and kept strict washings. Most scholars connect the Qumran settlement with a group like the Essenes, though other theories exist. The rule itself is a real sectarian text, not a modern invention.",
+      "sources": "Israel Museum; 1QS, the Community Rule from Qumran Cave 1.",
+      "free": false
+    },
+    {
+      "id": "habakkuk-pesher",
+      "title": "The Habakkuk commentary",
+      "reference": "Habakkuk 2:4",
+      "note": "A Qumran commentary quotes Habakkuk line by line and then explains it as if it were about the writer's own time. That style is called a pesher. It shows how some Jews read the prophets as speaking to their own troubles.",
+      "sources": "Israel Museum; 1QpHab, the Habakkuk pesher.",
+      "free": false
+    },
+    {
+      "id": "war-scroll",
+      "title": "The War Scroll",
+      "reference": "Daniel 12:1",
+      "note": "The War Scroll imagines a final battle between the sons of light and the sons of darkness. It is a religious vision, not a general's diary. It belongs with other Qumran writings from around the first centuries BC and AD.",
+      "sources": "Israel Museum; 1QM, the War Scroll.",
+      "free": false
+    },
+    {
+      "id": "temple-scroll",
+      "title": "The Temple Scroll",
+      "reference": "Exodus 25:8",
+      "note": "The Temple Scroll sets out a ideal temple and festivals, written as divine instruction. It is not a description of Herod's temple that visitors can match stone for stone. It shows how seriously some Jews thought about holiness and worship.",
+      "sources": "Israel Museum; 11Q19, the Temple Scroll.",
+      "free": false
+    },
+    {
+      "id": "copper-scroll",
+      "title": "The Copper Scroll",
+      "reference": "Jeremiah 32:14",
+      "note": "One Qumran text was hammered into copper and lists hiding places for gold and vessels. Scholars disagree about whether the treasure was real, symbolic, or already gone. The scroll is ancient; the treasure hunt it inspired is not settled history.",
+      "sources": "Jordan Archaeological Museum and published editions of 3Q15.",
+      "free": false
+    },
+    {
+      "id": "qumran-caves",
+      "title": "The Qumran caves",
+      "reference": "Isaiah 40:8",
+      "note": "In 1947 and the years after, caves near Qumran yielded Hebrew, Aramaic, and a few Greek manuscripts. Dates from handwriting and from radiocarbon samples cluster between the third century BC and the first century AD. The finds are the oldest large library of biblical books we have.",
+      "sources": "Israel Antiquities Authority; the Qumran cave survey and the Dead Sea Scrolls publication series.",
+      "free": false
+    },
+    {
+      "id": "qumran-essene",
+      "title": "Who lived at Qumran?",
+      "reference": "Acts 2:44",
+      "note": "The majority view links the ruins and the caves with a strict Jewish community, often identified with the Essenes described by Josephus. Some scholars prefer other groups or think the caves were a hiding place rather than the settlement's own library. The disagreement is real, and the manuscripts do not depend on settling it.",
+      "sources": "Standard handbooks such as VanderKam, The Dead Sea Scrolls Today; the site reports of Roland de Vaux.",
+      "free": false
+    },
+    {
+      "id": "masada-ben-sira",
+      "title": "Ben Sira at Masada",
+      "reference": "Sirach 44:1",
+      "note": "A Hebrew copy of Ben Sira, also called Ecclesiasticus, was found at Masada and dates before the fortress fell in AD 74. It is older than the medieval Hebrew copies from the Cairo Genizah. The book is deuterocanonical for Catholics and Orthodox, and apocryphal in most Protestant Bibles.",
+      "sources": "Yadin's Masada excavations; the Ben Sira scroll from Masada, Israel Museum.",
+      "free": false
+    },
+    {
+      "id": "ketef-hinnom",
+      "title": "The Ketef Hinnom silver scrolls",
+      "reference": "Numbers 6:24",
+      "note": "Two tiny silver plaques from a Jerusalem tomb, rolled like amulets, carry words close to the priestly blessing in Numbers. They are usually dated to the late seventh or early sixth century BC, before the Babylonian exile. They are the oldest known pieces of a biblical text.",
+      "sources": "Israel Museum; Gabriel Barkay's Ketef Hinnom excavation.",
+      "free": false
+    },
+    {
+      "id": "nash-papyrus",
+      "title": "The Nash Papyrus",
+      "reference": "Deuteronomy 6:4",
+      "note": "The Nash Papyrus is a small Egyptian fragment with the Ten Commandments and the Shema in Hebrew. It was bought in Egypt in 1902 and is usually dated to the second or first century BC. Before the Dead Sea Scrolls, it was the oldest Hebrew biblical fragment scholars had.",
+      "sources": "Cambridge University Library, the Nash Papyrus.",
+      "free": false
+    },
+    {
+      "id": "elephantine",
+      "title": "The Elephantine papyri",
+      "reference": "Ezra 7:12",
+      "note": "Jewish soldiers serving the Persian empire in southern Egypt left Aramaic letters and legal papers from the fifth century BC. They mention a temple of YHW and a festival that looks related to Passover. The community was real; its worship was not identical to the temple worship in Jerusalem.",
+      "sources": "Brooklyn Museum and the Egyptian museums; Bezalel Porten's editions of the Elephantine papyri.",
+      "free": false
+    },
+    {
+      "id": "p52",
+      "title": "Rylands Greek fragment of John",
+      "reference": "John 18:31",
+      "note": "P52 is a small scrap with a few lines from John 18, written in Greek. It is widely placed in the second century AD, though specialists differ on whether it belongs early or late in that century. It is the oldest known fragment of the Gospel of John, not a complete book.",
+      "sources": "John Rylands Library, Manchester; Papyrus Rylands Greek 457 (P52).",
+      "free": true
+    },
+    {
+      "id": "p66",
+      "title": "Bodmer papyrus of John",
+      "reference": "John 1:1",
+      "note": "P66 is a substantial Greek copy of John from about the late second or early third century. It lets editors compare an early text of the Gospel with later parchment Bibles. It is a manuscript, not a signed original from the apostle.",
+      "sources": "Bibliotheca Bodmeriana; Papyrus Bodmer II (P66).",
+      "free": true
+    },
+    {
+      "id": "p75",
+      "title": "Bodmer Luke and John",
+      "reference": "Luke 1:1",
+      "note": "P75 contains much of Luke and John in one early codex, often dated around AD 200. Its text is notably close to the later Codex Vaticanus. That closeness is one reason scholars think some Gospel wording was already stable.",
+      "sources": "Vatican Library (Bodmer collection); Papyrus Bodmer XIV–XV (P75).",
+      "free": true
+    },
+    {
+      "id": "chester-beatty",
+      "title": "The Chester Beatty papyri",
+      "reference": "Romans 1:16",
+      "note": "A set of Greek papyrus codices from Egypt includes large portions of the Gospels, Acts, Paul's letters, and some Old Testament books. They are generally dated to the third century. They show Christians copying Scripture in book form, not only on rolls.",
+      "sources": "Chester Beatty Library, Dublin; the Chester Beatty biblical papyri.",
+      "free": false
+    },
+    {
+      "id": "sinaiticus",
+      "title": "Codex Sinaiticus",
+      "reference": "Matthew 5:18",
+      "note": "Codex Sinaiticus is a fourth-century Greek Bible, one of the two oldest nearly complete copies. Tischendorf brought much of it from Saint Catherine's Monastery in the nineteenth century, a removal the monastery has contested. The codex itself is a primary witness to the Greek text.",
+      "sources": "British Library, with leaves in Leipzig, St Petersburg, and Saint Catherine's Monastery.",
+      "free": false
+    },
+    {
+      "id": "vaticanus",
+      "title": "Codex Vaticanus",
+      "reference": "John 3:16",
+      "note": "Codex Vaticanus is a fourth-century Greek manuscript of most of the Bible, kept in Rome. Together with Sinaiticus it anchors modern editions of the Greek New Testament. It is old and careful, and it is still a copy, not an autograph.",
+      "sources": "Vatican Library, Codex Vaticanus (B).",
+      "free": false
+    },
+    {
+      "id": "alexandrinus",
+      "title": "Codex Alexandrinus",
+      "reference": "Psalm 23:1",
+      "note": "Alexandrinus is a fifth-century Greek Bible that reached England from Alexandria in the seventeenth century. It includes books such as 1 Clement after the New Testament. Its text is one of the major witnesses editors still consult.",
+      "sources": "British Library, Codex Alexandrinus (A).",
+      "free": false
+    },
+    {
+      "id": "ephraemi",
+      "title": "Codex Ephraemi",
+      "reference": "Mark 1:1",
+      "note": "This fifth-century Greek Bible was later scraped and rewritten with sermons of Ephrem in Syriac or Greek. Scholars recovered much of the older biblical writing underneath. A palimpsest is a reused book, and this one still contributes to the New Testament text.",
+      "sources": "National Library of France, Codex Ephraemi Rescriptus (C).",
+      "free": false
+    },
+    {
+      "id": "bezae",
+      "title": "Codex Bezae",
+      "reference": "Acts 15:20",
+      "note": "Codex Bezae is a fifth-century Greek and Latin copy of the Gospels and Acts with many unusual readings, especially in Acts. It shows that the text circulated in more than one form. Editors note its readings; they do not automatically prefer them.",
+      "sources": "Cambridge University Library, Codex Bezae (D).",
+      "free": false
+    },
+    {
+      "id": "washingtonianus",
+      "title": "The Freer Gospels",
+      "reference": "Mark 16:8",
+      "note": "This late fourth or fifth-century Gospel book includes a short addition after Mark 16 that is otherwise almost unknown. The longer and shorter endings of Mark were already a topic in old manuscripts. The Freer codex is one piece of that evidence, not a decision by itself.",
+      "sources": "Freer Gallery of Art, Washington; Codex Washingtonianus (W).",
+      "free": false
+    },
+    {
+      "id": "aleppo",
+      "title": "The Aleppo Codex",
+      "reference": "Deuteronomy 31:24",
+      "note": "The Aleppo Codex is a medieval Hebrew Bible pointed by the Masoretes, damaged in 1947 so that much of the Torah is missing. For the books that remain, it is among the most trusted medieval witnesses. It is about a thousand years later than the Dead Sea Scrolls.",
+      "sources": "Israel Museum, the surviving portion of the Aleppo Codex.",
+      "free": false
+    },
+    {
+      "id": "leningrad",
+      "title": "The Leningrad Codex",
+      "reference": "Genesis 1:1",
+      "note": "The Leningrad Codex, dated 1008, is the oldest complete Hebrew Bible. Printed Hebrew Bibles and many modern translations rest on it. It is a medieval copy of a much older tradition of reading the text.",
+      "sources": "National Library of Russia, manuscript Evr. I B 19a (the Leningrad Codex).",
+      "free": false
+    },
+    {
+      "id": "cairo-geniza",
+      "title": "The Cairo Genizah",
+      "reference": "Malachi 3:16",
+      "note": "A storeroom in the Ben Ezra synagogue in Cairo held hundreds of thousands of discarded Jewish writings, including biblical fragments. They range mainly from the medieval centuries. The Genizah is a mine of ordinary religious life, not a single dramatic discovery.",
+      "sources": "Cambridge University Library and other Genizah collections; the Ben Ezra synagogue storeroom.",
+      "free": false
+    },
+    {
+      "id": "greek-minor-prophets",
+      "title": "Greek Minor Prophets scroll",
+      "reference": "Habakkuk 1:1",
+      "note": "A Greek translation of the Minor Prophets was found in a cave used during the Bar Kokhba period. It is a Jewish revision of the older Greek version, not the later Christian copies. It helps scholars see how the Greek Old Testament was being corrected toward the Hebrew.",
+      "sources": "Israel Antiquities Authority; the Greek Minor Prophets scroll from Nahal Hever (8HevXIIgr).",
+      "free": false
+    },
+    {
+      "id": "murabbaat",
+      "title": "Wadi Murabba'at",
+      "reference": "Deuteronomy 6:5",
+      "note": "Caves in Wadi Murabba'at held letters and biblical fragments from the Bar Kokhba revolt in the 130s AD. The Hebrew biblical pieces are close to the Masoretic text. They show Scripture still being carried by people on the run.",
+      "sources": "Israel Antiquities Authority; the Wadi Murabba'at documents.",
+      "free": false
+    },
+    {
+      "id": "babatha",
+      "title": "Babatha's archive",
+      "reference": "Luke 2:1",
+      "note": "A Jewish woman named Babatha hid her legal papers near the Dead Sea during the Bar Kokhba revolt. The documents are about marriage, guardianship, and property, in Greek and Aramaic. They are everyday law, and they make the world of the Gospels less abstract.",
+      "sources": "Israel Antiquities Authority; the Babatha archive from the Cave of Letters.",
+      "free": false
+    },
+    {
+      "id": "bar-kokhba-letters",
+      "title": "Letters of Bar Kokhba",
+      "reference": "Jeremiah 36:18",
+      "note": "Simon ben Kosiba, called Bar Kokhba, wrote sharp practical letters to his officers during the revolt against Rome. One complains about supplies. They are real correspondence, and they do not prove later legends about the man.",
+      "sources": "Israel Museum; the Bar Kokhba letters from the Cave of Letters.",
+      "free": false
+    },
+    {
+      "id": "uzziah-tablet",
+      "title": "The Uzziah tablet",
+      "reference": "2 Chronicles 26:23",
+      "note": "A stone plaque says that the bones of Uzziah king of Judah were brought to a new place. The script is from the Second Temple period, so it records a reburial, not the original funeral. It is a memorial notice, and it uses the king's name.",
+      "sources": "Israel Museum, the Aramaic Uzziah inscription.",
+      "free": false
+    },
+    {
+      "id": "siloam-inscription",
+      "title": "The Siloam Inscription",
+      "reference": "2 Kings 20:20",
+      "note": "Workers cutting Hezekiah's tunnel from both ends left a Hebrew notice about the moment the picks met. The script fits the late eighth century BC, the age of Hezekiah. The inscription describes the engineering, not a miracle tale.",
+      "sources": "Istanbul Archaeology Museums; the Siloam Tunnel inscription.",
+      "free": false
+    },
+    {
+      "id": "gezer-calendar",
+      "title": "The Gezer Calendar",
+      "reference": "Deuteronomy 11:14",
+      "note": "A small limestone tablet from Gezer lists the farming year in early Hebrew, around the tenth century BC. It is a school or farmer's text, not a royal annal. It is some of the oldest Hebrew writing we have.",
+      "sources": "Istanbul Archaeology Museums; the Gezer Calendar.",
+      "free": false
+    },
+    {
+      "id": "mesad-hashavyahu",
+      "title": "A laborer's plea",
+      "reference": "Deuteronomy 24:14",
+      "note": "A seventh-century BC letter on a potsherd asks an official to return a garment taken from a worker who had finished his task. The plea sounds like the law's concern for a poor man's cloak. It is one person's complaint, preserved because the sherd was thrown away.",
+      "sources": "Israel Museum; the Mesad Hashavyahu ostracon.",
+      "free": false
+    },
+    {
+      "id": "samaria-ostraca",
+      "title": "The Samaria ostraca",
+      "reference": "1 Kings 16:24",
+      "note": "Dozens of inked sherds from Samaria record shipments of oil and wine to the capital in the eighth century BC. They name estates and clans in the northern kingdom. They are receipts, and they make the Israel of the kings less shadowy.",
+      "sources": "Istanbul Archaeology Museums and the Rockefeller Museum; the Samaria ostraca.",
+      "free": false
+    },
+    {
+      "id": "arad-ostraca",
+      "title": "Letters from Arad",
+      "reference": "2 Kings 18:13",
+      "note": "Hebrew letters from the fortress at Arad, near the end of the kingdom of Judah, mention rations, troop movements, and the house of the Lord. They belong to the last generations before Babylon. They are military mail, not a later forgery.",
+      "sources": "Israel Museum; the Arad ostraca.",
+      "free": false
+    },
+    {
+      "id": "lachish-letters",
+      "title": "The Lachish letters",
+      "reference": "Jeremiah 34:7",
+      "note": "Pottery sherds from a gate at Lachish carry urgent Hebrew messages while Babylon's army was in the land. One says that the signal fires of Azekah could no longer be seen. Jeremiah names Lachish and Azekah as cities still holding out, and these letters fit that crisis.",
+      "sources": "Israel Museum and the British Museum; the Lachish ostraca.",
+      "free": false
+    },
+    {
+      "id": "lmlk-jars",
+      "title": "LMLK jar handles",
+      "reference": "2 Chronicles 32:28",
+      "note": "Hundreds of jar handles from Hezekiah's time are stamped 'for the king' and with a place name. They mark royal stores, probably during the Assyrian crisis. The stamps are common finds, which is why they are historically useful.",
+      "sources": "Israel Antiquities Authority; stamped jar handles from many Judahite sites.",
+      "free": false
+    },
+    {
+      "id": "hezekiah-bulla",
+      "title": "A bulla of Hezekiah",
+      "reference": "2 Kings 18:1",
+      "note": "A clay seal impression reads, in Hebrew, as belonging to Hezekiah son of Ahaz, king of Judah. It was found in a controlled excavation in the City of David. A seal impression is not the king's hand, but it is his official mark.",
+      "sources": "Israel Museum and the City of David publications; the Hezekiah bulla.",
+      "free": false
+    },
+    {
+      "id": "baruch-bulla",
+      "title": "A seal of Baruch?",
+      "reference": "Jeremiah 36:4",
+      "note": "Clay impressions name a scribe Berekyahu son of Neriyahu, the same names as Jeremiah's scribe Baruch son of Neriah. Some of these bullae come from the antiquities market, so their find-spot is less secure than a sealed dig. The names fit the book of Jeremiah; caution about provenance is still warranted.",
+      "sources": "Israel Museum; published bullae naming Berekyahu son of Neriyahu.",
+      "free": false
+    },
+    {
+      "id": "gemariah-bulla",
+      "title": "Gemariah's seal",
+      "reference": "Jeremiah 36:10",
+      "note": "A seal impression from a house in the City of David names Gemariah son of Shaphan, a man also named in Jeremiah 36. This one was found in excavation, which makes it stronger than a market purchase. It ties a biblical official to a real office in Jerusalem.",
+      "sources": "City of David excavations; the Gemariah bulla published by Yigal Shiloh's team.",
+      "free": false
+    }
+  ]
+}

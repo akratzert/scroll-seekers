@@ -1,4 +1,5 @@
 import actsRaw from "./canon/acts.json";
+import deuterocanonRaw from "./canon/deuterocanon.json";
 import generalRaw from "./canon/general.json";
 import gospelsRaw from "./canon/gospels.json";
 import historyRaw from "./canon/history.json";
@@ -8,6 +9,14 @@ import minorRaw from "./canon/minor-prophets.json";
 import paulineRaw from "./canon/pauline.json";
 import revelationRaw from "./canon/revelation.json";
 import wisdomRaw from "./canon/wisdom.json";
+import apostlesRaw from "./charter/apostles.json";
+import athanasianRaw from "./charter/athanasian.json";
+import commandsRaw from "./charter/commands.json";
+import heidelbergRaw from "./charter/heidelberg.json";
+import keachRaw from "./charter/keach.json";
+import niceneRaw from "./charter/nicene.json";
+import prayerRaw from "./charter/prayer.json";
+import wscRaw from "./charter/wsc.json";
 import contentRaw from "./content.json";
 import type { ContentPack } from "./contentTypes.ts";
 import verseRaw from "./verses.json";
@@ -38,7 +47,15 @@ export const builtinVerses: Verse[] = canonVersePacks.reduce(
   (verses, pack) => mergeVerses(verses, pack.verses),
   builtinVersePack.verses,
 );
+export const deuterocanonVerses: Verse[] = must(parseVersePack(deuterocanonRaw)).verses;
+const CHARTER_PACKS = [apostlesRaw, niceneRaw, athanasianRaw, wscRaw, heidelbergRaw, keachRaw, prayerRaw, commandsRaw];
+export const charterItems: Verse[] = CHARTER_PACKS.flatMap((raw) => must(parseVersePack(raw)).verses);
 export const builtinContentPack = must(parseContentPack(contentRaw));
+
+export function bibleShelf(base: Verse[], showDeuterocanon: boolean): Verse[] {
+  const protestant = base.filter((verse) => verse.collection !== "deuterocanon" && verse.section !== "deuterocanon");
+  return showDeuterocanon ? mergeVerses(protestant, deuterocanonVerses) : protestant;
+}
 
 export function mergeVerses(base: Verse[], extra: Verse[]): Verse[] {
   const map = new Map(base.map((verse) => [verse.id, verse]));

@@ -1,14 +1,21 @@
 import { Component, type ReactNode } from "react";
+import { charterItems } from "./data/packs.ts";
+import { isEntitled } from "./game/access.ts";
+import { isSelected } from "./game/selection.ts";
 import { useGame } from "./game/useGame.ts";
+import { CharterScreen } from "./ui/Charter.tsx";
 import { CompleteScreen } from "./ui/CompleteScreen.tsx";
 import { DoorScreen } from "./ui/DoorScreen.tsx";
+import { FindOverlay } from "./ui/FindOverlay.tsx";
 import { MapScreen } from "./ui/MapScreen.tsx";
 import { PracticeScreen } from "./ui/PracticeScreen.tsx";
+import { ProfileScreen } from "./ui/ProfileScreen.tsx";
 import { ProgressScreen } from "./ui/ProgressScreen.tsx";
 import { OptionsScreen } from "./ui/OptionsScreen.tsx";
+import { RelicHall } from "./ui/RelicHall.tsx";
 import { AtlasScreen, BookScreen, ModeScreen, SectionScreen, ShrinesScreen } from "./ui/Roads.tsx";
 import { TitleScreen } from "./ui/TitleScreen.tsx";
-import { isSelected } from "./game/selection.ts";
+import { UpgradeScreen } from "./ui/UpgradeScreen.tsx";
 
 export default function App() {
   return (
@@ -20,13 +27,17 @@ export default function App() {
 
 function Game() {
   const game = useGame();
-  const selectedCount = game.verses.filter((verse) => isSelected(game.selection, verse.id)).length;
+  const fullVersion = game.entitlement.fullVersion;
+  const playable = game.verses.filter((verse) => isEntitled(verse, fullVersion) && isSelected(game.selection, verse.id));
   const roadProps = {
     verses: game.verses,
     progress: game.progress,
     selection: game.selection,
+    fullVersion,
+    showDeuterocanon: game.settings.showDeuterocanon,
     onTitle: game.goTitle,
     onOptions: () => game.openOptions(game.screen),
+    onUpgrade: () => game.goUpgrade(game.screen),
   };
   return (
     <div className="app">
@@ -40,23 +51,27 @@ function Game() {
             run={game.run}
             packNote={game.packNote}
             verseCount={game.verses.length}
-            selectedCount={selectedCount}
+            selectedCount={playable.length}
             onStart={game.start}
             onContinue={game.continueRun}
             onProgress={() => game.openProgress("title")}
             onModes={game.goModes}
             onOptions={() => game.openOptions("title")}
+            onProfile={() => game.goProfile("title")}
+            onRelics={() => game.goRelics("title")}
           />
         )}
         {game.screen === "modes" && (
           <ModeScreen
             onRoad={game.goAtlas}
             onShrines={game.goShrines}
+            onCharter={game.goCharter}
             onWander={() => game.start()}
             onTitle={game.goTitle}
             onOptions={() => game.openOptions("modes")}
-            selectedCount={selectedCount}
+            selectedCount={playable.length}
             total={game.verses.length}
+            fullVersion={fullVersion}
           />
         )}
         {game.screen === "atlas" && (
@@ -79,15 +94,52 @@ function Game() {
           />
         )}
         {game.screen === "shrines" && <ShrinesScreen {...roadProps} onModes={game.goModes} onStart={game.startPath} />}
+        {game.screen === "charter" && (
+          <CharterScreen
+            items={game.charter}
+            progress={game.progress}
+            selection={game.selection}
+            fullVersion={fullVersion}
+            onBack={game.goModes}
+            onUpgrade={() => game.goUpgrade("charter")}
+            onStart={game.startPath}
+          />
+        )}
         {game.screen === "options" && (
           <OptionsScreen
             verses={game.verses}
+            charter={game.charter}
             selection={game.selection}
+            fullVersion={fullVersion}
+            showDeuterocanon={game.settings.showDeuterocanon}
             onBack={game.closeOptions}
             onToggle={game.toggleVerse}
             onToggleMany={game.toggleMany}
             onSelectAll={game.selectAll}
+            onShowDeuterocanon={game.setShowDeuterocanon}
+            onUpgrade={() => game.goUpgrade("options")}
           />
+        )}
+        {game.screen === "upgrade" && (
+          <UpgradeScreen
+            fullVersion={fullVersion}
+            onBack={game.closeUpgrade}
+            onPurchase={() => void game.purchase()}
+            onRestore={() => void game.restore()}
+          />
+        )}
+        {game.screen === "profile" && (
+          <ProfileScreen
+            progress={game.progress}
+            awards={game.awards}
+            treasures={game.treasures}
+            scrolls={game.scrollLibrary}
+            onBack={game.closeShelf}
+            onRelics={() => game.goRelics("profile")}
+          />
+        )}
+        {game.screen === "relics" && (
+          <RelicHall items={[...game.verses, ...charterItems]} awards={game.awards} onBack={game.closeRelics} />
         )}
         {game.screen === "map" && game.run && (
           <MapScreen
@@ -104,7 +156,7 @@ function Game() {
           <DoorScreen
             run={game.run}
             link={game.activeLink}
-            catalog={game.verses}
+            catalog={[...game.verses, ...game.charter]}
             onBack={game.closeDoor}
             onAttempt={(verseId, tier, peeked) => game.noteAttempt(game.activeLink!.id, verseId, tier, peeked)}
             onOpen={(tier, peeked) => game.openDoor(game.activeLink!.id, tier, peeked)}
@@ -113,7 +165,7 @@ function Game() {
         )}
         {game.screen === "progress" && (
           <ProgressScreen
-            verses={game.verses}
+            verses={[...game.verses, ...game.charter]}
             progress={game.progress}
             onPractice={game.openPractice}
             onBack={game.closeProgress}
@@ -134,6 +186,7 @@ function Game() {
             onProgress={() => game.openProgress("complete")}
           />
         )}
+        {game.notice && <FindOverlay notice={game.notice} onClose={game.dismissNotice} />}
       </main>
     </div>
   );

@@ -37,6 +37,7 @@ export function Recall({ verse, initialPeeked, offerScaffold, help, submitLabel,
       }}
     >
       <p className="puzzle-help">{help}</p>
+      {verse.prompt && <p className="charter-prompt">{verse.prompt}</p>}
       {offerScaffold && (
         <p className="scaffold" aria-hidden="true">
           {words.map((word, index) => {
@@ -57,7 +58,7 @@ export function Recall({ verse, initialPeeked, offerScaffold, help, submitLabel,
         className="recall-input"
         value={value}
         rows={5}
-        placeholder="Write it as you remember it. Today's words are welcome."
+        placeholder={verse.prompt ? "Write the answer. Today's words are welcome." : "Write it as you remember it. Today's words are welcome."}
         onChange={(event) => setValue(event.target.value)}
       />
       <div className="puzzle-actions">

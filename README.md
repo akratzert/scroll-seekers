@@ -1,8 +1,10 @@
-# Lintel
+# Scroll Seekers
 
-A browser game about remembering Scripture. You carry a lamp through a sealed library. Each door opens when you recall the verse carved on it. The rooms, the verses, and the puzzles change every expedition. A seed lets you walk the same ruins again.
+A browser game about remembering Scripture. You carry a lamp through a sealed library. Each door opens when you recall the line carved on it. The rooms, the lines, and the puzzles change every expedition. A seed lets you walk the same ruins again.
 
-Lintel is a static site. It has no account, no server, and no runtime AI. Progress stays in `localStorage` on the device. The King James text is public domain in the United States and is stored in JSON. It is never generated.
+The in-game name is **Scroll Seekers**. The store title is **Scroll Seekers: Scripture Memory**. Scripture Memory is only the small line under the title, and the full name in the page title and the web app manifest.
+
+Scroll Seekers is a static site. It has no account, no server, and no runtime AI. Progress stays in `localStorage` on the device. Older saves under the `lintel.*` keys are copied forward to `scrollseekers.*` and the old keys are left in place. The King James text, and the public-domain creeds and catechisms, are stored in JSON. They are never generated.
 
 ## Play
 
@@ -15,10 +17,12 @@ Open [http://127.0.0.1:4317](http://127.0.0.1:4317).
 
 From the gatehouse, **Choose a road**.
 
-- **The Long Road** walks the Bible in order. Ten regions — The Five Gates, Halls of the Kings, Gardens of the Scribes, The Great Watchtowers, The Twelve Lamps, The Four Porches, The Open Road, The Letter Cloister, The Shared Porch, and The Last Sky — hold all 66 books. Open a book and the run draws only from that book.
-- **The Shrines** are topical roads: The Open Gate (salvation), The Living Stone (Jesus Christ), The Olive Court (Israel), The High Name (God's character), Breath of the Lamps (the Holy Spirit), The Unseen Path (faith), The Quiet Court (prayer), The Given Gift (grace), The Washing Basin (sin and repentance), The First Morning (creation), The Far Shore (heaven, eternity, and the coming King), The Bonded Court (love), The Steady Lamp (courage and fear), The Scribe's Stair (wisdom), The Gathered Porch (the church), and The Lamp and the Path (Scripture).
-- **Wander the whole library** uses every verse you have left switched on.
-- **Options** lists every verse by region and book, with shrine tags, search, and checkboxes. Select or clear a whole region, book, or shrine, or reset to the default (everything on). The choice is stored in `localStorage` under `lintel.selection.v1`. A path whose verses are all off is locked and cannot be started. A path with only one or two verses still runs: the ruin is shortened, and the same verse can return behind a different kind of door.
+- **The Long Road** walks the Bible in order. Ten regions — The Five Gates, Halls of the Kings, Gardens of the Scribes, The Great Watchtowers, The Twelve Lamps, The Four Porches, The Open Road, The Letter Cloister, The Shared Porch, and The Last Sky — hold all 66 books. Open a book and the run draws only from that book. When **Show Deuterocanonical books** is on, **The Hidden Archive** sits between the prophets and the Gospels.
+- **The Shrines** are topical roads: The Open Gate (salvation), The Living Stone (Jesus Christ), The Olive Court (Israel), The High Name (God's character), Breath of the Lamps (the Holy Spirit), The Unseen Path (faith), The Quiet Court (prayer), The Given Gift (grace), The Washing Basin (sin and repentance), The First Morning (creation), The Far Shore (heaven, eternity, and the coming King), The Bonded Court (love), The Steady Lamp (courage and fear), The Scribe's Stair (wisdom), The Gathered Porch (the church), and The Lamp and the Path (Scripture). Deuterocanonical lines join a shrine only while that setting is on.
+- **The Charter Stones** are creeds and catechisms. A door shows the question. You recall the answer. The stored words appear after you try.
+- **Wander** uses every Bible verse you have left switched on and are allowed to play.
+- **Options** lists verses by region and book, with shrine tags, search, and checkboxes, plus the charter lines. Select or clear a whole region, book, or shrine, or reset to the default (everything on). The choice is stored under `scrollseekers.selection.v1` (copied from `lintel.selection.v1` if that is all you have). A path whose verses are all off is marked unavailable. A path with only one or two verses still runs: the ruin is shortened, and the same verse can return behind a different kind of door.
+- **Profile** keeps treasures and the scroll library. **Relic hall** keeps the lamps and seals earned by memorizing a line.
 - Walk the map. Sealed doors open into the next room. The alcove is optional when the run is long enough. The sanctum is the last door.
 - **Verse shelf** shows mastery per verse. It is shared by every road. **Practice from memory** is a recall drill outside a run.
 
@@ -51,7 +55,48 @@ Puzzle types, from gentler to harder:
 4. **Reference match** — pair sayings with their references.
 5. **Sanctum** — type a verse, or two, from memory. Judged by meaning.
 
-A verse you have already opened can come back as a **cracked door** to repair. That is the review. Mastery lives in `localStorage` under `lintel.progress.v1`.
+A verse you have already opened can come back as a **cracked door** to repair. That is the review. Mastery lives under `scrollseekers.progress.v1`.
+
+## The Charter Stones
+
+Public-domain texts only. Each answer was copied, then checked so the exact stored line still scores as perfect.
+
+| Road | What it is | Count |
+| --- | --- | --- |
+| The Old Shore | Apostles' Creed, 1662 Book of Common Prayer | lines, plus the whole creed at the sanctum |
+| The Council Stone | Nicene Creed, 1662, including "and the Son" | lines, plus the whole creed |
+| The Long Tablet | Athanasian Creed, 1662, from "Whosoever will be saved" | lines, plus that opening portion |
+| The Assembly Questions | Westminster Shorter Catechism | 107 questions |
+| The Three Comforts | Heidelberg Catechism, traditional "thy only comfort" English | 129 questions, in misery, deliverance, and gratitude |
+| The River Questions | Keach's Catechism (the Baptist Catechism) | 118 questions |
+| The Prayer on the Stone | The Lord's Prayer, KJV Matthew 6:9–13 | the verses, then the whole prayer |
+| The Ten Words | The Ten Commandments, KJV Exodus 20:2–17 | first table and second table |
+
+Proof-text citations are left off the line you memorize. The sentences themselves are not paraphrased. Creed spelling follows the 1662 wording after a mechanical cleanup of manuscript u/v, i/j, ligatures, and the scribal mark in Communion. Sources are named on each JSON pack in `src/data/charter/`. Rebuild with `python3 scripts/build-extras.py` only if those source files are on the machine.
+
+The New City Catechism is copyrighted and is not included. A licensed pack could be added later in the same JSON shape.
+
+## Relics
+
+A hard door is a first-letter recall, an answer door, the sanctum, or practice. A clean success is meaning or perfect, with no hint peeked. The same expedition on the same day counts once. Three such occasions, or one occasion after mastery is already high (`AWARD_CONFIG` in `src/game/awards.ts`), puts a lamp or a seal in the Relic hall: `Lamp of John 3:16`, `Seal of Westminster Shorter Catechism 1`. Two missed reviews on a cracked door dim it. The next clean recall lights it again. It is not deleted. Opening every line in a book, region, shrine, or catechism section sets a road seal. Small badges mark the first line, 10, 50, and 100 lines, and streaks of 3 and 7 days.
+
+## Treasures
+
+Treasures are separate from relics. They are biblical objects found in alcoves, after a clean door, on a boss, or when a streak lengthens. Commons stack. The Pearl of Great Price, the almond blossom, the Jordan stone, and the jar of manna can be found only once, and they are pictures, not claims to own a real relic. Quotes are King James lines copied from the public-domain corpus. Weights live in `TREASURE_WEIGHTS`.
+
+## Archaeology scrolls
+
+Field notes are rare: about one new scroll every `SCROLL_DROP_CONFIG.averageRunsPerScroll` expeditions (default 3, inside the range of every 2–4 runs). The note is placed in an alcove or behind a door. If that spot is skipped, a finished sanctum still holds it, so a completed run does not lose a scroll that was seeded for it. Each scroll is found once. The library is every JSON file in `src/data/scrolls/`. Add a pack by dropping another file there; no code change is required. Notes are short, conservative, and each one names a museum or edition in `sources`. Disputed points, including Jericho's date and the James ossuary inscription, are described as disputed. Claimed discoveries of Noah's ark or the ark of the covenant are not in the library.
+
+## Full expedition
+
+The Book of John is free. Other books, every shrine, the Charter Stones, the Hidden Archive, and the rest of the treasures and scrolls are the full expedition. A locked path says "Unlock the full expedition" and is different from a path with no verses selected.
+
+This browser build stores a preview flag (`scrollseekers.entitlement.v1`, source `web-preview`). It does not charge anyone. Restore purchases reads that flag. A shipped app can replace `createWebPreviewEntitlement` in `src/game/entitlement.ts` with RevenueCat or a Capacitor plugin for the non-consumable product `scroll_seekers_full_version`. A suggested application id is `com.<owner>.scrollseekers`.
+
+## The Hidden Archive
+
+Deuterocanonical books (Catholic/Orthodox canon) are off until Options → **Show Deuterocanonical books**. The region is The Hidden Archive: Tobit, Judith, Wisdom of Solomon, Sirach (Ecclesiasticus), Baruch including the Letter of Jeremiah, 1 and 2 Maccabees, the Additions to Esther, the Song of the Three, Susanna, and Bel and the Dragon. About three to five King James Apocrypha verses per book, copied and checked, not generated. They are part of the full expedition. Shrine tags on those verses appear only while the setting is on.
 
 ## Scoring
 
@@ -153,7 +198,8 @@ Drop `public/packs/content.json` to merge more lines into the built-in pack. Sam
 ## Suggested next steps
 
 - **PWA and app stores.** `public/manifest.webmanifest` is a start. Add a service worker, maskable PNG icons, and then wrap the static build with something like Capacitor or a Trusted Web Activity. Keep the game offline-first so a family can use it without an account.
-- **Paid verse packs.** The JSON shape is the product: Awana books, a catechism, a psalm a month. Sell the pack file. The app only needs to load it. Keep the King James text (or the licensed translation, if you leave the KJV) verified by a person.
+- **Store purchase.** Replace the web preview in `src/game/entitlement.ts` with a non-consumable `scroll_seekers_full_version`. Keep John free.
+- **Licensed catechisms.** The New City Catechism can be a pack if the rights are cleared. Do not ship its text without that.
 - **Reviewed AI content packs.** A model can draft room descriptions, clues, and key-idea phrases into this JSON. A person should check them before they ship. Do not let a model write the verse `text`.
 - **Optional AI meaning judge.** Implement `MeaningJudge` with embeddings or a small model for paraphrases the phrase lists miss. Keep `rule-v1` as the offline default, and show the King James line either way. Review the judge against the unit tests in `src/scoring/score.test.ts` before you trust it with a door.
 - **Spaced repetition.** Mastery is a simple weight today. A real scheduler (intervals, lapses, a due date) can replace `verseWeight` without changing the doors.

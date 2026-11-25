@@ -84,6 +84,16 @@ export function DoorScreen({ run, link, catalog, onBack, onAttempt, onOpen, onAd
               onGraded={(view) => grade(view, link.verse.id)}
             />
           )}
+          {link.puzzle.kind === "answer" && (
+            <Recall
+              verse={link.verse}
+              initialPeeked={link.peeked}
+              offerScaffold={false}
+              help="The question is cut above the door. Speak the answer in the old words or in your own. Meaning opens it."
+              submitLabel="Try the seal"
+              onGraded={(view) => grade(view, link.verse.id)}
+            />
+          )}
           {link.puzzle.kind === "boss" && (
             <BossDoor
               verses={link.puzzle.verses}
