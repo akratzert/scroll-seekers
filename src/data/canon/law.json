@@ -1,0 +1,850 @@
+{
+  "id": "kjv-law",
+  "name": "The Five Gates",
+  "translation": "KJV",
+  "source": "King James Version, public domain. Wording copied from the public-domain KJV JSON corpus at github.com/thiagobodruk/bible (cross-checked earlier against bible-api.com). No verse text was generated. A stray space before punctuation in that corpus was removed; the words were not changed.",
+  "verses": [
+    {
+      "id": "genesis-1-27",
+      "reference": "Genesis 1:27",
+      "text": "So God created man in his own image, in the image of God created he him; male and female created he them.",
+      "bookId": "genesis",
+      "book": "Genesis",
+      "section": "law",
+      "topics": [
+        "creation",
+        "character"
+      ],
+      "clues": [
+        "A Genesis line: god created people in his image.",
+        "Male and female."
+      ],
+      "ideas": [
+        {
+          "id": "image",
+          "label": "God created people in his image",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "created",
+              "man",
+              "image"
+            ]
+          ]
+        },
+        {
+          "id": "male",
+          "label": "Male and female",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "male",
+              "female"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genesis-12-2",
+      "reference": "Genesis 12:2",
+      "text": "And I will make of thee a great nation, and I will bless thee, and make thy name great; and thou shalt be a blessing:",
+      "bookId": "genesis",
+      "book": "Genesis",
+      "section": "law",
+      "topics": [
+        "israel",
+        "character"
+      ],
+      "clues": [
+        "A Genesis line: god will make a great nation.",
+        "Abraham will be a blessing."
+      ],
+      "ideas": [
+        {
+          "id": "nation",
+          "label": "God will make a great nation",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "great",
+              "nation"
+            ]
+          ]
+        },
+        {
+          "id": "bless",
+          "label": "Abraham will be a blessing",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "bless",
+              "thee"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genesis-15-6",
+      "reference": "Genesis 15:6",
+      "text": "And he believed in the LORD; and he counted it to him for righteousness.",
+      "bookId": "genesis",
+      "book": "Genesis",
+      "section": "law",
+      "topics": [
+        "faith",
+        "israel"
+      ],
+      "clues": [
+        "A Genesis line: he believed the Lord.",
+        "It was counted for righteousness."
+      ],
+      "ideas": [
+        {
+          "id": "believed",
+          "label": "He believed the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "believed",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "counted",
+          "label": "It was counted for righteousness",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "counted",
+              "righteousness"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genesis-28-15",
+      "reference": "Genesis 28:15",
+      "text": "And, behold, I am with thee, and will keep thee in all places whither thou goest, and will bring thee again into this land; for I will not leave thee, until I have done that which I have spoken to thee of.",
+      "bookId": "genesis",
+      "book": "Genesis",
+      "section": "law",
+      "topics": [
+        "courage",
+        "character"
+      ],
+      "clues": [
+        "A Genesis line: i am with thee.",
+        "I will not leave thee."
+      ],
+      "ideas": [
+        {
+          "id": "with",
+          "label": "I am with thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "am",
+              "with",
+              "thee"
+            ]
+          ]
+        },
+        {
+          "id": "keep",
+          "label": "I will not leave thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "leave",
+              "thee"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genesis-50-20",
+      "reference": "Genesis 50:20",
+      "text": "But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.",
+      "bookId": "genesis",
+      "book": "Genesis",
+      "section": "law",
+      "topics": [
+        "character",
+        "courage"
+      ],
+      "clues": [
+        "A Genesis line: you meant evil.",
+        "God meant it for good."
+      ],
+      "ideas": [
+        {
+          "id": "evil",
+          "label": "You meant evil",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ye",
+              "thought",
+              "evil"
+            ]
+          ]
+        },
+        {
+          "id": "good",
+          "label": "God meant it for good",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "meant",
+              "it",
+              "unto",
+              "good"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exodus-3-14",
+      "reference": "Exodus 3:14",
+      "text": "And God said unto Moses, I AM THAT I AM: and he said, Thus shalt thou say unto the children of Israel, I AM hath sent me unto you.",
+      "bookId": "exodus",
+      "book": "Exodus",
+      "section": "law",
+      "topics": [
+        "character"
+      ],
+      "clues": [
+        "A Exodus line: god gives his name: I AM.",
+        "I AM has sent Moses."
+      ],
+      "ideas": [
+        {
+          "id": "i-am",
+          "label": "God gives his name: I AM",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "am",
+              "that",
+              "i",
+              "am"
+            ]
+          ]
+        },
+        {
+          "id": "sent",
+          "label": "I AM has sent Moses",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "am",
+              "hath",
+              "sent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exodus-14-14",
+      "reference": "Exodus 14:14",
+      "text": "The LORD shall fight for you, and ye shall hold your peace.",
+      "bookId": "exodus",
+      "book": "Exodus",
+      "section": "law",
+      "topics": [
+        "courage",
+        "salvation"
+      ],
+      "clues": [
+        "A Exodus line: the Lord will fight for you.",
+        "You shall hold your peace."
+      ],
+      "ideas": [
+        {
+          "id": "fight",
+          "label": "The Lord will fight for you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "shall",
+              "fight"
+            ]
+          ]
+        },
+        {
+          "id": "still",
+          "label": "You shall hold your peace",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "hold",
+              "your",
+              "peace"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exodus-20-3",
+      "reference": "Exodus 20:3",
+      "text": "Thou shalt have no other gods before me.",
+      "bookId": "exodus",
+      "book": "Exodus",
+      "section": "law",
+      "topics": [
+        "character"
+      ],
+      "clues": [
+        "A Exodus line: no other gods.",
+        "None before the Lord."
+      ],
+      "ideas": [
+        {
+          "id": "gods",
+          "label": "No other gods",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "no",
+              "other",
+              "gods"
+            ]
+          ]
+        },
+        {
+          "id": "before",
+          "label": "None before the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "before",
+              "me"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exodus-20-12",
+      "reference": "Exodus 20:12",
+      "text": "Honour thy father and thy mother: that thy days may be long upon the land which the LORD thy God giveth thee.",
+      "bookId": "exodus",
+      "book": "Exodus",
+      "section": "law",
+      "topics": [
+        "wisdom"
+      ],
+      "clues": [
+        "A Exodus line: honour father and mother.",
+        "That your days may be long."
+      ],
+      "ideas": [
+        {
+          "id": "honour",
+          "label": "Honour father and mother",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "honour",
+              "thy",
+              "father"
+            ]
+          ]
+        },
+        {
+          "id": "long",
+          "label": "That your days may be long",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "days",
+              "long"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leviticus-19-2",
+      "reference": "Leviticus 19:2",
+      "text": "Speak unto all the congregation of the children of Israel, and say unto them, Ye shall be holy: for I the LORD your God am holy.",
+      "bookId": "leviticus",
+      "book": "Leviticus",
+      "section": "law",
+      "topics": [
+        "character"
+      ],
+      "clues": [
+        "A Leviticus line: be holy, for I am holy.",
+        "The Lord your God is holy."
+      ],
+      "ideas": [
+        {
+          "id": "holy",
+          "label": "Be holy, for I am holy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ye",
+              "shall",
+              "be",
+              "holy"
+            ]
+          ]
+        },
+        {
+          "id": "lord",
+          "label": "The Lord your God is holy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "the",
+              "lord"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leviticus-19-18",
+      "reference": "Leviticus 19:18",
+      "text": "Thou shalt not avenge, nor bear any grudge against the children of thy people, but thou shalt love thy neighbour as thyself: I am the LORD.",
+      "bookId": "leviticus",
+      "book": "Leviticus",
+      "section": "law",
+      "topics": [
+        "love"
+      ],
+      "clues": [
+        "A Leviticus line: love your neighbour as yourself.",
+        "Do not take vengeance."
+      ],
+      "ideas": [
+        {
+          "id": "love",
+          "label": "Love your neighbour as yourself",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "love",
+              "thy",
+              "neighbour"
+            ]
+          ]
+        },
+        {
+          "id": "vengeance",
+          "label": "Do not take vengeance",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "avenge"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leviticus-17-11",
+      "reference": "Leviticus 17:11",
+      "text": "For the life of the flesh is in the blood: and I have given it to you upon the altar to make an atonement for your souls: for it is the blood that maketh an atonement for the soul.",
+      "bookId": "leviticus",
+      "book": "Leviticus",
+      "section": "law",
+      "topics": [
+        "salvation",
+        "repentance"
+      ],
+      "clues": [
+        "A Leviticus line: the life is in the blood.",
+        "Blood makes atonement."
+      ],
+      "ideas": [
+        {
+          "id": "blood",
+          "label": "The life is in the blood",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "life",
+              "of",
+              "the",
+              "flesh",
+              "is",
+              "in",
+              "the",
+              "blood"
+            ]
+          ]
+        },
+        {
+          "id": "atonement",
+          "label": "Blood makes atonement",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "atonement"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers-6-24",
+      "reference": "Numbers 6:24",
+      "text": "The LORD bless thee, and keep thee:",
+      "bookId": "numbers",
+      "book": "Numbers",
+      "section": "law",
+      "topics": [
+        "prayer",
+        "israel"
+      ],
+      "clues": [
+        "A Numbers line: the Lord bless thee.",
+        "And keep thee."
+      ],
+      "ideas": [
+        {
+          "id": "bless",
+          "label": "The Lord bless thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "bless",
+              "thee"
+            ]
+          ]
+        },
+        {
+          "id": "keep",
+          "label": "And keep thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "keep",
+              "thee"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers-14-18",
+      "reference": "Numbers 14:18",
+      "text": "The LORD is longsuffering, and of great mercy, forgiving iniquity and transgression, and by no means clearing the guilty, visiting the iniquity of the fathers upon the children unto the third and fourth generation.",
+      "bookId": "numbers",
+      "book": "Numbers",
+      "section": "law",
+      "topics": [
+        "character",
+        "repentance"
+      ],
+      "clues": [
+        "A Numbers line: the Lord is longsuffering and merciful.",
+        "He forgives iniquity."
+      ],
+      "ideas": [
+        {
+          "id": "mercy",
+          "label": "The Lord is longsuffering and merciful",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "longsuffering",
+              "great",
+              "mercy"
+            ]
+          ]
+        },
+        {
+          "id": "pardon",
+          "label": "He forgives iniquity",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "forgiving",
+              "iniquity"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers-23-19",
+      "reference": "Numbers 23:19",
+      "text": "God is not a man, that he should lie; neither the son of man, that he should repent: hath he said, and shall he not do it? or hath he spoken, and shall he not make it good?",
+      "bookId": "numbers",
+      "book": "Numbers",
+      "section": "law",
+      "topics": [
+        "character"
+      ],
+      "clues": [
+        "A Numbers line: god is not a man that he should lie.",
+        "He will do what he has spoken."
+      ],
+      "ideas": [
+        {
+          "id": "not-man",
+          "label": "God is not a man that he should lie",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "is",
+              "not",
+              "a",
+              "man"
+            ]
+          ]
+        },
+        {
+          "id": "perform",
+          "label": "He will do what he has spoken",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "spoken",
+              "and",
+              "shall",
+              "he",
+              "not",
+              "make",
+              "it",
+              "good"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-6-4",
+      "reference": "Deuteronomy 6:4",
+      "text": "Hear, O Israel: The LORD our God is one LORD:",
+      "bookId": "deuteronomy",
+      "book": "Deuteronomy",
+      "section": "law",
+      "topics": [
+        "israel",
+        "character"
+      ],
+      "clues": [
+        "A Deuteronomy line: the Lord our God is one Lord.",
+        "Hear, O Israel."
+      ],
+      "ideas": [
+        {
+          "id": "one",
+          "label": "The Lord our God is one Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "our",
+              "god",
+              "is",
+              "one"
+            ]
+          ]
+        },
+        {
+          "id": "hear",
+          "label": "Hear, O Israel",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "hear",
+              "o",
+              "israel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-6-5",
+      "reference": "Deuteronomy 6:5",
+      "text": "And thou shalt love the LORD thy God with all thine heart, and with all thy soul, and with all thy might.",
+      "bookId": "deuteronomy",
+      "book": "Deuteronomy",
+      "section": "law",
+      "topics": [
+        "love",
+        "israel"
+      ],
+      "clues": [
+        "A Deuteronomy line: love the Lord with all your heart.",
+        "With all the heart, soul, and might."
+      ],
+      "ideas": [
+        {
+          "id": "love",
+          "label": "Love the Lord with all your heart",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "love",
+              "the",
+              "lord",
+              "thy",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "all",
+          "label": "With all the heart, soul, and might",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "all",
+              "thine",
+              "heart"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-8-3",
+      "reference": "Deuteronomy 8:3",
+      "text": "And he humbled thee, and suffered thee to hunger, and fed thee with manna, which thou knewest not, neither did thy fathers know; that he might make thee know that man doth not live by bread only, but by every word that proceedeth out of the mouth of the LORD doth man live.",
+      "bookId": "deuteronomy",
+      "book": "Deuteronomy",
+      "section": "law",
+      "topics": [
+        "scripture",
+        "faith"
+      ],
+      "clues": [
+        "A Deuteronomy line: man does not live by bread alone.",
+        "But by every word of the Lord."
+      ],
+      "ideas": [
+        {
+          "id": "bread",
+          "label": "Man does not live by bread alone",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "live",
+              "by",
+              "bread"
+            ]
+          ]
+        },
+        {
+          "id": "word",
+          "label": "But by every word of the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "word",
+              "that",
+              "proceedeth"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deuteronomy-31-6",
+      "reference": "Deuteronomy 31:6",
+      "text": "Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee.",
+      "bookId": "deuteronomy",
+      "book": "Deuteronomy",
+      "section": "law",
+      "topics": [
+        "courage"
+      ],
+      "clues": [
+        "A Deuteronomy line: be strong and of a good courage.",
+        "He will not fail thee nor forsake thee."
+      ],
+      "ideas": [
+        {
+          "id": "strong",
+          "label": "Be strong and of a good courage",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "strong",
+              "good",
+              "courage"
+            ]
+          ]
+        },
+        {
+          "id": "forsake",
+          "label": "He will not fail thee nor forsake thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "fail",
+              "thee"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

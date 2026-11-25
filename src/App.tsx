@@ -5,7 +5,10 @@ import { DoorScreen } from "./ui/DoorScreen.tsx";
 import { MapScreen } from "./ui/MapScreen.tsx";
 import { PracticeScreen } from "./ui/PracticeScreen.tsx";
 import { ProgressScreen } from "./ui/ProgressScreen.tsx";
+import { OptionsScreen } from "./ui/OptionsScreen.tsx";
+import { AtlasScreen, BookScreen, ModeScreen, SectionScreen, ShrinesScreen } from "./ui/Roads.tsx";
 import { TitleScreen } from "./ui/TitleScreen.tsx";
+import { isSelected } from "./game/selection.ts";
 
 export default function App() {
   return (
@@ -17,6 +20,14 @@ export default function App() {
 
 function Game() {
   const game = useGame();
+  const selectedCount = game.verses.filter((verse) => isSelected(game.selection, verse.id)).length;
+  const roadProps = {
+    verses: game.verses,
+    progress: game.progress,
+    selection: game.selection,
+    onTitle: game.goTitle,
+    onOptions: () => game.openOptions(game.screen),
+  };
   return (
     <div className="app">
       <a className="skip" href="#main">
@@ -29,9 +40,53 @@ function Game() {
             run={game.run}
             packNote={game.packNote}
             verseCount={game.verses.length}
+            selectedCount={selectedCount}
             onStart={game.start}
             onContinue={game.continueRun}
             onProgress={() => game.openProgress("title")}
+            onModes={game.goModes}
+            onOptions={() => game.openOptions("title")}
+          />
+        )}
+        {game.screen === "modes" && (
+          <ModeScreen
+            onRoad={game.goAtlas}
+            onShrines={game.goShrines}
+            onWander={() => game.start()}
+            onTitle={game.goTitle}
+            onOptions={() => game.openOptions("modes")}
+            selectedCount={selectedCount}
+            total={game.verses.length}
+          />
+        )}
+        {game.screen === "atlas" && (
+          <AtlasScreen {...roadProps} onSection={game.openSection} onModes={game.goModes} />
+        )}
+        {game.screen === "section" && game.sectionId && (
+          <SectionScreen
+            {...roadProps}
+            sectionId={game.sectionId}
+            onAtlas={game.goAtlas}
+            onBook={game.openBook}
+          />
+        )}
+        {game.screen === "book" && game.bookId && (
+          <BookScreen
+            {...roadProps}
+            bookId={game.bookId}
+            onSection={() => game.sectionId && game.openSection(game.sectionId)}
+            onStart={game.startPath}
+          />
+        )}
+        {game.screen === "shrines" && <ShrinesScreen {...roadProps} onModes={game.goModes} onStart={game.startPath} />}
+        {game.screen === "options" && (
+          <OptionsScreen
+            verses={game.verses}
+            selection={game.selection}
+            onBack={game.closeOptions}
+            onToggle={game.toggleVerse}
+            onToggleMany={game.toggleMany}
+            onSelectAll={game.selectAll}
           />
         )}
         {game.screen === "map" && game.run && (
@@ -42,6 +97,7 @@ function Game() {
             onProgress={() => game.openProgress("map")}
             onTitle={game.goTitle}
             onAbandon={game.abandon}
+            onOptions={() => game.openOptions("map")}
           />
         )}
         {game.screen === "door" && game.run && game.activeLink && (

@@ -1,0 +1,484 @@
+{
+  "road": {
+    "id": "long-road",
+    "name": "The Long Road",
+    "kicker": "Through the Bible",
+    "blurb": "Walk the library in the order the stones were laid, from the first morning to the last sky."
+  },
+  "shrinesMode": {
+    "id": "shrines",
+    "name": "The Shrines",
+    "kicker": "Topical roads",
+    "blurb": "Each shrine gathers verses on one great subject. The wording is still the King James line."
+  },
+  "sections": [
+    {
+      "id": "law",
+      "name": "The Five Gates",
+      "canon": "Law",
+      "blurb": "The first stones. Five books of covenant, from the garden to the edge of the land.",
+      "color": "#c4a574",
+      "books": [
+        {
+          "id": "genesis",
+          "name": "Genesis"
+        },
+        {
+          "id": "exodus",
+          "name": "Exodus"
+        },
+        {
+          "id": "leviticus",
+          "name": "Leviticus"
+        },
+        {
+          "id": "numbers",
+          "name": "Numbers"
+        },
+        {
+          "id": "deuteronomy",
+          "name": "Deuteronomy"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "name": "Halls of the Kings",
+      "canon": "History",
+      "blurb": "Courts, battles, and returns. The long memory of a people.",
+      "color": "#8a5a3a",
+      "books": [
+        {
+          "id": "joshua",
+          "name": "Joshua"
+        },
+        {
+          "id": "judges",
+          "name": "Judges"
+        },
+        {
+          "id": "ruth",
+          "name": "Ruth"
+        },
+        {
+          "id": "1-samuel",
+          "name": "1 Samuel"
+        },
+        {
+          "id": "2-samuel",
+          "name": "2 Samuel"
+        },
+        {
+          "id": "1-kings",
+          "name": "1 Kings"
+        },
+        {
+          "id": "2-kings",
+          "name": "2 Kings"
+        },
+        {
+          "id": "1-chronicles",
+          "name": "1 Chronicles"
+        },
+        {
+          "id": "2-chronicles",
+          "name": "2 Chronicles"
+        },
+        {
+          "id": "ezra",
+          "name": "Ezra"
+        },
+        {
+          "id": "nehemiah",
+          "name": "Nehemiah"
+        },
+        {
+          "id": "esther",
+          "name": "Esther"
+        }
+      ]
+    },
+    {
+      "id": "wisdom",
+      "name": "Gardens of the Scribes",
+      "canon": "Wisdom and poetry",
+      "blurb": "Songs, proverbs, and questions asked under the trees.",
+      "color": "#3d6b4e",
+      "books": [
+        {
+          "id": "job",
+          "name": "Job"
+        },
+        {
+          "id": "psalm",
+          "name": "Psalm"
+        },
+        {
+          "id": "proverbs",
+          "name": "Proverbs"
+        },
+        {
+          "id": "ecclesiastes",
+          "name": "Ecclesiastes"
+        },
+        {
+          "id": "song-of-solomon",
+          "name": "Song of Solomon"
+        }
+      ]
+    },
+    {
+      "id": "major-prophets",
+      "name": "The Great Watchtowers",
+      "canon": "Major prophets",
+      "blurb": "High lamps kept burning over the city.",
+      "color": "#3d5c73",
+      "books": [
+        {
+          "id": "isaiah",
+          "name": "Isaiah"
+        },
+        {
+          "id": "jeremiah",
+          "name": "Jeremiah"
+        },
+        {
+          "id": "lamentations",
+          "name": "Lamentations"
+        },
+        {
+          "id": "ezekiel",
+          "name": "Ezekiel"
+        },
+        {
+          "id": "daniel",
+          "name": "Daniel"
+        }
+      ]
+    },
+    {
+      "id": "minor-prophets",
+      "name": "The Twelve Lamps",
+      "canon": "Minor prophets",
+      "blurb": "Twelve smaller flames, each set in its own niche.",
+      "color": "#a86b22",
+      "books": [
+        {
+          "id": "hosea",
+          "name": "Hosea"
+        },
+        {
+          "id": "joel",
+          "name": "Joel"
+        },
+        {
+          "id": "amos",
+          "name": "Amos"
+        },
+        {
+          "id": "obadiah",
+          "name": "Obadiah"
+        },
+        {
+          "id": "jonah",
+          "name": "Jonah"
+        },
+        {
+          "id": "micah",
+          "name": "Micah"
+        },
+        {
+          "id": "nahum",
+          "name": "Nahum"
+        },
+        {
+          "id": "habakkuk",
+          "name": "Habakkuk"
+        },
+        {
+          "id": "zephaniah",
+          "name": "Zephaniah"
+        },
+        {
+          "id": "haggai",
+          "name": "Haggai"
+        },
+        {
+          "id": "zechariah",
+          "name": "Zechariah"
+        },
+        {
+          "id": "malachi",
+          "name": "Malachi"
+        }
+      ]
+    },
+    {
+      "id": "gospels",
+      "name": "The Four Porches",
+      "canon": "Gospels",
+      "blurb": "Four doorways into the life of Jesus.",
+      "color": "#c9842a",
+      "books": [
+        {
+          "id": "matthew",
+          "name": "Matthew"
+        },
+        {
+          "id": "mark",
+          "name": "Mark"
+        },
+        {
+          "id": "luke",
+          "name": "Luke"
+        },
+        {
+          "id": "john",
+          "name": "John"
+        }
+      ]
+    },
+    {
+      "id": "acts",
+      "name": "The Open Road",
+      "canon": "Acts",
+      "blurb": "The story leaves the city and takes to the roads.",
+      "color": "#4d7ea8",
+      "books": [
+        {
+          "id": "acts",
+          "name": "Acts"
+        }
+      ]
+    },
+    {
+      "id": "pauline",
+      "name": "The Letter Cloister",
+      "canon": "Pauline epistles",
+      "blurb": "Letters folded and carried from church to church.",
+      "color": "#5c4a38",
+      "books": [
+        {
+          "id": "romans",
+          "name": "Romans"
+        },
+        {
+          "id": "1-corinthians",
+          "name": "1 Corinthians"
+        },
+        {
+          "id": "2-corinthians",
+          "name": "2 Corinthians"
+        },
+        {
+          "id": "galatians",
+          "name": "Galatians"
+        },
+        {
+          "id": "ephesians",
+          "name": "Ephesians"
+        },
+        {
+          "id": "philippians",
+          "name": "Philippians"
+        },
+        {
+          "id": "colossians",
+          "name": "Colossians"
+        },
+        {
+          "id": "1-thessalonians",
+          "name": "1 Thessalonians"
+        },
+        {
+          "id": "2-thessalonians",
+          "name": "2 Thessalonians"
+        },
+        {
+          "id": "1-timothy",
+          "name": "1 Timothy"
+        },
+        {
+          "id": "2-timothy",
+          "name": "2 Timothy"
+        },
+        {
+          "id": "titus",
+          "name": "Titus"
+        },
+        {
+          "id": "philemon",
+          "name": "Philemon"
+        }
+      ]
+    },
+    {
+      "id": "general",
+      "name": "The Shared Porch",
+      "canon": "General epistles",
+      "blurb": "Shorter letters left where any traveler can read them.",
+      "color": "#8d5a62",
+      "books": [
+        {
+          "id": "hebrews",
+          "name": "Hebrews"
+        },
+        {
+          "id": "james",
+          "name": "James"
+        },
+        {
+          "id": "1-peter",
+          "name": "1 Peter"
+        },
+        {
+          "id": "2-peter",
+          "name": "2 Peter"
+        },
+        {
+          "id": "1-john",
+          "name": "1 John"
+        },
+        {
+          "id": "2-john",
+          "name": "2 John"
+        },
+        {
+          "id": "3-john",
+          "name": "3 John"
+        },
+        {
+          "id": "jude",
+          "name": "Jude"
+        }
+      ]
+    },
+    {
+      "id": "revelation",
+      "name": "The Last Sky",
+      "canon": "Revelation",
+      "blurb": "The roof opens. The last book looks past the ruins.",
+      "color": "#2c3d55",
+      "books": [
+        {
+          "id": "revelation",
+          "name": "Revelation"
+        }
+      ]
+    }
+  ],
+  "shrines": [
+    {
+      "id": "salvation",
+      "name": "The Open Gate",
+      "subject": "Salvation",
+      "blurb": "How a person is brought home.",
+      "color": "#1f4d38"
+    },
+    {
+      "id": "christ",
+      "name": "The Living Stone",
+      "subject": "Jesus Christ",
+      "blurb": "The one the doors were cut to remember.",
+      "color": "#8a3e32"
+    },
+    {
+      "id": "israel",
+      "name": "The Olive Court",
+      "subject": "Israel",
+      "blurb": "The people of the covenant, and the promises kept for them.",
+      "color": "#6b7c3a"
+    },
+    {
+      "id": "character",
+      "name": "The High Name",
+      "subject": "God's character",
+      "blurb": "Who God is: holy, faithful, merciful, unchanging.",
+      "color": "#3d5c73"
+    },
+    {
+      "id": "spirit",
+      "name": "Breath of the Lamps",
+      "subject": "The Holy Spirit",
+      "blurb": "The breath that lights, teaches, and stays.",
+      "color": "#4d7ea8"
+    },
+    {
+      "id": "faith",
+      "name": "The Unseen Path",
+      "subject": "Faith",
+      "blurb": "Trusting what is promised before it is seen.",
+      "color": "#a86b22"
+    },
+    {
+      "id": "prayer",
+      "name": "The Quiet Court",
+      "subject": "Prayer",
+      "blurb": "Asking, thanking, and staying to listen.",
+      "color": "#8d7358"
+    },
+    {
+      "id": "grace",
+      "name": "The Given Gift",
+      "subject": "Grace",
+      "blurb": "Favor that is not earned.",
+      "color": "#6b4a6e"
+    },
+    {
+      "id": "repentance",
+      "name": "The Washing Basin",
+      "subject": "Sin and repentance",
+      "blurb": "What is wrong, and the turn back.",
+      "color": "#8a3e32"
+    },
+    {
+      "id": "creation",
+      "name": "The First Morning",
+      "subject": "Creation",
+      "blurb": "The world spoken into being.",
+      "color": "#c4a574"
+    },
+    {
+      "id": "eternity",
+      "name": "The Far Shore",
+      "subject": "Heaven and the coming King",
+      "blurb": "The life to come, and the return of Jesus.",
+      "color": "#2c3d55"
+    },
+    {
+      "id": "love",
+      "name": "The Bonded Court",
+      "subject": "Love",
+      "blurb": "God's love, and the love he commands.",
+      "color": "#8d5a62"
+    },
+    {
+      "id": "courage",
+      "name": "The Steady Lamp",
+      "subject": "Courage and fear",
+      "blurb": "Do not be afraid. He goes with you.",
+      "color": "#3d6b4e"
+    },
+    {
+      "id": "wisdom",
+      "name": "The Scribe's Stair",
+      "subject": "Wisdom",
+      "blurb": "Skill for living, beginning with the fear of the Lord.",
+      "color": "#5c4a38"
+    },
+    {
+      "id": "church",
+      "name": "The Gathered Porch",
+      "subject": "The church",
+      "blurb": "The people called together.",
+      "color": "#4d7ea8"
+    },
+    {
+      "id": "scripture",
+      "name": "The Lamp and the Path",
+      "subject": "Scripture",
+      "blurb": "The word that is carried, and that carries.",
+      "color": "#a86b22"
+    }
+  ]
+}

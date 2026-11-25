@@ -23,6 +23,38 @@ type Topology = {
   links: { from: string; to: string; role: DoorLink["role"] }[];
 };
 
+const TINY: Topology = {
+  id: "tiny",
+  rooms: [
+    { key: "e", x: 18, y: 55, kind: "entrance" },
+    { key: "a", x: 42, y: 34, kind: "chamber" },
+    { key: "b", x: 66, y: 55, kind: "chamber" },
+    { key: "s", x: 88, y: 40, kind: "sanctum" },
+  ],
+  links: [
+    { from: "e", to: "a", role: "path" },
+    { from: "a", to: "b", role: "path" },
+    { from: "b", to: "s", role: "boss" },
+  ],
+};
+
+const COMPACT: Topology = {
+  id: "compact",
+  rooms: [
+    { key: "e", x: 12, y: 48, kind: "entrance" },
+    { key: "a", x: 36, y: 28, kind: "chamber" },
+    { key: "b", x: 60, y: 48, kind: "chamber" },
+    { key: "s", x: 84, y: 32, kind: "sanctum" },
+    { key: "z", x: 36, y: 72, kind: "alcove" },
+  ],
+  links: [
+    { from: "e", to: "a", role: "path" },
+    { from: "a", to: "b", role: "path" },
+    { from: "b", to: "s", role: "boss" },
+    { from: "a", to: "z", role: "side" },
+  ],
+};
+
 const TOPOLOGIES: Topology[] = [
   {
     id: "gallery",
@@ -221,10 +253,43 @@ function pickBossVerses(used: Verse[], progress: Progress, rng: Rng): Verse[] {
  * A seed replays the same expedition when the verse pack and mastery record match.
  * Mastery changes which verses are likely and how hard each door is.
  */
+const PUZZLE_CYCLE: Array<Exclude<PuzzleKind, "boss">> = ["fill-gaps", "first-letter", "word-lock", "reference-match"];
+
+function kindForDoor(
+  verseId: string,
+  mastery: number,
+  wordCount: number,
+  poolSize: number,
+  rng: Rng,
+  used: Map<string, Set<string>>,
+): Exclude<PuzzleKind, "boss"> {
+  const prior = used.get(verseId) ?? new Set<string>();
+  let kind = choosePuzzleKind(mastery, wordCount, rng);
+  if (kind === "reference-match" && poolSize < 4) kind = "first-letter";
+  if (prior.has(kind)) {
+    const alternatives = PUZZLE_CYCLE.filter((candidate) => {
+      if (prior.has(candidate)) return false;
+      if (candidate === "word-lock" && wordCount > 16) return false;
+      if (candidate === "reference-match" && poolSize < 4) return false;
+      return true;
+    });
+    if (alternatives.length > 0) kind = alternatives[rng.int(alternatives.length)]!;
+  }
+  prior.add(kind);
+  used.set(verseId, prior);
+  return kind;
+}
+
+function chooseTopology(count: number, rng: Rng): Topology {
+  if (count >= 8) return rng.pick(TOPOLOGIES);
+  if (count >= 4) return COMPACT;
+  return TINY;
+}
+
 export function generateRun(input: GenerateInput): Run {
   const rng = makeRng(input.seed);
   const content = input.content;
-  const topology = rng.pick(TOPOLOGIES);
+  const topology = chooseTopology(input.verses.length, rng);
   const names = rng.shuffle(content.roomNames);
   const templates = rng.shuffle(content.descriptionTemplates);
   const rooms: Room[] = topology.rooms.map((spot, index) => {
@@ -260,6 +325,7 @@ export function generateRun(input: GenerateInput): Run {
     .filter(Boolean);
   const bossVerses = pickBossVerses(pathVerses, input.progress, rng);
 
+  const usedKinds = new Map<string, Set<string>>();
   const links: DoorLink[] = topology.links.map((spec) => {
     const from = spec.from;
     const to = spec.to;
@@ -284,7 +350,7 @@ export function generateRun(input: GenerateInput): Run {
     const verse = assigned[pathAndSide.indexOf(spec)]!;
     const record = input.progress.verses[verse.id];
     const words = displayWords(verse.text);
-    const kind = choosePuzzleKind(record?.mastery ?? 0, words.length, rng);
+    const kind = kindForDoor(verse.id, record?.mastery ?? 0, words.length, input.verses.length, rng, usedKinds);
     let puzzle: PuzzleSpec;
     if (kind === "word-lock") puzzle = wordLock(verse, rng);
     else if (kind === "fill-gaps") puzzle = fillGaps(verse, record?.mastery ?? 0, rng);
@@ -323,5 +389,6 @@ export function generateRun(input: GenerateInput): Run {
     pureSeals: 0,
     createdAt: 0,
     completed: false,
+    scope: input.scope,
   };
 }

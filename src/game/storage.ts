@@ -1,8 +1,10 @@
+import { defaultSelection, type Selection } from "./selection.ts";
 import { emptyProgress, type Progress } from "./mastery.ts";
 import type { Run } from "./types.ts";
 
 const PROGRESS_KEY = "lintel.progress.v1";
 const RUN_KEY = "lintel.run.v1";
+const SELECTION_KEY = "lintel.selection.v1";
 
 function read(key: string): string | null {
   try {
@@ -55,4 +57,20 @@ export function loadRun(): Run | null {
 
 export function saveRun(run: Run | null) {
   write(RUN_KEY, run ? JSON.stringify(run) : null);
+}
+
+export function loadSelection(): Selection {
+  const raw = read(SELECTION_KEY);
+  if (!raw) return defaultSelection();
+  try {
+    const parsed = JSON.parse(raw) as Selection;
+    if (!parsed || !Array.isArray(parsed.deselected)) return defaultSelection();
+    return { deselected: parsed.deselected.filter((id) => typeof id === "string") };
+  } catch {
+    return defaultSelection();
+  }
+}
+
+export function saveSelection(selection: Selection) {
+  write(SELECTION_KEY, JSON.stringify(selection));
 }

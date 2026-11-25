@@ -13,10 +13,16 @@ npm run dev
 
 Open [http://127.0.0.1:4317](http://127.0.0.1:4317).
 
-- **New expedition** draws a fresh seed and a new map.
-- **Replay a seed** (for example `olive-lamp`) rebuilds that expedition when your verse shelf is in the same state. Mastery changes which verses are likely and how hard each door is, so the same seed can differ after you have practiced.
-- Walk the map. Sealed doors open into the next room. The alcove is optional. The sanctum is the last door.
-- **Verse shelf** shows what you have practiced. **Practice from memory** is a recall drill outside a run.
+From the gatehouse, **Choose a road**.
+
+- **The Long Road** walks the Bible in order. Ten regions — The Five Gates, Halls of the Kings, Gardens of the Scribes, The Great Watchtowers, The Twelve Lamps, The Four Porches, The Open Road, The Letter Cloister, The Shared Porch, and The Last Sky — hold all 66 books. Open a book and the run draws only from that book.
+- **The Shrines** are topical roads: The Open Gate (salvation), The Living Stone (Jesus Christ), The Olive Court (Israel), The High Name (God's character), Breath of the Lamps (the Holy Spirit), The Unseen Path (faith), The Quiet Court (prayer), The Given Gift (grace), The Washing Basin (sin and repentance), The First Morning (creation), The Far Shore (heaven, eternity, and the coming King), The Bonded Court (love), The Steady Lamp (courage and fear), The Scribe's Stair (wisdom), The Gathered Porch (the church), and The Lamp and the Path (Scripture).
+- **Wander the whole library** uses every verse you have left switched on.
+- **Options** lists every verse by region and book, with shrine tags, search, and checkboxes. Select or clear a whole region, book, or shrine, or reset to the default (everything on). The choice is stored in `localStorage` under `lintel.selection.v1`. A path whose verses are all off is locked and cannot be started. A path with only one or two verses still runs: the ruin is shortened, and the same verse can return behind a different kind of door.
+- Walk the map. Sealed doors open into the next room. The alcove is optional when the run is long enough. The sanctum is the last door.
+- **Verse shelf** shows mastery per verse. It is shared by every road. **Practice from memory** is a recall drill outside a run.
+
+A seed such as `olive-lamp` rebuilds the same ruins when the verse pool (the path, plus Options) and your mastery record match. Mastery changes which verses are likely and how hard each door is.
 
 Other commands:
 
@@ -30,7 +36,8 @@ npm run preview   # serve that site on port 4317
 
 One seed drives a small random generator (`src/game/rng.ts`, mulberry32). It picks:
 
-- a floor plan from a few hand-drawn maps
+- a floor plan from a few hand-drawn maps (a shorter plan when only a few verses remain)
+- which verses you left switched on in Options, limited to the book or shrine you chose
 - room names, descriptions, and door inscriptions from the content pack
 - which verse is on which door, weighted so weaker verses appear more often
 - a puzzle type from that verse’s mastery
@@ -73,7 +80,9 @@ Word-order and fill-the-gap doors are puzzles of the carving, not free paraphras
 
 ## Verse packs
 
-Starter verses are `src/data/verses.json` (the King James Version, checked against bible-api.com and the public-domain corpus at [thiagobodruk/bible](https://github.com/thiagobodruk/bible)). Citations use the traditional short names (`Psalm`, not `Psalms`).
+The library is the King James Version. The first 31 verses live in `src/data/verses.json` (checked against bible-api.com and the public-domain corpus at [thiagobodruk/bible](https://github.com/thiagobodruk/bible)). The rest are section packs in `src/data/canon/`, copied from that same corpus by `scripts/build-canon.py`. Citations use the traditional short names (`Psalm`, not `Psalms`). Every verse carries `bookId`, `book`, `section`, and `topics`. The atlas of names is `src/data/atlas.json`.
+
+`npm test` checks that all 66 books and all 16 shrines meet their minimums, and that every stored line still scores as a perfect recall of itself.
 
 To add a pack at build time, import the JSON in `src/data/packs.ts` and merge it in `mergeVerses`. To add one on a static host without rebuilding, place `public/packs/verses.json`. It is fetched when the app loads. A verse id that already exists replaces the built-in entry, so a correction can override. Invalid JSON is ignored and a short note appears on the title screen.
 
@@ -87,6 +96,10 @@ To add a pack at build time, import the JSON in `src/data/packs.ts` and merge it
     {
       "id": "psalm-56-3-pack",
       "reference": "Psalm 56:3",
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": ["courage", "faith"],
       "text": "What time I am afraid, I will trust in thee.",
       "clues": [
         "Fear shows up, and trust answers it."

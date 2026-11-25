@@ -11,9 +11,12 @@ type Props = {
   onStart: (seed?: string) => void;
   onContinue: () => void;
   onProgress: () => void;
+  onModes: () => void;
+  onOptions: () => void;
+  selectedCount: number;
 };
 
-export function TitleScreen({ progress, run, packNote, verseCount, onStart, onContinue, onProgress }: Props) {
+export function TitleScreen({ progress, run, packNote, verseCount, selectedCount, onStart, onContinue, onProgress, onModes, onOptions }: Props) {
   const [seed, setSeed] = useState("");
   const dialog = useRef<HTMLDialogElement>(null);
   const practiced = Object.values(progress.verses).filter((record) => record.attempts > 0).length;
@@ -32,8 +35,11 @@ export function TitleScreen({ progress, run, packNote, verseCount, onStart, onCo
             verse shelf is the same.
           </p>
           <div className="puzzle-actions">
-            <button type="button" className="btn btn-primary" onClick={() => onStart()}>
-              New expedition
+            <button type="button" className="btn btn-primary" onClick={onModes}>
+              Choose a road
+            </button>
+            <button type="button" className="btn btn-ghost" onClick={onOptions}>
+              Options
             </button>
             {run && (
               <button type="button" className="btn btn-gold" onClick={onContinue}>
@@ -59,7 +65,7 @@ export function TitleScreen({ progress, run, packNote, verseCount, onStart, onCo
                 autoCorrect="off"
                 spellCheck={false}
               />
-              <button type="submit" className="btn btn-ghost">
+              <button type="submit" className="btn btn-ghost" disabled={selectedCount === 0}>
                 Enter
               </button>
             </div>
@@ -76,7 +82,7 @@ export function TitleScreen({ progress, run, packNote, verseCount, onStart, onCo
             Read the full rule
           </button>
           <p className="quiet">
-            {verseCount} starter verses on the shelf. {practiced} practiced.
+            {selectedCount} of {verseCount} verses selected. {practiced} practiced.
             {progress.doorsOpened > 0 ? ` ${progress.doorsOpened} doors opened.` : ""}
           </p>
           <button type="button" className="btn btn-ghost" onClick={onProgress}>

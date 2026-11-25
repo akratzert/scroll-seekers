@@ -18,44 +18,216 @@
           "label": "God loved the world",
           "weight": 1,
           "required": true,
-          "phrases": [["god", "loved", "world"], ["god", "loves", "world"], ["god", "love", "world"]],
-          "negatedStems": ["love", "loved", "loves"],
-          "contradictPhrases": [["god", "hated", "world"], ["god", "hates", "world"], ["god", "hate", "world"]]
+          "phrases": [
+            [
+              "god",
+              "loved",
+              "world"
+            ],
+            [
+              "god",
+              "loves",
+              "world"
+            ],
+            [
+              "god",
+              "love",
+              "world"
+            ]
+          ],
+          "negatedStems": [
+            "love",
+            "loved",
+            "loves"
+          ],
+          "contradictPhrases": [
+            [
+              "god",
+              "hated",
+              "world"
+            ],
+            [
+              "god",
+              "hates",
+              "world"
+            ],
+            [
+              "god",
+              "hate",
+              "world"
+            ]
+          ]
         },
         {
           "id": "only-son",
           "label": "He gave his only Son",
           "weight": 1,
           "required": true,
-          "phrases": [["gave", "only", "son"], ["given", "only", "son"], ["gave", "begotten", "son"], ["sent", "only", "son"], ["gave", "one", "son"]]
+          "phrases": [
+            [
+              "gave",
+              "only",
+              "son"
+            ],
+            [
+              "given",
+              "only",
+              "son"
+            ],
+            [
+              "gave",
+              "begotten",
+              "son"
+            ],
+            [
+              "sent",
+              "only",
+              "son"
+            ],
+            [
+              "gave",
+              "one",
+              "son"
+            ]
+          ]
         },
         {
           "id": "whoever-believes",
           "label": "Whoever believes in him",
           "weight": 1,
           "required": true,
-          "phrases": [["whoever", "believes"], ["anyone", "believes"], ["everyone", "believes"], ["who", "believes"], ["whoever", "trusts"], ["anyone", "trusts"], ["who", "has", "faith"]]
+          "phrases": [
+            [
+              "whoever",
+              "believes"
+            ],
+            [
+              "anyone",
+              "believes"
+            ],
+            [
+              "everyone",
+              "believes"
+            ],
+            [
+              "who",
+              "believes"
+            ],
+            [
+              "whoever",
+              "trusts"
+            ],
+            [
+              "anyone",
+              "trusts"
+            ],
+            [
+              "who",
+              "has",
+              "faith"
+            ]
+          ]
         },
         {
           "id": "not-perish",
           "label": "They shall not perish",
           "weight": 1.2,
           "required": true,
-          "phrases": [["not", "perish"], ["never", "perish"], ["not", "die"], ["never", "die"]],
-          "unnegatedStems": ["perish", "die", "destroyed"]
+          "phrases": [
+            [
+              "not",
+              "perish"
+            ],
+            [
+              "never",
+              "perish"
+            ],
+            [
+              "not",
+              "die"
+            ],
+            [
+              "never",
+              "die"
+            ]
+          ],
+          "unnegatedStems": [
+            "perish",
+            "die",
+            "destroyed"
+          ]
         },
         {
           "id": "everlasting-life",
           "label": "Have everlasting life",
           "weight": 1.2,
           "required": true,
-          "phrases": [["everlasting", "life"], ["eternal", "life"], ["life", "forever"], ["live", "forever"]],
+          "phrases": [
+            [
+              "everlasting",
+              "life"
+            ],
+            [
+              "eternal",
+              "life"
+            ],
+            [
+              "life",
+              "forever"
+            ],
+            [
+              "live",
+              "forever"
+            ]
+          ],
           "contradictPhrases": [
-            { "sequence": ["not", "have", "life"], "notBetween": ["perish", "die", "destroyed"] },
-            { "sequence": ["not", "have", "eternal"], "notBetween": ["perish", "die", "destroyed"] },
-            { "sequence": ["not", "have", "everlasting"], "notBetween": ["perish", "die", "destroyed"] }
+            {
+              "sequence": [
+                "not",
+                "have",
+                "life"
+              ],
+              "notBetween": [
+                "perish",
+                "die",
+                "destroyed"
+              ]
+            },
+            {
+              "sequence": [
+                "not",
+                "have",
+                "eternal"
+              ],
+              "notBetween": [
+                "perish",
+                "die",
+                "destroyed"
+              ]
+            },
+            {
+              "sequence": [
+                "not",
+                "have",
+                "everlasting"
+              ],
+              "notBetween": [
+                "perish",
+                "die",
+                "destroyed"
+              ]
+            }
           ]
         }
+      ],
+      "bookId": "john",
+      "book": "John",
+      "section": "gospels",
+      "topics": [
+        "salvation",
+        "love",
+        "christ",
+        "eternity"
       ]
     },
     {
@@ -72,15 +244,53 @@
           "label": "The LORD is my shepherd",
           "weight": 1,
           "required": true,
-          "phrases": [["lord", "shepherd"], ["god", "shepherd"]]
+          "phrases": [
+            [
+              "lord",
+              "shepherd"
+            ],
+            [
+              "god",
+              "shepherd"
+            ]
+          ]
         },
         {
           "id": "not-want",
           "label": "I shall not want",
           "weight": 1,
           "required": true,
-          "phrases": [["not", "want"], ["not", "need"], ["lack", "nothing"], ["need", "nothing"], ["not", "lack"]]
+          "phrases": [
+            [
+              "not",
+              "want"
+            ],
+            [
+              "not",
+              "need"
+            ],
+            [
+              "lack",
+              "nothing"
+            ],
+            [
+              "need",
+              "nothing"
+            ],
+            [
+              "not",
+              "lack"
+            ]
+          ]
         }
+      ],
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": [
+        "faith",
+        "character",
+        "courage"
       ]
     },
     {
@@ -97,22 +307,75 @@
           "label": "You are my hiding place",
           "weight": 1,
           "required": true,
-          "phrases": [["you", "hiding", "place"], ["hiding", "place"]]
+          "phrases": [
+            [
+              "you",
+              "hiding",
+              "place"
+            ],
+            [
+              "hiding",
+              "place"
+            ]
+          ]
         },
         {
           "id": "preserve",
           "label": "You preserve me from trouble",
           "weight": 1,
           "required": true,
-          "phrases": [["preserve", "trouble"], ["protect", "trouble"], ["keep", "from", "trouble"], ["save", "from", "trouble"]]
+          "phrases": [
+            [
+              "preserve",
+              "trouble"
+            ],
+            [
+              "protect",
+              "trouble"
+            ],
+            [
+              "keep",
+              "from",
+              "trouble"
+            ],
+            [
+              "save",
+              "from",
+              "trouble"
+            ]
+          ]
         },
         {
           "id": "songs",
           "label": "Songs of deliverance surround me",
           "weight": 1,
           "required": true,
-          "phrases": [["songs", "deliverance"], ["songs", "rescue"], ["compass", "songs"], ["surround", "songs"]]
+          "phrases": [
+            [
+              "songs",
+              "deliverance"
+            ],
+            [
+              "songs",
+              "rescue"
+            ],
+            [
+              "compass",
+              "songs"
+            ],
+            [
+              "surround",
+              "songs"
+            ]
+          ]
         }
+      ],
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": [
+        "courage",
+        "faith"
       ]
     },
     {
@@ -129,15 +392,59 @@
           "label": "Be still and know that I am God",
           "weight": 1.2,
           "required": true,
-          "phrases": [["still", "know", "god"], ["quiet", "know", "god"], ["be", "still", "god"]]
+          "phrases": [
+            [
+              "still",
+              "know",
+              "god"
+            ],
+            [
+              "quiet",
+              "know",
+              "god"
+            ],
+            [
+              "be",
+              "still",
+              "god"
+            ]
+          ]
         },
         {
           "id": "exalted",
           "label": "God will be exalted in the earth",
           "weight": 1,
           "required": true,
-          "phrases": [["exalted", "earth"], ["exalted", "heathen"], ["exalted", "nations"], ["god", "exalted"], ["honored", "nations"]]
+          "phrases": [
+            [
+              "exalted",
+              "earth"
+            ],
+            [
+              "exalted",
+              "heathen"
+            ],
+            [
+              "exalted",
+              "nations"
+            ],
+            [
+              "god",
+              "exalted"
+            ],
+            [
+              "honored",
+              "nations"
+            ]
+          ]
         }
+      ],
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": [
+        "faith",
+        "character"
       ]
     },
     {
@@ -154,15 +461,45 @@
           "label": "When I am afraid",
           "weight": 1,
           "required": true,
-          "phrases": [["afraid"], ["scared"], ["fear"]]
+          "phrases": [
+            [
+              "afraid"
+            ],
+            [
+              "scared"
+            ],
+            [
+              "fear"
+            ]
+          ]
         },
         {
           "id": "trust",
           "label": "I will trust in you",
           "weight": 1.2,
           "required": true,
-          "phrases": [["trust", "you"], ["trust", "god"], ["trust", "lord"]]
+          "phrases": [
+            [
+              "trust",
+              "you"
+            ],
+            [
+              "trust",
+              "god"
+            ],
+            [
+              "trust",
+              "lord"
+            ]
+          ]
         }
+      ],
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": [
+        "courage",
+        "faith"
       ]
     },
     {
@@ -179,16 +516,61 @@
           "label": "I have hidden your word in my heart",
           "weight": 1,
           "required": true,
-          "phrases": [["word", "hid", "heart"], ["word", "hidden", "heart"], ["word", "treasured", "heart"], ["word", "stored", "heart"]]
+          "phrases": [
+            [
+              "word",
+              "hid",
+              "heart"
+            ],
+            [
+              "word",
+              "hidden",
+              "heart"
+            ],
+            [
+              "word",
+              "treasured",
+              "heart"
+            ],
+            [
+              "word",
+              "stored",
+              "heart"
+            ]
+          ]
         },
         {
           "id": "not-sin",
           "label": "That I might not sin against you",
           "weight": 1.2,
           "required": true,
-          "phrases": [["not", "sin"], ["might", "not", "sin"], ["avoid", "sin"]],
-          "unnegatedStems": ["sin", "sins"]
+          "phrases": [
+            [
+              "not",
+              "sin"
+            ],
+            [
+              "might",
+              "not",
+              "sin"
+            ],
+            [
+              "avoid",
+              "sin"
+            ]
+          ],
+          "unnegatedStems": [
+            "sin",
+            "sins"
+          ]
         }
+      ],
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": [
+        "scripture",
+        "repentance"
       ]
     },
     {
@@ -205,15 +587,47 @@
           "label": "Your word is a lamp to my feet",
           "weight": 1,
           "required": true,
-          "phrases": [["word", "lamp", "feet"], ["word", "lamp", "foot"]]
+          "phrases": [
+            [
+              "word",
+              "lamp",
+              "feet"
+            ],
+            [
+              "word",
+              "lamp",
+              "foot"
+            ]
+          ]
         },
         {
           "id": "light-path",
           "label": "A light to my path",
           "weight": 1,
           "required": true,
-          "phrases": [["light", "path"], ["light", "way"], ["word", "light", "path"]]
+          "phrases": [
+            [
+              "light",
+              "path"
+            ],
+            [
+              "light",
+              "way"
+            ],
+            [
+              "word",
+              "light",
+              "path"
+            ]
+          ]
         }
+      ],
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": [
+        "scripture",
+        "wisdom"
       ]
     },
     {
@@ -230,30 +644,101 @@
           "label": "Trust in the LORD with all your heart",
           "weight": 1,
           "required": true,
-          "phrases": [["trust", "lord", "heart"], ["trust", "god", "heart"]]
+          "phrases": [
+            [
+              "trust",
+              "lord",
+              "heart"
+            ],
+            [
+              "trust",
+              "god",
+              "heart"
+            ]
+          ]
         },
         {
           "id": "not-lean",
           "label": "Do not lean on your own understanding",
           "weight": 1.2,
           "required": true,
-          "phrases": [["not", "lean", "understanding"], ["not", "rely", "understanding"], ["not", "depend", "understanding"]],
-          "unnegatedStems": ["lean"]
+          "phrases": [
+            [
+              "not",
+              "lean",
+              "understanding"
+            ],
+            [
+              "not",
+              "rely",
+              "understanding"
+            ],
+            [
+              "not",
+              "depend",
+              "understanding"
+            ]
+          ],
+          "unnegatedStems": [
+            "lean"
+          ]
         },
         {
           "id": "acknowledge",
           "label": "In all your ways acknowledge him",
           "weight": 1,
           "required": true,
-          "phrases": [["ways", "acknowledge"], ["acknowledge", "him"], ["everything", "acknowledge"]]
+          "phrases": [
+            [
+              "ways",
+              "acknowledge"
+            ],
+            [
+              "acknowledge",
+              "him"
+            ],
+            [
+              "everything",
+              "acknowledge"
+            ]
+          ]
         },
         {
           "id": "direct-paths",
           "label": "He will direct your paths",
           "weight": 1,
           "required": true,
-          "phrases": [["direct", "paths"], ["direct", "path"], ["guide", "paths"], ["make", "paths", "straight"], ["paths", "straight"]]
+          "phrases": [
+            [
+              "direct",
+              "paths"
+            ],
+            [
+              "direct",
+              "path"
+            ],
+            [
+              "guide",
+              "paths"
+            ],
+            [
+              "make",
+              "paths",
+              "straight"
+            ],
+            [
+              "paths",
+              "straight"
+            ]
+          ]
         }
+      ],
+      "bookId": "proverbs",
+      "book": "Proverbs",
+      "section": "wisdom",
+      "topics": [
+        "faith",
+        "wisdom"
       ]
     },
     {
@@ -270,31 +755,98 @@
           "label": "Those who wait on the LORD renew their strength",
           "weight": 1,
           "required": true,
-          "phrases": [["wait", "lord", "strength"], ["wait", "god", "strength"], ["hope", "lord", "renew"], ["wait", "renew", "strength"]]
+          "phrases": [
+            [
+              "wait",
+              "lord",
+              "strength"
+            ],
+            [
+              "wait",
+              "god",
+              "strength"
+            ],
+            [
+              "hope",
+              "lord",
+              "renew"
+            ],
+            [
+              "wait",
+              "renew",
+              "strength"
+            ]
+          ]
         },
         {
           "id": "wings",
           "label": "They mount up with wings like eagles",
           "weight": 1,
           "required": true,
-          "phrases": [["wings", "eagles"], ["soar", "eagles"], ["mount", "wings"]]
+          "phrases": [
+            [
+              "wings",
+              "eagles"
+            ],
+            [
+              "soar",
+              "eagles"
+            ],
+            [
+              "mount",
+              "wings"
+            ]
+          ]
         },
         {
           "id": "not-weary",
           "label": "They run and are not weary",
           "weight": 1,
           "required": true,
-          "phrases": [["run", "not", "weary"], ["run", "not", "tired"]],
-          "unnegatedStems": ["weary"]
+          "phrases": [
+            [
+              "run",
+              "not",
+              "weary"
+            ],
+            [
+              "run",
+              "not",
+              "tired"
+            ]
+          ],
+          "unnegatedStems": [
+            "weary"
+          ]
         },
         {
           "id": "not-faint",
           "label": "They walk and do not faint",
           "weight": 1,
           "required": true,
-          "phrases": [["walk", "not", "faint"], ["walk", "not", "fail"]],
-          "unnegatedStems": ["faint"]
+          "phrases": [
+            [
+              "walk",
+              "not",
+              "faint"
+            ],
+            [
+              "walk",
+              "not",
+              "fail"
+            ]
+          ],
+          "unnegatedStems": [
+            "faint"
+          ]
         }
+      ],
+      "bookId": "isaiah",
+      "book": "Isaiah",
+      "section": "major-prophets",
+      "topics": [
+        "faith",
+        "courage"
       ]
     },
     {
@@ -311,30 +863,105 @@
           "label": "Do not fear",
           "weight": 1,
           "required": true,
-          "phrases": [["not", "fear"], ["not", "afraid"], ["do", "not", "fear"]],
-          "unnegatedStems": ["fear"]
+          "phrases": [
+            [
+              "not",
+              "fear"
+            ],
+            [
+              "not",
+              "afraid"
+            ],
+            [
+              "do",
+              "not",
+              "fear"
+            ]
+          ],
+          "unnegatedStems": [
+            "fear"
+          ]
         },
         {
           "id": "with-you",
           "label": "I am with you",
           "weight": 1,
           "required": true,
-          "phrases": [["i", "am", "with", "you"], ["god", "with", "you"], ["i", "am", "with", "thee"]]
+          "phrases": [
+            [
+              "i",
+              "am",
+              "with",
+              "you"
+            ],
+            [
+              "god",
+              "with",
+              "you"
+            ],
+            [
+              "i",
+              "am",
+              "with",
+              "thee"
+            ]
+          ]
         },
         {
           "id": "your-god",
           "label": "I am your God",
           "weight": 1,
           "required": true,
-          "phrases": [["i", "am", "your", "god"], ["i", "am", "thy", "god"], ["am", "your", "god"]]
+          "phrases": [
+            [
+              "i",
+              "am",
+              "your",
+              "god"
+            ],
+            [
+              "i",
+              "am",
+              "thy",
+              "god"
+            ],
+            [
+              "am",
+              "your",
+              "god"
+            ]
+          ]
         },
         {
           "id": "strengthen-help",
           "label": "I will strengthen, help, and uphold you",
           "weight": 1.2,
           "required": true,
-          "phrases": [["strengthen", "help", "uphold"], ["strengthen", "help", "hold"], ["strengthen", "help", "support"]]
+          "phrases": [
+            [
+              "strengthen",
+              "help",
+              "uphold"
+            ],
+            [
+              "strengthen",
+              "help",
+              "hold"
+            ],
+            [
+              "strengthen",
+              "help",
+              "support"
+            ]
+          ]
         }
+      ],
+      "bookId": "isaiah",
+      "book": "Isaiah",
+      "section": "major-prophets",
+      "topics": [
+        "courage",
+        "character"
       ]
     },
     {
@@ -351,23 +978,83 @@
           "label": "God knows the plans he has for you",
           "weight": 1,
           "required": true,
-          "phrases": [["know", "thoughts", "you"], ["know", "plans", "you"], ["lord", "plans", "you"]]
+          "phrases": [
+            [
+              "know",
+              "thoughts",
+              "you"
+            ],
+            [
+              "know",
+              "plans",
+              "you"
+            ],
+            [
+              "lord",
+              "plans",
+              "you"
+            ]
+          ]
         },
         {
           "id": "peace-not-evil",
           "label": "Thoughts of peace, and not of evil",
           "weight": 1.2,
           "required": true,
-          "phrases": [["peace", "not", "evil"], ["peace", "not", "harm"], ["not", "harm"], ["prosper", "not", "harm"]],
-          "unnegatedStems": ["evil", "harm"]
+          "phrases": [
+            [
+              "peace",
+              "not",
+              "evil"
+            ],
+            [
+              "peace",
+              "not",
+              "harm"
+            ],
+            [
+              "not",
+              "harm"
+            ],
+            [
+              "prosper",
+              "not",
+              "harm"
+            ]
+          ],
+          "unnegatedStems": [
+            "evil",
+            "harm"
+          ]
         },
         {
           "id": "expected-end",
           "label": "To give you an expected end",
           "weight": 1,
           "required": true,
-          "phrases": [["expected", "end"], ["hope", "future"], ["future", "hope"]]
+          "phrases": [
+            [
+              "expected",
+              "end"
+            ],
+            [
+              "hope",
+              "future"
+            ],
+            [
+              "future",
+              "hope"
+            ]
+          ]
         }
+      ],
+      "bookId": "jeremiah",
+      "book": "Jeremiah",
+      "section": "major-prophets",
+      "topics": [
+        "faith",
+        "character",
+        "israel"
       ]
     },
     {
@@ -384,29 +1071,95 @@
           "label": "The LORD has shown what is good",
           "weight": 1,
           "required": true,
-          "phrases": [["showed", "good"], ["shown", "good"], ["lord", "require"], ["what", "good"]]
+          "phrases": [
+            [
+              "showed",
+              "good"
+            ],
+            [
+              "shown",
+              "good"
+            ],
+            [
+              "lord",
+              "require"
+            ],
+            [
+              "what",
+              "good"
+            ]
+          ]
         },
         {
           "id": "justly",
           "label": "Do justly",
           "weight": 1,
           "required": true,
-          "phrases": [["do", "justly"], ["do", "justice"], ["act", "justly"], ["be", "just"]]
+          "phrases": [
+            [
+              "do",
+              "justly"
+            ],
+            [
+              "do",
+              "justice"
+            ],
+            [
+              "act",
+              "justly"
+            ],
+            [
+              "be",
+              "just"
+            ]
+          ]
         },
         {
           "id": "mercy",
           "label": "Love mercy",
           "weight": 1,
           "required": true,
-          "phrases": [["love", "mercy"], ["love", "kindness"]]
+          "phrases": [
+            [
+              "love",
+              "mercy"
+            ],
+            [
+              "love",
+              "kindness"
+            ]
+          ]
         },
         {
           "id": "humbly",
           "label": "Walk humbly with your God",
           "weight": 1,
           "required": true,
-          "phrases": [["walk", "humbly", "god"], ["live", "humbly", "god"], ["humble", "with", "god"]]
+          "phrases": [
+            [
+              "walk",
+              "humbly",
+              "god"
+            ],
+            [
+              "live",
+              "humbly",
+              "god"
+            ],
+            [
+              "humble",
+              "with",
+              "god"
+            ]
+          ]
         }
+      ],
+      "bookId": "micah",
+      "book": "Micah",
+      "section": "minor-prophets",
+      "topics": [
+        "wisdom",
+        "love"
       ]
     },
     {
@@ -423,22 +1176,72 @@
           "label": "Let your light shine before others",
           "weight": 1,
           "required": true,
-          "phrases": [["light", "shine"], ["light", "shine", "people"], ["let", "light", "shine"]]
+          "phrases": [
+            [
+              "light",
+              "shine"
+            ],
+            [
+              "light",
+              "shine",
+              "people"
+            ],
+            [
+              "let",
+              "light",
+              "shine"
+            ]
+          ]
         },
         {
           "id": "good-works",
           "label": "So they see your good works",
           "weight": 1,
           "required": true,
-          "phrases": [["see", "good", "works"], ["see", "good", "deeds"]]
+          "phrases": [
+            [
+              "see",
+              "good",
+              "works"
+            ],
+            [
+              "see",
+              "good",
+              "deeds"
+            ]
+          ]
         },
         {
           "id": "glorify",
           "label": "And glorify your Father in heaven",
           "weight": 1,
           "required": true,
-          "phrases": [["glorify", "father"], ["praise", "father"], ["glory", "father"], ["glorify", "god"]]
+          "phrases": [
+            [
+              "glorify",
+              "father"
+            ],
+            [
+              "praise",
+              "father"
+            ],
+            [
+              "glory",
+              "father"
+            ],
+            [
+              "glorify",
+              "god"
+            ]
+          ]
         }
+      ],
+      "bookId": "matthew",
+      "book": "Matthew",
+      "section": "gospels",
+      "topics": [
+        "church",
+        "love"
       ]
     },
     {
@@ -455,22 +1258,78 @@
           "label": "Seek first the kingdom of God",
           "weight": 1.2,
           "required": true,
-          "phrases": [["seek", "first", "kingdom"], ["seek", "kingdom", "god"], ["seek", "first", "god"]]
+          "phrases": [
+            [
+              "seek",
+              "first",
+              "kingdom"
+            ],
+            [
+              "seek",
+              "kingdom",
+              "god"
+            ],
+            [
+              "seek",
+              "first",
+              "god"
+            ]
+          ]
         },
         {
           "id": "righteousness",
           "label": "And his righteousness",
           "weight": 1,
           "required": true,
-          "phrases": [["his", "righteousness"], ["god", "righteousness"], ["and", "righteousness"]]
+          "phrases": [
+            [
+              "his",
+              "righteousness"
+            ],
+            [
+              "god",
+              "righteousness"
+            ],
+            [
+              "and",
+              "righteousness"
+            ]
+          ]
         },
         {
           "id": "added",
           "label": "All these things shall be added to you",
           "weight": 1,
           "required": true,
-          "phrases": [["things", "added"], ["these", "things", "given"], ["everything", "else", "added"], ["all", "these", "things"]]
+          "phrases": [
+            [
+              "things",
+              "added"
+            ],
+            [
+              "these",
+              "things",
+              "given"
+            ],
+            [
+              "everything",
+              "else",
+              "added"
+            ],
+            [
+              "all",
+              "these",
+              "things"
+            ]
+          ]
         }
+      ],
+      "bookId": "matthew",
+      "book": "Matthew",
+      "section": "gospels",
+      "topics": [
+        "faith",
+        "wisdom"
       ]
     },
     {
@@ -487,15 +1346,61 @@
           "label": "Come to me, all who are weary and burdened",
           "weight": 1,
           "required": true,
-          "phrases": [["come", "me", "labor"], ["come", "heavy", "laden"], ["come", "weary"], ["come", "burdened"], ["come", "tired"]]
+          "phrases": [
+            [
+              "come",
+              "me",
+              "labor"
+            ],
+            [
+              "come",
+              "heavy",
+              "laden"
+            ],
+            [
+              "come",
+              "weary"
+            ],
+            [
+              "come",
+              "burdened"
+            ],
+            [
+              "come",
+              "tired"
+            ]
+          ]
         },
         {
           "id": "give-rest",
           "label": "I will give you rest",
           "weight": 1.2,
           "required": true,
-          "phrases": [["give", "you", "rest"], ["give", "rest"], ["i", "will", "rest"]]
+          "phrases": [
+            [
+              "give",
+              "you",
+              "rest"
+            ],
+            [
+              "give",
+              "rest"
+            ],
+            [
+              "i",
+              "will",
+              "rest"
+            ]
+          ]
         }
+      ],
+      "bookId": "matthew",
+      "book": "Matthew",
+      "section": "gospels",
+      "topics": [
+        "christ",
+        "courage",
+        "salvation"
       ]
     },
     {
@@ -512,15 +1417,67 @@
           "label": "Go and teach all nations",
           "weight": 1,
           "required": true,
-          "phrases": [["teach", "nations"], ["make", "disciples", "nations"], ["go", "teach", "nations"], ["disciples", "all", "nations"]]
+          "phrases": [
+            [
+              "teach",
+              "nations"
+            ],
+            [
+              "make",
+              "disciples",
+              "nations"
+            ],
+            [
+              "go",
+              "teach",
+              "nations"
+            ],
+            [
+              "disciples",
+              "all",
+              "nations"
+            ]
+          ]
         },
         {
           "id": "baptize",
           "label": "Baptizing them in the name of the Father, the Son, and the Holy Ghost",
           "weight": 1.2,
           "required": true,
-          "phrases": [["baptizing", "father", "son", "holy"], ["baptize", "father", "son", "spirit"], ["baptizing", "father", "son", "ghost"], ["baptize", "father", "son", "ghost"]]
+          "phrases": [
+            [
+              "baptizing",
+              "father",
+              "son",
+              "holy"
+            ],
+            [
+              "baptize",
+              "father",
+              "son",
+              "spirit"
+            ],
+            [
+              "baptizing",
+              "father",
+              "son",
+              "ghost"
+            ],
+            [
+              "baptize",
+              "father",
+              "son",
+              "ghost"
+            ]
+          ]
         }
+      ],
+      "bookId": "matthew",
+      "book": "Matthew",
+      "section": "gospels",
+      "topics": [
+        "church",
+        "christ"
       ]
     },
     {
@@ -537,22 +1494,50 @@
           "label": "In the beginning was the Word",
           "weight": 1,
           "required": true,
-          "phrases": [["beginning", "word"]]
+          "phrases": [
+            [
+              "beginning",
+              "word"
+            ]
+          ]
         },
         {
           "id": "with-god",
           "label": "The Word was with God",
           "weight": 1,
           "required": true,
-          "phrases": [["word", "with", "god"]]
+          "phrases": [
+            [
+              "word",
+              "with",
+              "god"
+            ]
+          ]
         },
         {
           "id": "was-god",
           "label": "The Word was God",
           "weight": 1.2,
           "required": true,
-          "phrases": [{ "sequence": ["word", "was", "god"], "notBetween": "with" }]
+          "phrases": [
+            {
+              "sequence": [
+                "word",
+                "was",
+                "god"
+              ],
+              "notBetween": "with"
+            }
+          ]
         }
+      ],
+      "bookId": "john",
+      "book": "John",
+      "section": "gospels",
+      "topics": [
+        "christ",
+        "creation",
+        "character"
       ]
     },
     {
@@ -569,15 +1554,54 @@
           "label": "Jesus is the way, the truth, and the life",
           "weight": 1.2,
           "required": true,
-          "phrases": [["way", "truth", "life"]]
+          "phrases": [
+            [
+              "way",
+              "truth",
+              "life"
+            ]
+          ]
         },
         {
           "id": "no-one-father",
           "label": "No one comes to the Father except by him",
           "weight": 1,
           "required": true,
-          "phrases": [["no", "man", "father"], ["no", "one", "father"], ["father", "by", "me"], ["except", "through", "me"], ["only", "through", "me"]]
+          "phrases": [
+            [
+              "no",
+              "man",
+              "father"
+            ],
+            [
+              "no",
+              "one",
+              "father"
+            ],
+            [
+              "father",
+              "by",
+              "me"
+            ],
+            [
+              "except",
+              "through",
+              "me"
+            ],
+            [
+              "only",
+              "through",
+              "me"
+            ]
+          ]
         }
+      ],
+      "bookId": "john",
+      "book": "John",
+      "section": "gospels",
+      "topics": [
+        "christ",
+        "salvation"
       ]
     },
     {
@@ -594,15 +1618,59 @@
           "label": "All have sinned",
           "weight": 1,
           "required": true,
-          "phrases": [["all", "sinned"], ["everyone", "sinned"], ["all", "sin"], ["everyone", "sins"]]
+          "phrases": [
+            [
+              "all",
+              "sinned"
+            ],
+            [
+              "everyone",
+              "sinned"
+            ],
+            [
+              "all",
+              "sin"
+            ],
+            [
+              "everyone",
+              "sins"
+            ]
+          ]
         },
         {
           "id": "short-glory",
           "label": "And come short of the glory of God",
           "weight": 1,
           "required": true,
-          "phrases": [["short", "glory"], ["fall", "short", "god"], ["come", "short", "glory"], ["short", "glory", "god"]]
+          "phrases": [
+            [
+              "short",
+              "glory"
+            ],
+            [
+              "fall",
+              "short",
+              "god"
+            ],
+            [
+              "come",
+              "short",
+              "glory"
+            ],
+            [
+              "short",
+              "glory",
+              "god"
+            ]
+          ]
         }
+      ],
+      "bookId": "romans",
+      "book": "Romans",
+      "section": "pauline",
+      "topics": [
+        "repentance",
+        "salvation"
       ]
     },
     {
@@ -619,22 +1687,79 @@
           "label": "God shows his love toward us",
           "weight": 1,
           "required": true,
-          "phrases": [["god", "love", "us"], ["god", "commends", "love"], ["god", "shows", "love"], ["god", "demonstrates", "love"]]
+          "phrases": [
+            [
+              "god",
+              "love",
+              "us"
+            ],
+            [
+              "god",
+              "commends",
+              "love"
+            ],
+            [
+              "god",
+              "shows",
+              "love"
+            ],
+            [
+              "god",
+              "demonstrates",
+              "love"
+            ]
+          ]
         },
         {
           "id": "while-sinners",
           "label": "While we were still sinners",
           "weight": 1,
           "required": true,
-          "phrases": [["while", "sinners"], ["still", "sinners"], ["yet", "sinners"]]
+          "phrases": [
+            [
+              "while",
+              "sinners"
+            ],
+            [
+              "still",
+              "sinners"
+            ],
+            [
+              "yet",
+              "sinners"
+            ]
+          ]
         },
         {
           "id": "christ-died",
           "label": "Christ died for us",
           "weight": 1.2,
           "required": true,
-          "phrases": [["christ", "died"], ["jesus", "died", "us"], ["christ", "died", "for"]]
+          "phrases": [
+            [
+              "christ",
+              "died"
+            ],
+            [
+              "jesus",
+              "died",
+              "us"
+            ],
+            [
+              "christ",
+              "died",
+              "for"
+            ]
+          ]
         }
+      ],
+      "bookId": "romans",
+      "book": "Romans",
+      "section": "pauline",
+      "topics": [
+        "love",
+        "christ",
+        "salvation"
       ]
     },
     {
@@ -651,22 +1776,76 @@
           "label": "The wages of sin is death",
           "weight": 1.2,
           "required": true,
-          "phrases": [["wages", "sin", "death"], ["sin", "is", "death"], ["payment", "sin", "death"]]
+          "phrases": [
+            [
+              "wages",
+              "sin",
+              "death"
+            ],
+            [
+              "sin",
+              "is",
+              "death"
+            ],
+            [
+              "payment",
+              "sin",
+              "death"
+            ]
+          ]
         },
         {
           "id": "gift-life",
           "label": "The gift of God is eternal life",
           "weight": 1.2,
           "required": true,
-          "phrases": [["gift", "eternal", "life"], ["gift", "everlasting", "life"], ["god", "gift", "eternal", "life"]]
+          "phrases": [
+            [
+              "gift",
+              "eternal",
+              "life"
+            ],
+            [
+              "gift",
+              "everlasting",
+              "life"
+            ],
+            [
+              "god",
+              "gift",
+              "eternal",
+              "life"
+            ]
+          ]
         },
         {
           "id": "through-christ",
           "label": "Through Jesus Christ our Lord",
           "weight": 1,
           "required": true,
-          "phrases": [["jesus", "christ"], ["through", "christ"], ["christ", "lord"]]
+          "phrases": [
+            [
+              "jesus",
+              "christ"
+            ],
+            [
+              "through",
+              "christ"
+            ],
+            [
+              "christ",
+              "lord"
+            ]
+          ]
         }
+      ],
+      "bookId": "romans",
+      "book": "Romans",
+      "section": "pauline",
+      "topics": [
+        "salvation",
+        "grace",
+        "repentance"
       ]
     },
     {
@@ -683,22 +1862,70 @@
           "label": "All things work together for good",
           "weight": 1.2,
           "required": true,
-          "phrases": [["all", "things", "good"], ["everything", "works", "good"], ["all", "things", "work", "good"]]
+          "phrases": [
+            [
+              "all",
+              "things",
+              "good"
+            ],
+            [
+              "everything",
+              "works",
+              "good"
+            ],
+            [
+              "all",
+              "things",
+              "work",
+              "good"
+            ]
+          ]
         },
         {
           "id": "love-god",
           "label": "To those who love God",
           "weight": 1,
           "required": true,
-          "phrases": [["love", "god"], ["who", "love", "god"]]
+          "phrases": [
+            [
+              "love",
+              "god"
+            ],
+            [
+              "who",
+              "love",
+              "god"
+            ]
+          ]
         },
         {
           "id": "called-purpose",
           "label": "Who are called according to his purpose",
           "weight": 1,
           "required": true,
-          "phrases": [["called", "purpose"], ["his", "purpose"], ["called", "according"]]
+          "phrases": [
+            [
+              "called",
+              "purpose"
+            ],
+            [
+              "his",
+              "purpose"
+            ],
+            [
+              "called",
+              "according"
+            ]
+          ]
         }
+      ],
+      "bookId": "romans",
+      "book": "Romans",
+      "section": "pauline",
+      "topics": [
+        "faith",
+        "love",
+        "character"
       ]
     },
     {
@@ -715,22 +1942,76 @@
           "label": "If anyone is in Christ",
           "weight": 1,
           "required": true,
-          "phrases": [["in", "christ"], ["anyone", "christ"], ["man", "in", "christ"]]
+          "phrases": [
+            [
+              "in",
+              "christ"
+            ],
+            [
+              "anyone",
+              "christ"
+            ],
+            [
+              "man",
+              "in",
+              "christ"
+            ]
+          ]
         },
         {
           "id": "new-creature",
           "label": "He is a new creature",
           "weight": 1,
           "required": true,
-          "phrases": [["new", "creature"], ["new", "creation"], ["new", "person"]]
+          "phrases": [
+            [
+              "new",
+              "creature"
+            ],
+            [
+              "new",
+              "creation"
+            ],
+            [
+              "new",
+              "person"
+            ]
+          ]
         },
         {
           "id": "old-passed",
           "label": "Old things have passed away and all things are new",
           "weight": 1,
           "required": true,
-          "phrases": [["old", "passed"], ["old", "gone", "new"], ["all", "things", "new"], ["passed", "away", "new"]]
+          "phrases": [
+            [
+              "old",
+              "passed"
+            ],
+            [
+              "old",
+              "gone",
+              "new"
+            ],
+            [
+              "all",
+              "things",
+              "new"
+            ],
+            [
+              "passed",
+              "away",
+              "new"
+            ]
+          ]
         }
+      ],
+      "bookId": "2-corinthians",
+      "book": "2 Corinthians",
+      "section": "pauline",
+      "topics": [
+        "salvation",
+        "christ"
       ]
     },
     {
@@ -747,30 +2028,99 @@
           "label": "By grace you are saved through faith",
           "weight": 1.2,
           "required": true,
-          "phrases": [["grace", "saved", "faith"], ["grace", "save", "faith"], ["saved", "by", "grace", "faith"]]
+          "phrases": [
+            [
+              "grace",
+              "saved",
+              "faith"
+            ],
+            [
+              "grace",
+              "save",
+              "faith"
+            ],
+            [
+              "saved",
+              "by",
+              "grace",
+              "faith"
+            ]
+          ]
         },
         {
           "id": "not-yourselves",
           "label": "Not of yourselves",
           "weight": 1,
           "required": true,
-          "phrases": [["not", "yourselves"], ["not", "yourself"], ["not", "your", "own"], ["not", "of", "you"]]
+          "phrases": [
+            [
+              "not",
+              "yourselves"
+            ],
+            [
+              "not",
+              "yourself"
+            ],
+            [
+              "not",
+              "your",
+              "own"
+            ],
+            [
+              "not",
+              "of",
+              "you"
+            ]
+          ]
         },
         {
           "id": "gift-god",
           "label": "It is the gift of God",
           "weight": 1,
           "required": true,
-          "phrases": [["gift", "god"], ["god", "gift"]]
+          "phrases": [
+            [
+              "gift",
+              "god"
+            ],
+            [
+              "god",
+              "gift"
+            ]
+          ]
         },
         {
           "id": "not-works",
           "label": "Not of works, so no one may boast",
           "weight": 1,
           "required": true,
-          "phrases": [["not", "works"], ["not", "deeds"], ["not", "works", "boast"]],
-          "unnegatedStems": ["works"]
+          "phrases": [
+            [
+              "not",
+              "works"
+            ],
+            [
+              "not",
+              "deeds"
+            ],
+            [
+              "not",
+              "works",
+              "boast"
+            ]
+          ],
+          "unnegatedStems": [
+            "works"
+          ]
         }
+      ],
+      "bookId": "ephesians",
+      "book": "Ephesians",
+      "section": "pauline",
+      "topics": [
+        "grace",
+        "salvation",
+        "faith"
       ]
     },
     {
@@ -787,15 +2137,56 @@
           "label": "I can do all things",
           "weight": 1,
           "required": true,
-          "phrases": [["do", "all", "things"], ["can", "do", "everything"], ["do", "everything"]]
+          "phrases": [
+            [
+              "do",
+              "all",
+              "things"
+            ],
+            [
+              "can",
+              "do",
+              "everything"
+            ],
+            [
+              "do",
+              "everything"
+            ]
+          ]
         },
         {
           "id": "through-christ-strength",
           "label": "Through Christ who strengthens me",
           "weight": 1.2,
           "required": true,
-          "phrases": [["christ", "strengthens"], ["christ", "strengthen"], ["christ", "strength"], ["through", "christ", "strength"]]
+          "phrases": [
+            [
+              "christ",
+              "strengthens"
+            ],
+            [
+              "christ",
+              "strengthen"
+            ],
+            [
+              "christ",
+              "strength"
+            ],
+            [
+              "through",
+              "christ",
+              "strength"
+            ]
+          ]
         }
+      ],
+      "bookId": "philippians",
+      "book": "Philippians",
+      "section": "pauline",
+      "topics": [
+        "courage",
+        "christ",
+        "faith"
       ]
     },
     {
@@ -812,7 +2203,28 @@
           "label": "All scripture is given by inspiration of God",
           "weight": 1.2,
           "required": true,
-          "phrases": [["scripture", "inspiration", "god"], ["scripture", "inspired", "god"], ["scripture", "god", "breathed"], ["all", "scripture", "god"]]
+          "phrases": [
+            [
+              "scripture",
+              "inspiration",
+              "god"
+            ],
+            [
+              "scripture",
+              "inspired",
+              "god"
+            ],
+            [
+              "scripture",
+              "god",
+              "breathed"
+            ],
+            [
+              "all",
+              "scripture",
+              "god"
+            ]
+          ]
         },
         {
           "id": "profitable",
@@ -820,13 +2232,45 @@
           "weight": 1,
           "required": true,
           "phrases": [
-            ["doctrine", "reproof", "correction", "righteousness"],
-            ["teaching", "reproof", "correction", "righteousness"],
-            ["teaching", "rebuke", "correction", "righteousness"],
-            ["teaching", "rebuking", "correcting", "righteousness"],
-            ["doctrine", "reproof", "correction", "instruction"]
+            [
+              "doctrine",
+              "reproof",
+              "correction",
+              "righteousness"
+            ],
+            [
+              "teaching",
+              "reproof",
+              "correction",
+              "righteousness"
+            ],
+            [
+              "teaching",
+              "rebuke",
+              "correction",
+              "righteousness"
+            ],
+            [
+              "teaching",
+              "rebuking",
+              "correcting",
+              "righteousness"
+            ],
+            [
+              "doctrine",
+              "reproof",
+              "correction",
+              "instruction"
+            ]
           ]
         }
+      ],
+      "bookId": "2-timothy",
+      "book": "2 Timothy",
+      "section": "pauline",
+      "topics": [
+        "scripture",
+        "wisdom"
       ]
     },
     {
@@ -843,16 +2287,62 @@
           "label": "Faith is the substance of things hoped for",
           "weight": 1,
           "required": true,
-          "phrases": [["faith", "hoped"], ["faith", "hope"], ["faith", "substance"], ["faith", "confidence", "hope"]]
+          "phrases": [
+            [
+              "faith",
+              "hoped"
+            ],
+            [
+              "faith",
+              "hope"
+            ],
+            [
+              "faith",
+              "substance"
+            ],
+            [
+              "faith",
+              "confidence",
+              "hope"
+            ]
+          ]
         },
         {
           "id": "not-seen",
           "label": "The evidence of things not seen",
           "weight": 1.2,
           "required": true,
-          "phrases": [["evidence", "not", "seen"], ["proof", "not", "seen"], ["assurance", "not", "seen"], ["faith", "unseen"]],
-          "unnegatedStems": ["seen"]
+          "phrases": [
+            [
+              "evidence",
+              "not",
+              "seen"
+            ],
+            [
+              "proof",
+              "not",
+              "seen"
+            ],
+            [
+              "assurance",
+              "not",
+              "seen"
+            ],
+            [
+              "faith",
+              "unseen"
+            ]
+          ],
+          "unnegatedStems": [
+            "seen"
+          ]
         }
+      ],
+      "bookId": "hebrews",
+      "book": "Hebrews",
+      "section": "general",
+      "topics": [
+        "faith"
       ]
     },
     {
@@ -869,22 +2359,83 @@
           "label": "If you lack wisdom, ask God",
           "weight": 1,
           "required": true,
-          "phrases": [["ask", "god", "wisdom"], ["lack", "wisdom", "ask"], ["need", "wisdom", "ask"]]
+          "phrases": [
+            [
+              "ask",
+              "god",
+              "wisdom"
+            ],
+            [
+              "lack",
+              "wisdom",
+              "ask"
+            ],
+            [
+              "need",
+              "wisdom",
+              "ask"
+            ]
+          ]
         },
         {
           "id": "liberally",
           "label": "God gives generously",
           "weight": 1,
           "required": true,
-          "phrases": [["gives", "liberally"], ["gives", "generously"], ["gives", "freely"], ["giveth", "liberally"]]
+          "phrases": [
+            [
+              "gives",
+              "liberally"
+            ],
+            [
+              "gives",
+              "generously"
+            ],
+            [
+              "gives",
+              "freely"
+            ],
+            [
+              "giveth",
+              "liberally"
+            ]
+          ]
         },
         {
           "id": "upbraideth-not",
           "label": "And does not rebuke you for asking",
           "weight": 1,
           "required": true,
-          "phrases": [["not", "upbraid"], ["not", "rebuke"], ["not", "scold"], ["without", "reproach"], ["upbraids", "not"]]
+          "phrases": [
+            [
+              "not",
+              "upbraid"
+            ],
+            [
+              "not",
+              "rebuke"
+            ],
+            [
+              "not",
+              "scold"
+            ],
+            [
+              "without",
+              "reproach"
+            ],
+            [
+              "upbraids",
+              "not"
+            ]
+          ]
         }
+      ],
+      "bookId": "james",
+      "book": "James",
+      "section": "general",
+      "topics": [
+        "wisdom",
+        "prayer"
       ]
     },
     {
@@ -901,22 +2452,70 @@
           "label": "If we confess our sins",
           "weight": 1,
           "required": true,
-          "phrases": [["confess", "sins"], ["confess", "sin"]]
+          "phrases": [
+            [
+              "confess",
+              "sins"
+            ],
+            [
+              "confess",
+              "sin"
+            ]
+          ]
         },
         {
           "id": "forgive",
           "label": "He is faithful and just to forgive us",
           "weight": 1,
           "required": true,
-          "phrases": [["faithful", "forgive"], ["just", "forgive"], ["forgive", "sins"]]
+          "phrases": [
+            [
+              "faithful",
+              "forgive"
+            ],
+            [
+              "just",
+              "forgive"
+            ],
+            [
+              "forgive",
+              "sins"
+            ]
+          ]
         },
         {
           "id": "cleanse",
           "label": "And to cleanse us from all unrighteousness",
           "weight": 1,
           "required": true,
-          "phrases": [["cleanse", "unrighteousness"], ["cleanse", "sin"], ["purify", "unrighteousness"], ["clean", "all", "unrighteousness"]]
+          "phrases": [
+            [
+              "cleanse",
+              "unrighteousness"
+            ],
+            [
+              "cleanse",
+              "sin"
+            ],
+            [
+              "purify",
+              "unrighteousness"
+            ],
+            [
+              "clean",
+              "all",
+              "unrighteousness"
+            ]
+          ]
         }
+      ],
+      "bookId": "1-john",
+      "book": "1 John",
+      "section": "general",
+      "topics": [
+        "repentance",
+        "character",
+        "salvation"
       ]
     },
     {
@@ -933,23 +2532,84 @@
           "label": "Be strong and courageous",
           "weight": 1,
           "required": true,
-          "phrases": [["strong", "courage"], ["strong", "courageous"], ["good", "courage"]]
+          "phrases": [
+            [
+              "strong",
+              "courage"
+            ],
+            [
+              "strong",
+              "courageous"
+            ],
+            [
+              "good",
+              "courage"
+            ]
+          ]
         },
         {
           "id": "not-afraid",
           "label": "Do not be afraid or dismayed",
           "weight": 1,
           "required": true,
-          "phrases": [["not", "afraid"], ["not", "fear"], ["not", "dismayed"], ["not", "discouraged"]],
-          "unnegatedStems": ["afraid", "dismayed"]
+          "phrases": [
+            [
+              "not",
+              "afraid"
+            ],
+            [
+              "not",
+              "fear"
+            ],
+            [
+              "not",
+              "dismayed"
+            ],
+            [
+              "not",
+              "discouraged"
+            ]
+          ],
+          "unnegatedStems": [
+            "afraid",
+            "dismayed"
+          ]
         },
         {
           "id": "god-with",
           "label": "The LORD your God is with you wherever you go",
           "weight": 1.2,
           "required": true,
-          "phrases": [["god", "with", "you"], ["lord", "with", "you"], ["god", "wherever", "go"], ["god", "with", "thee"]]
+          "phrases": [
+            [
+              "god",
+              "with",
+              "you"
+            ],
+            [
+              "lord",
+              "with",
+              "you"
+            ],
+            [
+              "god",
+              "wherever",
+              "go"
+            ],
+            [
+              "god",
+              "with",
+              "thee"
+            ]
+          ]
         }
+      ],
+      "bookId": "joshua",
+      "book": "Joshua",
+      "section": "history",
+      "topics": [
+        "courage",
+        "faith"
       ]
     },
     {
@@ -966,15 +2626,51 @@
           "label": "In the beginning God created",
           "weight": 1,
           "required": true,
-          "phrases": [["beginning", "god", "created"], ["beginning", "god", "made"], ["god", "created", "beginning"]]
+          "phrases": [
+            [
+              "beginning",
+              "god",
+              "created"
+            ],
+            [
+              "beginning",
+              "god",
+              "made"
+            ],
+            [
+              "god",
+              "created",
+              "beginning"
+            ]
+          ]
         },
         {
           "id": "heaven-earth",
           "label": "The heaven and the earth",
           "weight": 1,
           "required": true,
-          "phrases": [["heaven", "earth"], ["heavens", "earth"], ["sky", "earth"]]
+          "phrases": [
+            [
+              "heaven",
+              "earth"
+            ],
+            [
+              "heavens",
+              "earth"
+            ],
+            [
+              "sky",
+              "earth"
+            ]
+          ]
         }
+      ],
+      "bookId": "genesis",
+      "book": "Genesis",
+      "section": "law",
+      "topics": [
+        "creation",
+        "character"
       ]
     }
   ]

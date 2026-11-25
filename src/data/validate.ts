@@ -116,6 +116,12 @@ export function parseVersePack(value: unknown): ParseResult<VersePack> {
     }
     if (seen.has(entry.id)) return { ok: false, error: `Duplicate verse id ${entry.id}.` };
     seen.add(entry.id);
+    if (typeof entry.bookId !== "string" || typeof entry.book !== "string" || typeof entry.section !== "string") {
+      return { ok: false, error: `${entry.reference} needs a book, book id, and section.` };
+    }
+    const topics = stringList(entry.topics, `${entry.reference} topics`);
+    if (typeof topics === "string") return { ok: false, error: topics };
+    if (topics.length === 0) return { ok: false, error: `${entry.reference} needs at least one topic.` };
     if (!Array.isArray(entry.ideas) || entry.ideas.length === 0) {
       return { ok: false, error: `${entry.reference} needs key ideas.` };
     }
@@ -133,6 +139,10 @@ export function parseVersePack(value: unknown): ParseResult<VersePack> {
       text: entry.text,
       clues,
       ideas,
+      bookId: entry.bookId,
+      book: entry.book,
+      section: entry.section,
+      topics,
     });
   }
   return {

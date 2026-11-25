@@ -1,0 +1,332 @@
+{
+  "id": "kjv-acts",
+  "name": "The Open Road",
+  "translation": "KJV",
+  "source": "King James Version, public domain. Wording copied from the public-domain KJV JSON corpus at github.com/thiagobodruk/bible (cross-checked earlier against bible-api.com). No verse text was generated. A stray space before punctuation in that corpus was removed; the words were not changed.",
+  "verses": [
+    {
+      "id": "acts-1-8",
+      "reference": "Acts 1:8",
+      "text": "But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judæa, and in Samaria, and unto the uttermost part of the earth.",
+      "bookId": "acts",
+      "book": "Acts",
+      "section": "acts",
+      "topics": [
+        "spirit",
+        "church",
+        "courage"
+      ],
+      "clues": [
+        "A Acts line: ye shall receive power, after that the Holy Ghost is come.",
+        "Ye shall be witnesses unto me."
+      ],
+      "ideas": [
+        {
+          "id": "power",
+          "label": "Ye shall receive power, after that the Holy Ghost is come",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ye",
+              "shall",
+              "receive",
+              "power"
+            ]
+          ]
+        },
+        {
+          "id": "witnesses",
+          "label": "Ye shall be witnesses unto me",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ye",
+              "shall",
+              "be",
+              "witnesses"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acts-1-11",
+      "reference": "Acts 1:11",
+      "text": "Which also said, Ye men of Galilee, why stand ye gazing up into heaven? this same Jesus, which is taken up from you into heaven, shall so come in like manner as ye have seen him go into heaven.",
+      "bookId": "acts",
+      "book": "Acts",
+      "section": "acts",
+      "topics": [
+        "eternity",
+        "christ"
+      ],
+      "clues": [
+        "A Acts line: this same Jesus shall so come in like manner.",
+        "As ye have seen him go into heaven."
+      ],
+      "ideas": [
+        {
+          "id": "come",
+          "label": "This same Jesus shall so come in like manner",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "this",
+              "same",
+              "jesus",
+              "shall",
+              "so",
+              "come"
+            ]
+          ]
+        },
+        {
+          "id": "heaven",
+          "label": "As ye have seen him go into heaven",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "go",
+              "into",
+              "heaven"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acts-2-21",
+      "reference": "Acts 2:21",
+      "text": "And it shall come to pass, that whosoever shall call on the name of the Lord shall be saved.",
+      "bookId": "acts",
+      "book": "Acts",
+      "section": "acts",
+      "topics": [
+        "salvation"
+      ],
+      "clues": [
+        "A Acts line: whosoever shall call on the name of the Lord shall be saved.",
+        "Shall be saved."
+      ],
+      "ideas": [
+        {
+          "id": "call",
+          "label": "Whosoever shall call on the name of the Lord shall be saved",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whosoever",
+              "shall",
+              "call"
+            ]
+          ]
+        },
+        {
+          "id": "saved",
+          "label": "Shall be saved",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "shall",
+              "be",
+              "saved"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acts-2-38",
+      "reference": "Acts 2:38",
+      "text": "Then Peter said unto them, Repent, and be baptized every one of you in the name of Jesus Christ for the remission of sins, and ye shall receive the gift of the Holy Ghost.",
+      "bookId": "acts",
+      "book": "Acts",
+      "section": "acts",
+      "topics": [
+        "repentance",
+        "spirit",
+        "salvation"
+      ],
+      "clues": [
+        "A Acts line: repent, and be baptized.",
+        "Ye shall receive the gift of the Holy Ghost."
+      ],
+      "ideas": [
+        {
+          "id": "repent",
+          "label": "Repent, and be baptized",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "repent",
+              "and",
+              "be",
+              "baptized"
+            ]
+          ]
+        },
+        {
+          "id": "gift",
+          "label": "Ye shall receive the gift of the Holy Ghost",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "gift",
+              "of",
+              "the",
+              "holy",
+              "ghost"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acts-2-42",
+      "reference": "Acts 2:42",
+      "text": "And they continued stedfastly in the apostles' doctrine and fellowship, and in breaking of bread, and in prayers.",
+      "bookId": "acts",
+      "book": "Acts",
+      "section": "acts",
+      "topics": [
+        "church",
+        "prayer"
+      ],
+      "clues": [
+        "A Acts line: they continued stedfastly in the apostles' doctrine.",
+        "And in prayers."
+      ],
+      "ideas": [
+        {
+          "id": "apostles",
+          "label": "They continued stedfastly in the apostles' doctrine",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "apostles",
+              "doctrine"
+            ]
+          ]
+        },
+        {
+          "id": "prayers",
+          "label": "And in prayers",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "and",
+              "in",
+              "prayers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acts-4-12",
+      "reference": "Acts 4:12",
+      "text": "Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.",
+      "bookId": "acts",
+      "book": "Acts",
+      "section": "acts",
+      "topics": [
+        "salvation",
+        "christ"
+      ],
+      "clues": [
+        "A Acts line: there is none other name under heaven.",
+        "Whereby we must be saved."
+      ],
+      "ideas": [
+        {
+          "id": "name",
+          "label": "There is none other name under heaven",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "none",
+              "other",
+              "name",
+              "under",
+              "heaven"
+            ]
+          ]
+        },
+        {
+          "id": "saved",
+          "label": "Whereby we must be saved",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whereby",
+              "we",
+              "must",
+              "be",
+              "saved"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acts-16-31",
+      "reference": "Acts 16:31",
+      "text": "And they said, Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house.",
+      "bookId": "acts",
+      "book": "Acts",
+      "section": "acts",
+      "topics": [
+        "salvation",
+        "faith",
+        "christ"
+      ],
+      "clues": [
+        "A Acts line: believe on the Lord Jesus Christ, and thou shalt be saved.",
+        "And thy house."
+      ],
+      "ideas": [
+        {
+          "id": "believe",
+          "label": "Believe on the Lord Jesus Christ, and thou shalt be saved",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "believe",
+              "on",
+              "the",
+              "lord",
+              "jesus",
+              "christ"
+            ]
+          ]
+        },
+        {
+          "id": "house",
+          "label": "And thy house",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "and",
+              "thy",
+              "house"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

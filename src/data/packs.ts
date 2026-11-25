@@ -1,8 +1,31 @@
+import actsRaw from "./canon/acts.json";
+import generalRaw from "./canon/general.json";
+import gospelsRaw from "./canon/gospels.json";
+import historyRaw from "./canon/history.json";
+import lawRaw from "./canon/law.json";
+import majorRaw from "./canon/major-prophets.json";
+import minorRaw from "./canon/minor-prophets.json";
+import paulineRaw from "./canon/pauline.json";
+import revelationRaw from "./canon/revelation.json";
+import wisdomRaw from "./canon/wisdom.json";
 import contentRaw from "./content.json";
 import type { ContentPack } from "./contentTypes.ts";
 import verseRaw from "./verses.json";
 import { parseContentPack, parseVersePack, type ParseResult } from "./validate.ts";
 import type { Verse } from "../scoring/types.ts";
+
+const CANON_PACKS = [
+  lawRaw,
+  historyRaw,
+  wisdomRaw,
+  majorRaw,
+  minorRaw,
+  gospelsRaw,
+  actsRaw,
+  paulineRaw,
+  generalRaw,
+  revelationRaw,
+];
 
 function must<T>(result: ParseResult<T>): T {
   if (!result.ok) throw new Error(result.error);
@@ -10,6 +33,11 @@ function must<T>(result: ParseResult<T>): T {
 }
 
 export const builtinVersePack = must(parseVersePack(verseRaw));
+export const canonVersePacks = CANON_PACKS.map((raw) => must(parseVersePack(raw)));
+export const builtinVerses: Verse[] = canonVersePacks.reduce(
+  (verses, pack) => mergeVerses(verses, pack.verses),
+  builtinVersePack.verses,
+);
 export const builtinContentPack = must(parseContentPack(contentRaw));
 
 export function mergeVerses(base: Verse[], extra: Verse[]): Verse[] {

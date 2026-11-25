@@ -9,9 +9,10 @@ type Props = {
   onProgress: () => void;
   onTitle: () => void;
   onAbandon: () => void;
+  onOptions: () => void;
 };
 
-export function MapScreen({ run, onOpenLink, onWalk, onProgress, onTitle, onAbandon }: Props) {
+export function MapScreen({ run, onOpenLink, onWalk, onProgress, onTitle, onAbandon, onOptions }: Props) {
   const [confirmLeave, setConfirmLeave] = useState(false);
   useEffect(() => {
     document.querySelector(".map-room.is-current")?.scrollIntoView({ inline: "center", block: "nearest" });
@@ -38,7 +39,7 @@ export function MapScreen({ run, onOpenLink, onWalk, onProgress, onTitle, onAban
         <button type="button" className="btn btn-ghost" onClick={onTitle}>
           Gatehouse
         </button>
-        <p className="seed-chip">Expedition {run.seed}</p>
+        <p className="seed-chip">{run.scope ? `${run.scope.title} · ${run.seed}` : `Expedition ${run.seed}`}</p>
         <p className="seed-chip">
           Oil {run.lampOil} · Seals {run.pureSeals}
         </p>
@@ -143,6 +144,9 @@ export function MapScreen({ run, onOpenLink, onWalk, onProgress, onTitle, onAban
           <div className="puzzle-actions">
             <button type="button" className="btn btn-ghost" onClick={onProgress}>
               Verse shelf
+            </button>
+            <button type="button" className="btn btn-ghost" onClick={onOptions}>
+              Options
             </button>
             {confirmLeave ? (
               <button type="button" className="btn btn-ghost" onClick={onAbandon}>

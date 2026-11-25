@@ -1,0 +1,1630 @@
+{
+  "id": "kjv-history",
+  "name": "Halls of the Kings",
+  "translation": "KJV",
+  "source": "King James Version, public domain. Wording copied from the public-domain KJV JSON corpus at github.com/thiagobodruk/bible (cross-checked earlier against bible-api.com). No verse text was generated. A stray space before punctuation in that corpus was removed; the words were not changed.",
+  "verses": [
+    {
+      "id": "joshua-1-8",
+      "reference": "Joshua 1:8",
+      "text": "This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: for then thou shalt make thy way prosperous, and then thou shalt have good success.",
+      "bookId": "joshua",
+      "book": "Joshua",
+      "section": "history",
+      "topics": [
+        "scripture",
+        "wisdom"
+      ],
+      "clues": [
+        "A Joshua line: this book of the law shall not depart.",
+        "Then thou shalt have good success."
+      ],
+      "ideas": [
+        {
+          "id": "book",
+          "label": "This book of the law shall not depart",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "book",
+              "of",
+              "the",
+              "law"
+            ]
+          ]
+        },
+        {
+          "id": "prosper",
+          "label": "Then thou shalt have good success",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "good",
+              "success"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "joshua-24-15",
+      "reference": "Joshua 24:15",
+      "text": "And if it seem evil unto you to serve the LORD, choose you this day whom ye will serve; whether the gods which your fathers served that were on the other side of the flood, or the gods of the Amorites, in whose land ye dwell: but as for me and my house, we will serve the LORD.",
+      "bookId": "joshua",
+      "book": "Joshua",
+      "section": "history",
+      "topics": [
+        "faith",
+        "israel"
+      ],
+      "clues": [
+        "A Joshua line: choose you this day whom ye will serve.",
+        "As for me and my house, we will serve the Lord."
+      ],
+      "ideas": [
+        {
+          "id": "choose",
+          "label": "Choose you this day whom ye will serve",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "choose",
+              "you",
+              "this",
+              "day"
+            ]
+          ]
+        },
+        {
+          "id": "house",
+          "label": "As for me and my house, we will serve the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "my",
+              "house",
+              "we",
+              "will",
+              "serve"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "judges-6-12",
+      "reference": "Judges 6:12",
+      "text": "And the angel of the LORD appeared unto him, and said unto him, The LORD is with thee, thou mighty man of valour.",
+      "bookId": "judges",
+      "book": "Judges",
+      "section": "history",
+      "topics": [
+        "courage",
+        "character"
+      ],
+      "clues": [
+        "A Judges line: the Lord is with thee.",
+        "A mighty man of valour."
+      ],
+      "ideas": [
+        {
+          "id": "with",
+          "label": "The Lord is with thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "is",
+              "with",
+              "thee"
+            ]
+          ]
+        },
+        {
+          "id": "mighty",
+          "label": "A mighty man of valour",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "mighty",
+              "man",
+              "of",
+              "valour"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "judges-6-16",
+      "reference": "Judges 6:16",
+      "text": "And the LORD said unto him, Surely I will be with thee, and thou shalt smite the Midianites as one man.",
+      "bookId": "judges",
+      "book": "Judges",
+      "section": "history",
+      "topics": [
+        "courage"
+      ],
+      "clues": [
+        "A Judges line: surely I will be with thee.",
+        "You shall strike the Midianites."
+      ],
+      "ideas": [
+        {
+          "id": "surely",
+          "label": "Surely I will be with thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "surely",
+              "i",
+              "will",
+              "be",
+              "with",
+              "thee"
+            ]
+          ]
+        },
+        {
+          "id": "smite",
+          "label": "You shall strike the Midianites",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thou",
+              "shalt",
+              "smite"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "judges-21-25",
+      "reference": "Judges 21:25",
+      "text": "In those days there was no king in Israel: every man did that which was right in his own eyes.",
+      "bookId": "judges",
+      "book": "Judges",
+      "section": "history",
+      "topics": [
+        "wisdom",
+        "israel"
+      ],
+      "clues": [
+        "A Judges line: there was no king in Israel.",
+        "Every man did what was right in his own eyes."
+      ],
+      "ideas": [
+        {
+          "id": "king",
+          "label": "There was no king in Israel",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "no",
+              "king",
+              "in",
+              "israel"
+            ]
+          ]
+        },
+        {
+          "id": "right",
+          "label": "Every man did what was right in his own eyes",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "right",
+              "in",
+              "his",
+              "own",
+              "eyes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruth-1-16",
+      "reference": "Ruth 1:16",
+      "text": "And Ruth said, Intreat me not to leave thee, or to return from following after thee: for whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God:",
+      "bookId": "ruth",
+      "book": "Ruth",
+      "section": "history",
+      "topics": [
+        "faith",
+        "love"
+      ],
+      "clues": [
+        "A Ruth line: where you go, I will go.",
+        "Your people and your God will be mine."
+      ],
+      "ideas": [
+        {
+          "id": "goest",
+          "label": "Where you go, I will go",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whither",
+              "thou",
+              "goest",
+              "i",
+              "will",
+              "go"
+            ]
+          ]
+        },
+        {
+          "id": "god",
+          "label": "Your people and your God will be mine",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thy",
+              "god",
+              "my",
+              "god"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruth-2-12",
+      "reference": "Ruth 2:12",
+      "text": "The LORD recompense thy work, and a full reward be given thee of the LORD God of Israel, under whose wings thou art come to trust.",
+      "bookId": "ruth",
+      "book": "Ruth",
+      "section": "history",
+      "topics": [
+        "character",
+        "courage"
+      ],
+      "clues": [
+        "A Ruth line: the Lord repay your work.",
+        "Under whose wings you have come to trust."
+      ],
+      "ideas": [
+        {
+          "id": "reward",
+          "label": "The Lord repay your work",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "recompense"
+            ]
+          ]
+        },
+        {
+          "id": "wings",
+          "label": "Under whose wings you have come to trust",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "wings",
+              "thou",
+              "art",
+              "come",
+              "to",
+              "trust"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruth-4-14",
+      "reference": "Ruth 4:14",
+      "text": "And the women said unto Naomi, Blessed be the LORD, which hath not left thee this day without a kinsman, that his name may be famous in Israel.",
+      "bookId": "ruth",
+      "book": "Ruth",
+      "section": "history",
+      "topics": [
+        "israel",
+        "character"
+      ],
+      "clues": [
+        "A Ruth line: blessed be the Lord.",
+        "He has not left you without a kinsman."
+      ],
+      "ideas": [
+        {
+          "id": "blessed",
+          "label": "Blessed be the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "blessed",
+              "be",
+              "the",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "kinsman",
+          "label": "He has not left you without a kinsman",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "left",
+              "thee",
+              "this",
+              "day",
+              "without",
+              "a",
+              "kinsman"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-2-2",
+      "reference": "1 Samuel 2:2",
+      "text": "There is none holy as the LORD: for there is none beside thee: neither is there any rock like our God.",
+      "bookId": "1-samuel",
+      "book": "1 Samuel",
+      "section": "history",
+      "topics": [
+        "character"
+      ],
+      "clues": [
+        "A 1 Samuel line: there is none holy as the Lord.",
+        "Neither is there any rock like our God."
+      ],
+      "ideas": [
+        {
+          "id": "holy",
+          "label": "There is none holy as the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "none",
+              "holy",
+              "as",
+              "the",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "rock",
+          "label": "Neither is there any rock like our God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "rock",
+              "like",
+              "our",
+              "god"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-3-10",
+      "reference": "1 Samuel 3:10",
+      "text": "And the LORD came, and stood, and called as at other times, Samuel, Samuel. Then Samuel answered, Speak; for thy servant heareth.",
+      "bookId": "1-samuel",
+      "book": "1 Samuel",
+      "section": "history",
+      "topics": [
+        "prayer",
+        "faith"
+      ],
+      "clues": [
+        "A 1 Samuel line: speak, Lord, for thy servant heareth.",
+        "The servant is listening."
+      ],
+      "ideas": [
+        {
+          "id": "speak",
+          "label": "Speak, Lord, for thy servant heareth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "speak",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "servant",
+          "label": "The servant is listening",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "servant",
+              "heareth"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-samuel-16-7",
+      "reference": "1 Samuel 16:7",
+      "text": "But the LORD said unto Samuel, Look not on his countenance, or on the height of his stature; because I have refused him: for the Lord seeth not as man seeth; for man looketh on the outward appearance, but the LORD looketh on the heart.",
+      "bookId": "1-samuel",
+      "book": "1 Samuel",
+      "section": "history",
+      "topics": [
+        "character",
+        "wisdom"
+      ],
+      "clues": [
+        "A 1 Samuel line: the Lord looks on the heart.",
+        "Man looks on the outward appearance."
+      ],
+      "ideas": [
+        {
+          "id": "looketh",
+          "label": "The Lord looks on the heart",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "looketh",
+              "on",
+              "the",
+              "heart"
+            ]
+          ]
+        },
+        {
+          "id": "appearance",
+          "label": "Man looks on the outward appearance",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "outward",
+              "appearance"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-samuel-7-22",
+      "reference": "2 Samuel 7:22",
+      "text": "Wherefore thou art great, O LORD God: for there is none like thee, neither is there any God beside thee, according to all that we have heard with our ears.",
+      "bookId": "2-samuel",
+      "book": "2 Samuel",
+      "section": "history",
+      "topics": [
+        "character",
+        "israel"
+      ],
+      "clues": [
+        "A 2 Samuel line: thou art great, O Lord God.",
+        "There is none like thee."
+      ],
+      "ideas": [
+        {
+          "id": "great",
+          "label": "Thou art great, O Lord God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thou",
+              "art",
+              "great"
+            ]
+          ]
+        },
+        {
+          "id": "none",
+          "label": "There is none like thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "neither",
+              "is",
+              "there",
+              "any",
+              "god",
+              "beside",
+              "thee"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-samuel-22-2",
+      "reference": "2 Samuel 22:2",
+      "text": "And he said, The LORD is my rock, and my fortress, and my deliverer;",
+      "bookId": "2-samuel",
+      "book": "2 Samuel",
+      "section": "history",
+      "topics": [
+        "courage",
+        "character"
+      ],
+      "clues": [
+        "A 2 Samuel line: the Lord is my rock and my fortress.",
+        "And my deliverer."
+      ],
+      "ideas": [
+        {
+          "id": "rock",
+          "label": "The Lord is my rock and my fortress",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "is",
+              "my",
+              "rock"
+            ]
+          ]
+        },
+        {
+          "id": "deliverer",
+          "label": "And my deliverer",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "my",
+              "deliverer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-samuel-22-31",
+      "reference": "2 Samuel 22:31",
+      "text": "As for God, his way is perfect; the word of the LORD is tried: he is a buckler to all them that trust in him.",
+      "bookId": "2-samuel",
+      "book": "2 Samuel",
+      "section": "history",
+      "topics": [
+        "character",
+        "scripture"
+      ],
+      "clues": [
+        "A 2 Samuel line: as for God, his way is perfect.",
+        "The word of the Lord is tried."
+      ],
+      "ideas": [
+        {
+          "id": "way",
+          "label": "As for God, his way is perfect",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "his",
+              "way",
+              "is",
+              "perfect"
+            ]
+          ]
+        },
+        {
+          "id": "word",
+          "label": "The word of the Lord is tried",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "word",
+              "of",
+              "the",
+              "lord",
+              "is",
+              "tried"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-kings-8-23",
+      "reference": "1 Kings 8:23",
+      "text": "And he said, LORD God of Israel, there is no God like thee, in heaven above, or on earth beneath, who keepest covenant and mercy with thy servants that walk before thee with all their heart:",
+      "bookId": "1-kings",
+      "book": "1 Kings",
+      "section": "history",
+      "topics": [
+        "prayer",
+        "character"
+      ],
+      "clues": [
+        "A 1 Kings line: who keepest covenant and mercy.",
+        "With servants who walk before thee."
+      ],
+      "ideas": [
+        {
+          "id": "mercy",
+          "label": "Who keepest covenant and mercy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "covenant",
+              "and",
+              "mercy"
+            ]
+          ]
+        },
+        {
+          "id": "walk",
+          "label": "With servants who walk before thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "walk",
+              "before",
+              "thee"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-kings-8-56",
+      "reference": "1 Kings 8:56",
+      "text": "Blessed be the LORD, that hath given rest unto his people Israel, according to all that he promised: there hath not failed one word of all his good promise, which he promised by the hand of Moses his servant.",
+      "bookId": "1-kings",
+      "book": "1 Kings",
+      "section": "history",
+      "topics": [
+        "character",
+        "israel"
+      ],
+      "clues": [
+        "A 1 Kings line: the Lord has given rest.",
+        "Not one word of his good promise has failed."
+      ],
+      "ideas": [
+        {
+          "id": "rest",
+          "label": "The Lord has given rest",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "hath",
+              "given",
+              "rest"
+            ]
+          ]
+        },
+        {
+          "id": "failed",
+          "label": "Not one word of his good promise has failed",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "failed",
+              "one",
+              "word"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-kings-18-21",
+      "reference": "1 Kings 18:21",
+      "text": "And Elijah came unto all the people, and said, How long halt ye between two opinions? if the LORD be God, follow him: but if Baal, then follow him. And the people answered him not a word.",
+      "bookId": "1-kings",
+      "book": "1 Kings",
+      "section": "history",
+      "topics": [
+        "faith",
+        "repentance"
+      ],
+      "clues": [
+        "A 1 Kings line: how long will you halt between two opinions.",
+        "If the Lord be God, follow him."
+      ],
+      "ideas": [
+        {
+          "id": "halt",
+          "label": "How long will you halt between two opinions",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "halt",
+              "ye",
+              "between",
+              "two",
+              "opinions"
+            ]
+          ]
+        },
+        {
+          "id": "follow",
+          "label": "If the Lord be God, follow him",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "if",
+              "the",
+              "lord",
+              "be",
+              "god",
+              "follow",
+              "him"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-kings-6-16",
+      "reference": "2 Kings 6:16",
+      "text": "And he answered, Fear not: for they that be with us are more than they that be with them.",
+      "bookId": "2-kings",
+      "book": "2 Kings",
+      "section": "history",
+      "topics": [
+        "courage",
+        "faith"
+      ],
+      "clues": [
+        "A 2 Kings line: fear not.",
+        "They that be with us are more."
+      ],
+      "ideas": [
+        {
+          "id": "fear",
+          "label": "Fear not",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fear",
+              "not"
+            ]
+          ]
+        },
+        {
+          "id": "more",
+          "label": "They that be with us are more",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "they",
+              "that",
+              "be",
+              "with",
+              "us",
+              "are",
+              "more"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-kings-19-15",
+      "reference": "2 Kings 19:15",
+      "text": "And Hezekiah prayed before the LORD, and said, O LORD God of Israel, which dwellest between the cherubims, thou art the God, even thou alone, of all the kingdoms of the earth; thou hast made heaven and earth.",
+      "bookId": "2-kings",
+      "book": "2 Kings",
+      "section": "history",
+      "topics": [
+        "prayer",
+        "character"
+      ],
+      "clues": [
+        "A 2 Kings line: thou hast made heaven and earth.",
+        "Thou art the God, even thou alone."
+      ],
+      "ideas": [
+        {
+          "id": "made",
+          "label": "Thou hast made heaven and earth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "made",
+              "heaven",
+              "and",
+              "earth"
+            ]
+          ]
+        },
+        {
+          "id": "god",
+          "label": "Thou art the God, even thou alone",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thou",
+              "art",
+              "the",
+              "god"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-kings-22-19",
+      "reference": "2 Kings 22:19",
+      "text": "Because thine heart was tender, and thou hast humbled thyself before the LORD, when thou heardest what I spake against this place, and against the inhabitants thereof, that they should become a desolation and a curse, and hast rent thy clothes, and wept before me; I also have heard thee, saith the LORD.",
+      "bookId": "2-kings",
+      "book": "2 Kings",
+      "section": "history",
+      "topics": [
+        "repentance"
+      ],
+      "clues": [
+        "A 2 Kings line: your heart was tender.",
+        "Thou hast humbled thyself before the Lord."
+      ],
+      "ideas": [
+        {
+          "id": "tender",
+          "label": "Your heart was tender",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thine",
+              "heart",
+              "was",
+              "tender"
+            ]
+          ]
+        },
+        {
+          "id": "humbled",
+          "label": "Thou hast humbled thyself before the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "humbled",
+              "thyself"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-16-11",
+      "reference": "1 Chronicles 16:11",
+      "text": "Seek the LORD and his strength, seek his face continually.",
+      "bookId": "1-chronicles",
+      "book": "1 Chronicles",
+      "section": "history",
+      "topics": [
+        "prayer",
+        "courage"
+      ],
+      "clues": [
+        "A 1 Chronicles line: seek the Lord and his strength.",
+        "Seek his face continually."
+      ],
+      "ideas": [
+        {
+          "id": "seek",
+          "label": "Seek the Lord and his strength",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "seek",
+              "the",
+              "lord",
+              "and",
+              "his",
+              "strength"
+            ]
+          ]
+        },
+        {
+          "id": "face",
+          "label": "Seek his face continually",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "seek",
+              "his",
+              "face"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-16-34",
+      "reference": "1 Chronicles 16:34",
+      "text": "O give thanks unto the LORD; for he is good; for his mercy endureth for ever.",
+      "bookId": "1-chronicles",
+      "book": "1 Chronicles",
+      "section": "history",
+      "topics": [
+        "character",
+        "love"
+      ],
+      "clues": [
+        "A 1 Chronicles line: give thanks to the Lord.",
+        "His mercy endureth for ever."
+      ],
+      "ideas": [
+        {
+          "id": "thanks",
+          "label": "Give thanks to the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "o",
+              "give",
+              "thanks"
+            ]
+          ]
+        },
+        {
+          "id": "mercy",
+          "label": "His mercy endureth for ever",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "mercy",
+              "endureth",
+              "for",
+              "ever"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-chronicles-29-11",
+      "reference": "1 Chronicles 29:11",
+      "text": "Thine, O LORD, is the greatness, and the power, and the glory, and the victory, and the majesty: for all that is in the heaven and in the earth is thine; thine is the kingdom, O LORD, and thou art exalted as head above all.",
+      "bookId": "1-chronicles",
+      "book": "1 Chronicles",
+      "section": "history",
+      "topics": [
+        "character",
+        "creation"
+      ],
+      "clues": [
+        "A 1 Chronicles line: thine is the greatness and the power.",
+        "Thine is the kingdom."
+      ],
+      "ideas": [
+        {
+          "id": "thine",
+          "label": "Thine is the greatness and the power",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thine",
+              "o",
+              "lord",
+              "is",
+              "the",
+              "greatness"
+            ]
+          ]
+        },
+        {
+          "id": "kingdom",
+          "label": "Thine is the kingdom",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thine",
+              "is",
+              "the",
+              "kingdom"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-chronicles-7-14",
+      "reference": "2 Chronicles 7:14",
+      "text": "If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.",
+      "bookId": "2-chronicles",
+      "book": "2 Chronicles",
+      "section": "history",
+      "topics": [
+        "prayer",
+        "repentance",
+        "israel"
+      ],
+      "clues": [
+        "A 2 Chronicles line: if my people humble themselves and pray.",
+        "Then I will forgive and heal their land."
+      ],
+      "ideas": [
+        {
+          "id": "humble",
+          "label": "If my people humble themselves and pray",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "humble",
+              "themselves",
+              "and",
+              "pray"
+            ]
+          ]
+        },
+        {
+          "id": "heal",
+          "label": "Then I will forgive and heal their land",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "forgive",
+              "their",
+              "sin",
+              "and",
+              "will",
+              "heal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-chronicles-16-9",
+      "reference": "2 Chronicles 16:9",
+      "text": "For the eyes of the LORD run to and fro throughout the whole earth, to shew himself strong in the behalf of them whose heart is perfect toward him. Herein thou hast done foolishly: therefore from henceforth thou shalt have wars.",
+      "bookId": "2-chronicles",
+      "book": "2 Chronicles",
+      "section": "history",
+      "topics": [
+        "character",
+        "courage"
+      ],
+      "clues": [
+        "A 2 Chronicles line: the eyes of the Lord run through the earth.",
+        "To show himself strong for the perfect heart."
+      ],
+      "ideas": [
+        {
+          "id": "eyes",
+          "label": "The eyes of the Lord run through the earth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "eyes",
+              "of",
+              "the",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "strong",
+          "label": "To show himself strong for the perfect heart",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "shew",
+              "himself",
+              "strong"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-chronicles-20-15",
+      "reference": "2 Chronicles 20:15",
+      "text": "And he said, Hearken ye, all Judah, and ye inhabitants of Jerusalem, and thou king Jehoshaphat, Thus saith the LORD unto you, Be not afraid nor dismayed by reason of this great multitude; for the battle is not yours, but God's.",
+      "bookId": "2-chronicles",
+      "book": "2 Chronicles",
+      "section": "history",
+      "topics": [
+        "courage",
+        "faith"
+      ],
+      "clues": [
+        "A 2 Chronicles line: the battle is not yours, but God's.",
+        "Be not afraid nor dismayed."
+      ],
+      "ideas": [
+        {
+          "id": "battle",
+          "label": "The battle is not yours, but God's",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "battle",
+              "is",
+              "not",
+              "yours",
+              "but",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "fear",
+          "label": "Be not afraid nor dismayed",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "be",
+              "not",
+              "afraid"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ezra-3-11",
+      "reference": "Ezra 3:11",
+      "text": "And they sang together by course in praising and giving thanks unto the LORD; because he is good, for his mercy endureth for ever toward Israel. And all the people shouted with a great shout, when they praised the LORD, because the foundation of the house of the LORD was laid.",
+      "bookId": "ezra",
+      "book": "Ezra",
+      "section": "history",
+      "topics": [
+        "character",
+        "israel"
+      ],
+      "clues": [
+        "A Ezra line: his mercy endureth for ever.",
+        "They praised the Lord."
+      ],
+      "ideas": [
+        {
+          "id": "mercy",
+          "label": "His mercy endureth for ever",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "mercy",
+              "endureth",
+              "for",
+              "ever"
+            ]
+          ]
+        },
+        {
+          "id": "praise",
+          "label": "They praised the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "praised",
+              "the",
+              "lord"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ezra-7-10",
+      "reference": "Ezra 7:10",
+      "text": "For Ezra had prepared his heart to seek the law of the LORD, and to do it, and to teach in Israel statutes and judgments.",
+      "bookId": "ezra",
+      "book": "Ezra",
+      "section": "history",
+      "topics": [
+        "scripture",
+        "wisdom"
+      ],
+      "clues": [
+        "A Ezra line: ezra prepared his heart to seek the law.",
+        "To seek, to do, and to teach."
+      ],
+      "ideas": [
+        {
+          "id": "prepare",
+          "label": "Ezra prepared his heart to seek the law",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "prepared",
+              "his",
+              "heart"
+            ]
+          ]
+        },
+        {
+          "id": "do",
+          "label": "To seek, to do, and to teach",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "to",
+              "do",
+              "it",
+              "and",
+              "to",
+              "teach"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ezra-8-22",
+      "reference": "Ezra 8:22",
+      "text": "For I was ashamed to require of the king a band of soldiers and horsemen to help us against the enemy in the way: because we had spoken unto the king, saying, The hand of our God is upon all them for good that seek him; but his power and his wrath is against all them that forsake him.",
+      "bookId": "ezra",
+      "book": "Ezra",
+      "section": "history",
+      "topics": [
+        "faith",
+        "prayer"
+      ],
+      "clues": [
+        "A Ezra line: the hand of our God is upon them that seek him.",
+        "For good upon them that seek him."
+      ],
+      "ideas": [
+        {
+          "id": "hand",
+          "label": "The hand of our God is upon them that seek him",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "hand",
+              "of",
+              "our",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "seek",
+          "label": "For good upon them that seek him",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "seek",
+              "him"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nehemiah-4-14",
+      "reference": "Nehemiah 4:14",
+      "text": "And I looked, and rose up, and said unto the nobles, and to the rulers, and to the rest of the people, Be not ye afraid of them: remember the Lord, which is great and terrible, and fight for your brethren, your sons, and your daughters, your wives, and your houses.",
+      "bookId": "nehemiah",
+      "book": "Nehemiah",
+      "section": "history",
+      "topics": [
+        "courage"
+      ],
+      "clues": [
+        "A Nehemiah line: fight for your families.",
+        "Remember the Lord, which is great."
+      ],
+      "ideas": [
+        {
+          "id": "fight",
+          "label": "Fight for your families",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fight",
+              "for",
+              "your",
+              "brethren"
+            ]
+          ]
+        },
+        {
+          "id": "remember",
+          "label": "Remember the Lord, which is great",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "remember",
+              "the",
+              "lord"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nehemiah-8-10",
+      "reference": "Nehemiah 8:10",
+      "text": "Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the LORD is your strength.",
+      "bookId": "nehemiah",
+      "book": "Nehemiah",
+      "section": "history",
+      "topics": [
+        "courage",
+        "character"
+      ],
+      "clues": [
+        "A Nehemiah line: the joy of the Lord is your strength.",
+        "Do not grieve."
+      ],
+      "ideas": [
+        {
+          "id": "joy",
+          "label": "The joy of the Lord is your strength",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "joy",
+              "of",
+              "the",
+              "lord",
+              "is",
+              "your",
+              "strength"
+            ]
+          ]
+        },
+        {
+          "id": "grieve",
+          "label": "Do not grieve",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "neither",
+              "be",
+              "ye",
+              "sorry"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nehemiah-9-6",
+      "reference": "Nehemiah 9:6",
+      "text": "Thou, even thou, art LORD alone; thou hast made heaven, the heaven of heavens, with all their host, the earth, and all things that are therein, the seas, and all that is therein, and thou preservest them all; and the host of heaven worshippeth thee.",
+      "bookId": "nehemiah",
+      "book": "Nehemiah",
+      "section": "history",
+      "topics": [
+        "creation",
+        "character"
+      ],
+      "clues": [
+        "A Nehemiah line: thou hast made heaven and earth.",
+        "Thou preservest them all."
+      ],
+      "ideas": [
+        {
+          "id": "made",
+          "label": "Thou hast made heaven and earth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thou",
+              "hast",
+              "made",
+              "heaven"
+            ]
+          ]
+        },
+        {
+          "id": "preserve",
+          "label": "Thou preservest them all",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thou",
+              "preservest",
+              "them",
+              "all"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esther-4-14",
+      "reference": "Esther 4:14",
+      "text": "For if thou altogether holdest thy peace at this time, then shall there enlargement and deliverance arise to the Jews from another place; but thou and thy father's house shall be destroyed: and who knoweth whether thou art come to the kingdom for such a time as this?",
+      "bookId": "esther",
+      "book": "Esther",
+      "section": "history",
+      "topics": [
+        "courage",
+        "israel"
+      ],
+      "clues": [
+        "A Esther line: for such a time as this.",
+        "If you hold your peace, deliverance will rise elsewhere."
+      ],
+      "ideas": [
+        {
+          "id": "time",
+          "label": "For such a time as this",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "come",
+              "to",
+              "the",
+              "kingdom",
+              "for",
+              "such",
+              "a",
+              "time"
+            ]
+          ]
+        },
+        {
+          "id": "hold",
+          "label": "If you hold your peace, deliverance will rise elsewhere",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holdest",
+              "thy",
+              "peace"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esther-4-16",
+      "reference": "Esther 4:16",
+      "text": "Go, gather together all the Jews that are present in Shushan, and fast ye for me, and neither eat nor drink three days, night or day: I also and my maidens will fast likewise; and so will I go in unto the king, which is not according to the law: and if I perish, I perish.",
+      "bookId": "esther",
+      "book": "Esther",
+      "section": "history",
+      "topics": [
+        "courage",
+        "prayer",
+        "faith"
+      ],
+      "clues": [
+        "A Esther line: fast for me.",
+        "If I perish, I perish."
+      ],
+      "ideas": [
+        {
+          "id": "fast",
+          "label": "Fast for me",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fast",
+              "ye",
+              "for",
+              "me"
+            ]
+          ]
+        },
+        {
+          "id": "perish",
+          "label": "If I perish, I perish",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "if",
+              "i",
+              "perish",
+              "i",
+              "perish"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esther-9-22",
+      "reference": "Esther 9:22",
+      "text": "As the days wherein the Jews rested from their enemies, and the month which was turned unto them from sorrow to joy, and from mourning into a good day: that they should make them days of feasting and joy, and of sending portions one to another, and gifts to the poor.",
+      "bookId": "esther",
+      "book": "Esther",
+      "section": "history",
+      "topics": [
+        "israel",
+        "love"
+      ],
+      "clues": [
+        "A Esther line: sorrow turned to joy.",
+        "Days of feasting and gladness."
+      ],
+      "ideas": [
+        {
+          "id": "sorrow",
+          "label": "Sorrow turned to joy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "turned",
+              "unto",
+              "them",
+              "from",
+              "sorrow",
+              "to",
+              "joy"
+            ]
+          ]
+        },
+        {
+          "id": "feast",
+          "label": "Days of feasting and gladness",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "feasting",
+              "and",
+              "joy"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

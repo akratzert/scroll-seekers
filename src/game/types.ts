@@ -82,6 +82,16 @@ export type Run = {
   pureSeals: number;
   createdAt: number;
   completed: boolean;
+  scope?: ExpeditionScope;
+};
+
+export type ExpeditionScope = {
+  mode: "road" | "shrine" | "wander";
+  title: string;
+  detail: string;
+  bookId?: string;
+  sectionId?: string;
+  topicId?: string;
 };
 
 export type GenerateInput = {
@@ -89,4 +99,5 @@ export type GenerateInput = {
   verses: Verse[];
   content: ContentPack;
   progress: Progress;
+  scope?: ExpeditionScope;
 };

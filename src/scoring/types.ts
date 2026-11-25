@@ -49,6 +49,14 @@ export type Verse = {
   /** Riddles that point at the verse without quoting it. */
   clues: string[];
   ideas: KeyIdea[];
+  /** Stable id such as "genesis" or "1-samuel". */
+  bookId: string;
+  /** Citation name, such as "Psalm" or "1 Corinthians". */
+  book: string;
+  /** Section id from the Long Road atlas. */
+  section: string;
+  /** Shrine ids this verse belongs to. A verse may stand in more than one. */
+  topics: string[];
 };
 
 export type VersePack = {

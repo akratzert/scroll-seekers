@@ -1,16 +1,30 @@
 import { useEffect, useRef, useState } from "react";
-import { builtinContentPack, builtinVersePack, loadOptionalPacks, mergeContent, mergeVerses } from "../data/packs.ts";
+import { builtinContentPack, builtinVerses, loadOptionalPacks, mergeContent, mergeVerses } from "../data/packs.ts";
 import type { Tier, Verse } from "../scoring/types.ts";
 import { generateRun } from "./generateRun.ts";
 import { applyMastery, awardFor, betterTier, type Progress } from "./mastery.ts";
 import { normalizeSeed, randomSeed } from "./rng.ts";
-import { loadProgress, loadRun, saveProgress, saveRun } from "./storage.ts";
-import type { DoorLink, Run } from "./types.ts";
+import { loadProgress, loadRun, loadSelection, saveProgress, saveRun, saveSelection } from "./storage.ts";
+import type { Selection } from "./selection.ts";
+import { setMany, setVerse } from "./selection.ts";
+import type { DoorLink, ExpeditionScope, Run } from "./types.ts";
 
-export type Screen = "title" | "map" | "door" | "progress" | "complete" | "practice";
+export type Screen =
+  | "title"
+  | "modes"
+  | "atlas"
+  | "section"
+  | "book"
+  | "shrines"
+  | "options"
+  | "map"
+  | "door"
+  | "progress"
+  | "complete"
+  | "practice";
 
 export function useGame() {
-  const [verses, setVerses] = useState<Verse[]>(builtinVersePack.verses);
+  const [verses, setVerses] = useState<Verse[]>(builtinVerses);
   const [content, setContent] = useState(builtinContentPack);
   const [progress, setProgress] = useState<Progress>(() => loadProgress());
   const [run, setRun] = useState<Run | null>(() => loadRun());
@@ -19,16 +33,22 @@ export function useGame() {
   const [practiceId, setPracticeId] = useState<string | null>(null);
   const [packNote, setPackNote] = useState<string | null>(null);
   const [shelfReturn, setShelfReturn] = useState<Screen>("title");
+  const [selection, setSelection] = useState<Selection>(() => loadSelection());
+  const [sectionId, setSectionId] = useState<string | null>(null);
+  const [bookId, setBookId] = useState<string | null>(null);
+  const [optionsReturn, setOptionsReturn] = useState<Screen>("modes");
   const progressRef = useRef(progress);
   const runRef = useRef(run);
   const versesRef = useRef(verses);
   const contentRef = useRef(content);
+  const selectionRef = useRef(selection);
 
   useEffect(() => {
     progressRef.current = progress;
     runRef.current = run;
     versesRef.current = verses;
     contentRef.current = content;
+    selectionRef.current = selection;
   });
 
   useEffect(() => {
@@ -56,18 +76,35 @@ export function useGame() {
     saveRun(next);
   }
 
-  function start(seedInput?: string) {
+  function writeSelection(next: Selection) {
+    selectionRef.current = next;
+    setSelection(next);
+    saveSelection(next);
+  }
+
+  function begin(pool: Verse[], scope: ExpeditionScope, seedInput?: string) {
+    if (pool.length === 0) return;
     const seed = normalizeSeed(seedInput) ?? randomSeed();
     const next = generateRun({
       seed,
-      verses: versesRef.current,
+      verses: pool,
       content: contentRef.current,
       progress: progressRef.current,
+      scope,
     });
     writeRun(next);
     writeProgress({ ...progressRef.current, runsStarted: progressRef.current.runsStarted + 1 });
     setActiveLinkId(null);
     setScreen("map");
+  }
+
+  function start(seedInput?: string) {
+    const off = new Set(selectionRef.current.deselected);
+    begin(
+      versesRef.current.filter((verse) => !off.has(verse.id)),
+      { mode: "wander", title: "A wander", detail: "Verses from every wing you have left switched on." },
+      seedInput,
+    );
   }
 
   function noteAttempt(linkId: string, verseId: string, tier: Tier, peeked: boolean) {
@@ -209,6 +246,45 @@ export function useGame() {
     },
     goMap() {
       setScreen("map");
+    },
+    goModes() {
+      setScreen("modes");
+    },
+    goAtlas() {
+      setScreen("atlas");
+    },
+    goShrines() {
+      setScreen("shrines");
+    },
+    openSection(id: string) {
+      setSectionId(id);
+      setScreen("section");
+    },
+    openBook(id: string) {
+      setBookId(id);
+      setScreen("book");
+    },
+    openOptions(from: Screen) {
+      setOptionsReturn(from);
+      setScreen("options");
+    },
+    closeOptions() {
+      setScreen(optionsReturn);
+    },
+    sectionId,
+    bookId,
+    selection,
+    toggleVerse(verseId: string, on: boolean) {
+      writeSelection(setVerse(selectionRef.current, verseId, on));
+    },
+    toggleMany(verseIds: string[], on: boolean) {
+      writeSelection(setMany(selectionRef.current, verseIds, on));
+    },
+    selectAll() {
+      writeSelection({ deselected: [] });
+    },
+    startPath(pool: Verse[], scope: ExpeditionScope, seedInput?: string) {
+      begin(pool, scope, seedInput);
     },
   };
 }
