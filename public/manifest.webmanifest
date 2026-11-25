@@ -1,0 +1,17 @@
+{
+  "name": "Lintel",
+  "short_name": "Lintel",
+  "description": "A lamp through a sealed library. Bible verses open the doors.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3e6d0",
+  "theme_color": "#1f4d38",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

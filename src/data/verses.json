@@ -1,0 +1,981 @@
+{
+  "id": "kjv-starter",
+  "name": "Lamp verses",
+  "translation": "KJV",
+  "source": "King James Version, public domain. Wording checked on 25 November 2026 against bible-api.com (translation=kjv) and the public-domain KJV corpus at github.com/thiagobodruk/bible. Citations use traditional short names (Psalm, not Psalms). Verse text is stored, never generated.",
+  "verses": [
+    {
+      "id": "john-3-16",
+      "reference": "John 3:16",
+      "text": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
+      "clues": [
+        "A father's love, an only son, and a life that does not end.",
+        "The sentence copied more often than any other in the library. It begins with the world being loved."
+      ],
+      "ideas": [
+        {
+          "id": "loved-world",
+          "label": "God loved the world",
+          "weight": 1,
+          "required": true,
+          "phrases": [["god", "loved", "world"], ["god", "loves", "world"], ["god", "love", "world"]],
+          "negatedStems": ["love", "loved", "loves"],
+          "contradictPhrases": [["god", "hated", "world"], ["god", "hates", "world"], ["god", "hate", "world"]]
+        },
+        {
+          "id": "only-son",
+          "label": "He gave his only Son",
+          "weight": 1,
+          "required": true,
+          "phrases": [["gave", "only", "son"], ["given", "only", "son"], ["gave", "begotten", "son"], ["sent", "only", "son"], ["gave", "one", "son"]]
+        },
+        {
+          "id": "whoever-believes",
+          "label": "Whoever believes in him",
+          "weight": 1,
+          "required": true,
+          "phrases": [["whoever", "believes"], ["anyone", "believes"], ["everyone", "believes"], ["who", "believes"], ["whoever", "trusts"], ["anyone", "trusts"], ["who", "has", "faith"]]
+        },
+        {
+          "id": "not-perish",
+          "label": "They shall not perish",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["not", "perish"], ["never", "perish"], ["not", "die"], ["never", "die"]],
+          "unnegatedStems": ["perish", "die", "destroyed"]
+        },
+        {
+          "id": "everlasting-life",
+          "label": "Have everlasting life",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["everlasting", "life"], ["eternal", "life"], ["life", "forever"], ["live", "forever"]],
+          "contradictPhrases": [
+            { "sequence": ["not", "have", "life"], "notBetween": ["perish", "die", "destroyed"] },
+            { "sequence": ["not", "have", "eternal"], "notBetween": ["perish", "die", "destroyed"] },
+            { "sequence": ["not", "have", "everlasting"], "notBetween": ["perish", "die", "destroyed"] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psalm-23-1",
+      "reference": "Psalm 23:1",
+      "text": "The LORD is my shepherd; I shall not want.",
+      "clues": [
+        "A shepherd, and a sheep who lacks nothing.",
+        "The shortest picture of care in the whole house."
+      ],
+      "ideas": [
+        {
+          "id": "shepherd",
+          "label": "The LORD is my shepherd",
+          "weight": 1,
+          "required": true,
+          "phrases": [["lord", "shepherd"], ["god", "shepherd"]]
+        },
+        {
+          "id": "not-want",
+          "label": "I shall not want",
+          "weight": 1,
+          "required": true,
+          "phrases": [["not", "want"], ["not", "need"], ["lack", "nothing"], ["need", "nothing"], ["not", "lack"]]
+        }
+      ]
+    },
+    {
+      "id": "psalm-32-7",
+      "reference": "Psalm 32:7",
+      "text": "Thou art my hiding place; thou shalt preserve me from trouble; thou shalt compass me about with songs of deliverance. Selah.",
+      "clues": [
+        "A hiding place, a rescue from trouble, and songs all around.",
+        "The verse that begins the way a child says 'you are'."
+      ],
+      "ideas": [
+        {
+          "id": "hiding",
+          "label": "You are my hiding place",
+          "weight": 1,
+          "required": true,
+          "phrases": [["you", "hiding", "place"], ["hiding", "place"]]
+        },
+        {
+          "id": "preserve",
+          "label": "You preserve me from trouble",
+          "weight": 1,
+          "required": true,
+          "phrases": [["preserve", "trouble"], ["protect", "trouble"], ["keep", "from", "trouble"], ["save", "from", "trouble"]]
+        },
+        {
+          "id": "songs",
+          "label": "Songs of deliverance surround me",
+          "weight": 1,
+          "required": true,
+          "phrases": [["songs", "deliverance"], ["songs", "rescue"], ["compass", "songs"], ["surround", "songs"]]
+        }
+      ]
+    },
+    {
+      "id": "psalm-46-10",
+      "reference": "Psalm 46:10",
+      "text": "Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth.",
+      "clues": [
+        "Quiet first. Then a name. Then the whole earth lifts it.",
+        "A verse for stopping. God will be honored among the nations."
+      ],
+      "ideas": [
+        {
+          "id": "be-still",
+          "label": "Be still and know that I am God",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["still", "know", "god"], ["quiet", "know", "god"], ["be", "still", "god"]]
+        },
+        {
+          "id": "exalted",
+          "label": "God will be exalted in the earth",
+          "weight": 1,
+          "required": true,
+          "phrases": [["exalted", "earth"], ["exalted", "heathen"], ["exalted", "nations"], ["god", "exalted"], ["honored", "nations"]]
+        }
+      ]
+    },
+    {
+      "id": "psalm-56-3",
+      "reference": "Psalm 56:3",
+      "text": "What time I am afraid, I will trust in thee.",
+      "clues": [
+        "Fear shows up, and trust answers it.",
+        "A small verse for a shaky hour. It ends with trust."
+      ],
+      "ideas": [
+        {
+          "id": "afraid",
+          "label": "When I am afraid",
+          "weight": 1,
+          "required": true,
+          "phrases": [["afraid"], ["scared"], ["fear"]]
+        },
+        {
+          "id": "trust",
+          "label": "I will trust in you",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["trust", "you"], ["trust", "god"], ["trust", "lord"]]
+        }
+      ]
+    },
+    {
+      "id": "psalm-119-11",
+      "reference": "Psalm 119:11",
+      "text": "Thy word have I hid in mine heart, that I might not sin against thee.",
+      "clues": [
+        "A word hidden in the heart, so the heart will not wander.",
+        "Scripture stored like treasure, against the pull of sin."
+      ],
+      "ideas": [
+        {
+          "id": "hid-heart",
+          "label": "I have hidden your word in my heart",
+          "weight": 1,
+          "required": true,
+          "phrases": [["word", "hid", "heart"], ["word", "hidden", "heart"], ["word", "treasured", "heart"], ["word", "stored", "heart"]]
+        },
+        {
+          "id": "not-sin",
+          "label": "That I might not sin against you",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["not", "sin"], ["might", "not", "sin"], ["avoid", "sin"]],
+          "unnegatedStems": ["sin", "sins"]
+        }
+      ]
+    },
+    {
+      "id": "psalm-119-105",
+      "reference": "Psalm 119:105",
+      "text": "Thy word is a lamp unto my feet, and a light unto my path.",
+      "clues": [
+        "A lamp at the feet and a light on the path. The fuel is a word.",
+        "The verse this whole house is named for, almost."
+      ],
+      "ideas": [
+        {
+          "id": "lamp-feet",
+          "label": "Your word is a lamp to my feet",
+          "weight": 1,
+          "required": true,
+          "phrases": [["word", "lamp", "feet"], ["word", "lamp", "foot"]]
+        },
+        {
+          "id": "light-path",
+          "label": "A light to my path",
+          "weight": 1,
+          "required": true,
+          "phrases": [["light", "path"], ["light", "way"], ["word", "light", "path"]]
+        }
+      ]
+    },
+    {
+      "id": "proverbs-3-5-6",
+      "reference": "Proverbs 3:5-6",
+      "text": "Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths.",
+      "clues": [
+        "Whole-heart trust, and a warning not to lean on your own understanding.",
+        "Acknowledge him on every path, and the paths are made straight."
+      ],
+      "ideas": [
+        {
+          "id": "trust-heart",
+          "label": "Trust in the LORD with all your heart",
+          "weight": 1,
+          "required": true,
+          "phrases": [["trust", "lord", "heart"], ["trust", "god", "heart"]]
+        },
+        {
+          "id": "not-lean",
+          "label": "Do not lean on your own understanding",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["not", "lean", "understanding"], ["not", "rely", "understanding"], ["not", "depend", "understanding"]],
+          "unnegatedStems": ["lean"]
+        },
+        {
+          "id": "acknowledge",
+          "label": "In all your ways acknowledge him",
+          "weight": 1,
+          "required": true,
+          "phrases": [["ways", "acknowledge"], ["acknowledge", "him"], ["everything", "acknowledge"]]
+        },
+        {
+          "id": "direct-paths",
+          "label": "He will direct your paths",
+          "weight": 1,
+          "required": true,
+          "phrases": [["direct", "paths"], ["direct", "path"], ["guide", "paths"], ["make", "paths", "straight"], ["paths", "straight"]]
+        }
+      ]
+    },
+    {
+      "id": "isaiah-40-31",
+      "reference": "Isaiah 40:31",
+      "text": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.",
+      "clues": [
+        "Waiting, then wings, then a run that does not tire.",
+        "Eagles, and a walk that does not faint. The strength is renewed."
+      ],
+      "ideas": [
+        {
+          "id": "wait-strength",
+          "label": "Those who wait on the LORD renew their strength",
+          "weight": 1,
+          "required": true,
+          "phrases": [["wait", "lord", "strength"], ["wait", "god", "strength"], ["hope", "lord", "renew"], ["wait", "renew", "strength"]]
+        },
+        {
+          "id": "wings",
+          "label": "They mount up with wings like eagles",
+          "weight": 1,
+          "required": true,
+          "phrases": [["wings", "eagles"], ["soar", "eagles"], ["mount", "wings"]]
+        },
+        {
+          "id": "not-weary",
+          "label": "They run and are not weary",
+          "weight": 1,
+          "required": true,
+          "phrases": [["run", "not", "weary"], ["run", "not", "tired"]],
+          "unnegatedStems": ["weary"]
+        },
+        {
+          "id": "not-faint",
+          "label": "They walk and do not faint",
+          "weight": 1,
+          "required": true,
+          "phrases": [["walk", "not", "faint"], ["walk", "not", "fail"]],
+          "unnegatedStems": ["faint"]
+        }
+      ]
+    },
+    {
+      "id": "isaiah-41-10",
+      "reference": "Isaiah 41:10",
+      "text": "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness.",
+      "clues": [
+        "Do not fear. The speaker is with you, and is your God.",
+        "Three helps in a row: strengthen, help, uphold."
+      ],
+      "ideas": [
+        {
+          "id": "fear-not",
+          "label": "Do not fear",
+          "weight": 1,
+          "required": true,
+          "phrases": [["not", "fear"], ["not", "afraid"], ["do", "not", "fear"]],
+          "unnegatedStems": ["fear"]
+        },
+        {
+          "id": "with-you",
+          "label": "I am with you",
+          "weight": 1,
+          "required": true,
+          "phrases": [["i", "am", "with", "you"], ["god", "with", "you"], ["i", "am", "with", "thee"]]
+        },
+        {
+          "id": "your-god",
+          "label": "I am your God",
+          "weight": 1,
+          "required": true,
+          "phrases": [["i", "am", "your", "god"], ["i", "am", "thy", "god"], ["am", "your", "god"]]
+        },
+        {
+          "id": "strengthen-help",
+          "label": "I will strengthen, help, and uphold you",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["strengthen", "help", "uphold"], ["strengthen", "help", "hold"], ["strengthen", "help", "support"]]
+        }
+      ]
+    },
+    {
+      "id": "jeremiah-29-11",
+      "reference": "Jeremiah 29:11",
+      "text": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.",
+      "clues": [
+        "The LORD knows the thoughts he thinks toward you. They are peace, not harm.",
+        "An expected end. Later Bibles say hope and a future. The carving says expected end."
+      ],
+      "ideas": [
+        {
+          "id": "knows-thoughts",
+          "label": "God knows the plans he has for you",
+          "weight": 1,
+          "required": true,
+          "phrases": [["know", "thoughts", "you"], ["know", "plans", "you"], ["lord", "plans", "you"]]
+        },
+        {
+          "id": "peace-not-evil",
+          "label": "Thoughts of peace, and not of evil",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["peace", "not", "evil"], ["peace", "not", "harm"], ["not", "harm"], ["prosper", "not", "harm"]],
+          "unnegatedStems": ["evil", "harm"]
+        },
+        {
+          "id": "expected-end",
+          "label": "To give you an expected end",
+          "weight": 1,
+          "required": true,
+          "phrases": [["expected", "end"], ["hope", "future"], ["future", "hope"]]
+        }
+      ]
+    },
+    {
+      "id": "micah-6-8",
+      "reference": "Micah 6:8",
+      "text": "He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?",
+      "clues": [
+        "What the LORD asks is not a riddle: justice, mercy, a humble walk.",
+        "Three plain things required of a person."
+      ],
+      "ideas": [
+        {
+          "id": "shown-good",
+          "label": "The LORD has shown what is good",
+          "weight": 1,
+          "required": true,
+          "phrases": [["showed", "good"], ["shown", "good"], ["lord", "require"], ["what", "good"]]
+        },
+        {
+          "id": "justly",
+          "label": "Do justly",
+          "weight": 1,
+          "required": true,
+          "phrases": [["do", "justly"], ["do", "justice"], ["act", "justly"], ["be", "just"]]
+        },
+        {
+          "id": "mercy",
+          "label": "Love mercy",
+          "weight": 1,
+          "required": true,
+          "phrases": [["love", "mercy"], ["love", "kindness"]]
+        },
+        {
+          "id": "humbly",
+          "label": "Walk humbly with your God",
+          "weight": 1,
+          "required": true,
+          "phrases": [["walk", "humbly", "god"], ["live", "humbly", "god"], ["humble", "with", "god"]]
+        }
+      ]
+    },
+    {
+      "id": "matthew-5-16",
+      "reference": "Matthew 5:16",
+      "text": "Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.",
+      "clues": [
+        "A light, set where people can see good work, so heaven gets the praise.",
+        "Do not hide the lamp. Let it point past you."
+      ],
+      "ideas": [
+        {
+          "id": "light-shine",
+          "label": "Let your light shine before others",
+          "weight": 1,
+          "required": true,
+          "phrases": [["light", "shine"], ["light", "shine", "people"], ["let", "light", "shine"]]
+        },
+        {
+          "id": "good-works",
+          "label": "So they see your good works",
+          "weight": 1,
+          "required": true,
+          "phrases": [["see", "good", "works"], ["see", "good", "deeds"]]
+        },
+        {
+          "id": "glorify",
+          "label": "And glorify your Father in heaven",
+          "weight": 1,
+          "required": true,
+          "phrases": [["glorify", "father"], ["praise", "father"], ["glory", "father"], ["glorify", "god"]]
+        }
+      ]
+    },
+    {
+      "id": "matthew-6-33",
+      "reference": "Matthew 6:33",
+      "text": "But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.",
+      "clues": [
+        "Seek a kingdom first. The rest is added after.",
+        "God's reign and his righteousness, ahead of the other worries."
+      ],
+      "ideas": [
+        {
+          "id": "seek-first",
+          "label": "Seek first the kingdom of God",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["seek", "first", "kingdom"], ["seek", "kingdom", "god"], ["seek", "first", "god"]]
+        },
+        {
+          "id": "righteousness",
+          "label": "And his righteousness",
+          "weight": 1,
+          "required": true,
+          "phrases": [["his", "righteousness"], ["god", "righteousness"], ["and", "righteousness"]]
+        },
+        {
+          "id": "added",
+          "label": "All these things shall be added to you",
+          "weight": 1,
+          "required": true,
+          "phrases": [["things", "added"], ["these", "things", "given"], ["everything", "else", "added"], ["all", "these", "things"]]
+        }
+      ]
+    },
+    {
+      "id": "matthew-11-28",
+      "reference": "Matthew 11:28",
+      "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
+      "clues": [
+        "An invitation to the tired and the heavy laden. Rest is offered.",
+        "Come. The speaker takes the weight and gives rest."
+      ],
+      "ideas": [
+        {
+          "id": "come-weary",
+          "label": "Come to me, all who are weary and burdened",
+          "weight": 1,
+          "required": true,
+          "phrases": [["come", "me", "labor"], ["come", "heavy", "laden"], ["come", "weary"], ["come", "burdened"], ["come", "tired"]]
+        },
+        {
+          "id": "give-rest",
+          "label": "I will give you rest",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["give", "you", "rest"], ["give", "rest"], ["i", "will", "rest"]]
+        }
+      ]
+    },
+    {
+      "id": "matthew-28-19",
+      "reference": "Matthew 28:19",
+      "text": "Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:",
+      "clues": [
+        "A sending. All nations, and a baptism in a threefold name.",
+        "Father, Son, and Holy Ghost. The KJV says teach. Later Bibles say make disciples."
+      ],
+      "ideas": [
+        {
+          "id": "teach-nations",
+          "label": "Go and teach all nations",
+          "weight": 1,
+          "required": true,
+          "phrases": [["teach", "nations"], ["make", "disciples", "nations"], ["go", "teach", "nations"], ["disciples", "all", "nations"]]
+        },
+        {
+          "id": "baptize",
+          "label": "Baptizing them in the name of the Father, the Son, and the Holy Ghost",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["baptizing", "father", "son", "holy"], ["baptize", "father", "son", "spirit"], ["baptizing", "father", "son", "ghost"], ["baptize", "father", "son", "ghost"]]
+        }
+      ]
+    },
+    {
+      "id": "john-1-1",
+      "reference": "John 1:1",
+      "text": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+      "clues": [
+        "Before the beginning had a clock, the Word already was.",
+        "With God, and God. A verse that says both, on purpose."
+      ],
+      "ideas": [
+        {
+          "id": "beginning-word",
+          "label": "In the beginning was the Word",
+          "weight": 1,
+          "required": true,
+          "phrases": [["beginning", "word"]]
+        },
+        {
+          "id": "with-god",
+          "label": "The Word was with God",
+          "weight": 1,
+          "required": true,
+          "phrases": [["word", "with", "god"]]
+        },
+        {
+          "id": "was-god",
+          "label": "The Word was God",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [{ "sequence": ["word", "was", "god"], "notBetween": "with" }]
+        }
+      ]
+    },
+    {
+      "id": "john-14-6",
+      "reference": "John 14:6",
+      "text": "Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.",
+      "clues": [
+        "Three names he gives himself: way, truth, life.",
+        "No one reaches the Father except through him."
+      ],
+      "ideas": [
+        {
+          "id": "way-truth-life",
+          "label": "Jesus is the way, the truth, and the life",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["way", "truth", "life"]]
+        },
+        {
+          "id": "no-one-father",
+          "label": "No one comes to the Father except by him",
+          "weight": 1,
+          "required": true,
+          "phrases": [["no", "man", "father"], ["no", "one", "father"], ["father", "by", "me"], ["except", "through", "me"], ["only", "through", "me"]]
+        }
+      ]
+    },
+    {
+      "id": "romans-3-23",
+      "reference": "Romans 3:23",
+      "text": "For all have sinned, and come short of the glory of God;",
+      "clues": [
+        "Nobody is left out of this one. All have fallen short.",
+        "Sin, and the glory of God still out of reach."
+      ],
+      "ideas": [
+        {
+          "id": "all-sinned",
+          "label": "All have sinned",
+          "weight": 1,
+          "required": true,
+          "phrases": [["all", "sinned"], ["everyone", "sinned"], ["all", "sin"], ["everyone", "sins"]]
+        },
+        {
+          "id": "short-glory",
+          "label": "And come short of the glory of God",
+          "weight": 1,
+          "required": true,
+          "phrases": [["short", "glory"], ["fall", "short", "god"], ["come", "short", "glory"], ["short", "glory", "god"]]
+        }
+      ]
+    },
+    {
+      "id": "romans-5-8",
+      "reference": "Romans 5:8",
+      "text": "But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.",
+      "clues": [
+        "Love, shown while we were still sinners.",
+        "Christ died for us before we had cleaned ourselves up."
+      ],
+      "ideas": [
+        {
+          "id": "god-loves",
+          "label": "God shows his love toward us",
+          "weight": 1,
+          "required": true,
+          "phrases": [["god", "love", "us"], ["god", "commends", "love"], ["god", "shows", "love"], ["god", "demonstrates", "love"]]
+        },
+        {
+          "id": "while-sinners",
+          "label": "While we were still sinners",
+          "weight": 1,
+          "required": true,
+          "phrases": [["while", "sinners"], ["still", "sinners"], ["yet", "sinners"]]
+        },
+        {
+          "id": "christ-died",
+          "label": "Christ died for us",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["christ", "died"], ["jesus", "died", "us"], ["christ", "died", "for"]]
+        }
+      ]
+    },
+    {
+      "id": "romans-6-23",
+      "reference": "Romans 6:23",
+      "text": "For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.",
+      "clues": [
+        "Sin pays a wage. God gives a gift. They are not the same kind of thing.",
+        "Death on one side of the semicolon, eternal life on the other."
+      ],
+      "ideas": [
+        {
+          "id": "wages",
+          "label": "The wages of sin is death",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["wages", "sin", "death"], ["sin", "is", "death"], ["payment", "sin", "death"]]
+        },
+        {
+          "id": "gift-life",
+          "label": "The gift of God is eternal life",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["gift", "eternal", "life"], ["gift", "everlasting", "life"], ["god", "gift", "eternal", "life"]]
+        },
+        {
+          "id": "through-christ",
+          "label": "Through Jesus Christ our Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [["jesus", "christ"], ["through", "christ"], ["christ", "lord"]]
+        }
+      ]
+    },
+    {
+      "id": "romans-8-28",
+      "reference": "Romans 8:28",
+      "text": "And we know that all things work together for good to them that love God, to them who are the called according to his purpose.",
+      "clues": [
+        "All things, working together for good, for people who love God.",
+        "The called, and a purpose. Not a promise that everything feels easy."
+      ],
+      "ideas": [
+        {
+          "id": "all-things-good",
+          "label": "All things work together for good",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["all", "things", "good"], ["everything", "works", "good"], ["all", "things", "work", "good"]]
+        },
+        {
+          "id": "love-god",
+          "label": "To those who love God",
+          "weight": 1,
+          "required": true,
+          "phrases": [["love", "god"], ["who", "love", "god"]]
+        },
+        {
+          "id": "called-purpose",
+          "label": "Who are called according to his purpose",
+          "weight": 1,
+          "required": true,
+          "phrases": [["called", "purpose"], ["his", "purpose"], ["called", "according"]]
+        }
+      ]
+    },
+    {
+      "id": "2-corinthians-5-17",
+      "reference": "2 Corinthians 5:17",
+      "text": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.",
+      "clues": [
+        "In Christ, a new creature. The old things pass.",
+        "Behold is the hinge. After it, everything is become new."
+      ],
+      "ideas": [
+        {
+          "id": "in-christ",
+          "label": "If anyone is in Christ",
+          "weight": 1,
+          "required": true,
+          "phrases": [["in", "christ"], ["anyone", "christ"], ["man", "in", "christ"]]
+        },
+        {
+          "id": "new-creature",
+          "label": "He is a new creature",
+          "weight": 1,
+          "required": true,
+          "phrases": [["new", "creature"], ["new", "creation"], ["new", "person"]]
+        },
+        {
+          "id": "old-passed",
+          "label": "Old things have passed away and all things are new",
+          "weight": 1,
+          "required": true,
+          "phrases": [["old", "passed"], ["old", "gone", "new"], ["all", "things", "new"], ["passed", "away", "new"]]
+        }
+      ]
+    },
+    {
+      "id": "ephesians-2-8-9",
+      "reference": "Ephesians 2:8-9",
+      "text": "For by grace are ye saved through faith; and that not of yourselves: it is the gift of God: Not of works, lest any man should boast.",
+      "clues": [
+        "Saved by grace, through faith. The gift is not earned.",
+        "Not of works, so that boasting has nothing to stand on."
+      ],
+      "ideas": [
+        {
+          "id": "grace-faith",
+          "label": "By grace you are saved through faith",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["grace", "saved", "faith"], ["grace", "save", "faith"], ["saved", "by", "grace", "faith"]]
+        },
+        {
+          "id": "not-yourselves",
+          "label": "Not of yourselves",
+          "weight": 1,
+          "required": true,
+          "phrases": [["not", "yourselves"], ["not", "yourself"], ["not", "your", "own"], ["not", "of", "you"]]
+        },
+        {
+          "id": "gift-god",
+          "label": "It is the gift of God",
+          "weight": 1,
+          "required": true,
+          "phrases": [["gift", "god"], ["god", "gift"]]
+        },
+        {
+          "id": "not-works",
+          "label": "Not of works, so no one may boast",
+          "weight": 1,
+          "required": true,
+          "phrases": [["not", "works"], ["not", "deeds"], ["not", "works", "boast"]],
+          "unnegatedStems": ["works"]
+        }
+      ]
+    },
+    {
+      "id": "philippians-4-13",
+      "reference": "Philippians 4:13",
+      "text": "I can do all things through Christ which strengtheneth me.",
+      "clues": [
+        "All things, but not alone. The strength is Christ's.",
+        "A short beam over a door. Christ is the one who strengthens."
+      ],
+      "ideas": [
+        {
+          "id": "all-things",
+          "label": "I can do all things",
+          "weight": 1,
+          "required": true,
+          "phrases": [["do", "all", "things"], ["can", "do", "everything"], ["do", "everything"]]
+        },
+        {
+          "id": "through-christ-strength",
+          "label": "Through Christ who strengthens me",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["christ", "strengthens"], ["christ", "strengthen"], ["christ", "strength"], ["through", "christ", "strength"]]
+        }
+      ]
+    },
+    {
+      "id": "2-timothy-3-16",
+      "reference": "2 Timothy 3:16",
+      "text": "All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:",
+      "clues": [
+        "Scripture, breathed out by God, useful for a whole education.",
+        "Teaching, reproof, correction, and training in what is right."
+      ],
+      "ideas": [
+        {
+          "id": "inspired",
+          "label": "All scripture is given by inspiration of God",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["scripture", "inspiration", "god"], ["scripture", "inspired", "god"], ["scripture", "god", "breathed"], ["all", "scripture", "god"]]
+        },
+        {
+          "id": "profitable",
+          "label": "Profitable for doctrine, reproof, correction, and instruction in righteousness",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            ["doctrine", "reproof", "correction", "righteousness"],
+            ["teaching", "reproof", "correction", "righteousness"],
+            ["teaching", "rebuke", "correction", "righteousness"],
+            ["teaching", "rebuking", "correcting", "righteousness"],
+            ["doctrine", "reproof", "correction", "instruction"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hebrews-11-1",
+      "reference": "Hebrews 11:1",
+      "text": "Now faith is the substance of things hoped for, the evidence of things not seen.",
+      "clues": [
+        "Faith, defined. Hoped for, and not seen.",
+        "Substance and evidence. The verse is a definition, not a story."
+      ],
+      "ideas": [
+        {
+          "id": "hoped",
+          "label": "Faith is the substance of things hoped for",
+          "weight": 1,
+          "required": true,
+          "phrases": [["faith", "hoped"], ["faith", "hope"], ["faith", "substance"], ["faith", "confidence", "hope"]]
+        },
+        {
+          "id": "not-seen",
+          "label": "The evidence of things not seen",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["evidence", "not", "seen"], ["proof", "not", "seen"], ["assurance", "not", "seen"], ["faith", "unseen"]],
+          "unnegatedStems": ["seen"]
+        }
+      ]
+    },
+    {
+      "id": "james-1-5",
+      "reference": "James 1:5",
+      "text": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.",
+      "clues": [
+        "If wisdom is missing, ask. God gives it generously and does not scold the asking.",
+        "A verse for a person who does not know what to do next."
+      ],
+      "ideas": [
+        {
+          "id": "ask-wisdom",
+          "label": "If you lack wisdom, ask God",
+          "weight": 1,
+          "required": true,
+          "phrases": [["ask", "god", "wisdom"], ["lack", "wisdom", "ask"], ["need", "wisdom", "ask"]]
+        },
+        {
+          "id": "liberally",
+          "label": "God gives generously",
+          "weight": 1,
+          "required": true,
+          "phrases": [["gives", "liberally"], ["gives", "generously"], ["gives", "freely"], ["giveth", "liberally"]]
+        },
+        {
+          "id": "upbraideth-not",
+          "label": "And does not rebuke you for asking",
+          "weight": 1,
+          "required": true,
+          "phrases": [["not", "upbraid"], ["not", "rebuke"], ["not", "scold"], ["without", "reproach"], ["upbraids", "not"]]
+        }
+      ]
+    },
+    {
+      "id": "1-john-1-9",
+      "reference": "1 John 1:9",
+      "text": "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.",
+      "clues": [
+        "Confess, and the faithful one forgives and cleanses.",
+        "Justice and mercy in the same sentence. Sins are named, then washed."
+      ],
+      "ideas": [
+        {
+          "id": "confess",
+          "label": "If we confess our sins",
+          "weight": 1,
+          "required": true,
+          "phrases": [["confess", "sins"], ["confess", "sin"]]
+        },
+        {
+          "id": "forgive",
+          "label": "He is faithful and just to forgive us",
+          "weight": 1,
+          "required": true,
+          "phrases": [["faithful", "forgive"], ["just", "forgive"], ["forgive", "sins"]]
+        },
+        {
+          "id": "cleanse",
+          "label": "And to cleanse us from all unrighteousness",
+          "weight": 1,
+          "required": true,
+          "phrases": [["cleanse", "unrighteousness"], ["cleanse", "sin"], ["purify", "unrighteousness"], ["clean", "all", "unrighteousness"]]
+        }
+      ]
+    },
+    {
+      "id": "joshua-1-9",
+      "reference": "Joshua 1:9",
+      "text": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.",
+      "clues": [
+        "A command to be strong and brave, because God goes too.",
+        "Not afraid, not dismayed, wherever you go."
+      ],
+      "ideas": [
+        {
+          "id": "strong-courage",
+          "label": "Be strong and courageous",
+          "weight": 1,
+          "required": true,
+          "phrases": [["strong", "courage"], ["strong", "courageous"], ["good", "courage"]]
+        },
+        {
+          "id": "not-afraid",
+          "label": "Do not be afraid or dismayed",
+          "weight": 1,
+          "required": true,
+          "phrases": [["not", "afraid"], ["not", "fear"], ["not", "dismayed"], ["not", "discouraged"]],
+          "unnegatedStems": ["afraid", "dismayed"]
+        },
+        {
+          "id": "god-with",
+          "label": "The LORD your God is with you wherever you go",
+          "weight": 1.2,
+          "required": true,
+          "phrases": [["god", "with", "you"], ["lord", "with", "you"], ["god", "wherever", "go"], ["god", "with", "thee"]]
+        }
+      ]
+    },
+    {
+      "id": "genesis-1-1",
+      "reference": "Genesis 1:1",
+      "text": "In the beginning God created the heaven and the earth.",
+      "clues": [
+        "The first sentence of the library. A beginning, a maker, heaven and earth.",
+        "Before the rooms, before the lamp, God made the world."
+      ],
+      "ideas": [
+        {
+          "id": "beginning-created",
+          "label": "In the beginning God created",
+          "weight": 1,
+          "required": true,
+          "phrases": [["beginning", "god", "created"], ["beginning", "god", "made"], ["god", "created", "beginning"]]
+        },
+        {
+          "id": "heaven-earth",
+          "label": "The heaven and the earth",
+          "weight": 1,
+          "required": true,
+          "phrases": [["heaven", "earth"], ["heavens", "earth"], ["sky", "earth"]]
+        }
+      ]
+    }
+  ]
+}

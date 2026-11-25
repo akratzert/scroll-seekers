@@ -1,0 +1,115 @@
+import { useRef, useState } from "react";
+import type { Progress } from "../game/mastery.ts";
+import type { Run } from "../game/types.ts";
+import { RuinHero } from "./art.tsx";
+
+type Props = {
+  progress: Progress;
+  run: Run | null;
+  packNote: string | null;
+  verseCount: number;
+  onStart: (seed?: string) => void;
+  onContinue: () => void;
+  onProgress: () => void;
+};
+
+export function TitleScreen({ progress, run, packNote, verseCount, onStart, onContinue, onProgress }: Props) {
+  const [seed, setSeed] = useState("");
+  const dialog = useRef<HTMLDialogElement>(null);
+  const practiced = Object.values(progress.verses).filter((record) => record.attempts > 0).length;
+
+  return (
+    <div className="title-screen">
+      <p className="kicker">A family expedition</p>
+      <h1>Lintel</h1>
+      <p className="tagline">Carry a lamp through a sealed library. Every door opens by heart.</p>
+      <RuinHero />
+      <div className="title-grid">
+        <section className="panel">
+          <h2>Begin</h2>
+          <p>
+            The rooms are different each time you enter. A seed lets you walk the same ruins again, as long as your
+            verse shelf is the same.
+          </p>
+          <div className="puzzle-actions">
+            <button type="button" className="btn btn-primary" onClick={() => onStart()}>
+              New expedition
+            </button>
+            {run && (
+              <button type="button" className="btn btn-gold" onClick={onContinue}>
+                {run.completed ? "Review the last expedition" : "Continue"}
+              </button>
+            )}
+          </div>
+          <form
+            className="seed-form"
+            onSubmit={(event) => {
+              event.preventDefault();
+              onStart(seed);
+            }}
+          >
+            <label htmlFor="seed">Replay a seed</label>
+            <div className="seed-row">
+              <input
+                id="seed"
+                value={seed}
+                onChange={(event) => setSeed(event.target.value)}
+                placeholder="olive-lamp"
+                autoCapitalize="off"
+                autoCorrect="off"
+                spellCheck={false}
+              />
+              <button type="submit" className="btn btn-ghost">
+                Enter
+              </button>
+            </div>
+          </form>
+        </section>
+        <section className="panel">
+          <h2>How a door decides</h2>
+          <p>
+            Typed doors open when the meaning is intact. You may use today’s words. <em>You are</em> is the same as{" "}
+            <em>thou art</em>. Leaving out a key idea keeps the door almost shut. Saying the opposite keeps it shut.
+          </p>
+          <p>After every try, the King James line is shown. The exact line earns a pure seal. It is a gift, not a rule.</p>
+          <button type="button" className="btn btn-ghost" onClick={() => dialog.current?.showModal()}>
+            Read the full rule
+          </button>
+          <p className="quiet">
+            {verseCount} starter verses on the shelf. {practiced} practiced.
+            {progress.doorsOpened > 0 ? ` ${progress.doorsOpened} doors opened.` : ""}
+          </p>
+          <button type="button" className="btn btn-ghost" onClick={onProgress}>
+            Verse shelf
+          </button>
+          {packNote && <p className="pack-note">{packNote}</p>}
+        </section>
+      </div>
+      <footer className="site-footer">King James Version, public domain. Made for families.</footer>
+      <dialog ref={dialog} className="rules-dialog">
+        <h2>How the seals listen</h2>
+        <p>
+          Free answers — the first-letter doors, the sanctum, and practice — are judged by key ideas, not by a
+          word-for-word match. Case, punctuation, and extra spaces do not matter. Contractions are expanded, so don’t
+          is do not. Archaic words are read in modern ones: thou, thee, and ye are you; thy and thine are your; unto is
+          to; loveth is loves.
+        </p>
+        <p>
+          Each verse carries a handful of key ideas, with other ways of saying them. Small typos still count. If every
+          idea is present, the door opens. If one is missing, the seal names it and you may try again. If an idea is
+          reversed — shall perish, where the verse says shall not perish — the door stays shut.
+        </p>
+        <p>
+          Word-order doors and fill-the-gap doors are puzzles of the carving itself. A gap accepts the King James word,
+          its old or modern twin, or a close typo. Reference doors ask you to match a saying to its name.
+        </p>
+        <p>The King James text is never invented. It is read from the verse pack, and it is shown after you try.</p>
+        <form method="dialog">
+          <button type="submit" className="btn btn-primary">
+            Back to the gate
+          </button>
+        </form>
+      </dialog>
+    </div>
+  );
+}
