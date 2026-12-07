@@ -2,7 +2,6 @@ import { useRef, useState } from "react";
 import { useI18n } from "../i18n/context.tsx";
 import type { Progress } from "../game/mastery.ts";
 import type { Run } from "../game/types.ts";
-import { RuinHero } from "./art.tsx";
 
 type Props = {
   progress: Progress;
@@ -25,13 +24,19 @@ export function TitleScreen({ progress, run, packNote, verseCount, selectedCount
   const { t } = useI18n();
   const practiced = Object.values(progress.verses).filter((record) => record.attempts > 0).length;
 
+  const art = `${import.meta.env.BASE_URL}art/title-temple`;
   return (
     <div className="title-screen" data-screen="title">
+      <picture className="title-hero-frame">
+        <source srcSet={`${art}.webp`} type="image/webp" />
+        <img className="title-hero" src={`${art}.jpg`} alt="" aria-hidden="true" fetchPriority="high" />
+      </picture>
+      <div className="title-scrim" aria-hidden="true" />
+      <div className="title-foreground">
       <p className="kicker">{t("title.kicker")}</p>
       <h1>Scroll Seekers</h1>
       <p className="store-line">{t("title.store")}</p>
       <p className="tagline">{t("title.tagline")}</p>
-      <RuinHero />
       <div className="title-grid">
         <section className="panel">
           <h2>Begin</h2>
@@ -102,7 +107,8 @@ export function TitleScreen({ progress, run, packNote, verseCount, selectedCount
           {packNote && <p className="pack-note">{packNote}</p>}
         </section>
       </div>
-      <footer className="site-footer">King James Version, public domain. Made for families.</footer>
+      <footer className="site-footer">{t("title.footer")}</footer>
+      </div>
       <dialog ref={dialog} className="rules-dialog">
         <h2>How the seals listen</h2>
         <p>

@@ -96,9 +96,44 @@ p { margin: 0.4em 0 0.8em; }
   box-shadow: var(--shadow);
   padding: 1.1rem 1.15rem 1.2rem;
 }
+.title-screen {
+  position: relative;
+  isolation: isolate;
+  margin: -1.2rem -1rem 0;
+  padding: 1.6rem 1rem 2.4rem;
+  min-height: 100svh;
+  overflow: hidden;
+}
+.title-hero-frame,
+.title-hero {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.title-hero {
+  object-fit: cover;
+  object-position: 58% 50%;
+}
+.title-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(12, 8, 6, 0.82) 0%, rgba(12, 8, 6, 0.5) 32%, rgba(12, 8, 6, 0.28) 52%, rgba(12, 8, 6, 0.8) 100%);
+}
+.title-foreground { position: relative; z-index: 2; }
+.title-screen .kicker { color: #f0c56e; }
+.title-screen h1,
+.title-screen .store-line,
+.title-screen .tagline,
+.title-screen .site-footer {
+  color: #f6f1e6;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.55);
+}
 .title-grid { align-items: stretch; margin-top: 0.5rem; }
 .title-grid .panel { flex: 1 1 280px; }
-.hero-svg { width: 100%; height: auto; border-radius: 1.4rem; display: block; margin: 0.6rem 0 1rem; }
 .site-footer { margin-top: 1.4rem; color: var(--ink-soft); font-size: 0.92rem; }
 .seed-form { margin-top: 0.8rem; }
 .seed-form label { display: block; font-weight: 600; margin-bottom: 0.3rem; }

@@ -31,28 +31,3 @@ export function StoneDoor({ open, cracked }: { open: boolean; cracked: boolean }
     </svg>
   );
 }
-
-export function RuinHero() {
-  return (
-    <svg className="hero-svg" viewBox="0 0 640 300" role="img" aria-label="A sunlit stone arch with a clay lamp">
-      <rect width="640" height="300" fill="#d7e7ea" />
-      <circle cx="528" cy="62" r="32" fill="#f0c56e" />
-      <path d="M0 176c100-36 170-8 260-34 110-32 170 10 250-8 60-14 90 6 130 14v152H0z" fill="#ead9c0" />
-      <path d="M0 214c130-18 190 6 300-10 120-18 180 12 340 6v90H0z" fill="#d8c4a4" />
-      <rect x="176" y="112" width="26" height="128" rx="2" fill="#f6ecda" stroke="#6e543c" strokeWidth="3" />
-      <rect x="438" y="112" width="26" height="128" rx="2" fill="#f6ecda" stroke="#6e543c" strokeWidth="3" />
-      <path d="M176 132V118Q320 28 464 118v14" fill="#f8f1e4" stroke="#6e543c" strokeWidth="4" />
-      <path d="M214 240V146q106-70 212 0V240" fill="#cbb892" />
-      <path d="M242 240V158q78-52 156 0V240" fill="#3a2c22" opacity="0.2" />
-      <path d="M70 230c28-48 46-62 46-62" fill="none" stroke="#2f5d45" strokeWidth="4" strokeLinecap="round" />
-      <ellipse cx="78" cy="164" rx="16" ry="7" fill="#3d6b4e" />
-      <ellipse cx="96" cy="156" rx="12" ry="6" fill="#4e7d5c" />
-      <g transform="translate(486,168)">
-        <ellipse cx="34" cy="62" rx="18" ry="4" fill="rgba(70,42,18,0.16)" />
-        <path d="M6 42c2-14 16-20 28-20h8c10 0 18 4 24 12 4 6 2 14-4 16H14c-7 0-11-4-8-8z" fill="#c47a45" />
-        <path d="M14 40h36c2 4 1 8-2 10H16c-3-2-4-6-2-10z" fill="#a86434" />
-        <path className="flame" d="M34 14c4 8 0 14-4 16 8 0 14-6 12-16-4 4-7 4-8 0z" fill="#f0c56e" />
-      </g>
-    </svg>
-  );
-}
