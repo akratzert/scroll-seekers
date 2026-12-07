@@ -99,6 +99,12 @@ export async function loadOptionalPacks(): Promise<{
   let verses: Verse[] = [];
   let content: ContentPack | null = null;
 
+  // public/packs is empty unless someone drops a file in before the build.
+  // Skip the request then, so a static host does not 404 for a pack that was never shipped.
+  if (!__OPTIONAL_VERSE_PACK__ && !__OPTIONAL_CONTENT_PACK__) {
+    return { verses, content, note: null };
+  }
+
   const load = async (file: string) => {
     const path = `${import.meta.env.BASE_URL}${file}`;
     const response = await fetch(path, { cache: "no-store", signal: AbortSignal.timeout(2500) });
@@ -108,26 +114,30 @@ export async function loadOptionalPacks(): Promise<{
     return response.json() as Promise<unknown>;
   };
 
-  try {
-    const raw = await load("packs/verses.json");
-    if (raw) {
-      const parsed = parseVersePack(raw);
-      if (parsed.ok) verses = parsed.value.verses;
-      else notes.push(parsed.error);
+  if (__OPTIONAL_VERSE_PACK__) {
+    try {
+      const raw = await load("packs/verses.json");
+      if (raw) {
+        const parsed = parseVersePack(raw);
+        if (parsed.ok) verses = parsed.value.verses;
+        else notes.push(parsed.error);
+      }
+    } catch (error) {
+      if (error instanceof SyntaxError) notes.push("The optional verse pack is not valid JSON.");
     }
-  } catch (error) {
-    if (error instanceof SyntaxError) notes.push("The optional verse pack is not valid JSON.");
   }
 
-  try {
-    const raw = await load("packs/content.json");
-    if (raw) {
-      const parsed = parseContentPack(raw);
-      if (parsed.ok) content = parsed.value;
-      else notes.push(parsed.error);
+  if (__OPTIONAL_CONTENT_PACK__) {
+    try {
+      const raw = await load("packs/content.json");
+      if (raw) {
+        const parsed = parseContentPack(raw);
+        if (parsed.ok) content = parsed.value;
+        else notes.push(parsed.error);
+      }
+    } catch (error) {
+      if (error instanceof SyntaxError) notes.push("The optional content pack is not valid JSON.");
     }
-  } catch (error) {
-    if (error instanceof SyntaxError) notes.push("The optional content pack is not valid JSON.");
   }
 
   return { verses, content, note: notes[0] ?? null };
