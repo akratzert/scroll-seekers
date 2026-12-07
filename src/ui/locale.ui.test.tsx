@@ -42,11 +42,41 @@ describe("language choice", () => {
 
   it("stays in English when the device language is not supported", () => {
     localStorage.clear();
-    setNavigator("fr-FR");
+    setNavigator("it-IT");
     mount();
     expect(screen.getByText(englishTagline)).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "Choose a road" })).toBeInTheDocument();
     expect(document.documentElement.lang).toBe("en");
+  });
+
+  it("follows fr-FR, pt-BR, and a right-to-left device language", async () => {
+    localStorage.clear();
+    setNavigator("fr-FR");
+    mount();
+    expect(screen.getByRole("button", { name: "Choisis un chemin" })).toBeInTheDocument();
+    expect(document.documentElement.lang).toBe("fr");
+    expect(document.documentElement.dir).toBe("ltr");
+    cleanup();
+    localStorage.clear();
+    setNavigator("pt-BR");
+    const user = userEvent.setup({ delay: null });
+    mount();
+    expect(screen.getByText(/A Palavra de Deus será a tua luz/)).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Opções" }));
+    expect(screen.getByText(/Filho unigenito/)).toBeInTheDocument();
+    cleanup();
+    localStorage.clear();
+    setNavigator("he-IL");
+    mount();
+    expect(document.documentElement.lang).toBe("he");
+    expect(document.documentElement.dir).toBe("rtl");
+    expect(screen.getByRole("button", { name: "בחרו דרך" })).toBeInTheDocument();
+    cleanup();
+    localStorage.clear();
+    setNavigator("fa-IR");
+    mount();
+    expect(document.documentElement.dir).toBe("rtl");
+    expect(document.documentElement.lang).toBe("fa");
   });
 
   it("lets a saved choice override detection, and shows Reina-Valera 1909", async () => {

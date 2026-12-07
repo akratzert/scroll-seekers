@@ -30,6 +30,7 @@ import {
   saveTreasures,
 } from "./storage.ts";
 import { getActiveLocale } from "../i18n/active.ts";
+import { localizeContent } from "../i18n/flavor.ts";
 import { localizeVerse } from "../i18n/present.ts";
 import { addTreasure, rollTreasure } from "./treasures.ts";
 import type { DoorLink, ExpeditionScope, Run } from "./types.ts";
@@ -334,7 +335,7 @@ export function useGame() {
     const next = generateRun({
       seed,
       verses: entitled,
-      content: contentRef.current,
+      content: localizeContent(contentRef.current, locale),
       progress: progressRef.current,
       scope,
     });

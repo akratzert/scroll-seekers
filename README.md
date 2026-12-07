@@ -8,19 +8,35 @@ Scroll Seekers is a static site. It has no account, no server, and no runtime AI
 
 ## Languages
 
-The first launch follows the device language when it is one this build supports. On the web that is `navigator.languages`, then `navigator.language`, matched by the base tag (`es-MX` is Spanish). A future native wrapper can pass the same list into `detectLocale` in `src/i18n/detect.ts` (for example Capacitor `Device.getLanguageCode()`). If the language is missing or not supported yet, the game stays in English.
+The first launch follows the device language when it is one this build supports. On the web that is `navigator.languages`, then `navigator.language`. A future native wrapper can pass the same list into `detectLocale` in `src/i18n/detect.ts` (for example Capacitor `Device.getLanguageCode()`). If the language is missing or not supported yet, the game stays in English.
 
-Choosing a language in Options saves `scrollseekers.locale.v1`. That saved choice wins over detection until it is changed again.
+Supported tags: `en`, `es` (`es-MX`), `pt` (`pt-BR`), `tl` (and `fil`), `zh` / `zh-TW` / `zh-HK` / `zh-Hant` (Chinese Union Version, traditional), `zh-CN` / `zh-SG` / `zh-Hans` (the same 1919 text in simplified characters), `de`, `ru`, `fr`, `he` (and the old tag `iw`), `fa`, `ko`, `ja`. Hebrew and Persian set `dir="rtl"`.
+
+Choosing a language in Options saves `scrollseekers.locale.v1`. That saved choice wins over detection until it is changed again. The picker shows each language in its own name.
 
 To add a locale:
 
-1. Add its code to `LOCALES` in `src/i18n/detect.ts`, and teach `localeFromTag` to recognize the base language.
-2. Copy the English catalog in `src/i18n/messages.ts` and translate every key.
-3. Add place and book names in `src/i18n/names.ts`.
-4. Add a verse overlay beside `src/data/es/rv1909.json`. Each entry is keyed by the verse id already in the game, with `reference`, `book`, and `text`. Do not generate Scripture. Record the public-domain source and licence next to the file.
-5. Deuterocanonical lines for Spanish live in `src/data/es/torres-amat.json` (Félix Torres Amat, public domain). A line with no overlay stays in English, and the Charter Stones screen says so.
+1. Add its code to `LOCALES` and `LOCALE_CHOICES` in `src/i18n/detect.ts`, and teach `localeFromTag` to recognize the tag.
+2. Add a catalog in `src/i18n/catalogs/` with every key from the English catalog.
+3. Add book names. Protestant book names for the current locales are generated into `src/i18n/book-names.json`. Spanish place names stay in `src/i18n/names.ts`.
+4. Add a verse overlay in `src/data/texts/`. Each entry is keyed by the verse id already in the game, with `reference`, `book`, and `text`. Several corpora can sit behind one locale (canon, deuterocanon, creeds) in `src/i18n/present.ts`, so a later original-language mode can register another text without replacing these. Do not generate Scripture. Record the source and licence in the file.
+5. A line with no overlay stays in English. The Charter Stones screen and the Hidden Archive say so.
 
-Bible text in Spanish is the Reina-Valera 1909 (public domain), not the 1960 revision. The Hidden Archive uses Torres Amat (1823–1825, public domain). Creeds and catechisms that are not Bible verses stay in English until a public-domain Spanish text is lined up with them. The Lord’s Prayer and the Ten Commandments are Bible verses, so they use the 1909 text.
+Bible text is public domain, or, for Korean and Japanese, a text whose economic copyright has ended and which is stored unaltered:
+
+- Spanish: Reina-Valera 1909, not the 1960 revision. The Hidden Archive uses Torres Amat. The Apostles’ Creed follows Ripalda; the Nicene Creed follows the traditional Spanish of the older missals. The Athanasian Creed and the catechisms stay in English.
+- Portuguese: Almeida Revista e Corrigida, Lisbon, 1911 (`unigenito`, `aquelle`), not a later Almeida. The deuterocanon stays in English.
+- Tagalog: Ang Dating Biblia, 1905.
+- Chinese: Chinese Union Version, 1919, traditional and simplified.
+- German: Luther 1912. This module has no Apocrypha, so the Hidden Archive stays in English.
+- Russian: Synodal 1876, 66 books. The non-canonical books stay in English.
+- French: Louis Segond 1910. The deuterocanon stays in English.
+- Hebrew: Westminster Leningrad Codex for the Old Testament, and Delitzsch’s 1885 Hebrew New Testament (the edition named in the source file; a separate 1877 file was not found).
+- Persian: the 1895 Old Version.
+- Korean: 개역한글 (1961), attributed to the Korean Bible Society. The wording is not edited.
+- Japanese: the unrevised 1955 口語訳 (`盲` at John 9:25, not the later `盲人`). The Meiji 文語訳 is not used.
+
+The Lord’s Prayer and the Ten Commandments are Bible verses, so they use that locale’s Bible. Other Charter Stones stay in English until a public-domain text is lined up with the same line ids. Room descriptions are translated for Spanish. The buttons, doors, and screens are translated for every locale.
 
 ## Play
 

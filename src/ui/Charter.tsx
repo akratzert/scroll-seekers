@@ -28,7 +28,7 @@ export function CharterScreen({ items, progress, selection, fullVersion, onBack,
   const members = picked ? items.filter((item) => item.section === picked.section.id && !item.portion) : [];
   const gate = picked ? charterGate(members, selection, fullVersion) : undefined;
   const { t, locale } = useI18n();
-  const showEnglishNote = locale === "es" && items.some((item) => verseInEnglish(item, locale));
+  const showEnglishNote = locale !== "en" && items.some((item) => verseInEnglish(item, locale));
   useEscape(() => {
     if (sectionId) setSectionId(null);
     else onBack();

@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { setActiveLocale } from "./active.ts";
-import { readWebLanguage, resolveLocale, saveLocale, type LanguageSource, type Locale } from "./detect.ts";
+import { isRtl, readWebLanguage, resolveLocale, saveLocale, type LanguageSource, type Locale } from "./detect.ts";
 import { translate, type MessageKey } from "./messages.ts";
 
 type Value = {
@@ -22,6 +22,7 @@ export function LocaleProvider({ children, source }: { children: ReactNode; sour
 
   useEffect(() => {
     document.documentElement.lang = locale;
+    document.documentElement.dir = isRtl(locale) ? "rtl" : "ltr";
     const description = document.querySelector('meta[name="description"]');
     if (description) description.setAttribute("content", translate(locale, "meta.description"));
     document.title = translate(locale, "meta.title");

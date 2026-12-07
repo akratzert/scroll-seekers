@@ -1,5 +1,7 @@
 import type { DoorLink, Run } from "../game/types.ts";
 import type { Tier, Verse } from "../scoring/types.ts";
+import { fill } from "../i18n/messages.ts";
+import { useI18n } from "../i18n/context.tsx";
 import { StoneDoor } from "./art.tsx";
 import type { FeedbackView } from "./feedback.ts";
 import { BossDoor } from "./puzzles/BossDoor.tsx";
@@ -19,23 +21,24 @@ type Props = {
 };
 
 export function DoorScreen({ run, link, catalog, onBack, onAttempt, onOpen, onAdvance }: Props) {
+  const { t } = useI18n();
   const destination = run.rooms.find((room) => room.id === link.to);
   const showReference = link.puzzle.kind !== "reference-match";
-  const heading = link.role === "boss" ? "Sanctum door" : showReference ? link.verse.reference : "Name these carvings";
+  const heading = link.role === "boss" ? t("door.sanctum") : showReference ? link.verse.reference : t("door.nameCarvings");
 
   return (
     <div className="door-screen">
       <div className="screen-top">
         <button type="button" className="btn btn-ghost" onClick={onBack}>
-          Back to the map
+          {t("common.backMap")}
         </button>
-        <p className="seed-chip">Expedition {run.seed}</p>
+        <p className="seed-chip">{fill(t("door.expedition"), { seed: run.seed })}</p>
       </div>
       <div className="door-layout">
         <aside className="door-card">
           <StoneDoor open={link.solved} cracked={link.cracked && !link.solved} />
           <p className="kicker">
-            {link.role === "boss" ? "Last door" : link.role === "side" ? "Side room" : link.cracked ? "Cracked seal" : "Sealed door"}
+            {link.role === "boss" ? t("door.last") : link.role === "side" ? t("door.side") : link.cracked ? t("door.crackedSeal") : t("door.sealed")}
           </p>
           <h1>{heading}</h1>
           <p className="inscription">{link.inscription}</p>
@@ -107,7 +110,7 @@ export function DoorScreen({ run, link, catalog, onBack, onAttempt, onOpen, onAd
           )}
           {link.solved && (
             <button type="button" className="btn btn-gold" onClick={onAdvance}>
-              {link.role === "boss" ? "Step into the daylight" : `Enter ${destination?.name ?? "the next room"}`}
+              {link.role === "boss" ? t("door.daylight") : fill(t("door.enter"), { room: destination?.name ?? t("map.nextRoom") })}
             </button>
           )}
         </section>

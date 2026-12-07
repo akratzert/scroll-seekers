@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { atlas, atlasStops } from "../data/atlas.ts";
 import { useI18n } from "../i18n/context.tsx";
-import type { Locale } from "../i18n/detect.ts";
+import { LOCALE_CHOICES, type Locale } from "../i18n/detect.ts";
 import { placeName } from "../i18n/names.ts";
 import { charterAtlas } from "../data/charter.ts";
 import { isEntitled } from "../game/access.ts";
@@ -62,13 +62,12 @@ export function OptionsScreen({ verses, charter, selection, fullVersion, showDeu
           value={locale}
           onChange={(event) => setLocale(event.target.value as Locale)}
         >
-          <option value="en">{t("options.english")}</option>
-          <option value="es">{t("options.spanish")}</option>
+          {LOCALE_CHOICES.map((choice) => (
+            <option key={choice.id} value={choice.id}>{choice.name}</option>
+          ))}
         </select>
       </label>
-      <p className="lede">
-        Runs only draw from the verses you leave checked. A book, a region, or a shrine with none of its verses checked cannot be started.
-      </p>
+      <p className="lede">{t("options.lede")}</p>
       <label className="options-head">
         <input
           type="checkbox"
@@ -77,9 +76,7 @@ export function OptionsScreen({ verses, charter, selection, fullVersion, showDeu
         />
         <span>
           <strong>{t("options.deut")}</strong>
-          <span className="quiet">
-            Off unless you turn it on, so a Protestant shelf is not surprised. Catholic and Orthodox players can show The Hidden Archive. Those books are part of the full expedition.
-          </span>
+          <span className="quiet">{t("options.deutNote")}</span>
         </span>
       </label>
       {!fullVersion && (
@@ -94,11 +91,11 @@ export function OptionsScreen({ verses, charter, selection, fullVersion, showDeu
         id="verse-search"
         className="search-input"
         value={query}
-        placeholder="Reference, book, or a word from the verse"
+        placeholder={t("options.searchPlaceholder")}
         onChange={(event) => setQuery(event.target.value)}
       />
       <div className="topic-bar" aria-label="Topics">
-        <button type="button" className={topic === null ? "chip is-on" : "chip"} onClick={() => setTopic(null)}>All topics</button>
+        <button type="button" className={topic === null ? "chip is-on" : "chip"} onClick={() => setTopic(null)}>{t("options.allTopics")}</button>
         {atlas.shrines.map((shrine) => {
           const ids = verses.filter((verse) => verse.topics.includes(shrine.id)).map((verse) => verse.id);
           const state = selectionState(selection, ids);

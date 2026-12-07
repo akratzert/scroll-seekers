@@ -40,7 +40,7 @@ h3 { font-size: 1.7rem; margin: 0.2em 0; }
 p { margin: 0.4em 0 0.8em; }
 .skip {
   position: absolute;
-  left: 1rem;
+  inset-inline-start: 1rem;
   top: -4rem;
   background: var(--ink);
   color: var(--paper);
@@ -254,7 +254,7 @@ p { margin: 0.4em 0 0.8em; }
 .mode-grid, .shrine-grid, .book-path, .atlas, .verse-path { list-style: none; padding: 0; margin: 0.6rem 0 1rem; }
 .mode-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.9rem; }
 .mode-card, .atlas-stop, .book-stop, .shrine-card {
-  text-align: left;
+  text-align: start;
   width: 100%;
   background: var(--paper);
   border: 1px solid var(--paper-edge);
@@ -375,7 +375,7 @@ p { margin: 0.4em 0 0.8em; }
   border: 1px solid var(--paper-edge);
   border-radius: 1rem;
   padding: 0.8rem;
-  text-align: left;
+  text-align: start;
   width: 100%;
   min-height: 7.5rem;
 }
@@ -399,7 +399,7 @@ p { margin: 0.4em 0 0.8em; }
 }
 .stat-row strong { display: block; font-family: var(--serif); font-size: 1.8rem; }
 .stat-row span { color: var(--ink-soft); font-size: 0.85rem; }
-.upgrade-list { padding-left: 1.2rem; }
+.upgrade-list { padding-inline-start: 1.2rem; }
 .source-line { color: var(--ink-soft); font-size: 0.92rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

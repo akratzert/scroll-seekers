@@ -1,4 +1,7 @@
+import bookNames from "./book-names.json";
 import type { Locale } from "./detect.ts";
+
+const BOOKS = bookNames as Record<string, Record<string, string>>;
 
 const ES: Record<string, string> = {
   "mode:long-road": "El Camino Largo",
@@ -135,9 +138,79 @@ const TREASURE_ES: Record<string, { name: string; note: string }> = {
   manna: { name: "Vasija de maná", note: "Una vasija guardada en memoria del pan del desierto." },
 };
 
+const MORE: Partial<Record<Locale, Record<string, string>>> = {
+  pt: {
+    "mode:long-road": "O Caminho Longo", "mode:shrines": "Os Santuários", "mode:charter": "As Pedras da Carta", "mode:deuterocanon": "O Arquivo Oculto",
+    "section:deuterocanon": "O Arquivo Oculto", "section:law": "As Cinco Portas", "section:history": "Os Salões dos Reis", "section:wisdom": "Os Jardins dos Escribas",
+    "section:major-prophets": "As Grandes Atalaias", "section:minor-prophets": "As Doze Lâmpadas", "section:gospels": "Os Quatro Pórticos", "section:acts": "O Caminho Aberto",
+    "section:pauline": "O Claustro das Cartas", "section:general": "O Pórtico Partilhado", "section:revelation": "O Último Céu",
+  },
+  de: {
+    "mode:long-road": "Der lange Weg", "mode:shrines": "Die Schreine", "mode:charter": "Die Steine der Charta", "mode:deuterocanon": "Das verborgene Archiv",
+    "section:deuterocanon": "Das verborgene Archiv", "section:law": "Die fünf Tore", "section:history": "Die Säle der Könige", "section:wisdom": "Die Gärten der Schreiber",
+    "section:major-prophets": "Die großen Warten", "section:minor-prophets": "Die zwölf Lampen", "section:gospels": "Die vier Vorhallen", "section:acts": "Der offene Weg",
+    "section:pauline": "Der Kreuzgang der Briefe", "section:general": "Die gemeinsame Vorhalle", "section:revelation": "Der letzte Himmel",
+  },
+  fr: {
+    "mode:long-road": "Le long chemin", "mode:shrines": "Les sanctuaires", "mode:charter": "Les pierres de la charte", "mode:deuterocanon": "Les archives cachées",
+    "section:deuterocanon": "Les archives cachées", "section:law": "Les cinq portes", "section:history": "Les salles des rois", "section:wisdom": "Les jardins des scribes",
+    "section:major-prophets": "Les grandes vigies", "section:minor-prophets": "Les douze lampes", "section:gospels": "Les quatre porches", "section:acts": "Le chemin ouvert",
+    "section:pauline": "Le cloître des lettres", "section:general": "Le porche partagé", "section:revelation": "Le dernier ciel",
+  },
+  ru: {
+    "mode:long-road": "Долгая дорога", "mode:shrines": "Святилища", "mode:charter": "Камни хартии", "mode:deuterocanon": "Скрытый архив",
+    "section:deuterocanon": "Скрытый архив", "section:law": "Пять врат", "section:history": "Залы царей", "section:wisdom": "Сады книжников",
+    "section:major-prophets": "Великие стражи", "section:minor-prophets": "Двенадцать светильников", "section:gospels": "Четыре портика", "section:acts": "Открытая дорога",
+    "section:pauline": "Клуатр писем", "section:general": "Общий портик", "section:revelation": "Последнее небо",
+  },
+  zh: {
+    "mode:long-road": "長路", "mode:shrines": "聖所", "mode:charter": "憲章的石頭", "mode:deuterocanon": "隱密檔案",
+    "section:deuterocanon": "隱密檔案", "section:law": "五扇門", "section:history": "君王的廳", "section:wisdom": "文士的園子",
+    "section:major-prophets": "大瞭望台", "section:minor-prophets": "十二盞燈", "section:gospels": "四個門廊", "section:acts": "敞開的路",
+    "section:pauline": "書信的迴廊", "section:general": "共用的門廊", "section:revelation": "最後的天",
+  },
+  "zh-Hans": {
+    "mode:long-road": "长路", "mode:shrines": "圣所", "mode:charter": "宪章的石头", "mode:deuterocanon": "隐密档案",
+    "section:deuterocanon": "隐密档案", "section:law": "五扇门", "section:history": "君王的厅", "section:wisdom": "文士的园子",
+    "section:major-prophets": "大瞭望台", "section:minor-prophets": "十二盏灯", "section:gospels": "四个门廊", "section:acts": "敞开的路",
+    "section:pauline": "书信的回廊", "section:general": "共用的门廊", "section:revelation": "最后的天",
+  },
+  tl: {
+    "mode:long-road": "Ang Mahabang Daan", "mode:shrines": "Ang mga Dambana", "mode:charter": "Ang mga Bato ng Kasulatan", "mode:deuterocanon": "Ang Nakatagong Arkibo",
+    "section:deuterocanon": "Ang Nakatagong Arkibo", "section:law": "Ang Limang Pintuan", "section:history": "Ang mga Bulwagan ng mga Hari", "section:wisdom": "Ang mga Hardin ng mga Eskriba",
+    "section:major-prophets": "Ang mga Dakilang Bantay", "section:minor-prophets": "Ang Labindalawang Ilawan", "section:gospels": "Ang Apat na Portiko", "section:acts": "Ang Bukas na Daan",
+    "section:pauline": "Ang Klaustro ng mga Sulat", "section:general": "Ang Pinagsaluhang Portiko", "section:revelation": "Ang Huling Langit",
+  },
+  ja: {
+    "mode:long-road": "長い道", "mode:shrines": "聖所", "mode:charter": "憲章の石", "mode:deuterocanon": "隠された書庫",
+    "section:deuterocanon": "隠された書庫", "section:law": "五つの門", "section:history": "王たちの広間", "section:wisdom": "書記の庭",
+    "section:major-prophets": "大きな物見", "section:minor-prophets": "十二のともしび", "section:gospels": "四つの玄関", "section:acts": "開かれた道",
+    "section:pauline": "手紙の回廊", "section:general": "共有の玄関", "section:revelation": "最後の天",
+  },
+  ko: {
+    "mode:long-road": "긴 길", "mode:shrines": "성소들", "mode:charter": "헌장의 돌", "mode:deuterocanon": "숨은 서고",
+    "section:deuterocanon": "숨은 서고", "section:law": "다섯 문", "section:history": "왕들의 전당", "section:wisdom": "서기관의 정원",
+    "section:major-prophets": "큰 망대", "section:minor-prophets": "열두 등잔", "section:gospels": "네 주랑", "section:acts": "열린 길",
+    "section:pauline": "서신의 회랑", "section:general": "함께 쓰는 주랑", "section:revelation": "마지막 하늘",
+  },
+  he: {
+    "mode:long-road": "הדרך הארוכה", "mode:shrines": "המשכנות", "mode:charter": "אבני המגילה", "mode:deuterocanon": "הארכיון הנסתר",
+    "section:deuterocanon": "הארכיון הנסתר", "section:law": "חמישה שערים", "section:history": "אולמות המלכים", "section:wisdom": "גני הסופרים",
+    "section:major-prophets": "מגדלי התצפית", "section:minor-prophets": "שנים-עשר המנורות", "section:gospels": "ארבעה אולמות", "section:acts": "הדרך הפתוחה",
+    "section:pauline": "עזרת האיגרות", "section:general": "האולם המשותף", "section:revelation": "השמיים האחרונים",
+  },
+  fa: {
+    "mode:long-road": "راه دراز", "mode:shrines": "نیایشگاه‌ها", "mode:charter": "سنگ‌های منشور", "mode:deuterocanon": "بایگانی پنهان",
+    "section:deuterocanon": "بایگانی پنهان", "section:law": "پنج دروازه", "section:history": "تالارهای شاهان", "section:wisdom": "باغ‌های کاتبان",
+    "section:major-prophets": "دیده‌بان‌های بزرگ", "section:minor-prophets": "دوازده چراغ", "section:gospels": "چهار ایوان", "section:acts": "راه گشوده",
+    "section:pauline": "رواق نامه‌ها", "section:general": "ایوان مشترک", "section:revelation": "آسمان آخر",
+  },
+};
+
 export function placeName(locale: Locale, kind: "mode" | "section" | "shrine" | "book", id: string, fallback: string): string {
-  if (locale !== "es") return fallback;
-  return ES[`${kind}:${id}`] ?? fallback;
+  if (kind === "book" && BOOKS[locale]?.[id]) return BOOKS[locale][id]!;
+  if (locale === "es") return ES[`${kind}:${id}`] ?? fallback;
+  return MORE[locale]?.[`${kind}:${id}`] ?? fallback;
 }
 
 export function treasureCopy(locale: Locale, id: string, fallback: { name: string; note: string }): { name: string; note: string } {

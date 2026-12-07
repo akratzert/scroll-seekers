@@ -126,6 +126,9 @@ export function AtlasScreen({ verses, progress, selection, fullVersion, showDeut
                 <span>
                   <span className="kicker">{section.canon}</span>
                   <strong>{placeName(locale, "section", section.id, section.name)}</strong>
+                  {section.id === "deuterocanon" && locale !== "en" && (
+                    <span className="quiet">{t("archive.note")}</span>
+                  )}
                   <span className="quiet">
                     {gate.gate === "open"
                       ? `${stats.opened} of ${stats.total} opened · ${section.books.length} books`

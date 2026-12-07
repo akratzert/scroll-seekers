@@ -1,7 +1,9 @@
 import { useEffect, useState } from "react";
 import type { DoorLink, Run } from "../game/types.ts";
+import { fill } from "../i18n/messages.ts";
 import { ClayLamp } from "./art.tsx";
 import { useEscape } from "./useEscape.ts";
+import { useI18n } from "../i18n/context.tsx";
 
 type Props = {
   run: Run;
@@ -14,6 +16,7 @@ type Props = {
 };
 
 export function MapScreen({ run, onOpenLink, onWalk, onProgress, onTitle, onAbandon, onOptions }: Props) {
+  const { t } = useI18n();
   const [confirmLeave, setConfirmLeave] = useState(false);
   useEscape(() => {
     if (confirmLeave) setConfirmLeave(false);
@@ -118,7 +121,7 @@ export function MapScreen({ run, onOpenLink, onWalk, onProgress, onTitle, onAban
           </div>
         </div>
         <aside className="room-panel">
-          <p className="kicker">You are here</p>
+          <p className="kicker">{t("map.here")}</p>
           <h1>{here.name}</h1>
           <p>{here.description}</p>
           {run.visited.length === 1 && <p className="quest">{run.questIntro}</p>}
@@ -133,16 +136,16 @@ export function MapScreen({ run, onOpenLink, onWalk, onProgress, onTitle, onAban
                 onClick={() => (link.solved ? onWalk(link.to) : onOpenLink(link.id))}
               >
                   {link.solved
-                    ? `Open way to ${dest?.name ?? "the next room"}`
+                    ? fill(t("map.openWay"), { room: dest?.name ?? t("map.nextRoom") })
                     : link.role === "boss"
-                      ? "Face the sanctum door"
+                      ? t("map.face")
                       : link.cracked
-                        ? `Mend the cracked door to ${dest?.name ?? "the next room"}`
-                        : `Sealed door to ${dest?.name ?? "the next room"}`}
+                        ? fill(t("map.mend"), { room: dest?.name ?? t("map.nextRoom") })
+                        : fill(t("map.sealedTo"), { room: dest?.name ?? t("map.nextRoom") })}
                 </button>
               );
             })}
-            {outgoing.length === 0 && <p>This room has no further door. Walk back along the corridor.</p>}
+            {outgoing.length === 0 && <p>{t("map.noDoor")}</p>}
           </div>
           <div className="legend">
             <span>Gold edge: you are here</span>

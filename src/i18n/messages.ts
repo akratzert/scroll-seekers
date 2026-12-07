@@ -1,3 +1,4 @@
+import { extraCatalogs } from "./catalogs.ts";
 import type { Locale } from "./detect.ts";
 import type { TreasureRarity } from "../game/treasures.ts";
 
@@ -58,6 +59,8 @@ const en = {
   "upgrade.lede": "The Book of John stays open either way. The full expedition adds the other roads, when you want them.",
   "find.carry": "Carry it onward",
   "find.relicKicker": "Relic hall",
+  "find.scrollChest": "The sanctum chest held a field note.",
+  "find.scrollDoor": "Tucked beside the door.",
   "door.shut": "Door shut",
   "door.opens": "Door opens",
   "door.pure": "Pure seal",
@@ -65,7 +68,22 @@ const en = {
   "door.meaning": "The meaning holds",
   "door.almost": "Almost",
   "door.reversed": "That reverses the verse",
+  "door.expedition": "Expedition {seed}",
+  "door.sanctum": "Sanctum door",
+  "door.nameCarvings": "Name these carvings",
+  "door.last": "Last door",
+  "door.side": "Side room",
+  "door.crackedSeal": "Cracked seal",
+  "door.sealed": "Sealed door",
+  "door.daylight": "Step into the daylight",
+  "door.enter": "Enter {room}",
   "map.here": "You are here",
+  "map.sealedTo": "Sealed door to {room}",
+  "map.openWay": "Open way to {room}",
+  "map.face": "Face the sanctum door",
+  "map.mend": "Mend the cracked door to {room}",
+  "map.nextRoom": "the next room",
+  "map.noDoor": "This room has no further door. Walk back along the corridor.",
   "map.leave": "Leave expedition",
   "map.stay": "Stay",
   "map.confirmLeave": "Confirm leaving the expedition",
@@ -86,7 +104,8 @@ const en = {
   "shelf.practice": "Practice from memory",
   "practice.letters": "Show first letters",
   "practice.check": "Check the meaning",
-  "charter.note": "These stored creed and catechism lines are still in English. A public-domain Spanish text lined up with this edition is not in the build. The Lord’s Prayer and the Ten Commandments use Reina-Valera 1909 where the line is a Bible verse.",
+  "charter.note": "These stored creed and catechism lines are still in English. A public-domain translation lined up with this edition is not in the build. Bible verses on the Charter Stones use this language’s public-domain text.",
+  "archive.note": "The Hidden Archive is in the King James text.",
   "error.title": "The lamp flickered",
   "error.body": "This room failed to render. Your shelf is still saved on this device.",
   "error.relight": "Relight the lamp",
@@ -161,6 +180,8 @@ const es: Record<keyof typeof en, string> = {
   "upgrade.lede": "El Evangelio de Juan sigue abierto de todos modos. La expedición completa añade los otros caminos.",
   "find.carry": "Llévalo contigo",
   "find.relicKicker": "Sala de reliquias",
+  "find.scrollChest": "El arca del santuario guardaba una nota de campo.",
+  "find.scrollDoor": "Dejada junto a la puerta.",
   "door.shut": "Puerta cerrada",
   "door.opens": "La puerta se abre",
   "door.pure": "Sello puro",
@@ -168,7 +189,22 @@ const es: Record<keyof typeof en, string> = {
   "door.meaning": "El sentido se sostiene",
   "door.almost": "Casi",
   "door.reversed": "Eso invierte el versículo",
+  "door.expedition": "Expedición {seed}",
+  "door.sanctum": "Puerta del santuario",
+  "door.nameCarvings": "Nombra estos relieves",
+  "door.last": "Última puerta",
+  "door.side": "Sala lateral",
+  "door.crackedSeal": "Sello agrietado",
+  "door.sealed": "Puerta sellada",
+  "door.daylight": "Salir a la luz del día",
+  "door.enter": "Entrar en {room}",
   "map.here": "Estás aquí",
+  "map.sealedTo": "Puerta sellada hacia {room}",
+  "map.openWay": "Paso abierto hacia {room}",
+  "map.face": "Enfrentar la puerta del santuario",
+  "map.mend": "Reparar la puerta agrietada hacia {room}",
+  "map.nextRoom": "la sala siguiente",
+  "map.noDoor": "Esta sala no tiene otra puerta. Vuelve por el corredor.",
   "map.leave": "Dejar la expedición",
   "map.stay": "Quedarme",
   "map.confirmLeave": "Confirmar que dejo la expedición",
@@ -189,7 +225,8 @@ const es: Record<keyof typeof en, string> = {
   "shelf.practice": "Practicar de memoria",
   "practice.letters": "Mostrar las primeras letras",
   "practice.check": "Comprobar el sentido",
-  "charter.note": "Estas líneas de credos y catecismos siguen en inglés. Esta edición no trae una traducción española de dominio público alineada versículo a versículo. El Padrenuestro y los Diez Mandamientos usan la Reina-Valera 1909 cuando la línea es un versículo bíblico.",
+  "charter.note": "El Credo de los Apóstoles y el Credo Niceno están en el texto litúrgico tradicional, de dominio público. El Credo de Atanasio y los catecismos siguen en inglés: no hay en esta edición una traducción española de dominio público alineada línea a línea. El Padrenuestro y los Diez Mandamientos usan la Reina-Valera 1909.",
+  "archive.note": "El Archivo Oculto usa a Torres Amat, dominio público.",
   "error.title": "La lámpara parpadeó",
   "error.body": "Esta sala no pudo mostrarse. Tu estante sigue guardado en este dispositivo.",
   "error.relight": "Volver a encender la lámpara",
@@ -209,10 +246,14 @@ const es: Record<keyof typeof en, string> = {
 
 export type MessageKey = keyof typeof en;
 
-const catalogs: Record<Locale, Record<MessageKey, string>> = { en, es };
+const catalogs: Record<Locale, Partial<Record<MessageKey, string>>> = { en, es, ...extraCatalogs };
 
 export function translate(locale: Locale, key: MessageKey): string {
   return catalogs[locale][key] ?? en[key];
+}
+
+export function fill(template: string, values: Record<string, string>): string {
+  return template.replace(/\{(\w+)\}/g, (_, key: string) => values[key] ?? "");
 }
 
 export function rarityLine(locale: Locale, rarity: TreasureRarity): string {

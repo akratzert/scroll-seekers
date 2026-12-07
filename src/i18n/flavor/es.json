@@ -1,0 +1,182 @@
+{
+  "roomNames": [
+    "Patio de la lámpara",
+    "Archivo del olivo",
+    "Galería del cedro",
+    "Rellano del escriba",
+    "Pozo de los ecos",
+    "Escalera de pan de oro",
+    "Claustro del alfarero",
+    "Nicho de rollos",
+    "Columnata de oriente",
+    "Patio de la higuera",
+    "Sala de alabastro",
+    "Deambulatorio quieto",
+    "Sala de mapas",
+    "Paseo de la cisterna",
+    "Porche del tejedor",
+    "Patio de la estrella",
+    "Sala de tablillas",
+    "Scriptorium del norte",
+    "Terraza de la vid",
+    "Rellano del guarda",
+    "Bóveda de pergamino",
+    "Atril de piedra",
+    "Portal del alba",
+    "Paseo del ciprés",
+    "Cámara de cañas",
+    "Patio de azulejo azul",
+    "Galería de las hierbas",
+    "Claustro de poniente",
+    "Escalera de las velas",
+    "Puerta del río",
+    "Biblioteca de la cantera",
+    "Corredor de las palmas",
+    "Sala del tintero",
+    "Nave del mosaico",
+    "Puerta del pastor",
+    "Porche de la mañana"
+  ],
+  "descriptionTemplates": [
+    "La luz del sol cae por un techo roto sobre {material}. {detail}",
+    "Una {light} arde en un nicho y calienta esto: {material}. {detail}",
+    "El polvo flota sobre un suelo de {material}. {detail}",
+    "El aire huele a cedro y a tinta seca. {detail}",
+    "Los pasos se apagan sobre la piedra gastada. Una {light} hace más fáciles de creer las letras. {detail}",
+    "Alguien dejó un rollo de cuerda de medir junto a {material}. {detail}",
+    "Un mapa de costas está grabado en {material}, y los nombres se han alisado.",
+    "Lámparas de barro bordean un saliente. Una sigue tibia, como una {light}.",
+    "Se oye agua que se mueve en algún lugar bajo el suelo. {detail}",
+    "Vides talladas enmarcan una puerta que ha esperado sin prisa. {detail}",
+    "Los bancos de los lectores miran a una pared de estantes vacíos. {detail}",
+    "Letras de práctica están rayadas abajo, en {material}, a la altura de un niño.",
+    "Han entrado hojas de olivo y se han quedado en los rincones. {detail}",
+    "El techo está pintado con un cielo sencillo, desvaído hasta el color del lino.",
+    "Nichos altos guardaron tinajas. Uno conserva una tapa de cedro. {detail}",
+    "La luz de una {light} pone una barra clara sobre {material}.",
+    "La sala está tan quieta que se oye el pabilo de tu lámpara. {detail}",
+    "Las losas geométricas giran hacia la puerta, un camino para los pies y para la memoria.",
+    "Una pila de piedra tiene agua clara. La superficie apenas se mueve. {detail}",
+    "Las columnas están de dos en dos, cada una coronada con una granada tallada.",
+    "El yeso aún muestra un borde de lirios, reparado con cuidado. {detail}",
+    "Una escalera de cedro sube a un sobrado de casillas para rollos. {detail}",
+    "Bajo la mano, {material}. Alguien alisó este dintel a propósito."
+  ],
+  "materials": [
+    "caliza tibia",
+    "arenisca pálida",
+    "piedra color de miel",
+    "mármol gastado",
+    "barro apisonado",
+    "tablas de cedro",
+    "yeso azul",
+    "ladrillo encalado",
+    "tesela de mosaico",
+    "madera de olivo"
+  ],
+  "lights": [
+    "lámpara de barro",
+    "vela delgada de cera",
+    "raya de luz del día",
+    "fila de mechas de aceite",
+    "linterna con pantalla de lino",
+    "ventana de alabastro",
+    "brasa en un brasero pequeño",
+    "una mecha en un platillo"
+  ],
+  "details": [
+    "Una pluma de caña descansa sobre una pastilla de tinta seca.",
+    "Se pueden seguir las marcas del cincel con la yema del dedo.",
+    "Un recorte de lino, a modo de señal, asoma de una grieta.",
+    "Hay cuentas en carbón a lo largo de la base del muro.",
+    "Las jambas están oscurecidas por las manos de muchos visitantes.",
+    "Un montoncito de huesos de dátil está en el alféizar.",
+    "Alguien barrió, y el polvo volvió solo un poco.",
+    "Una vara de medir está marcada en codos.",
+    "El vidriado verde aún se agarra a una copa rota.",
+    "El gozne es un encaje cortado en la piedra misma.",
+    "Una línea de Escritura se ve a medias bajo un yeso posterior.",
+    "Tu lámpara hace que las letras talladas parezcan alzarse.",
+    "Una ramita de olivo está metida en una junta del muro.",
+    "Las losas del suelo se mecen, apenas, y luego se asientan."
+  ],
+  "inscriptions": [
+    "Di lo que se te confió.",
+    "La puerta escucha un sentido que conoce.",
+    "Vuelve a poner las palabras en su sitio.",
+    "Lo que recuerdas puede abrir lo que estaba sellado.",
+    "El relieve está gastado. El sentido permanece.",
+    "Ninguna fuerza moverá esta piedra. Solo un recuerdo verdadero.",
+    "El dintel lleva una promesa.",
+    "Calma la prisa. Lee con el corazón.",
+    "El sello no está airado. Está esperando.",
+    "Manos antiguas lo cortaron para que un niño pudiera aprenderlo.",
+    "Trae el versículo a casa, aunque sea con las palabras de hoy.",
+    "La sala de más allá ya está encendida.",
+    "Una puerta reparada es una manera de enseñar.",
+    "Deja la línea exacta si la tienes. Deja el sentido si tienes eso."
+  ],
+  "questIntros": [
+    "El scriptorium lleva cerrado más tiempo del que recuerdan los mapas. Cada puerta se abre por un versículo guardado en el corazón. Lleva tu lámpara. Tómate tu tiempo.",
+    "Una nota del guarda está clavada dentro del portal: Sellamos las salas con la Escritura, para que solo el paciente recorriera toda la casa.",
+    "Has venido a copiar lo que las piedras todavía saben. Aquí no hay trampa. Cada puerta cerrada es una lección que alguien amó lo bastante para tallarla.",
+    "La lluvia ha hallado los patios, pero las salas interiores están secas. Al final, un santuario guarda una última línea para que la digas.",
+    "La expedición es pequeña: una lámpara, un cuaderno y los versículos que puedes llevar sin papel. El edificio te saldrá al encuentro.",
+    "Un guía marcó esta entrada con una ramita de olivo. Si olvidas una palabra, dice la nota, guarda el sentido y vuelve a aprender las palabras.",
+    "El camino de hoy no es el de ayer. Las salas se mueven como una biblioteca que se reordena sola. Los versículos no.",
+    "Los niños aprendían estas líneas repitiendo a un maestro. Tú también puedes repetirlas, con las palabras que tienes.",
+    "Las piedras del cimiento tienen letras. Camina con cuidado. Las puertas distinguen una idea que falta de un pequeño desliz.",
+    "No estás aquí para ganar un certamen contra la roca. Estás aquí para llevar unas pocas frases verdaderas de vuelta a la luz del día.",
+    "Un libro en el portal enumera salas, no tesoros. El tesoro es salir con las palabras todavía encendidas.",
+    "El corredor huele a aceite de cedro y a polvo tibio. Adelante, la primera puerta espera sin prisa."
+  ],
+  "bossIntros": [
+    "La puerta del santuario no ofrece primeras letras en que apoyarse. Di lo que este camino te ha estado enseñando.",
+    "Las palabras de hoy son bienvenidas si el sentido se sostiene. El texto antiguo se muestra después de que lo intentes.",
+    "Esta última puerta se cortó para un corazón entero, no para una boca perfecta. La línea exacta es un regalo, si la tienes.",
+    "Aquí la lámpara arde más firme. Nada te apura.",
+    "Más allá de esta puerta el techo está abierto al cielo."
+  ],
+  "crackedLines": [
+    "Este sello ya se abrió. Una grieta lo ha atravesado. Repáralo recordando.",
+    "Ya llevaste este versículo. La puerta lo pide otra vez, con bondad.",
+    "Una puerta reparada es más fuerte. Vuelve a poner las palabras en su sitio.",
+    "El relieve conoce tu lámpara. Todavía quiere el sentido del versículo."
+  ],
+  "sideNotes": [
+    "Este nicho no es obligatorio. Es un extra quieto, si lo quieres.",
+    "Una sala lateral. El santuario esperará mientras miras.",
+    "Nada queda cerrado a tu espalda. Esta puerta es una invitación, no una exigencia."
+  ],
+  "entranceLines": [
+    "Entras fuera del resplandor. La primera sala huele a polvo tibio y a madera de olivo.",
+    "El portal está entero. Alguien ha recortado el pabilo de una lámpara y te la ha dejado.",
+    "Tu nombre no está en el libro. Tu encargo sí. Las puertas están más adentro.",
+    "La luz del día te sigue hasta el umbral, y entonces toma el relevo la lámpara."
+  ],
+  "wordLockHints": [
+    "Las palabras se han soltado del dintel. Tócalas o arrástralas hasta la línea.",
+    "Ordena las palabras dispersas, y la tranca se alzará.",
+    "Cada palabra está aquí. Solo el orden se ha extraviado."
+  ],
+  "fillGapHints": [
+    "Algunas palabras se han gastado. Restitúyelas. Valen las formas antiguas y las de hoy.",
+    "Los huecos están donde los dedos han tocado más el relieve.",
+    "Llena lo que falta. Vosotros y ustedes son la misma llave."
+  ],
+  "firstLetterHints": [
+    "Solo las primeras letras siguen nítidas. Escribe el versículo como lo recuerdas.",
+    "Una paráfrasis verdadera puede abrir esta puerta. La línea guardada se muestra después del intento.",
+    "Sigue las iniciales si las necesitas. El sello escucha el sentido."
+  ],
+  "referenceHints": [
+    "Cuatro dichos están puestos en el muro. Empareja cada uno con su nombre.",
+    "Las palabras siguen aquí. Sus nombres se han bajado y se han mezclado.",
+    "Une el relieve con la cita que se cortó para él."
+  ],
+  "bossHints": [
+    "Di el versículo de memoria. La cita está cortada sobre el sello.",
+    "Esta vez no hay andamio, salvo que pidas las primeras letras.",
+    "Un sello, y luego el siguiente, si la puerta pide dos."
+  ]
+}
