@@ -1,6 +1,6 @@
 import type { AwardEvent } from "../game/awards.ts";
 import type { ScrollEntry } from "../game/scrolls.ts";
-import type { TreasureDef } from "../game/treasures.ts";
+import { treasureFindLine, type TreasureDef } from "../game/treasures.ts";
 import { ScrollGlyph, TreasureIcon } from "./TreasureIcon.tsx";
 
 export type Notice =
@@ -14,9 +14,15 @@ type Props = {
 };
 
 export function FindOverlay({ notice, onClose }: Props) {
+  const rarity = notice.type === "treasure" ? notice.treasure.rarity : null;
   return (
     <div className="find-shade" role="presentation">
-      <div className="find-card" role="dialog" aria-modal="true" aria-labelledby="find-title">
+      <div
+        className={rarity ? `find-card rarity-frame rarity-${rarity}` : "find-card"}
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="find-title"
+      >
         {notice.type === "award" && <AwardBody event={notice.event} />}
         {notice.type === "treasure" && <TreasureBody treasure={notice.treasure} />}
         {notice.type === "scroll" && <ScrollBody scroll={notice.scroll} where={notice.where} />}
@@ -56,7 +62,7 @@ function AwardBody({ event }: { event: AwardEvent }) {
 function TreasureBody({ treasure }: { treasure: TreasureDef }) {
   return (
     <>
-      <p className="kicker">{treasure.rarity}</p>
+      <p className={`find-announce rarity-label rarity-${treasure.rarity}`}>{treasureFindLine(treasure.rarity)}</p>
       <TreasureIcon id={treasure.id} />
       <h2 id="find-title">{treasure.name}</h2>
       <p>{treasure.note}</p>

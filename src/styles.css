@@ -297,6 +297,35 @@ p { margin: 0.4em 0 0.8em; }
   box-shadow: var(--shadow);
   animation: rise 420ms ease;
 }
+.find-announce {
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  line-height: 1.3;
+  margin: 0 0 0.4rem;
+}
+.rarity-label { font-weight: 700; }
+.rarity-common { color: #6e543c; }
+.rarity-uncommon { color: #1f4d38; }
+.rarity-rare { color: #8a5a12; }
+.rarity-priceless { color: #6b4a16; }
+.rarity-frame { border: 2px solid transparent; }
+.rarity-frame.rarity-common {
+  border-color: #8a5a3a;
+  background: linear-gradient(180deg, #fff8ec, #f4e4cc);
+}
+.rarity-frame.rarity-uncommon {
+  border-color: #1f4d38;
+  box-shadow: inset 0 0 0 1px rgba(31, 77, 56, 0.28), var(--shadow);
+}
+.rarity-frame.rarity-rare {
+  border-color: #c9842a;
+  box-shadow: 0 0 0 1px #a86b22, 0 0 18px rgba(168, 107, 34, 0.45);
+}
+.rarity-frame.rarity-priceless {
+  border-color: #f0c56e;
+  background: radial-gradient(circle at 50% 0%, #fffdf8, #f3e6d0 72%);
+  box-shadow: 0 0 0 2px #f0c56e, 0 0 24px rgba(240, 197, 110, 0.8);
+}
 .find-name { font-family: var(--serif); font-size: 1.8rem; margin: 0.2rem 0 0.6rem; }
 .collection-grid {
   list-style: none;

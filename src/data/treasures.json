@@ -174,7 +174,7 @@
     {
       "id": "pearl",
       "name": "The Pearl of Great Price",
-      "rarity": "legendary",
+      "rarity": "priceless",
       "unique": true,
       "free": false,
       "reference": "Matthew 13:46",
@@ -184,7 +184,7 @@
     {
       "id": "almond",
       "name": "Almond blossom",
-      "rarity": "legendary",
+      "rarity": "priceless",
       "unique": true,
       "free": false,
       "reference": "Numbers 17:8",
@@ -194,7 +194,7 @@
     {
       "id": "jordan",
       "name": "Stone from the Jordan",
-      "rarity": "legendary",
+      "rarity": "priceless",
       "unique": true,
       "free": false,
       "reference": "Joshua 4:20",
@@ -204,7 +204,7 @@
     {
       "id": "manna",
       "name": "Jar of manna",
-      "rarity": "legendary",
+      "rarity": "priceless",
       "unique": true,
       "free": false,
       "reference": "Exodus 16:33",

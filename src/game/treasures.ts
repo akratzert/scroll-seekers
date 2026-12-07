@@ -1,7 +1,7 @@
 import catalogFile from "../data/treasures.json";
 import { makeRng } from "./rng.ts";
 
-export type TreasureRarity = "common" | "uncommon" | "rare" | "legendary";
+export type TreasureRarity = "common" | "uncommon" | "rare" | "priceless";
 export type TreasureChannel = "chest" | "door" | "boss" | "streak";
 
 export type TreasureDef = {
@@ -21,15 +21,33 @@ export type TreasureState = {
 
 type WeightRow = Record<"none" | TreasureRarity, number>;
 
-/** Chances out of the row's total. Legendary stays rare. Commons can repeat. */
+/** Chances out of the row's total. Priceless stays rare. Commons can repeat. */
 export const TREASURE_WEIGHTS: Record<TreasureChannel, WeightRow> = {
-  chest: { none: 22, common: 48, uncommon: 22, rare: 7, legendary: 1 },
-  door: { none: 58, common: 28, uncommon: 10, rare: 3, legendary: 1 },
-  boss: { none: 18, common: 32, uncommon: 28, rare: 16, legendary: 6 },
-  streak: { none: 20, common: 34, uncommon: 28, rare: 14, legendary: 4 },
+  chest: { none: 22, common: 48, uncommon: 22, rare: 7, priceless: 1 },
+  door: { none: 58, common: 28, uncommon: 10, rare: 3, priceless: 1 },
+  boss: { none: 18, common: 32, uncommon: 28, rare: 16, priceless: 6 },
+  streak: { none: 20, common: 34, uncommon: 28, rare: 14, priceless: 4 },
 };
 
-const RARITY_ORDER: TreasureRarity[] = ["legendary", "rare", "uncommon", "common"];
+const RARITY_ORDER: TreasureRarity[] = ["priceless", "rare", "uncommon", "common"];
+
+/** "an" before a vowel sound, so uncommon is "an uncommon treasure". */
+export function treasureArticle(rarity: TreasureRarity): "a" | "an" {
+  return /^[aeiou]/i.test(rarity) ? "an" : "a";
+}
+
+export function treasureRarityLabel(rarity: TreasureRarity): string {
+  return `${treasureArticle(rarity)} ${rarity} treasure`;
+}
+
+export function treasureFindLine(rarity: TreasureRarity): string {
+  return `You found ${treasureRarityLabel(rarity)}!`;
+}
+
+export function treasureRarityTitle(rarity: TreasureRarity): string {
+  const label = treasureRarityLabel(rarity);
+  return label.charAt(0).toUpperCase() + label.slice(1);
+}
 
 export const treasureCatalog: TreasureDef[] = (catalogFile as { treasures: TreasureDef[] }).treasures;
 

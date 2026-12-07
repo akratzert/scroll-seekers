@@ -2,7 +2,7 @@ import { useState } from "react";
 import { earnedCount, type Awards } from "../game/awards.ts";
 import type { Progress } from "../game/mastery.ts";
 import { scrollCatalog, scrollPacks, type ScrollEntry, type ScrollState } from "../game/scrolls.ts";
-import { treasureCatalog, type TreasureState } from "../game/treasures.ts";
+import { treasureCatalog, treasureRarityTitle, type TreasureState } from "../game/treasures.ts";
 import { ScrollGlyph, TreasureIcon } from "./TreasureIcon.tsx";
 import { useEscape } from "./useEscape.ts";
 
@@ -45,13 +45,18 @@ export function ProfileScreen({ progress, awards, treasures, scrolls, onBack, on
           {treasureCatalog.map((treasure) => {
             const count = treasures.counts[treasure.id] ?? 0;
             const found = count > 0;
+            const rarityLabel = treasureRarityTitle(treasure.rarity);
             return (
-              <li key={treasure.id} className={found ? "collection-card" : "collection-card is-silhouette"} aria-label={found ? treasure.name : "Undiscovered treasure"}>
+              <li
+                key={treasure.id}
+                className={found ? `collection-card rarity-frame rarity-${treasure.rarity}` : "collection-card is-silhouette"}
+                aria-label={found ? `${treasure.name}, ${rarityLabel}` : "Undiscovered treasure"}
+              >
                 <TreasureIcon id={treasure.id} muted={!found} />
                 {found ? (
                   <>
                     <strong>{treasure.name}</strong>
-                    <span className="quiet">{treasure.rarity}{count > 1 ? ` · ${count}` : ""}</span>
+                    <span className={`rarity-label rarity-${treasure.rarity}`}>{rarityLabel}{count > 1 ? ` · ${count}` : ""}</span>
                     <span className="shelf-excerpt">{treasure.reference}</span>
                   </>
                 ) : (
