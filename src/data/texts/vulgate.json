@@ -1,0 +1,2137 @@
+{
+  "id": "vulgate",
+  "translation": "Clementine Vulgate",
+  "license": "Public domain",
+  "source": "Biblia Sacra Vulgatae Editionis, Sixti V Pontificis Maximi iussu recognita et Clementis VIII auctoritate edita (the Clementine Vulgate, Rome, 1592). Machine-readable copy: scrollmapper/bible_databases formats/json/VulgClementine.json, whose source note marks the text Public Domain. John 1:1 was checked: 'In principio erat Verbum'. Where the Clementine verse numbers differ from the King James, the reference stored here is the Clementine one and the wording was checked against the King James sense.",
+  "script": "latin",
+  "numberingNotes": [
+    "Psalms follow the Clementine (Septuagint) numbering: Psalm 23:1 is Psalmus 22:1, Psalm 19:1 is Psalmus 18:2, Psalm 51:10 is Psalmus 50:12, Psalm 119 is Psalmus 118.",
+    "Tobit 4:15, the golden rule, is Tobias 4:16. Judith 8:16 is Iudith 8:15; 9:11 is 9:16; 16:13 is 16:15; 16:14 is 16:17.",
+    "Wisdom 6:12 is Sapientia 6:13; Wisdom 11:24 is 11:25. Sirach 2:11 is Ecclesiasticus 2:13.",
+    "Baruch 3:37 is Baruch 3:38; Baruch 6:6 is Baruch 6:5. 2 Maccabees 12:45 is II Machabaeorum 12:45-46.",
+    "Song of the Three 1:3, 1:6, 1:35, and 1:67 are Daniel 3:26, 3:29, 3:57, and 3:89. Susanna is Daniel 13. Bel and the Dragon is Daniel 14, with 1:5 at 14:4, 1:25 at 14:24, and 1:41 at 14:40.",
+    "Joel 2:28 and Malachi 4:2 already use the King James numbers in this Clementine file, so those references are unchanged.",
+    "Judges 21:25 is the second sentence of Iudicum 21:24, so the whole Clementine verse is stored."
+  ],
+  "verseCount": 353,
+  "verses": {
+    "john-3-16": {
+      "reference": "Ioannes 3:16",
+      "text": "Sic enim Deus dilexit mundum, ut Filium suum unigenitum daret: ut omnis qui credit in eum, non pereat, sed habeat vitam æternam.",
+      "book": "Ioannes",
+      "script": "latin"
+    },
+    "psalm-23-1": {
+      "reference": "Psalmus 22:1",
+      "text": "Psalmus David. Dominus regit me, et nihil mihi deerit:",
+      "book": "Psalmus",
+      "script": "latin"
+    },
+    "psalm-32-7": {
+      "reference": "Psalmus 31:7",
+      "text": "Tu es refugium meum a tribulatione quæ circumdedit me; exsultatio mea, erue me a circumdantibus me.",
+      "book": "Psalmus",
+      "script": "latin"
+    },
+    "psalm-46-10": {
+      "reference": "Psalmus 45:11",
+      "text": "Vacate, et videte quoniam ego sum Deus; exaltabor in gentibus, et exaltabor in terra.",
+      "book": "Psalmus",
+      "script": "latin"
+    },
+    "psalm-56-3": {
+      "reference": "Psalmus 56:3",
+      "text": "Clamabo ad Deum altissimum, Deum qui benefecit mihi.",
+      "book": "Psalmus",
+      "script": "latin"
+    },
+    "psalm-119-11": {
+      "reference": "Psalmus 118:11",
+      "text": "In corde meo abscondi eloquia tua, ut non peccem tibi.",
+      "book": "Psalmus",
+      "script": "latin"
+    },
+    "psalm-119-105": {
+      "reference": "Psalmus 118:105",
+      "text": "Lucerna pedibus meis verbum tuum, et lumen semitis meis.",
+      "book": "Psalmus",
+      "script": "latin"
+    },
+    "proverbs-3-5-6": {
+      "reference": "Proverbia 3:5-6",
+      "text": "Habe fiduciam in Domino ex toto corde tuo, et ne innitaris prudentiæ tuæ. In omnibus viis tuis cogita illum, et ipse diriget gressus tuos.",
+      "book": "Proverbia",
+      "script": "latin"
+    },
+    "isaiah-40-31": {
+      "reference": "Isaias 40:31",
+      "text": "qui autem sperant in Domino mutabunt fortitudinem, assument pennas sicut aquilæ: current et non laborabunt, ambulabunt et non deficient.",
+      "book": "Isaias",
+      "script": "latin"
+    },
+    "isaiah-41-10": {
+      "reference": "Isaias 41:10",
+      "text": "Ne timeas, quia ego tecum sum; ne declines, quia ego Deus tuus: confortavi te, et auxiliatus sum tibi, et suscepit te dextera Justi mei.",
+      "book": "Isaias",
+      "script": "latin"
+    },
+    "jeremiah-29-11": {
+      "reference": "Ieremias 29:11",
+      "text": "Ego enim scio cogitationes quas ego cogito super vos, ait Dominus, cogitationes pacis et non afflictionis, ut dem vobis finem et patientiam.",
+      "book": "Ieremias",
+      "script": "latin"
+    },
+    "micah-6-8": {
+      "reference": "Michaeas 6:8",
+      "text": "Indicabo tibi, o homo, quid sit bonum, et quid Dominus requirat a te: utique facere judicium, et diligere misericordiam, et sollicitum ambulare cum Deo tuo.",
+      "book": "Michaeas",
+      "script": "latin"
+    },
+    "matthew-5-16": {
+      "reference": "Matthaeus 5:16",
+      "text": "Sic luceat lux vestra coram hominibus: ut videant opera vestra bona, et glorificent Patrem vestrum, qui in cælis est.",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "matthew-6-33": {
+      "reference": "Matthaeus 6:33",
+      "text": "Quærite ergo primum regnum Dei, et justitiam ejus: et hæc omnia adjicientur vobis.",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "matthew-11-28": {
+      "reference": "Matthaeus 11:28",
+      "text": "Venite ad me omnes qui laboratis, et onerati estis, et ego reficiam vos.",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "matthew-28-19": {
+      "reference": "Matthaeus 28:19",
+      "text": "euntes ergo docete omnes gentes: baptizantes eos in nomine Patris, et Filii, et Spiritus Sancti:",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "john-1-1": {
+      "reference": "Ioannes 1:1",
+      "text": "In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum.",
+      "book": "Ioannes",
+      "script": "latin"
+    },
+    "john-14-6": {
+      "reference": "Ioannes 14:6",
+      "text": "Dicit ei Jesus: Ego sum via, et veritas, et vita. Nemo venit ad Patrem, nisi per me.",
+      "book": "Ioannes",
+      "script": "latin"
+    },
+    "romans-3-23": {
+      "reference": "Romanos 3:23",
+      "text": "omnes enim peccaverunt, et egent gloria Dei.",
+      "book": "Romanos",
+      "script": "latin"
+    },
+    "romans-5-8": {
+      "reference": "Romanos 5:8",
+      "text": "Commendat autem caritatem suam Deus in nobis: quoniam cum adhuc peccatores essemus, secundum tempus,",
+      "book": "Romanos",
+      "script": "latin"
+    },
+    "romans-6-23": {
+      "reference": "Romanos 6:23",
+      "text": "Stipendia enim peccati, mors. Gratia autem Dei, vita æterna, in Christo Jesu Domino nostro.",
+      "book": "Romanos",
+      "script": "latin"
+    },
+    "romans-8-28": {
+      "reference": "Romanos 8:28",
+      "text": "Scimus autem quoniam diligentibus Deum omnia cooperantur in bonum, iis qui secundum propositum vocati sunt sancti.",
+      "book": "Romanos",
+      "script": "latin"
+    },
+    "2-corinthians-5-17": {
+      "reference": "II Corinthios 5:17",
+      "text": "Si qua ergo in Christo nova creatura, vetera transierunt: ecce facta sunt omnia nova.",
+      "book": "II Corinthios",
+      "script": "latin"
+    },
+    "ephesians-2-8-9": {
+      "reference": "Ephesios 2:8-9",
+      "text": "Gratia enim estis salvati per fidem, et hoc non ex vobis: Dei enim donum est: non ex operibus, ut ne quis glorietur.",
+      "book": "Ephesios",
+      "script": "latin"
+    },
+    "philippians-4-13": {
+      "reference": "Philippenses 4:13",
+      "text": "Omnia possum in eo qui me confortat.",
+      "book": "Philippenses",
+      "script": "latin"
+    },
+    "2-timothy-3-16": {
+      "reference": "II Timotheum 3:16",
+      "text": "Omnis Scriptura divinitus inspirata utilis est ad docendum, ad arguendum, ad corripiendum, et erudiendum in justitia:",
+      "book": "II Timotheum",
+      "script": "latin"
+    },
+    "hebrews-11-1": {
+      "reference": "Hebraeos 11:1",
+      "text": "Est autem fides sperandarum substantia rerum, argumentum non apparentium.",
+      "book": "Hebraeos",
+      "script": "latin"
+    },
+    "james-1-5": {
+      "reference": "Iacobus 1:5",
+      "text": "Si quis autem vestrum indiget sapientia, postulet a Deo, qui dat omnibus affluenter, et non improperat: et dabitur ei.",
+      "book": "Iacobus",
+      "script": "latin"
+    },
+    "1-john-1-9": {
+      "reference": "I Ioannis 1:9",
+      "text": "Si confiteamur peccata nostra: fidelis est, et justus, ut remittat nobis peccata nostra, et emundet nos ab omni iniquitate.",
+      "book": "I Ioannis",
+      "script": "latin"
+    },
+    "joshua-1-9": {
+      "reference": "Iosue 1:9",
+      "text": "Ecce præcipio tibi: confortare, et esto robustus. Noli metuere, et noli timere: quoniam tecum est Dominus Deus tuus in omnibus ad quæcumque perrexeris.",
+      "book": "Iosue",
+      "script": "latin"
+    },
+    "genesis-1-1": {
+      "reference": "Genesis 1:1",
+      "text": "In principio creavit Deus cælum et terram.",
+      "book": "Genesis",
+      "script": "latin"
+    },
+    "acts-1-8": {
+      "reference": "Actus 1:8",
+      "text": "sed accipietis virtutem supervenientis Spiritus Sancti in vos, et eritis mihi testes in Jerusalem, et in omni Judæa, et Samaria, et usque ad ultimum terræ.",
+      "book": "Actus",
+      "script": "latin"
+    },
+    "acts-1-11": {
+      "reference": "Actus 1:11",
+      "text": "qui et dixerunt: Viri Galilæi, quid statis aspicientes in cælum? Hic Jesus, qui assumptus est a vobis in cælum, sic veniet quemadmodum vidistis eum euntem in cælum.",
+      "book": "Actus",
+      "script": "latin"
+    },
+    "acts-2-21": {
+      "reference": "Actus 2:21",
+      "text": "Et erit: omnis quicumque invocaverit nomen Domini, salvus erit.",
+      "book": "Actus",
+      "script": "latin"
+    },
+    "acts-2-38": {
+      "reference": "Actus 2:38",
+      "text": "Petrus vero ad illos: Pœnitentiam, inquit, agite, et baptizetur unusquisque vestrum in nomine Jesu Christi in remissionem peccatorum vestrorum: et accipietis donum Spiritus Sancti.",
+      "book": "Actus",
+      "script": "latin"
+    },
+    "acts-2-42": {
+      "reference": "Actus 2:42",
+      "text": "Erant autem perseverantes in doctrina Apostolorum, et communicatione fractionis panis, et orationibus.",
+      "book": "Actus",
+      "script": "latin"
+    },
+    "acts-4-12": {
+      "reference": "Actus 4:12",
+      "text": "et non est in alio aliquo salus. Nec enim aliud nomen est sub cælo datum hominibus, in quo oporteat nos salvos fieri.",
+      "book": "Actus",
+      "script": "latin"
+    },
+    "acts-16-31": {
+      "reference": "Actus 16:31",
+      "text": "At illi dixerunt: Crede in Dominum Jesum, et salvus eris tu, et domus tua.",
+      "book": "Actus",
+      "script": "latin"
+    },
+    "deut-tobit-4-15": {
+      "reference": "Tobias 4:16",
+      "text": "Quod ab alio oderis fieri tibi, vide ne tu aliquando alteri facias.",
+      "book": "Tobias",
+      "script": "latin"
+    },
+    "deut-tobit-4-7": {
+      "reference": "Tobias 4:7",
+      "text": "Ex substantia tua fac eleemosynam, et noli avertere faciem tuam ab ullo paupere: ita enim fiet ut nec a te avertatur facies Domini.",
+      "book": "Tobias",
+      "script": "latin"
+    },
+    "deut-tobit-12-8": {
+      "reference": "Tobias 12:8",
+      "text": "Bona est oratio cum jejunio, et eleemosyna magis quam thesauros auri recondere:",
+      "book": "Tobias",
+      "script": "latin"
+    },
+    "deut-tobit-12-15": {
+      "reference": "Tobias 12:15",
+      "text": "Ego enim sum Raphaël angelus, unus ex septem qui adstamus ante Dominum.",
+      "book": "Tobias",
+      "script": "latin"
+    },
+    "deut-tobit-13-1": {
+      "reference": "Tobias 13:1",
+      "text": "Aperiens autem Tobias senior os suum, benedixit Dominum, et dixit: Magnus es, Domine, in æternum, et in omnia sæcula regnum tuum:",
+      "book": "Tobias",
+      "script": "latin"
+    },
+    "deut-judith-8-16": {
+      "reference": "Iudith 8:15",
+      "text": "non enim quasi homo sic Deus comminabitur, neque sicut filius hominis ad iracundiam inflammabitur.",
+      "book": "Iudith",
+      "script": "latin"
+    },
+    "deut-judith-9-11": {
+      "reference": "Iudith 9:16",
+      "text": "Non enim in multitudine est virtus tua, Domine, neque in equorum viribus voluntas tua est, nec superbi ab initio placuerunt tibi: sed humilium et mansuetorum semper tibi placuit deprecatio.",
+      "book": "Iudith",
+      "script": "latin"
+    },
+    "deut-judith-16-13": {
+      "reference": "Iudith 16:15",
+      "text": "Hymnum cantemus Domino; hymnum novum cantemus Deo nostro.",
+      "book": "Iudith",
+      "script": "latin"
+    },
+    "deut-judith-16-14": {
+      "reference": "Iudith 16:17",
+      "text": "Tibi serviat omnis creatura tua, quia dixisti, et facta sunt; misisti spiritum tuum, et creata sunt: et non est qui resistat voci tuæ.",
+      "book": "Iudith",
+      "script": "latin"
+    },
+    "deut-wisdom-solomon-3-1": {
+      "reference": "Sapientia 3:1",
+      "text": "Justorum autem animæ in manu Dei sunt, et non tanget illos tormentum mortis.",
+      "book": "Sapientia",
+      "script": "latin"
+    },
+    "deut-wisdom-solomon-6-12": {
+      "reference": "Sapientia 6:13",
+      "text": "Clara est, et quæ numquam marcescit, sapientia: et facile videtur ab his qui diligunt eam, et invenitur ab his qui quærunt illam.",
+      "book": "Sapientia",
+      "script": "latin"
+    },
+    "deut-wisdom-solomon-7-7": {
+      "reference": "Sapientia 7:7",
+      "text": "Propter hoc optavi, et datus est mihi sensus; et invocavi, et venit in me spiritus sapientiæ:",
+      "book": "Sapientia",
+      "script": "latin"
+    },
+    "deut-wisdom-solomon-7-26": {
+      "reference": "Sapientia 7:26",
+      "text": "candor est enim lucis æternæ, et speculum sine macula Dei majestatis, et imago bonitatis illius.",
+      "book": "Sapientia",
+      "script": "latin"
+    },
+    "deut-wisdom-solomon-11-24": {
+      "reference": "Sapientia 11:25",
+      "text": "Diligis enim omnia quæ sunt, et nihil odisti eorum quæ fecisti; nec enim odiens aliquid constituisti aut fecisti.",
+      "book": "Sapientia",
+      "script": "latin"
+    },
+    "deut-sirach-2-1": {
+      "reference": "Ecclesiasticus 2:1",
+      "text": "Fili, accedens ad servitutem Dei sta in justitia et timore, et præpara animam tuam ad tentationem.",
+      "book": "Ecclesiasticus",
+      "script": "latin"
+    },
+    "deut-sirach-2-11": {
+      "reference": "Ecclesiasticus 2:13",
+      "text": "Quoniam pius et misericors est Deus, et remittet in die tribulationis peccata, et protector est omnibus exquirentibus se in veritate.",
+      "book": "Ecclesiasticus",
+      "script": "latin"
+    },
+    "deut-sirach-6-14": {
+      "reference": "Ecclesiasticus 6:14",
+      "text": "Amicus fidelis protectio fortis: qui autem invenit illum, invenit thesaurum.",
+      "book": "Ecclesiasticus",
+      "script": "latin"
+    },
+    "deut-sirach-6-16": {
+      "reference": "Ecclesiasticus 6:16",
+      "text": "Amicus fidelis medicamentum vitæ et immortalitatis: et qui metuunt Dominum, invenient illum.",
+      "book": "Ecclesiasticus",
+      "script": "latin"
+    },
+    "deut-sirach-6-37": {
+      "reference": "Ecclesiasticus 6:37",
+      "text": "Cogitatum tuum habe in præceptis Dei, et in mandatis illius maxime assiduus esto: et ipse dabit tibi cor, et concupiscentia sapientiæ dabitur tibi.",
+      "book": "Ecclesiasticus",
+      "script": "latin"
+    },
+    "deut-baruch-3-9": {
+      "reference": "Baruch 3:9",
+      "text": "Audi, Israël, mandata vitæ: auribus percipe, ut scias prudentiam.",
+      "book": "Baruch",
+      "script": "latin"
+    },
+    "deut-baruch-3-37": {
+      "reference": "Baruch 3:38",
+      "text": "Post hæc in terris visus est, et cum hominibus conversatus est.",
+      "book": "Baruch",
+      "script": "latin"
+    },
+    "deut-baruch-4-4": {
+      "reference": "Baruch 4:4",
+      "text": "Beati sumus, Israël, quia quæ Deo placent manifesta sunt nobis.",
+      "book": "Baruch",
+      "script": "latin"
+    },
+    "deut-baruch-6-6": {
+      "reference": "Baruch 6:5",
+      "text": "Visa itaque turba de retro et ab ante, adorantes dicite in cordibus vestris: Te oportet adorari, Domine.",
+      "book": "Baruch",
+      "script": "latin"
+    },
+    "deut-1-maccabees-2-50": {
+      "reference": "I Machabaeorum 2:50",
+      "text": "Nunc ergo, o filii, æmulatores estote legis, et date animas vestras pro testamento patrum vestrorum,",
+      "book": "I Machabaeorum",
+      "script": "latin"
+    },
+    "deut-1-maccabees-3-19": {
+      "reference": "I Machabaeorum 3:19",
+      "text": "quoniam non in multitudine exercitus victoria belli, sed de cælo fortitudo est.",
+      "book": "I Machabaeorum",
+      "script": "latin"
+    },
+    "deut-1-maccabees-3-59": {
+      "reference": "I Machabaeorum 3:59",
+      "text": "quoniam melius est nos mori in bello, quam videre mala gentis nostræ, et sanctorum.",
+      "book": "I Machabaeorum",
+      "script": "latin"
+    },
+    "deut-1-maccabees-4-36": {
+      "reference": "I Machabaeorum 4:36",
+      "text": "Dixit autem Judas, et fratres ejus: Ecce contriti sunt inimici nostri: ascendamus nunc mundare sancta, et renovare.",
+      "book": "I Machabaeorum",
+      "script": "latin"
+    },
+    "deut-2-maccabees-7-9": {
+      "reference": "II Machabaeorum 7:9",
+      "text": "et in ultimo spiritu constitutus, sic ait: Tu quidem scelestissime in præsenti vita nos perdis: sed Rex mundi defunctos nos pro suis legibus in æternæ vitæ resurrectione suscitabit.",
+      "book": "II Machabaeorum",
+      "script": "latin"
+    },
+    "deut-2-maccabees-7-28": {
+      "reference": "II Machabaeorum 7:28",
+      "text": "Peto, nate, ut aspicias ad cælum et terram, et ad omnia quæ in eis sunt, et intelligas quia ex nihilo fecit illa Deus, et hominum genus:",
+      "book": "II Machabaeorum",
+      "script": "latin"
+    },
+    "deut-2-maccabees-12-44": {
+      "reference": "II Machabaeorum 12:44",
+      "text": "(nisi enim eos qui ceciderant resurrecturos speraret, superfluum videretur et vanum orare pro mortuis),",
+      "book": "II Machabaeorum",
+      "script": "latin"
+    },
+    "deut-2-maccabees-12-45": {
+      "reference": "II Machabaeorum 12:45-46",
+      "text": "et quia considerabat quod hi qui cum pietate dormitionem acceperant, optimam haberent repositam gratiam. Sancta ergo et salubris est cogitatio pro defunctis exorare, ut a peccatis solvantur.",
+      "book": "II Machabaeorum",
+      "script": "latin"
+    },
+    "deut-song-of-the-three-1-3": {
+      "reference": "Daniel 3:26",
+      "text": "Benedictus es, Domine Deus patrum nostrorum, et laudabile, et gloriosum nomen tuum in sæcula:",
+      "book": "Daniel",
+      "script": "latin"
+    },
+    "deut-song-of-the-three-1-6": {
+      "reference": "Daniel 3:29",
+      "text": "Peccavimus enim, et inique egimus recedentes a te, et deliquimus in omnibus:",
+      "book": "Daniel",
+      "script": "latin"
+    },
+    "deut-song-of-the-three-1-35": {
+      "reference": "Daniel 3:57",
+      "text": "Benedicite, omnia opera Domini, Domino: laudate et superexaltate eum in sæcula.",
+      "book": "Daniel",
+      "script": "latin"
+    },
+    "deut-song-of-the-three-1-67": {
+      "reference": "Daniel 3:89",
+      "text": "Confitemini Domino, quoniam bonus: quoniam in sæculum misericordia ejus.",
+      "book": "Daniel",
+      "script": "latin"
+    },
+    "deut-susanna-1-23": {
+      "reference": "Daniel 13:23",
+      "text": "Sed melius est mihi absque opere incidere in manus vestras, quam peccare in conspectu Domini.",
+      "book": "Daniel",
+      "script": "latin"
+    },
+    "deut-susanna-1-45": {
+      "reference": "Daniel 13:45",
+      "text": "Cumque duceretur ad mortem, suscitavit Dominus spiritum sanctum pueri junioris, cujus nomen Daniel:",
+      "book": "Daniel",
+      "script": "latin"
+    },
+    "deut-susanna-1-46": {
+      "reference": "Daniel 13:46",
+      "text": "et exclamavit voce magna: Mundus ego sum a sanguine hujus.",
+      "book": "Daniel",
+      "script": "latin"
+    },
+    "deut-susanna-1-62": {
+      "reference": "Daniel 13:62",
+      "text": "ut facerent secundum legem Moysi. Et interfecerunt eos, et salvatus est sanguis innoxius in die illa.",
+      "book": "Daniel",
+      "script": "latin"
+    },
+    "deut-bel-1-5": {
+      "reference": "Daniel 14:4",
+      "text": "Qui respondens ait ei: Quia non colo idola manufacta, sed viventem Deum, qui creavit cælum, et terram, et habet potestatem omnis carnis.",
+      "book": "Daniel",
+      "script": "latin"
+    },
+    "deut-bel-1-25": {
+      "reference": "Daniel 14:24",
+      "text": "Dixitque Daniel: Dominum Deum meum adoro, quia ipse est Deus vivens: iste autem non est deus vivens.",
+      "book": "Daniel",
+      "script": "latin"
+    },
+    "deut-bel-1-41": {
+      "reference": "Daniel 14:40",
+      "text": "Et exclamavit voce magna rex, dicens: Magnus es, Domine Deus Danielis. Et extraxit eum de lacu leonum.",
+      "book": "Daniel",
+      "script": "latin"
+    },
+    "deut-esther-additions-14-3": {
+      "reference": "Esther 14:3",
+      "text": "Et deprecabatur Dominum Deum Israël, dicens: Domine mi, qui rex noster es solus, adjuva me solitariam, et cujus præter te nullus est auxiliator alius.",
+      "book": "Esther",
+      "script": "latin"
+    },
+    "deut-esther-additions-14-12": {
+      "reference": "Esther 14:12",
+      "text": "Memento, Domine, et ostende te nobis in tempore tribulationis nostræ, et da mihi fiduciam, Domine rex deorum, et universæ potestatis:",
+      "book": "Esther",
+      "script": "latin"
+    },
+    "deut-esther-additions-14-14": {
+      "reference": "Esther 14:14",
+      "text": "Nos autem libera manu tua, et adjuva me, nullum aliud auxilium habentem nisi te, Domine, qui habes omnium scientiam,",
+      "book": "Esther",
+      "script": "latin"
+    },
+    "deut-esther-additions-10-4": {
+      "reference": "Esther 10:4",
+      "text": "Dixitque Mardochæus: A Deo facta sunt ista.",
+      "book": "Esther",
+      "script": "latin"
+    },
+    "hebrews-4-12": {
+      "reference": "Hebraeos 4:12",
+      "text": "Vivus est enim sermo Dei, et efficax et penetrabilior omni gladio ancipiti: et pertingens usque ad divisionem animæ ac spiritus: compagum quoque ac medullarum, et discretor cogitationum et intentionum cordis.",
+      "book": "Hebraeos",
+      "script": "latin"
+    },
+    "hebrews-4-16": {
+      "reference": "Hebraeos 4:16",
+      "text": "Adeamus ergo cum fiducia ad thronum gratiæ: ut misericordiam consequamur, et gratiam inveniamus in auxilio opportuno.",
+      "book": "Hebraeos",
+      "script": "latin"
+    },
+    "hebrews-11-6": {
+      "reference": "Hebraeos 11:6",
+      "text": "Sine fide autem impossibile est placere Deo. Credere enim oportet accedentem ad Deum quia est, et inquirentibus se remunerator sit.",
+      "book": "Hebraeos",
+      "script": "latin"
+    },
+    "hebrews-12-2": {
+      "reference": "Hebraeos 12:2",
+      "text": "aspicientes in auctorem fidei, et consummatorem Jesum, qui proposito sibi gaudio sustinuit crucem, confusione contempta, atque in dextera sedis Dei sedet.",
+      "book": "Hebraeos",
+      "script": "latin"
+    },
+    "hebrews-13-5": {
+      "reference": "Hebraeos 13:5",
+      "text": "Sint mores sine avaritia, contenti præsentibus: ipse enim dixit: Non te deseram, neque derelinquam:",
+      "book": "Hebraeos",
+      "script": "latin"
+    },
+    "hebrews-13-8": {
+      "reference": "Hebraeos 13:8",
+      "text": "Jesus Christus heri, et hodie: ipse et in sæcula.",
+      "book": "Hebraeos",
+      "script": "latin"
+    },
+    "james-1-17": {
+      "reference": "Iacobus 1:17",
+      "text": "Omne datum optimum, et omne donum perfectum desursum est, descendens a Patre luminum, apud quem non est transmutatio, nec vicissitudinis obumbratio.",
+      "book": "Iacobus",
+      "script": "latin"
+    },
+    "james-1-22": {
+      "reference": "Iacobus 1:22",
+      "text": "Estote autem factores verbi, et non auditores tantum: fallentes vosmetipsos.",
+      "book": "Iacobus",
+      "script": "latin"
+    },
+    "james-4-7": {
+      "reference": "Iacobus 4:7",
+      "text": "Subditi ergo estote Deo, resistite autem diabolo, et fugiet a vobis.",
+      "book": "Iacobus",
+      "script": "latin"
+    },
+    "james-5-16": {
+      "reference": "Iacobus 5:16",
+      "text": "Confitemini ergo alterutrum peccata vestra, et orate pro invicem ut salvemini: multum enim valet deprecatio justi assidua.",
+      "book": "Iacobus",
+      "script": "latin"
+    },
+    "1-peter-1-3": {
+      "reference": "I Petri 1:3",
+      "text": "Benedictus Deus et Pater Domini nostri Jesu Christi, qui secundum misericordiam suam magnam regeneravit nos in spem vivam, per resurrectionem Jesu Christi ex mortuis,",
+      "book": "I Petri",
+      "script": "latin"
+    },
+    "1-peter-2-9": {
+      "reference": "I Petri 2:9",
+      "text": "Vos autem genus electum, regale sacerdotium, gens sancta, populus acquisitionis: ut virtutes annuntietis ejus qui de tenebris vos vocavit in admirabile lumen suum.",
+      "book": "I Petri",
+      "script": "latin"
+    },
+    "1-peter-3-15": {
+      "reference": "I Petri 3:15",
+      "text": "Dominum autem Christum sanctificate in cordibus vestris, parati semper ad satisfactionem omni poscenti vos rationem de ea, quæ in vobis est, spe.",
+      "book": "I Petri",
+      "script": "latin"
+    },
+    "1-peter-5-7": {
+      "reference": "I Petri 5:7",
+      "text": "omnem sollicitudinem vestram projicientes in eum, quoniam ipsi cura est de vobis.",
+      "book": "I Petri",
+      "script": "latin"
+    },
+    "2-peter-1-21": {
+      "reference": "II Petri 1:21",
+      "text": "Non enim voluntate humana allata est aliquando prophetia: sed Spiritu Sancto inspirati, locuti sunt sancti Dei homines.",
+      "book": "II Petri",
+      "script": "latin"
+    },
+    "2-peter-3-9": {
+      "reference": "II Petri 3:9",
+      "text": "Non tardat Dominus promissionem suam, sicut quidam existimant: sed patienter agit propter vos, nolens aliquos perire, sed omnes ad pœnitentiam reverti.",
+      "book": "II Petri",
+      "script": "latin"
+    },
+    "2-peter-3-18": {
+      "reference": "II Petri 3:18",
+      "text": "crescite vero in gratia, et in cognitione Domini nostri, et Salvatoris Jesu Christi. Ipsi gloria et nunc, et in diem æternitatis. Amen.",
+      "book": "II Petri",
+      "script": "latin"
+    },
+    "1-john-3-1": {
+      "reference": "I Ioannis 3:1",
+      "text": "Videte qualem caritatem dedit nobis Pater, ut filii Dei nominemur et simus. Propter hoc mundus non novit nos: quia non novit eum.",
+      "book": "I Ioannis",
+      "script": "latin"
+    },
+    "1-john-4-8": {
+      "reference": "I Ioannis 4:8",
+      "text": "Qui non diligit, non novit Deum: quoniam Deus caritas est.",
+      "book": "I Ioannis",
+      "script": "latin"
+    },
+    "1-john-4-19": {
+      "reference": "I Ioannis 4:19",
+      "text": "Nos ergo diligamus Deum, quoniam Deus prior dilexit nos.",
+      "book": "I Ioannis",
+      "script": "latin"
+    },
+    "1-john-5-13": {
+      "reference": "I Ioannis 5:13",
+      "text": "Hæc scribo vobis ut sciatis quoniam vitam habetis æternam, qui creditis in nomine Filii Dei.",
+      "book": "I Ioannis",
+      "script": "latin"
+    },
+    "2-john-1-6": {
+      "reference": "II Ioannis 1:6",
+      "text": "Et hæc est caritas, ut ambulemus secundum mandata ejus. Hoc est enim mandatum, ut quemadmodum audistis ab initio, in eo ambuletis.",
+      "book": "II Ioannis",
+      "script": "latin"
+    },
+    "2-john-1-9": {
+      "reference": "II Ioannis 1:9",
+      "text": "Omnis qui recedit, et non permanet in doctrina Christi, Deum non habet: qui permanet in doctrina, hic et Patrem et Filium habet.",
+      "book": "II Ioannis",
+      "script": "latin"
+    },
+    "3-john-1-2": {
+      "reference": "III Ioannis 1:2",
+      "text": "Carissime, de omnibus orationem facio prospere te ingredi, et valere sicut prospere agit anima tua.",
+      "book": "III Ioannis",
+      "script": "latin"
+    },
+    "3-john-1-4": {
+      "reference": "III Ioannis 1:4",
+      "text": "Majorem horum non habeo gratiam, quam ut audiam filios meos in veritate ambulare.",
+      "book": "III Ioannis",
+      "script": "latin"
+    },
+    "jude-1-3": {
+      "reference": "Iudas 1:3",
+      "text": "Carissimi, omnem sollicitudinem faciens scribendi vobis de communi vestra salute, necesse habui scribere vobis: deprecans supercertari semel traditæ sanctis fidei.",
+      "book": "Iudas",
+      "script": "latin"
+    },
+    "jude-1-24": {
+      "reference": "Iudas 1:24",
+      "text": "Ei autem qui potens est vos conservare sine peccato et constituere ante conspectum gloriæ suæ immaculatos in exsultatione in adventu Domini nostri Jesu Christi,",
+      "book": "Iudas",
+      "script": "latin"
+    },
+    "matthew-1-21": {
+      "reference": "Matthaeus 1:21",
+      "text": "Pariet autem filium: et vocabis nomen ejus Jesum: ipse enim salvum faciet populum suum a peccatis eorum.",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "matthew-4-4": {
+      "reference": "Matthaeus 4:4",
+      "text": "Qui respondens dixit: Scriptum est: Non in solo pane vivit homo, sed in omni verbo, quod procedit de ore Dei.",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "matthew-5-14": {
+      "reference": "Matthaeus 5:14",
+      "text": "Vos estis lux mundi. Non potest civitas abscondi supra montem posita,",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "matthew-6-9": {
+      "reference": "Matthaeus 6:9",
+      "text": "Sic ergo vos orabitis: Pater noster, qui es in cælis, sanctificetur nomen tuum.",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "matthew-7-7": {
+      "reference": "Matthaeus 7:7",
+      "text": "Petite, et dabitur vobis: quærite, et invenietis: pulsate, et aperietur vobis.",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "matthew-16-18": {
+      "reference": "Matthaeus 16:18",
+      "text": "Et ego dico tibi, quia tu es Petrus, et super hanc petram ædificabo Ecclesiam meam, et portæ inferi non prævalebunt adversus eam.",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "matthew-22-37": {
+      "reference": "Matthaeus 22:37",
+      "text": "Ait illi Jesus: Diliges Dominum Deum tuum ex toto corde tuo, et in tota anima tua, et in tota mente tua.",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "matthew-24-30": {
+      "reference": "Matthaeus 24:30",
+      "text": "et tunc parebit signum Filii hominis in cælo: et tunc plangent omnes tribus terræ: et videbunt Filium hominis venientem in nubibus cæli cum virtute multa et majestate.",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "matthew-28-18": {
+      "reference": "Matthaeus 28:18",
+      "text": "Et accedens Jesus locutus est eis, dicens: Data est mihi omnis potestas in cælo et in terra:",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "mark-1-15": {
+      "reference": "Marcus 1:15",
+      "text": "et dicens: Quoniam impletum est tempus, et appropinquavit regnum Dei: pœnitemini, et credite Evangelio.",
+      "book": "Marcus",
+      "script": "latin"
+    },
+    "mark-8-34": {
+      "reference": "Marcus 8:34",
+      "text": "Et convocata turba cum discipulis suis, dixit eis: Si quis vult me sequi, deneget semetipsum: et tollat crucem suam, et sequatur me.",
+      "book": "Marcus",
+      "script": "latin"
+    },
+    "mark-10-45": {
+      "reference": "Marcus 10:45",
+      "text": "Nam et Filius hominis non venit ut ministraretur ei, sed ut ministraret, et daret animam suam redemptionem pro multis.",
+      "book": "Marcus",
+      "script": "latin"
+    },
+    "mark-16-15": {
+      "reference": "Marcus 16:15",
+      "text": "Et dixit eis: Euntes in mundum universum prædicate Evangelium omni creaturæ.",
+      "book": "Marcus",
+      "script": "latin"
+    },
+    "luke-1-37": {
+      "reference": "Lucas 1:37",
+      "text": "quia non erit impossibile apud Deum omne verbum.",
+      "book": "Lucas",
+      "script": "latin"
+    },
+    "luke-2-11": {
+      "reference": "Lucas 2:11",
+      "text": "quia natus est vobis hodie Salvator, qui est Christus Dominus, in civitate David.",
+      "book": "Lucas",
+      "script": "latin"
+    },
+    "luke-6-31": {
+      "reference": "Lucas 6:31",
+      "text": "Et prout vultis ut faciant vobis homines, et vos facite illis similiter.",
+      "book": "Lucas",
+      "script": "latin"
+    },
+    "luke-11-9": {
+      "reference": "Lucas 11:9",
+      "text": "Et ego dico vobis: Petite, et dabitur vobis; quærite, et invenietis; pulsate, et aperietur vobis.",
+      "book": "Lucas",
+      "script": "latin"
+    },
+    "luke-19-10": {
+      "reference": "Lucas 19:10",
+      "text": "Venit enim Filius hominis quærere, et salvum facere quod perierat.",
+      "book": "Lucas",
+      "script": "latin"
+    },
+    "luke-24-6": {
+      "reference": "Lucas 24:6",
+      "text": "non est hic, sed surrexit: recordamini qualiter locutus est vobis, cum adhuc in Galilæa esset,",
+      "book": "Lucas",
+      "script": "latin"
+    },
+    "john-1-12": {
+      "reference": "Ioannes 1:12",
+      "text": "Quotquot autem receperunt eum, dedit eis potestatem filios Dei fieri, his qui credunt in nomine ejus:",
+      "book": "Ioannes",
+      "script": "latin"
+    },
+    "john-1-14": {
+      "reference": "Ioannes 1:14",
+      "text": "Et Verbum caro factum est, et habitavit in nobis: et vidimus gloriam ejus, gloriam quasi unigeniti a Patre plenum gratiæ et veritatis.",
+      "book": "Ioannes",
+      "script": "latin"
+    },
+    "john-8-32": {
+      "reference": "Ioannes 8:32",
+      "text": "et cognoscetis veritatem, et veritas liberabit vos.",
+      "book": "Ioannes",
+      "script": "latin"
+    },
+    "john-10-10": {
+      "reference": "Ioannes 10:10",
+      "text": "Fur non venit nisi ut furetur, et mactet, et perdat. Ego veni ut vitam habeant, et abundantius habeant.",
+      "book": "Ioannes",
+      "script": "latin"
+    },
+    "john-11-25": {
+      "reference": "Ioannes 11:25",
+      "text": "Dixit ei Jesus: Ego sum resurrectio et vita: qui credit in me, etiam si mortuus fuerit, vivet:",
+      "book": "Ioannes",
+      "script": "latin"
+    },
+    "john-14-3": {
+      "reference": "Ioannes 14:3",
+      "text": "Et si abiero, et præparavero vobis locum, iterum venio, et accipiam vos ad meipsum: ut ubi sum ego, et vos sitis.",
+      "book": "Ioannes",
+      "script": "latin"
+    },
+    "john-14-27": {
+      "reference": "Ioannes 14:27",
+      "text": "Pacem relinquo vobis, pacem meam do vobis: non quomodo mundus dat, ego do vobis. Non turbetur cor vestrum, neque formidet.",
+      "book": "Ioannes",
+      "script": "latin"
+    },
+    "john-15-13": {
+      "reference": "Ioannes 15:13",
+      "text": "Majorem hac dilectionem nemo habet, ut animam suam ponat quis pro amicis suis.",
+      "book": "Ioannes",
+      "script": "latin"
+    },
+    "john-17-17": {
+      "reference": "Ioannes 17:17",
+      "text": "Sanctifica eos in veritate. Sermo tuus veritas est.",
+      "book": "Ioannes",
+      "script": "latin"
+    },
+    "joshua-1-8": {
+      "reference": "Iosue 1:8",
+      "text": "Non recedat volumen legis hujus ab ore tuo: sed meditaberis in eo diebus ac noctibus, ut custodias et facias omnia quæ scripta sunt in eo: tunc diriges viam tuam, et intelliges eam.",
+      "book": "Iosue",
+      "script": "latin"
+    },
+    "joshua-24-15": {
+      "reference": "Iosue 24:15",
+      "text": "Sin autem malum vobis videtur ut Domino serviatis, optio vobis datur: eligite hodie quod placet, cui servire potissimum debeatis: utrum diis, quibus servierunt patres vestri in Mesopotamia, an diis Amorrhæorum, in quorum terra habitatis: ego autem et domus mea serviemus Domino.",
+      "book": "Iosue",
+      "script": "latin"
+    },
+    "judges-6-12": {
+      "reference": "Iudicum 6:12",
+      "text": "apparuit ei angelus Domini, et ait: Dominus tecum, virorum fortissime.",
+      "book": "Iudicum",
+      "script": "latin"
+    },
+    "judges-6-16": {
+      "reference": "Iudicum 6:16",
+      "text": "Dixitque ei Dominus: Ego ero tecum: et percuties Madian quasi unum virum.",
+      "book": "Iudicum",
+      "script": "latin"
+    },
+    "judges-21-25": {
+      "reference": "Iudicum 21:24",
+      "text": "Filii quoque Israël reversi sunt per tribus et familias in tabernacula sua. In diebus illis non erat rex in Israël: sed unusquisque quod sibi rectum videbatur, hoc faciebat.",
+      "book": "Iudicum",
+      "script": "latin"
+    },
+    "ruth-1-16": {
+      "reference": "Ruth 1:16",
+      "text": "Quæ respondit: Ne adverseris mihi ut relinquam te et abeam: quocumque enim perrexeris, pergam, et ubi morata fueris, et ego pariter morabor. Populus tuus populus meus, et Deus tuus Deus meus.",
+      "book": "Ruth",
+      "script": "latin"
+    },
+    "ruth-2-12": {
+      "reference": "Ruth 2:12",
+      "text": "Reddat tibi Dominus pro opere tuo, et plenam mercedem recipias a Domino Deo Israël, ad quem venisti, et sub cujus confugisti alas.",
+      "book": "Ruth",
+      "script": "latin"
+    },
+    "ruth-4-14": {
+      "reference": "Ruth 4:14",
+      "text": "Dixeruntque mulieres ad Noëmi: Benedictus Dominus, qui non est passus ut deficeret successor familiæ tuæ, et vocaretur nomen ejus in Israël:",
+      "book": "Ruth",
+      "script": "latin"
+    },
+    "1-samuel-2-2": {
+      "reference": "I Regum 2:2",
+      "text": "Non est sanctus, ut est Dominus, neque enim est alius extra te, et non est fortis sicut Deus noster.",
+      "book": "I Regum",
+      "script": "latin"
+    },
+    "1-samuel-3-10": {
+      "reference": "I Regum 3:10",
+      "text": "Et venit Dominus, et stetit: et vocavit, sicut vocaverat secundo: Samuel, Samuel. Et ait Samuel: Loquere, Domine, quia audit servus tuus.",
+      "book": "I Regum",
+      "script": "latin"
+    },
+    "1-samuel-16-7": {
+      "reference": "I Regum 16:7",
+      "text": "Et dixit Dominus ad Samuelem: Ne respicias vultum ejus, neque altitudinem staturæ ejus: quoniam abjeci eum, nec juxta intuitum hominis ego judico: homo enim videt ea quæ parent, Dominus autem intuetur cor.",
+      "book": "I Regum",
+      "script": "latin"
+    },
+    "2-samuel-7-22": {
+      "reference": "II Regum 7:22",
+      "text": "Idcirco magnificatus es, Domine Deus, quia non est similis tui, neque est deus extra te, in omnibus quæ audivimus auribus nostris.",
+      "book": "II Regum",
+      "script": "latin"
+    },
+    "2-samuel-22-2": {
+      "reference": "II Regum 22:2",
+      "text": "Et ait: Dominus petra mea, et robur meum, et salvator meus.",
+      "book": "II Regum",
+      "script": "latin"
+    },
+    "2-samuel-22-31": {
+      "reference": "II Regum 22:31",
+      "text": "Deus, immaculata via ejus; eloquium Domini igne examinatum: scutum est omnium sperantium in se.",
+      "book": "II Regum",
+      "script": "latin"
+    },
+    "1-kings-8-23": {
+      "reference": "III Regum 8:23",
+      "text": "et ait: Domine Deus Israël, non est similis tui deus in cælo desuper, et super terram deorsum: qui custodis pactum et misericordiam servis tuis qui ambulant coram te in toto corde suo.",
+      "book": "III Regum",
+      "script": "latin"
+    },
+    "1-kings-8-56": {
+      "reference": "III Regum 8:56",
+      "text": "Benedictus Dominus, qui dedit requiem populo suo Israël, juxta omnia quæ locutus est: non cecidit ne unus quidem sermo ex omnibus bonis quæ locutus est per Moysen servum suum.",
+      "book": "III Regum",
+      "script": "latin"
+    },
+    "1-kings-18-21": {
+      "reference": "III Regum 18:21",
+      "text": "Accedens autem Elias ad omnem populum, ait: Usquequo claudicatis in duas partes? si Dominus est Deus, sequimini eum: si autem Baal, sequimini illum. Et non respondit ei populus verbum.",
+      "book": "III Regum",
+      "script": "latin"
+    },
+    "2-kings-6-16": {
+      "reference": "IV Regum 6:16",
+      "text": "At ille respondit: Noli timere: plures enim nobiscum sunt, quam cum illis.",
+      "book": "IV Regum",
+      "script": "latin"
+    },
+    "2-kings-19-15": {
+      "reference": "IV Regum 19:15",
+      "text": "et oravit in conspectu ejus, dicens: Domine Deus Israël, qui sedes super cherubim, tu es Deus solus regum omnium terræ: tu fecisti cælum et terram.",
+      "book": "IV Regum",
+      "script": "latin"
+    },
+    "2-kings-22-19": {
+      "reference": "IV Regum 22:19",
+      "text": "et perterritum est cor tuum, et humiliatus es coram Domino, auditis sermonibus contra locum istum et habitatores ejus, quod videlicet fierent in stuporem et in maledictum: et scidisti vestimenta tua, et flevisti coram me, et ego audivi, ait Dominus:",
+      "book": "IV Regum",
+      "script": "latin"
+    },
+    "1-chronicles-16-11": {
+      "reference": "I Paralipomenon 16:11",
+      "text": "Quærite Dominum, et virtutem ejus: quærite faciem ejus semper.",
+      "book": "I Paralipomenon",
+      "script": "latin"
+    },
+    "1-chronicles-16-34": {
+      "reference": "I Paralipomenon 16:34",
+      "text": "Confitemini Domino, quoniam bonus: quoniam in æternum misericordia ejus.",
+      "book": "I Paralipomenon",
+      "script": "latin"
+    },
+    "1-chronicles-29-11": {
+      "reference": "I Paralipomenon 29:11",
+      "text": "Tua est, Domine, magnificentia, et potentia, et gloria, atque victoria: et tibi laus: cuncta enim quæ in cælo sunt et in terra, tua sunt: tuum, Domine, regnum, et tu es super omnes principes.",
+      "book": "I Paralipomenon",
+      "script": "latin"
+    },
+    "2-chronicles-7-14": {
+      "reference": "II Paralipomenon 7:14",
+      "text": "conversus autem populus meus, super quos invocatum est nomen meum, deprecatus me fuerit, et exquisierit faciem meam, et egerit pœnitentiam a viis suis pessimis: et ego exaudiam de cælo, et propitius ero peccatis eorum, et sanabo terram eorum.",
+      "book": "II Paralipomenon",
+      "script": "latin"
+    },
+    "2-chronicles-16-9": {
+      "reference": "II Paralipomenon 16:9",
+      "text": "Oculi enim Domini contemplantur universam terram, et præbent fortitudinem his qui corde perfecto credunt in eum. Stulte igitur egisti, et propter hoc ex præsenti tempore adversum te bella consurgent.",
+      "book": "II Paralipomenon",
+      "script": "latin"
+    },
+    "2-chronicles-20-15": {
+      "reference": "II Paralipomenon 20:15",
+      "text": "et ait: Attendite, omnis Juda, et qui habitatis Jerusalem, et tu, rex Josaphat: hæc dicit Dominus vobis: Nolite timere, nec paveatis hanc multitudinem: non est enim vestra pugna, sed Dei.",
+      "book": "II Paralipomenon",
+      "script": "latin"
+    },
+    "ezra-3-11": {
+      "reference": "Esdrae 3:11",
+      "text": "Et concinebant in hymnis, et confessione Domino: Quoniam bonus, quoniam in æternum misericordia ejus super Israël. Omnis quoque populus vociferabatur clamore magno in laudando Dominum, eo quod fundatum esset templum Domini.",
+      "book": "Esdrae",
+      "script": "latin"
+    },
+    "ezra-7-10": {
+      "reference": "Esdrae 7:10",
+      "text": "Esdras enim paravit cor suum, ut investigaret legem Domini, et faceret et doceret in Israël præceptum et judicium.",
+      "book": "Esdrae",
+      "script": "latin"
+    },
+    "ezra-8-22": {
+      "reference": "Esdrae 8:22",
+      "text": "Erubui enim petere a rege auxilium et equites, qui defenderent nos ab inimico in via: quia dixeramus regi: Manus Dei nostri est super omnes qui quærunt eum in bonitate: et imperium ejus, et fortitudo ejus, et furor, super omnes qui derelinquunt eum.",
+      "book": "Esdrae",
+      "script": "latin"
+    },
+    "nehemiah-4-14": {
+      "reference": "Nehemiae 4:14",
+      "text": "Et perspexi atque surrexi: et aio ad optimates et magistratus, et ad reliquam partem vulgi: Nolite timere a facie eorum: Domini magni et terribilis mementote, et pugnate pro fratribus vestris, filiis vestris, et filiabus vestris, et uxoribus vestris, et domibus vestris.",
+      "book": "Nehemiae",
+      "script": "latin"
+    },
+    "nehemiah-8-10": {
+      "reference": "Nehemiae 8:10",
+      "text": "Et dixit eis: Ite, comedite pinguia, et bibite mulsum, et mittite partes his qui non præparaverunt sibi, quia sanctus dies Domini est: et nolite contristari: gaudium etenim Domini est fortitudo nostra.",
+      "book": "Nehemiae",
+      "script": "latin"
+    },
+    "nehemiah-9-6": {
+      "reference": "Nehemiae 9:6",
+      "text": "Tu ipse, Domine, solus, tu fecisti cælum, et cælum cælorum, et omnem exercitum eorum: terram, et universa quæ in ea sunt: maria, et omnia quæ in eis sunt: et tu vivificas omnia hæc, et exercitus cæli te adorat.",
+      "book": "Nehemiae",
+      "script": "latin"
+    },
+    "esther-4-14": {
+      "reference": "Esther 4:14",
+      "text": "si enim nunc silueris, per aliam occasionem liberabuntur Judæi: et tu, et domus patris tui, peribitis. Et quis novit utrum idcirco ad regnum veneris, ut in tali tempore parareris?",
+      "book": "Esther",
+      "script": "latin"
+    },
+    "esther-4-16": {
+      "reference": "Esther 4:16",
+      "text": "Vade, et congrega omnes Judæos quos in Susan repereris, et orate pro me. Non comedatis et non bibatis tribus diebus et tribus noctibus: et ego cum ancillis meis similiter jejunabo, et tunc ingrediar ad regem contra legem faciens, non vocata, tradensque me morti et periculo.",
+      "book": "Esther",
+      "script": "latin"
+    },
+    "esther-9-22": {
+      "reference": "Esther 9:22",
+      "text": "quia in ipsis diebus se ulti sunt Judæi de inimicis suis, et luctus atque tristitia in hilaritatem gaudiumque conversa sunt, essentque dies isti epularum atque lætitiæ, et mitterent sibi invicem ciborum partes, et pauperibus munuscula largirentur.",
+      "book": "Esther",
+      "script": "latin"
+    },
+    "genesis-1-27": {
+      "reference": "Genesis 1:27",
+      "text": "Et creavit Deus hominem ad imaginem suam: ad imaginem Dei creavit illum, masculum et feminam creavit eos.",
+      "book": "Genesis",
+      "script": "latin"
+    },
+    "genesis-12-2": {
+      "reference": "Genesis 12:2",
+      "text": "Faciamque te in gentem magnam, et benedicam tibi, et magnificabo nomen tuum, erisque benedictus.",
+      "book": "Genesis",
+      "script": "latin"
+    },
+    "genesis-15-6": {
+      "reference": "Genesis 15:6",
+      "text": "Credidit Abram Deo, et reputatum est illi ad justitiam.",
+      "book": "Genesis",
+      "script": "latin"
+    },
+    "genesis-28-15": {
+      "reference": "Genesis 28:15",
+      "text": "Et ero custos tuus quocumque perrexeris, et reducam te in terram hanc: nec dimittam nisi complevero universa quæ dixi.",
+      "book": "Genesis",
+      "script": "latin"
+    },
+    "genesis-50-20": {
+      "reference": "Genesis 50:20",
+      "text": "Vos cogitastis de me malum: sed Deus vertit illud in bonum, ut exaltaret me, sicut in præsentiarum cernitis, et salvos faceret multos populos.",
+      "book": "Genesis",
+      "script": "latin"
+    },
+    "exodus-3-14": {
+      "reference": "Exodus 3:14",
+      "text": "Dixit Deus ad Moysen: Ego sum qui sum. Ait: Sic dices filiis Israël: Qui est, misit me ad vos.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "exodus-14-14": {
+      "reference": "Exodus 14:14",
+      "text": "Dominus pugnabit pro vobis, et vos tacebitis.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "exodus-20-3": {
+      "reference": "Exodus 20:3",
+      "text": "Non habebis deos alienos coram me.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "exodus-20-12": {
+      "reference": "Exodus 20:12",
+      "text": "Honora patrem tuum et matrem tuam, ut sis longævus super terram, quam Dominus Deus tuus dabit tibi.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "leviticus-19-2": {
+      "reference": "Leviticus 19:2",
+      "text": "Loquere ad omnem cœtum filiorum Israël, et dices ad eos: Sancti estote, quia ego sanctus sum, Dominus Deus vester.",
+      "book": "Leviticus",
+      "script": "latin"
+    },
+    "leviticus-19-18": {
+      "reference": "Leviticus 19:18",
+      "text": "Non quæras ultionem, nec memor eris injuriæ civium tuorum. Diliges amicum tuum sicut teipsum. Ego Dominus.",
+      "book": "Leviticus",
+      "script": "latin"
+    },
+    "leviticus-17-11": {
+      "reference": "Leviticus 17:11",
+      "text": "quia anima carnis in sanguine est: et ego dedi illum vobis, ut super altare in eo expietis pro animabus vestris, et sanguis pro animæ piaculo sit.",
+      "book": "Leviticus",
+      "script": "latin"
+    },
+    "numbers-6-24": {
+      "reference": "Numeri 6:24",
+      "text": "Benedicat tibi Dominus, et custodiat te.",
+      "book": "Numeri",
+      "script": "latin"
+    },
+    "numbers-14-18": {
+      "reference": "Numeri 14:18",
+      "text": "Dominus patiens et multæ misericordiæ, auferens iniquitatem et scelera, nullumque innoxium derelinquens, qui visitas peccata patrum in filios in tertiam et quartam generationem.",
+      "book": "Numeri",
+      "script": "latin"
+    },
+    "numbers-23-19": {
+      "reference": "Numeri 23:19",
+      "text": "non est Deus quasi homo, ut mentiatur, nec ut filius hominis, ut mutetur. Dixit ergo, et non faciet? locutus est, et non implebit?",
+      "book": "Numeri",
+      "script": "latin"
+    },
+    "deuteronomy-6-4": {
+      "reference": "Deuteronomium 6:4",
+      "text": "Audi, Israël: Dominus Deus noster, Dominus unus est.",
+      "book": "Deuteronomium",
+      "script": "latin"
+    },
+    "deuteronomy-6-5": {
+      "reference": "Deuteronomium 6:5",
+      "text": "Diliges Dominum Deum tuum ex toto corde tuo, et ex tota anima tua, et ex tota fortitudine tua.",
+      "book": "Deuteronomium",
+      "script": "latin"
+    },
+    "deuteronomy-8-3": {
+      "reference": "Deuteronomium 8:3",
+      "text": "Afflixit te penuria, et dedit tibi cibum manna, quod ignorabas tu et patres tui: ut ostenderet tibi quod non in solo pane vivat homo, sed in omni verbo quod egreditur de ore Dei.",
+      "book": "Deuteronomium",
+      "script": "latin"
+    },
+    "deuteronomy-31-6": {
+      "reference": "Deuteronomium 31:6",
+      "text": "Viriliter agite, et confortamini: nolite timere, nec paveatis ad conspectum eorum: quia Dominus Deus tuus ipse est ductor tuus, et non dimittet, nec derelinquet te.",
+      "book": "Deuteronomium",
+      "script": "latin"
+    },
+    "isaiah-7-14": {
+      "reference": "Isaias 7:14",
+      "text": "Propter hoc dabit Dominus ipse vobis signum: ecce virgo concipiet, et pariet filium, et vocabitur nomen ejus Emmanuel.",
+      "book": "Isaias",
+      "script": "latin"
+    },
+    "isaiah-9-6": {
+      "reference": "Isaias 9:6",
+      "text": "Parvulus enim natus est nobis, et filius datus est nobis, et factus est principatus super humerum ejus: et vocabitur nomen ejus, Admirabilis, Consiliarius, Deus, Fortis, Pater futuri sæculi, Princeps pacis.",
+      "book": "Isaias",
+      "script": "latin"
+    },
+    "isaiah-26-3": {
+      "reference": "Isaias 26:3",
+      "text": "Vetus error abiit: servabis pacem; pacem, quia in te speravimus.",
+      "book": "Isaias",
+      "script": "latin"
+    },
+    "isaiah-40-8": {
+      "reference": "Isaias 40:8",
+      "text": "exsiccatum est fœnum, et cecidit flos; verbum autem Domini nostri manet in æternum.",
+      "book": "Isaias",
+      "script": "latin"
+    },
+    "isaiah-53-5": {
+      "reference": "Isaias 53:5",
+      "text": "Ipse autem vulneratus est propter iniquitates nostras; attritus est propter scelera nostra: disciplina pacis nostræ super eum, et livore ejus sanati sumus.",
+      "book": "Isaias",
+      "script": "latin"
+    },
+    "isaiah-53-6": {
+      "reference": "Isaias 53:6",
+      "text": "Omnes nos quasi oves erravimus, unusquisque in viam suam declinavit: et posuit Dominus in eo iniquitatem omnium nostrum.",
+      "book": "Isaias",
+      "script": "latin"
+    },
+    "isaiah-55-8": {
+      "reference": "Isaias 55:8",
+      "text": "Non enim cogitationes meæ cogitationes vestræ, neque viæ vestræ viæ meæ, dicit Dominus.",
+      "book": "Isaias",
+      "script": "latin"
+    },
+    "jeremiah-17-7": {
+      "reference": "Ieremias 17:7",
+      "text": "Benedictus vir qui confidit in Domino, et erit Dominus fiducia ejus.",
+      "book": "Ieremias",
+      "script": "latin"
+    },
+    "jeremiah-31-3": {
+      "reference": "Ieremias 31:3",
+      "text": "Longe Dominus apparuit mihi. Et in caritate perpetua dilexi te: ideo attraxi te, miserans.",
+      "book": "Ieremias",
+      "script": "latin"
+    },
+    "jeremiah-32-17": {
+      "reference": "Ieremias 32:17",
+      "text": "Heu! heu! heu! Domine Deus, ecce tu fecisti cælum et terram in fortitudine tua magna, et in brachio tuo extento: non erit tibi difficile omne verbum:",
+      "book": "Ieremias",
+      "script": "latin"
+    },
+    "jeremiah-33-3": {
+      "reference": "Ieremias 33:3",
+      "text": "Clama ad me, et exaudiam te, et annuntiabo tibi grandia et firma quæ nescis.",
+      "book": "Ieremias",
+      "script": "latin"
+    },
+    "lamentations-3-22": {
+      "reference": "Lamentationes 3:22",
+      "text": "Misericordiæ Domini, quia non sumus consumpti; quia non defecerunt miserationes ejus.",
+      "book": "Lamentationes",
+      "script": "latin"
+    },
+    "lamentations-3-23": {
+      "reference": "Lamentationes 3:23",
+      "text": "Novi diluculo, multa est fides tua.",
+      "book": "Lamentationes",
+      "script": "latin"
+    },
+    "lamentations-3-25": {
+      "reference": "Lamentationes 3:25",
+      "text": "Bonus est Dominus sperantibus in eum, animæ quærenti illum.",
+      "book": "Lamentationes",
+      "script": "latin"
+    },
+    "ezekiel-18-32": {
+      "reference": "Ezechiel 18:32",
+      "text": "Quia nolo mortem morientis, dicit Dominus Deus: revertimini, et vivite.",
+      "book": "Ezechiel",
+      "script": "latin"
+    },
+    "ezekiel-36-26": {
+      "reference": "Ezechiel 36:26",
+      "text": "Et dabo vobis cor novum, et spiritum novum ponam in medio vestri: et auferam cor lapideum de carne vestra, et dabo vobis cor carneum.",
+      "book": "Ezechiel",
+      "script": "latin"
+    },
+    "ezekiel-37-5": {
+      "reference": "Ezechiel 37:5",
+      "text": "Hæc dicit Dominus Deus ossibus his: Ecce ego intromittam in vos spiritum, et vivetis.",
+      "book": "Ezechiel",
+      "script": "latin"
+    },
+    "daniel-2-20": {
+      "reference": "Daniel 2:20",
+      "text": "et locutus ait: Sit nomen Domini benedictum a sæculo et usque in sæculum: quia sapientia et fortitudo ejus sunt.",
+      "book": "Daniel",
+      "script": "latin"
+    },
+    "daniel-3-17": {
+      "reference": "Daniel 3:17",
+      "text": "Ecce enim Deus noster, quem colimus, potest eripere nos de camino ignis ardentis, et de manibus tuis, o rex, liberare.",
+      "book": "Daniel",
+      "script": "latin"
+    },
+    "daniel-3-18": {
+      "reference": "Daniel 3:18",
+      "text": "Quod si noluerit, notum sit tibi, rex, quia deos tuos non colimus, et statuam auream, quam erexisti, non adoramus.",
+      "book": "Daniel",
+      "script": "latin"
+    },
+    "daniel-6-26": {
+      "reference": "Daniel 6:26",
+      "text": "A me constitutum est decretum, ut in universo imperio et regno meo, tremiscant et paveant Deum Danielis: ipse est enim Deus vivens, et æternus in sæcula, et regnum ejus non dissipabitur, et potestas ejus usque in æternum.",
+      "book": "Daniel",
+      "script": "latin"
+    },
+    "hosea-6-3": {
+      "reference": "Osee 6:3",
+      "text": "Vivificabit nos post duos dies; in die tertia suscitabit nos, et vivemus in conspectu ejus. Sciemus, sequemurque ut cognoscamus Dominum: quasi diluculum præparatus est egressus ejus, et veniet quasi imber nobis temporaneus et serotinus terræ.",
+      "book": "Osee",
+      "script": "latin"
+    },
+    "hosea-6-6": {
+      "reference": "Osee 6:6",
+      "text": "Quia misericordiam volui, et non sacrificium; et scientiam Dei plus quam holocausta.",
+      "book": "Osee",
+      "script": "latin"
+    },
+    "hosea-14-4": {
+      "reference": "Osee 14:4",
+      "text": "Assur non salvabit nos: super equum non ascendemus, nec dicemus ultra, Dii nostri opera manuum nostrarum: quia ejus, qui in te est, misereberis pupilli.",
+      "book": "Osee",
+      "script": "latin"
+    },
+    "joel-2-13": {
+      "reference": "Ioel 2:13",
+      "text": "Et scindite corda vestra, et non vestimenta vestra; et convertimini ad Dominum Deum vestrum, quia benignus et misericors est, patiens et multæ misericordiæ, et præstabilis super malitia.",
+      "book": "Ioel",
+      "script": "latin"
+    },
+    "joel-2-28": {
+      "reference": "Ioel 2:28",
+      "text": "Et erit post hæc: effundam spiritum meum super omnem carnem, et prophetabunt filii vestri et filiæ vestræ: senes vestri somnia somniabunt, et juvenes vestri visiones videbunt.",
+      "book": "Ioel",
+      "script": "latin"
+    },
+    "joel-2-32": {
+      "reference": "Ioel 2:32",
+      "text": "Et erit: omnis qui invocaverit nomen Domini, salvus erit: quia in monte Sion et in Jerusalem erit salvatio, sicut dixit Dominus, et in residuis quos Dominus vocaverit.",
+      "book": "Ioel",
+      "script": "latin"
+    },
+    "amos-3-2": {
+      "reference": "Amos 3:2",
+      "text": "Tantummodo vos cognovi ex omnibus cognationibus terræ; idcirco visitabo super vos omnes iniquitates vestras.",
+      "book": "Amos",
+      "script": "latin"
+    },
+    "amos-5-4": {
+      "reference": "Amos 5:4",
+      "text": "Quia hæc dicit Dominus domui Israël: Quærite me, et vivetis.",
+      "book": "Amos",
+      "script": "latin"
+    },
+    "amos-5-24": {
+      "reference": "Amos 5:24",
+      "text": "Et revelabitur quasi aqua judicium, et justitia quasi torrens fortis.",
+      "book": "Amos",
+      "script": "latin"
+    },
+    "obadiah-1-15": {
+      "reference": "Abdias 1:15",
+      "text": "Quoniam juxta est dies Domini super omnes gentes: sicut fecisti, fiet tibi; retributionem tuam convertet in caput tuum.",
+      "book": "Abdias",
+      "script": "latin"
+    },
+    "obadiah-1-17": {
+      "reference": "Abdias 1:17",
+      "text": "Et in monte Sion erit salvatio, et erit sanctus; et possidebit domus Jacob eos qui se possederant.",
+      "book": "Abdias",
+      "script": "latin"
+    },
+    "jonah-2-2": {
+      "reference": "Ionas 2:2",
+      "text": "Et oravit Jonas ad Dominum Deum suum de ventre piscis,",
+      "book": "Ionas",
+      "script": "latin"
+    },
+    "jonah-2-9": {
+      "reference": "Ionas 2:9",
+      "text": "Qui custodiunt vanitates frustra, misericordiam suam derelinquunt.",
+      "book": "Ionas",
+      "script": "latin"
+    },
+    "jonah-4-2": {
+      "reference": "Ionas 4:2",
+      "text": "et oravit ad Dominum, et dixit: Obsecro, Domine, numquid non hoc est verbum meum cum adhuc essem in terra mea? propter hoc præoccupavi ut fugerem in Tharsis: scio enim quia tu Deus clemens et misericors es, patiens et multæ miserationis, et ignoscens super malitia.",
+      "book": "Ionas",
+      "script": "latin"
+    },
+    "micah-5-2": {
+      "reference": "Michaeas 5:2",
+      "text": "Et tu, Bethlehem Ephrata, parvulus es in millibus Juda; ex te mihi egredietur qui sit dominator in Israël, et egressus ejus ab initio, a diebus æternitatis.",
+      "book": "Michaeas",
+      "script": "latin"
+    },
+    "micah-7-7": {
+      "reference": "Michaeas 7:7",
+      "text": "Ego autem ad Dominum aspiciam; exspectabo Deum, salvatorem meum: audiet me Deus meus.",
+      "book": "Michaeas",
+      "script": "latin"
+    },
+    "micah-7-18": {
+      "reference": "Michaeas 7:18",
+      "text": "Quis, Deus, similis tui, qui aufers iniquitatem, et transis peccatum reliquiarum hæreditatis tuæ? Non immittet ultra furorem suum, quoniam volens misericordiam est.",
+      "book": "Michaeas",
+      "script": "latin"
+    },
+    "nahum-1-3": {
+      "reference": "Nahum 1:3",
+      "text": "Dominus patiens, et magnus fortitudine, et mundans non faciet innocentem. Dominus in tempestate et turbine viæ ejus, et nebulæ pulvis pedum ejus.",
+      "book": "Nahum",
+      "script": "latin"
+    },
+    "nahum-1-7": {
+      "reference": "Nahum 1:7",
+      "text": "Bonus Dominus, et confortans in die tribulationis, et sciens sperantes in se.",
+      "book": "Nahum",
+      "script": "latin"
+    },
+    "habakkuk-2-4": {
+      "reference": "Habacuc 2:4",
+      "text": "Ecce qui incredulus est, non erit recta anima ejus in semetipso; justus autem in fide sua vivet.",
+      "book": "Habacuc",
+      "script": "latin"
+    },
+    "habakkuk-2-14": {
+      "reference": "Habacuc 2:14",
+      "text": "Quia replebitur terra, ut cognoscant gloriam Domini, quasi aquæ operientes mare.",
+      "book": "Habacuc",
+      "script": "latin"
+    },
+    "habakkuk-3-18": {
+      "reference": "Habacuc 3:18",
+      "text": "Ego autem in Domino gaudebo; et exsultabo in Deo Jesu meo.",
+      "book": "Habacuc",
+      "script": "latin"
+    },
+    "zephaniah-3-17": {
+      "reference": "Sophonias 3:17",
+      "text": "Dominus Deus tuus in medio tui fortis, ipse salvabit: gaudebit super te in lætitia, silebit in dilectione sua, exsultabit super te in laude.",
+      "book": "Sophonias",
+      "script": "latin"
+    },
+    "zephaniah-3-9": {
+      "reference": "Sophonias 3:9",
+      "text": "Quia tunc reddam populis labium electum, ut invocent omnes in nomine Domini, et serviant ei humero uno.",
+      "book": "Sophonias",
+      "script": "latin"
+    },
+    "zephaniah-3-14": {
+      "reference": "Sophonias 3:14",
+      "text": "Lauda, filia Sion; jubila, Israël: lætare, et exsulta in omni corde, filia Jerusalem.",
+      "book": "Sophonias",
+      "script": "latin"
+    },
+    "haggai-1-5": {
+      "reference": "Aggaeus 1:5",
+      "text": "Et nunc hæc dicit Dominus exercituum: Ponite corda vestra super vias vestras.",
+      "book": "Aggaeus",
+      "script": "latin"
+    },
+    "haggai-2-4": {
+      "reference": "Aggaeus 2:4",
+      "text": "Quis in vobis est derelictus, qui vidit domum istam in gloria sua prima? et quid vos videtis hanc nunc? numquid non ita est, quasi non sit in oculis vestris?",
+      "book": "Aggaeus",
+      "script": "latin"
+    },
+    "zechariah-1-3": {
+      "reference": "Zacharias 1:3",
+      "text": "Et dices ad eos: Hæc dicit Dominus exercituum: Convertimini ad me, ait Dominus exercituum, et convertar ad vos, dicit Dominus exercituum.",
+      "book": "Zacharias",
+      "script": "latin"
+    },
+    "zechariah-4-6": {
+      "reference": "Zacharias 4:6",
+      "text": "Et respondit, et ait ad me, dicens: Hoc est verbum Domini ad Zorobabel, dicens: Non in exercitu, nec in robore, sed in spiritu meo, dicit Dominus exercituum.",
+      "book": "Zacharias",
+      "script": "latin"
+    },
+    "zechariah-9-9": {
+      "reference": "Zacharias 9:9",
+      "text": "Exsulta satis, filia Sion; jubila, filia Jerusalem: ecce rex tuus veniet tibi justus, et salvator: ipse pauper, et ascendens super asinam et super pullum filium asinæ.",
+      "book": "Zacharias",
+      "script": "latin"
+    },
+    "malachi-3-6": {
+      "reference": "Malachias 3:6",
+      "text": "Ego enim Dominus, et non mutor: et vos filii Jacob, non estis consumpti.",
+      "book": "Malachias",
+      "script": "latin"
+    },
+    "malachi-3-10": {
+      "reference": "Malachias 3:10",
+      "text": "Inferte omnem decimam in horreum, et sit cibus in domo mea: et probate me super hoc, dicit Dominus: si non aperuero vobis cataractas cæli, et effudero vobis benedictionem usque ad abundantiam:",
+      "book": "Malachias",
+      "script": "latin"
+    },
+    "malachi-4-2": {
+      "reference": "Malachias 4:2",
+      "text": "Et orietur vobis timentibus nomen meum sol justitiæ, et sanitas in pennis ejus: et egrediemini, et salietis sicut vituli de armento.",
+      "book": "Malachias",
+      "script": "latin"
+    },
+    "romans-1-16": {
+      "reference": "Romanos 1:16",
+      "text": "Non enim erubesco Evangelium. Virtus enim Dei est in salutem omni credenti, Judæo primum, et Græco.",
+      "book": "Romanos",
+      "script": "latin"
+    },
+    "romans-5-1": {
+      "reference": "Romanos 5:1",
+      "text": "Justificati ergo ex fide, pacem habeamus ad Deum per Dominum nostrum Jesum Christum:",
+      "book": "Romanos",
+      "script": "latin"
+    },
+    "romans-8-1": {
+      "reference": "Romanos 8:1",
+      "text": "Nihil ergo nunc damnationis est iis qui sunt in Christo Jesu: qui non secundum carnem ambulant.",
+      "book": "Romanos",
+      "script": "latin"
+    },
+    "romans-8-39": {
+      "reference": "Romanos 8:39",
+      "text": "neque altitudo, neque profundum, neque creatura alia poterit nos separare a caritate Dei, quæ est in Christo Jesu Domino nostro.",
+      "book": "Romanos",
+      "script": "latin"
+    },
+    "romans-10-9": {
+      "reference": "Romanos 10:9",
+      "text": "Quia si confitearis in ore tuo Dominum Jesum, et in corde tuo credideris quod Deus illum suscitavit a mortuis, salvus eris.",
+      "book": "Romanos",
+      "script": "latin"
+    },
+    "romans-10-13": {
+      "reference": "Romanos 10:13",
+      "text": "Omnis enim quicumque invocaverit nomen Domini, salvus erit.",
+      "book": "Romanos",
+      "script": "latin"
+    },
+    "romans-12-1": {
+      "reference": "Romanos 12:1",
+      "text": "Obsecro itaque vos fratres per misericordiam Dei, ut exhibeatis corpora vestra hostiam viventem, sanctam, Deo placentem, rationabile obsequium vestrum.",
+      "book": "Romanos",
+      "script": "latin"
+    },
+    "romans-12-2": {
+      "reference": "Romanos 12:2",
+      "text": "Et nolite conformari huic sæculo, sed reformamini in novitate sensus vestri: ut probetis quæ sit voluntas Dei bona, et beneplacens, et perfecta.",
+      "book": "Romanos",
+      "script": "latin"
+    },
+    "1-corinthians-1-18": {
+      "reference": "I Corinthios 1:18",
+      "text": "Verbum enim crucis pereuntibus quidem stultitia est: iis autem qui salvi fiunt, id est nobis, Dei virtus est.",
+      "book": "I Corinthios",
+      "script": "latin"
+    },
+    "1-corinthians-6-19": {
+      "reference": "I Corinthios 6:19",
+      "text": "An nescitis quoniam membra vestra, templum sunt Spiritus Sancti, qui in vobis est, quem habetis a Deo, et non estis vestri?",
+      "book": "I Corinthios",
+      "script": "latin"
+    },
+    "1-corinthians-10-13": {
+      "reference": "I Corinthios 10:13",
+      "text": "Tentatio vos non apprehendat nisi humana: fidelis autem Deus est, qui non patietur vos tentari supra id quod potestis, sed faciet etiam cum tentatione proventum ut possitis sustinere.",
+      "book": "I Corinthios",
+      "script": "latin"
+    },
+    "1-corinthians-13-13": {
+      "reference": "I Corinthios 13:13",
+      "text": "Nunc autem manent fides, spes, caritas, tria hæc: major autem horum est caritas.",
+      "book": "I Corinthios",
+      "script": "latin"
+    },
+    "1-corinthians-15-3": {
+      "reference": "I Corinthios 15:3",
+      "text": "Tradidi enim vobis in primis quod et accepi: quoniam Christus mortuus est pro peccatis nostris secundum Scripturas:",
+      "book": "I Corinthios",
+      "script": "latin"
+    },
+    "1-corinthians-15-22": {
+      "reference": "I Corinthios 15:22",
+      "text": "Et sicut in Adam omnes moriuntur, ita et in Christo omnes vivificabuntur.",
+      "book": "I Corinthios",
+      "script": "latin"
+    },
+    "2-corinthians-1-3": {
+      "reference": "II Corinthios 1:3",
+      "text": "Benedictus Deus et Pater Domini nostri Jesu Christi, Pater misericordiarum, et Deus totius consolationis,",
+      "book": "II Corinthios",
+      "script": "latin"
+    },
+    "2-corinthians-5-21": {
+      "reference": "II Corinthios 5:21",
+      "text": "Eum, qui non noverat peccatum, pro nobis peccatum fecit, ut nos efficeremur justitia Dei in ipso.",
+      "book": "II Corinthios",
+      "script": "latin"
+    },
+    "2-corinthians-12-9": {
+      "reference": "II Corinthios 12:9",
+      "text": "et dixit mihi: Sufficit tibi gratia mea: nam virtus in infirmitate perficitur. Libenter igitur gloriabor in infirmitatibus meis, ut inhabitet in me virtus Christi.",
+      "book": "II Corinthios",
+      "script": "latin"
+    },
+    "galatians-2-20": {
+      "reference": "Galatas 2:20",
+      "text": "Vivo autem, jam non ego: vivit vero in me Christus. Quod autem nunc vivo in carne: in fide vivo Filii Dei, qui dilexit me, et tradidit semetipsum pro me.",
+      "book": "Galatas",
+      "script": "latin"
+    },
+    "galatians-3-26": {
+      "reference": "Galatas 3:26",
+      "text": "Omnes enim filii Dei estis per fidem, quæ est in Christo Jesu.",
+      "book": "Galatas",
+      "script": "latin"
+    },
+    "galatians-5-1": {
+      "reference": "Galatas 5:1",
+      "text": "State, et nolite iterum jugo servitutis contineri.",
+      "book": "Galatas",
+      "script": "latin"
+    },
+    "galatians-5-22": {
+      "reference": "Galatas 5:22",
+      "text": "Fructus autem Spiritus est caritas, gaudium, pax, patientia, benignitas, bonitas, longanimitas,",
+      "book": "Galatas",
+      "script": "latin"
+    },
+    "galatians-6-9": {
+      "reference": "Galatas 6:9",
+      "text": "Bonum autem facientes, non deficiamus: tempore enim suo metemus non deficientes.",
+      "book": "Galatas",
+      "script": "latin"
+    },
+    "ephesians-1-7": {
+      "reference": "Ephesios 1:7",
+      "text": "In quo habemus redemptionem per sanguinem ejus, remissionem peccatorum secundum divitias gratiæ ejus,",
+      "book": "Ephesios",
+      "script": "latin"
+    },
+    "ephesians-2-10": {
+      "reference": "Ephesios 2:10",
+      "text": "Ipsius enim sumus factura, creati in Christo Jesu in operibus bonis, quæ præparavit Deus ut in illis ambulemus.",
+      "book": "Ephesios",
+      "script": "latin"
+    },
+    "ephesians-4-32": {
+      "reference": "Ephesios 4:32",
+      "text": "Estote autem invicem benigni, misericordes, donantes invicem sicut et Deus in Christo donavit vobis.",
+      "book": "Ephesios",
+      "script": "latin"
+    },
+    "ephesians-6-10": {
+      "reference": "Ephesios 6:10",
+      "text": "De cetero, fratres, confortamini in Domino, et in potentia virtutis ejus.",
+      "book": "Ephesios",
+      "script": "latin"
+    },
+    "philippians-1-6": {
+      "reference": "Philippenses 1:6",
+      "text": "Confidens hoc ipsum, quia qui cœpit in vobis opus bonum, perficiet usque in diem Christi Jesu:",
+      "book": "Philippenses",
+      "script": "latin"
+    },
+    "philippians-2-10": {
+      "reference": "Philippenses 2:10",
+      "text": "ut in nomine Jesu omne genu flectatur cælestium, terrestrium et infernorum,",
+      "book": "Philippenses",
+      "script": "latin"
+    },
+    "philippians-4-6": {
+      "reference": "Philippenses 4:6",
+      "text": "Nihil solliciti sitis: sed in omni oratione, et obsecratione, cum gratiarum actione petitiones vestræ innotescant apud Deum.",
+      "book": "Philippenses",
+      "script": "latin"
+    },
+    "philippians-4-7": {
+      "reference": "Philippenses 4:7",
+      "text": "Et pax Dei, quæ exuperat omnem sensum, custodiat corda vestra, et intelligentias vestras in Christo Jesu.",
+      "book": "Philippenses",
+      "script": "latin"
+    },
+    "philippians-4-19": {
+      "reference": "Philippenses 4:19",
+      "text": "Deus autem meus impleat omne desiderium vestrum secundum divitias suas in gloria in Christo Jesu.",
+      "book": "Philippenses",
+      "script": "latin"
+    },
+    "colossians-1-16": {
+      "reference": "Colossenses 1:16",
+      "text": "quoniam in ipso condita sunt universa in cælis, et in terra, visibilia, et invisibilia, sive throni, sive dominationes, sive principatus, sive potestates: omnia per ipsum et in ipso creata sunt:",
+      "book": "Colossenses",
+      "script": "latin"
+    },
+    "colossians-3-2": {
+      "reference": "Colossenses 3:2",
+      "text": "quæ sursum sunt sapite, non quæ super terram.",
+      "book": "Colossenses",
+      "script": "latin"
+    },
+    "colossians-3-23": {
+      "reference": "Colossenses 3:23",
+      "text": "Quodcumque facitis, ex animo operamini sicut Domino, et non hominibus:",
+      "book": "Colossenses",
+      "script": "latin"
+    },
+    "1-thessalonians-4-16": {
+      "reference": "I Thessalonicenses 4:16",
+      "text": "Quoniam ipse Dominus in jussu, et in voce archangeli, et in tuba Dei descendet de cælo: et mortui, qui in Christo sunt, resurgent primi.",
+      "book": "I Thessalonicenses",
+      "script": "latin"
+    },
+    "1-thessalonians-5-16": {
+      "reference": "I Thessalonicenses 5:16",
+      "text": "Semper gaudete.",
+      "book": "I Thessalonicenses",
+      "script": "latin"
+    },
+    "1-thessalonians-5-17": {
+      "reference": "I Thessalonicenses 5:17",
+      "text": "Sine intermissione orate.",
+      "book": "I Thessalonicenses",
+      "script": "latin"
+    },
+    "1-thessalonians-5-18": {
+      "reference": "I Thessalonicenses 5:18",
+      "text": "In omnibus gratias agite: hæc est enim voluntas Dei in Christo Jesu in omnibus vobis.",
+      "book": "I Thessalonicenses",
+      "script": "latin"
+    },
+    "2-thessalonians-3-3": {
+      "reference": "II Thessalonicenses 3:3",
+      "text": "Fidelis autem Deus est, qui confirmabit vos, et custodiet a malo.",
+      "book": "II Thessalonicenses",
+      "script": "latin"
+    },
+    "2-thessalonians-3-13": {
+      "reference": "II Thessalonicenses 3:13",
+      "text": "Vos autem, fratres, nolite deficere benefacientes.",
+      "book": "II Thessalonicenses",
+      "script": "latin"
+    },
+    "2-thessalonians-2-16": {
+      "reference": "II Thessalonicenses 2:16",
+      "text": "Ipse autem Dominus noster Jesus Christus, et Deus et Pater noster, qui dilexit nos, et dedit consolationem æternam, et spem bonam in gratia,",
+      "book": "II Thessalonicenses",
+      "script": "latin"
+    },
+    "1-timothy-1-15": {
+      "reference": "I Timotheum 1:15",
+      "text": "Fidelis sermo, et omni acceptione dignus: quod Christus Jesus venit in hunc mundum peccatores salvos facere, quorum primus ego sum.",
+      "book": "I Timotheum",
+      "script": "latin"
+    },
+    "1-timothy-2-5": {
+      "reference": "I Timotheum 2:5",
+      "text": "Unus enim Deus, unus et mediator Dei et hominum homo Christus Jesus:",
+      "book": "I Timotheum",
+      "script": "latin"
+    },
+    "1-timothy-4-12": {
+      "reference": "I Timotheum 4:12",
+      "text": "Nemo adolescentiam tuam contemnat: sed exemplum esto fidelium in verbo, in conversatione, in caritate, in fide, in castitate.",
+      "book": "I Timotheum",
+      "script": "latin"
+    },
+    "2-timothy-1-7": {
+      "reference": "II Timotheum 1:7",
+      "text": "Non enim dedit nobis Deus spiritum timoris: sed virtutis, et dilectionis, et sobrietatis.",
+      "book": "II Timotheum",
+      "script": "latin"
+    },
+    "2-timothy-2-15": {
+      "reference": "II Timotheum 2:15",
+      "text": "Sollicite cura teipsum probabilem exhibere Deo, operarium inconfusibilem, recte tractantem verbum veritatis.",
+      "book": "II Timotheum",
+      "script": "latin"
+    },
+    "2-timothy-4-7": {
+      "reference": "II Timotheum 4:7",
+      "text": "Bonum certamen certavi, cursum consummavi, fidem servavi.",
+      "book": "II Timotheum",
+      "script": "latin"
+    },
+    "titus-2-11": {
+      "reference": "Titum 2:11",
+      "text": "Apparuit enim gratia Dei Salvatoris nostri omnibus hominibus,",
+      "book": "Titum",
+      "script": "latin"
+    },
+    "titus-2-13": {
+      "reference": "Titum 2:13",
+      "text": "exspectantes beatam spem, et adventum gloriæ magni Dei, et Salvatoris nostri Jesu Christi:",
+      "book": "Titum",
+      "script": "latin"
+    },
+    "titus-3-5": {
+      "reference": "Titum 3:5",
+      "text": "non ex operibus justitiæ, quæ fecimus nos, sed secundum suam misericordiam salvos nos fecit per lavacrum regenerationis et renovationis Spiritus Sancti,",
+      "book": "Titum",
+      "script": "latin"
+    },
+    "philemon-1-4": {
+      "reference": "Philemonem 1:4",
+      "text": "Gratias ago Deo meo, semper memoriam tui faciens in orationibus meis,",
+      "book": "Philemonem",
+      "script": "latin"
+    },
+    "philemon-1-6": {
+      "reference": "Philemonem 1:6",
+      "text": "ut communicatio fidei tuæ evidens fiat in agnitione omnis operis boni, quod est in vobis in Christo Jesu.",
+      "book": "Philemonem",
+      "script": "latin"
+    },
+    "revelation-1-7": {
+      "reference": "Apocalypsis 1:7",
+      "text": "Ecce venit cum nubibus, et videbit eum omnis oculus, et qui eum pupugerunt. Et plangent se super eum omnes tribus terræ. Etiam: amen.",
+      "book": "Apocalypsis",
+      "script": "latin"
+    },
+    "revelation-1-8": {
+      "reference": "Apocalypsis 1:8",
+      "text": "Ego sum alpha et omega, principium et finis, dicit Dominus Deus: qui est, et qui erat, et qui venturus est, omnipotens.",
+      "book": "Apocalypsis",
+      "script": "latin"
+    },
+    "revelation-3-20": {
+      "reference": "Apocalypsis 3:20",
+      "text": "Ecce sto ad ostium, et pulso: si quis audierit vocem meam, et aperuerit mihi januam, intrabo ad illum, et cœnabo cum illo, et ipse mecum.",
+      "book": "Apocalypsis",
+      "script": "latin"
+    },
+    "revelation-4-11": {
+      "reference": "Apocalypsis 4:11",
+      "text": "Dignus es Domine Deus noster accipere gloriam, et honorem, et virtutem: quia tu creasti omnia, et propter voluntatem tuam erant, et creata sunt.",
+      "book": "Apocalypsis",
+      "script": "latin"
+    },
+    "revelation-21-4": {
+      "reference": "Apocalypsis 21:4",
+      "text": "et absterget Deus omnem lacrimam ab oculis eorum: et mors ultra non erit, neque luctus, neque clamor, neque dolor erit ultra, quia prima abierunt.",
+      "book": "Apocalypsis",
+      "script": "latin"
+    },
+    "revelation-22-13": {
+      "reference": "Apocalypsis 22:13",
+      "text": "Ego sum alpha et omega, primus et novissimus, principium et finis.",
+      "book": "Apocalypsis",
+      "script": "latin"
+    },
+    "revelation-22-20": {
+      "reference": "Apocalypsis 22:20",
+      "text": "dicit qui testimonium perhibet istorum. Etiam venio cito: amen. Veni, Domine Jesu.",
+      "book": "Apocalypsis",
+      "script": "latin"
+    },
+    "job-1-21": {
+      "reference": "Iob 1:21",
+      "text": "et dixit: Nudus egressus sum de utero matris meæ, et nudus revertar illuc. Dominus dedit, Dominus abstulit; sicut Domino placuit, ita factum est. Sit nomen Domini benedictum.",
+      "book": "Iob",
+      "script": "latin"
+    },
+    "job-19-25": {
+      "reference": "Iob 19:25",
+      "text": "Scio enim quod redemptor meus vivit, et in novissimo die de terra surrecturus sum:",
+      "book": "Iob",
+      "script": "latin"
+    },
+    "job-23-10": {
+      "reference": "Iob 23:10",
+      "text": "Ipse vero scit viam meam, et probavit me quasi aurum quod per ignem transit.",
+      "book": "Iob",
+      "script": "latin"
+    },
+    "job-42-2": {
+      "reference": "Iob 42:2",
+      "text": "Scio quia omnia potes, et nulla te latet cogitatio.",
+      "book": "Iob",
+      "script": "latin"
+    },
+    "psalm-1-2": {
+      "reference": "Psalmus 1:2",
+      "text": "sed in lege Domini voluntas ejus, et in lege ejus meditabitur die ac nocte.",
+      "book": "Psalmus",
+      "script": "latin"
+    },
+    "psalm-19-1": {
+      "reference": "Psalmus 18:2",
+      "text": "Cæli enarrant gloriam Dei, et opera manuum ejus annuntiat firmamentum.",
+      "book": "Psalmus",
+      "script": "latin"
+    },
+    "psalm-27-1": {
+      "reference": "Psalmus 26:1",
+      "text": "Psalmus David, priusquam liniretur. Dominus illuminatio mea et salus mea: quem timebo? Dominus protector vitæ meæ: a quo trepidabo?",
+      "book": "Psalmus",
+      "script": "latin"
+    },
+    "psalm-34-8": {
+      "reference": "Psalmus 33:9",
+      "text": "Gustate et videte quoniam suavis est Dominus; beatus vir qui sperat in eo.",
+      "book": "Psalmus",
+      "script": "latin"
+    },
+    "psalm-37-4": {
+      "reference": "Psalmus 36:4",
+      "text": "Delectare in Domino, et dabit tibi petitiones cordis tui.",
+      "book": "Psalmus",
+      "script": "latin"
+    },
+    "psalm-51-10": {
+      "reference": "Psalmus 50:12",
+      "text": "Cor mundum crea in me, Deus, et spiritum rectum innova in visceribus meis.",
+      "book": "Psalmus",
+      "script": "latin"
+    },
+    "psalm-103-12": {
+      "reference": "Psalmus 102:12",
+      "text": "quantum distat ortus ab occidente, longe fecit a nobis iniquitates nostras.",
+      "book": "Psalmus",
+      "script": "latin"
+    },
+    "psalm-121-1": {
+      "reference": "Psalmus 120:1",
+      "text": "Canticum graduum. Levavi oculos meos in montes, unde veniet auxilium mihi.",
+      "book": "Psalmus",
+      "script": "latin"
+    },
+    "psalm-121-2": {
+      "reference": "Psalmus 120:2",
+      "text": "Auxilium meum a Domino, qui fecit cælum et terram.",
+      "book": "Psalmus",
+      "script": "latin"
+    },
+    "psalm-139-14": {
+      "reference": "Psalmus 138:14",
+      "text": "Confitebor tibi, quia terribiliter magnificatus es; mirabilia opera tua, et anima mea cognoscit nimis.",
+      "book": "Psalmus",
+      "script": "latin"
+    },
+    "proverbs-1-7": {
+      "reference": "Proverbia 1:7",
+      "text": "Timor Domini principium sapientiæ; sapientiam atque doctrinam stulti despiciunt.",
+      "book": "Proverbia",
+      "script": "latin"
+    },
+    "proverbs-4-23": {
+      "reference": "Proverbia 4:23",
+      "text": "Omni custodia serva cor tuum, quia ex ipso vita procedit.",
+      "book": "Proverbia",
+      "script": "latin"
+    },
+    "proverbs-9-10": {
+      "reference": "Proverbia 9:10",
+      "text": "Principium sapientiæ timor Domini, et scientia sanctorum prudentia.",
+      "book": "Proverbia",
+      "script": "latin"
+    },
+    "proverbs-16-3": {
+      "reference": "Proverbia 16:3",
+      "text": "Revela Domino opera tua, et dirigentur cogitationes tuæ.",
+      "book": "Proverbia",
+      "script": "latin"
+    },
+    "proverbs-18-10": {
+      "reference": "Proverbia 18:10",
+      "text": "Turris fortissima nomen Domini; ad ipsum currit justus, et exaltabitur.",
+      "book": "Proverbia",
+      "script": "latin"
+    },
+    "ecclesiastes-3-1": {
+      "reference": "Ecclesiastes 3:1",
+      "text": "Omnia tempus habent, et suis spatiis transeunt universa sub cælo.",
+      "book": "Ecclesiastes",
+      "script": "latin"
+    },
+    "ecclesiastes-3-11": {
+      "reference": "Ecclesiastes 3:11",
+      "text": "Cuncta fecit bona in tempore suo, et mundum tradidit disputationi eorum, ut non inveniat homo opus quod operatus est Deus ab initio usque ad finem.",
+      "book": "Ecclesiastes",
+      "script": "latin"
+    },
+    "ecclesiastes-12-13": {
+      "reference": "Ecclesiastes 12:13",
+      "text": "Finem loquendi pariter omnes audiamus. Deum time, et mandata ejus observa: hoc est enim omnis homo,",
+      "book": "Ecclesiastes",
+      "script": "latin"
+    },
+    "song-of-solomon-2-1": {
+      "reference": "Canticum 2:1",
+      "text": "Ego flos campi, et lilium convallium.",
+      "book": "Canticum",
+      "script": "latin"
+    },
+    "song-of-solomon-2-4": {
+      "reference": "Canticum 2:4",
+      "text": "Introduxit me in cellam vinariam; ordinavit in me caritatem.",
+      "book": "Canticum",
+      "script": "latin"
+    },
+    "song-of-solomon-8-7": {
+      "reference": "Canticum 8:7",
+      "text": "Aquæ multæ non potuerunt extinguere caritatem, nec flumina obruent illam. Si dederit homo omnem substantiam domus suæ pro dilectione, quasi nihil despiciet eam.",
+      "book": "Canticum",
+      "script": "latin"
+    },
+    "charter-prayer-9": {
+      "reference": "Matthaeus 6:9",
+      "text": "Sic ergo vos orabitis: Pater noster, qui es in cælis, sanctificetur nomen tuum.",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "charter-prayer-10": {
+      "reference": "Matthaeus 6:10",
+      "text": "Adveniat regnum tuum; fiat voluntas tua, sicut in cælo et in terra.",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "charter-prayer-11": {
+      "reference": "Matthaeus 6:11",
+      "text": "Panem nostrum supersubstantialem da nobis hodie,",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "charter-prayer-12": {
+      "reference": "Matthaeus 6:12",
+      "text": "et dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris.",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "charter-prayer-13": {
+      "reference": "Matthaeus 6:13",
+      "text": "Et ne nos inducas in tentationem, sed libera nos a malo. Amen.",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "charter-prayer-portion": {
+      "reference": "Matthaeus 6:9-13",
+      "text": "Sic ergo vos orabitis: Pater noster, qui es in cælis, sanctificetur nomen tuum. Adveniat regnum tuum; fiat voluntas tua, sicut in cælo et in terra. Panem nostrum supersubstantialem da nobis hodie, et dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris. Et ne nos inducas in tentationem, sed libera nos a malo. Amen.",
+      "book": "Matthaeus",
+      "script": "latin"
+    },
+    "charter-command-2": {
+      "reference": "Exodus 20:2",
+      "text": "Ego sum Dominus Deus tuus, qui eduxi te de terra Ægypti, de domo servitutis.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "charter-command-3": {
+      "reference": "Exodus 20:3",
+      "text": "Non habebis deos alienos coram me.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "charter-command-4": {
+      "reference": "Exodus 20:4",
+      "text": "Non facies tibi sculptile, neque omnem similitudinem quæ est in cælo desuper, et quæ in terra deorsum, nec eorum quæ sunt in aquis sub terra.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "charter-command-5": {
+      "reference": "Exodus 20:5",
+      "text": "Non adorabis ea, neque coles: ego sum Dominus Deus tuus fortis, zelotes, visitans iniquitatem patrum in filios, in tertiam et quartam generationem eorum qui oderunt me:",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "charter-command-6": {
+      "reference": "Exodus 20:6",
+      "text": "et faciens misericordiam in millia his qui diligunt me, et custodiunt præcepta mea.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "charter-command-7": {
+      "reference": "Exodus 20:7",
+      "text": "Non assumes nomen Domini Dei tui in vanum: nec enim habebit insontem Dominus eum qui assumpserit nomen Domini Dei sui frustra.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "charter-command-8": {
+      "reference": "Exodus 20:8",
+      "text": "Memento ut diem sabbati sanctifices.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "charter-command-9": {
+      "reference": "Exodus 20:9",
+      "text": "Sex diebus operaberis, et facies omnia opera tua.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "charter-command-10": {
+      "reference": "Exodus 20:10",
+      "text": "Septimo autem die sabbatum Domini Dei tui est: non facies omne opus in eo, tu, et filius tuus et filia tua, servus tuus et ancilla tua, jumentum tuum, et advena qui est intra portas tuas.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "charter-command-11": {
+      "reference": "Exodus 20:11",
+      "text": "Sex enim diebus fecit Dominus cælum et terram, et mare, et omnia quæ in eis sunt, et requievit in die septimo: idcirco benedixit Dominus diei sabbati, et sanctificavit eum.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "charter-command-12": {
+      "reference": "Exodus 20:12",
+      "text": "Honora patrem tuum et matrem tuam, ut sis longævus super terram, quam Dominus Deus tuus dabit tibi.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "charter-command-13": {
+      "reference": "Exodus 20:13",
+      "text": "Non occides.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "charter-command-14": {
+      "reference": "Exodus 20:14",
+      "text": "Non mœchaberis.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "charter-command-15": {
+      "reference": "Exodus 20:15",
+      "text": "Non furtum facies.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "charter-command-16": {
+      "reference": "Exodus 20:16",
+      "text": "Non loqueris contra proximum tuum falsum testimonium.",
+      "book": "Exodus",
+      "script": "latin"
+    },
+    "charter-command-17": {
+      "reference": "Exodus 20:17",
+      "text": "Non concupisces domum proximi tui, nec desiderabis uxorem ejus, non servum, non ancillam, non bovem, non asinum, nec omnia quæ illius sunt.",
+      "book": "Exodus",
+      "script": "latin"
+    }
+  }
+}
