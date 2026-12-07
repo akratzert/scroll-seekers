@@ -6,6 +6,7 @@ import { masteryLabel } from "../game/mastery.ts";
 import { UNAVAILABLE_NOTE, type Selection } from "../game/selection.ts";
 import type { Verse } from "../scoring/types.ts";
 import type { ExpeditionScope } from "../game/types.ts";
+import { useEscape } from "./useEscape.ts";
 
 type Props = {
   items: Verse[];
@@ -23,6 +24,10 @@ export function CharterScreen({ items, progress, selection, fullVersion, onBack,
   const picked = sectionId ? charterSection(sectionId) : undefined;
   const members = picked ? items.filter((item) => item.section === picked.section.id && !item.portion) : [];
   const gate = picked ? charterGate(members, selection, fullVersion) : undefined;
+  useEscape(() => {
+    if (sectionId) setSectionId(null);
+    else onBack();
+  });
   return (
     <div className="road-screen" data-screen="charter">
       <div className="screen-top">

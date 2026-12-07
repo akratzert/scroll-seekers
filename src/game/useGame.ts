@@ -91,8 +91,6 @@ export function useGame() {
   const [activeLinkId, setActiveLinkId] = useState<string | null>(null);
   const [practiceId, setPracticeId] = useState<string | null>(null);
   const [packNote, setPackNote] = useState<string | null>(null);
-  const [shelfReturn, setShelfReturn] = useState<Screen>("title");
-  const [relicReturn, setRelicReturn] = useState<Screen>("title");
   const [selection, setSelection] = useState<Selection>(() => loadSelection());
   const [settings, setSettings] = useState(() => loadSettings());
   const [entitlement, setEntitlement] = useState(() => loadEntitlement());
@@ -103,7 +101,20 @@ export function useGame() {
   const [, setNoticeQueue] = useState<Notice[]>([]);
   const [sectionId, setSectionId] = useState<string | null>(null);
   const [bookId, setBookId] = useState<string | null>(null);
-  const [optionsReturn, setOptionsReturn] = useState<Screen>("modes");
+  // Options and the upgrade screen used to share one return slot. Opening the
+  // upgrade screen from Options stored "options" as the way back, so Back
+  // called setScreen("options") and the player could not leave.
+  const optionsReturn = useRef<Screen>("title");
+  const upgradeReturn = useRef<Screen>("title");
+  const progressReturn = useRef<Screen>("title");
+  const profileReturn = useRef<Screen>("title");
+  const relicReturn = useRef<Screen>("title");
+  const screenRef = useRef(screen);
+  const sectionIdRef = useRef(sectionId);
+  const noticeRef = useRef(notice);
+  screenRef.current = screen;
+  sectionIdRef.current = sectionId;
+  noticeRef.current = notice;
   const progressRef = useRef(progress);
   const runRef = useRef(run);
   const versesRef = useRef(verses);
@@ -179,6 +190,73 @@ export function useGame() {
       return rest;
     });
   }
+
+  function awayFrom(destination: Screen, here: Screen): Screen {
+    return destination === here ? "title" : destination;
+  }
+
+  function backDestination(current: Screen): Screen | null {
+    switch (current) {
+      case "title":
+        return null;
+      case "modes":
+        return "title";
+      case "atlas":
+        return "modes";
+      case "section":
+        return "atlas";
+      case "book":
+        return sectionIdRef.current ? "section" : "atlas";
+      case "shrines":
+      case "charter":
+        return "modes";
+      case "options":
+        return awayFrom(optionsReturn.current, "options");
+      case "upgrade":
+        return awayFrom(upgradeReturn.current, "upgrade");
+      case "profile":
+        return awayFrom(profileReturn.current, "profile");
+      case "relics":
+        return awayFrom(relicReturn.current, "relics");
+      case "map":
+        return "title";
+      case "door":
+        return "map";
+      case "progress":
+        return progressReturn.current === "door" ? "map" : awayFrom(progressReturn.current, "progress");
+      case "practice":
+        return "progress";
+      case "complete":
+        return "map";
+      default:
+        return "title";
+    }
+  }
+
+  useEffect(() => {
+    function dismissOnEscape(event: KeyboardEvent) {
+      if (event.key !== "Escape") return;
+      if (document.querySelector("dialog[open]")) return;
+      if (!noticeRef.current) return;
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      dismissNotice();
+    }
+    function backOnEscape(event: KeyboardEvent) {
+      if (event.key !== "Escape" || event.defaultPrevented) return;
+      if (document.querySelector("dialog[open]")) return;
+      const next = backDestination(screenRef.current);
+      if (!next || next === screenRef.current) return;
+      event.preventDefault();
+      setScreen(next);
+    }
+    window.addEventListener("keydown", dismissOnEscape, true);
+    window.addEventListener("keydown", backOnEscape);
+    return () => {
+      window.removeEventListener("keydown", dismissOnEscape, true);
+      window.removeEventListener("keydown", backOnEscape);
+    };
+  }, []);
 
   function shelf() {
     return bibleShelf(versesRef.current, settingsRef.current.showDeuterocanon);
@@ -409,11 +487,11 @@ export function useGame() {
       setScreen("title");
     },
     openProgress(from: Screen) {
-      setShelfReturn(from);
+      progressReturn.current = from;
       setScreen("progress");
     },
     closeProgress() {
-      setScreen(shelfReturn === "door" ? "map" : shelfReturn);
+      setScreen(backDestination("progress") ?? "title");
     },
     openLink(id: string) {
       setActiveLinkId(id);
@@ -457,25 +535,25 @@ export function useGame() {
       setScreen("charter");
     },
     goUpgrade(from: Screen) {
-      setOptionsReturn(from);
+      upgradeReturn.current = from;
       setScreen("upgrade");
     },
     closeUpgrade() {
-      setScreen(optionsReturn);
+      setScreen(backDestination("upgrade") ?? "title");
     },
     goProfile(from: Screen) {
-      setShelfReturn(from);
+      profileReturn.current = from;
       setScreen("profile");
     },
     goRelics(from: Screen) {
-      setRelicReturn(from);
+      relicReturn.current = from;
       setScreen("relics");
     },
     closeRelics() {
-      setScreen(relicReturn);
+      setScreen(backDestination("relics") ?? "title");
     },
     closeShelf() {
-      setScreen(shelfReturn === "door" ? "map" : shelfReturn);
+      setScreen(backDestination("profile") ?? "title");
     },
     setShowDeuterocanon(on: boolean) {
       const next = { ...settingsRef.current, showDeuterocanon: on };
@@ -517,11 +595,11 @@ export function useGame() {
       setScreen("book");
     },
     openOptions(from: Screen) {
-      setOptionsReturn(from);
+      optionsReturn.current = from;
       setScreen("options");
     },
     closeOptions() {
-      setScreen(optionsReturn);
+      setScreen(backDestination("options") ?? "title");
     },
     sectionId,
     bookId,

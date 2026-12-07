@@ -12,6 +12,7 @@ import {
 import { displayWords } from "../scoring/normalize.ts";
 import type { Verse } from "../scoring/types.ts";
 import type { ExpeditionScope } from "../game/types.ts";
+import { useEscape } from "./useEscape.ts";
 
 type RoadProps = {
   verses: Verse[];
@@ -273,6 +274,10 @@ export function ShrinesScreen({ verses, progress, selection, fullVersion, onMode
   const gate = shrine ? shrineGate(members, selection, fullVersion) : undefined;
   const pool = gate?.pool ?? [];
   const open = gate?.gate === "open";
+  useEscape(() => {
+    if (picked) setPicked(null);
+    else onModes();
+  });
   return (
     <div className="road-screen">
       <div className="screen-top">

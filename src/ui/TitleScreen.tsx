@@ -120,7 +120,16 @@ export function TitleScreen({ progress, run, packNote, verseCount, selectedCount
         </p>
         <p>The King James text is never invented. It is read from the verse pack, and it is shown after you try.</p>
         <form method="dialog">
-          <button type="submit" className="btn btn-primary">
+          <button
+            type="button"
+            className="btn btn-primary"
+            onClick={() => {
+              const node = dialog.current;
+              if (!node) return;
+              if (typeof node.close === "function") node.close();
+              else node.removeAttribute("open");
+            }}
+          >
             Back to the gate
           </button>
         </form>

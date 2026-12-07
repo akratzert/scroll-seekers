@@ -89,7 +89,7 @@ function Game() {
           <BookScreen
             {...roadProps}
             bookId={game.bookId}
-            onSection={() => game.sectionId && game.openSection(game.sectionId)}
+            onSection={() => (game.sectionId ? game.openSection(game.sectionId) : game.goAtlas())}
             onStart={game.startPath}
           />
         )}

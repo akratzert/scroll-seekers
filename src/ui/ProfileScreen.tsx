@@ -4,6 +4,7 @@ import type { Progress } from "../game/mastery.ts";
 import { scrollCatalog, scrollPacks, type ScrollEntry, type ScrollState } from "../game/scrolls.ts";
 import { treasureCatalog, type TreasureState } from "../game/treasures.ts";
 import { ScrollGlyph, TreasureIcon } from "./TreasureIcon.tsx";
+import { useEscape } from "./useEscape.ts";
 
 type Props = {
   progress: Progress;
@@ -19,6 +20,10 @@ export function ProfileScreen({ progress, awards, treasures, scrolls, onBack, on
   const foundScrolls = new Set(scrolls.found);
   const treasureCount = Object.values(treasures.counts).reduce((sum, count) => sum + count, 0);
   const kinds = Object.keys(treasures.counts).length;
+  useEscape(() => {
+    if (reading) setReading(null);
+    else onBack();
+  });
   return (
     <div className="road-screen" data-screen="profile">
       <div className="screen-top">

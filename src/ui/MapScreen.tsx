@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import type { DoorLink, Run } from "../game/types.ts";
 import { ClayLamp } from "./art.tsx";
+import { useEscape } from "./useEscape.ts";
 
 type Props = {
   run: Run;
@@ -14,8 +15,15 @@ type Props = {
 
 export function MapScreen({ run, onOpenLink, onWalk, onProgress, onTitle, onAbandon, onOptions }: Props) {
   const [confirmLeave, setConfirmLeave] = useState(false);
+  useEscape(() => {
+    if (confirmLeave) setConfirmLeave(false);
+    else onTitle();
+  });
   useEffect(() => {
-    document.querySelector(".map-room.is-current")?.scrollIntoView({ inline: "center", block: "nearest" });
+    const current = document.querySelector(".map-room.is-current");
+    if (typeof current?.scrollIntoView === "function") {
+      current.scrollIntoView({ inline: "center", block: "nearest" });
+    }
   }, [run.position, run.seed]);
   const here = run.rooms.find((room) => room.id === run.position) ?? run.rooms[0]!;
   const outgoing = run.links.filter((link) => link.from === run.position);
@@ -149,9 +157,14 @@ export function MapScreen({ run, onOpenLink, onWalk, onProgress, onTitle, onAban
               Options
             </button>
             {confirmLeave ? (
-              <button type="button" className="btn btn-ghost" onClick={onAbandon}>
-                Confirm leaving the expedition
-              </button>
+              <>
+                <button type="button" className="btn btn-ghost" onClick={onAbandon}>
+                  Confirm leaving the expedition
+                </button>
+                <button type="button" className="btn btn-ghost" onClick={() => setConfirmLeave(false)}>
+                  Stay
+                </button>
+              </>
             ) : (
               <button type="button" className="btn btn-ghost" onClick={() => setConfirmLeave(true)}>
                 Leave expedition
