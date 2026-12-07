@@ -1,0 +1,1546 @@
+{
+  "id": "tl",
+  "translation": "Ang Biblia (Ang Dating Biblia, 1905)",
+  "license": "Public domain",
+  "source": "Ang Dating Biblia / Ang Biblia (1905), public domain. Machine-readable copy: Bible SuperSearch module tagab (TL-Tagalog/tagab.json). John 3:16 was checked against bible-api.com translation tagalog.",
+  "deuterocanon": "english-fallback",
+  "charterCreeds": "english-fallback",
+  "verseCount": 307,
+  "verses": {
+    "john-3-16": {
+      "reference": "Juan 3:16",
+      "text": "Sapagka't gayon na lamang ang pagsinta ng Dios sa sanglibutan, na ibinigay niya ang kaniyang bugtong na Anak, upang ang sinomang sa kaniya'y sumampalataya ay huwag mapahamak, kundi magkaroon ng buhay na walang hanggan.",
+      "book": "Juan"
+    },
+    "psalm-23-1": {
+      "reference": "Mga Awit 23:1",
+      "text": "Ang Panginoon ay aking pastor; hindi ako mangangailangan.",
+      "book": "Mga Awit"
+    },
+    "psalm-32-7": {
+      "reference": "Mga Awit 32:7",
+      "text": "Ikaw ay aking kublihang dako; iyong iingatan ako sa kabagabagan; iyong kukulungin ako sa palibot ng mga awit ng kaligtasan. (Selah)",
+      "book": "Mga Awit"
+    },
+    "psalm-46-10": {
+      "reference": "Mga Awit 46:10",
+      "text": "Kayo ay magsitigil at kilalanin ninyo na ako ang Dios: ako'y mabubunyi sa gitna ng mga bansa, ako'y mabubunyi sa lupa.",
+      "book": "Mga Awit"
+    },
+    "psalm-56-3": {
+      "reference": "Mga Awit 56:3",
+      "text": "Sa panahong ako'y matakot, aking ilalagak ang aking tiwala sa iyo.",
+      "book": "Mga Awit"
+    },
+    "psalm-119-11": {
+      "reference": "Mga Awit 119:11",
+      "text": "Ang salita mo'y aking iningatan sa aking puso: upang huwag akong magkasala laban sa iyo.",
+      "book": "Mga Awit"
+    },
+    "psalm-119-105": {
+      "reference": "Mga Awit 119:105",
+      "text": "Ang salita mo'y ilawan sa aking mga paa, at liwanag sa aking landas.",
+      "book": "Mga Awit"
+    },
+    "proverbs-3-5-6": {
+      "reference": "Mga Kawikaan 3:5-6",
+      "text": "Tumiwala ka sa Panginoon ng buong puso mo, at huwag kang manalig sa iyong sariling kaunawaan: Kilalanin mo siya sa lahat ng iyong mga lakad, at kaniyang ituturo ang iyong mga landas.",
+      "book": "Mga Kawikaan"
+    },
+    "isaiah-40-31": {
+      "reference": "Isaias 40:31",
+      "text": "Nguni't silang nangaghihintay sa Panginoon ay mangagbabagong lakas; sila'y paiilanglang na may mga pakpak na parang mga aguila; sila'y magsisitakbo, at hindi mangapapagod; sila'y magsisilakad, at hindi manganghihina.",
+      "book": "Isaias"
+    },
+    "isaiah-41-10": {
+      "reference": "Isaias 41:10",
+      "text": "Huwag kang matakot, sapagka't ako'y sumasaiyo; huwag kang manglupaypay, sapagka't ako'y iyong Dios; aking palalakasin ka; oo, aking tutulungan ka; oo, aking aalalayan ka ng kanang kamay ng aking katuwiran.",
+      "book": "Isaias"
+    },
+    "jeremiah-29-11": {
+      "reference": "Jeremias 29:11",
+      "text": "Sapagka't nalalaman ko ang mga pagiisip na aking iniisip sa inyo, sabi ng Panginoon, mga pagiisip tungkol sa kapayapaan, at hindi tungkol sa kasamaan, upang bigyan kayo ng pagasa sa inyong huling wakas.",
+      "book": "Jeremias"
+    },
+    "micah-6-8": {
+      "reference": "Mikas 6:8",
+      "text": "Kaniyang ipinakilala sa iyo, Oh tao, kung ano ang mabuti; at ano ang hinihingi ng Panginoon sa iyo, kundi gumawa na may kaganapan, at ibigin ang kaawaan, at lumakad na may kababaan na kasama ng iyong Dios.",
+      "book": "Mikas"
+    },
+    "matthew-5-16": {
+      "reference": "Mateo 5:16",
+      "text": "Lumiwanag na gayon ang inyong ilaw sa harap ng mga tao; upang mangakita nila ang inyong mabubuting gawa, at kanilang luwalhatiin ang inyong Ama na nasa langit.",
+      "book": "Mateo"
+    },
+    "matthew-6-33": {
+      "reference": "Mateo 6:33",
+      "text": "Datapuwa't hanapin muna ninyo ang kaniyang kaharian, at ang kaniyang katuwiran; at ang lahat ng mga bagay na ito ay pawang idaragdag sa inyo.",
+      "book": "Mateo"
+    },
+    "matthew-11-28": {
+      "reference": "Mateo 11:28",
+      "text": "Magsiparito sa akin, kayong lahat na nangapapagal at nangabibigatang lubha, at kayo'y aking papagpapahingahin.",
+      "book": "Mateo"
+    },
+    "matthew-28-19": {
+      "reference": "Mateo 28:19",
+      "text": "Dahil dito magsiyaon nga kayo, at gawin ninyong mga alagad ang lahat ng mga bansa, na sila'y inyong bautismuhan sa pangalan ng Ama at ng Anak at ng Espiritu Santo:",
+      "book": "Mateo"
+    },
+    "john-1-1": {
+      "reference": "Juan 1:1",
+      "text": "¶ Nang pasimula siya ang Verbo, at ang Verbo ay sumasa Dios, at ang Verbo ay Dios.",
+      "book": "Juan"
+    },
+    "john-14-6": {
+      "reference": "Juan 14:6",
+      "text": "Sinabi sa kaniya ni Jesus, Ako ang daan, at ang katotohanan, at ang buhay: sinoman ay di makaparoroon sa Ama, kundi sa pamamagitan ko.",
+      "book": "Juan"
+    },
+    "romans-3-23": {
+      "reference": "Mga Taga Roma 3:23",
+      "text": "Sapagka't ang lahat ay nangagkasala nga, at hindi nangakaabot sa kaluwalhatian ng Dios;",
+      "book": "Mga Taga Roma"
+    },
+    "romans-5-8": {
+      "reference": "Mga Taga Roma 5:8",
+      "text": "Datapuwa't ipinagtatagubilin ng Dios ang kaniyang pagibig sa atin, na nang tayo'y mga makasalanan pa, si Cristo ay namatay dahil sa atin.",
+      "book": "Mga Taga Roma"
+    },
+    "romans-6-23": {
+      "reference": "Mga Taga Roma 6:23",
+      "text": "Sapagka't ang kabayaran ng kasalanan ay kamatayan; datapuwa't ang kaloob na walang bayad ng Dios ay buhay na walang hanggan kay Cristo Jesus na Panginoon natin.",
+      "book": "Mga Taga Roma"
+    },
+    "romans-8-28": {
+      "reference": "Mga Taga Roma 8:28",
+      "text": "At nalalaman natin na ang lahat ng mga bagay ay nagkakalakip na gumagawa sa ikabubuti ng mga nagsisiibig sa Dios, sa makatuwid baga'y niyaong mga tinawag alinsunod sa kaniyang nasa.",
+      "book": "Mga Taga Roma"
+    },
+    "2-corinthians-5-17": {
+      "reference": "2 Mga Taga Corinto 5:17",
+      "text": "Kaya't kung ang sinoman ay na kay Cristo, siya'y bagong nilalang: ang mga dating bagay ay nagsilipas na; narito, sila'y pawang naging mga bago.",
+      "book": "2 Mga Taga Corinto"
+    },
+    "ephesians-2-8-9": {
+      "reference": "Mga Taga Efeso 2:8-9",
+      "text": "Sapagka't sa biyaya kayo'y nangaligtas sa pamamagitan ng pananampalataya; at ito'y hindi sa inyong sarili, ito'y kaloob ng Dios; Hindi sa pamamagitan ng mga gawa, upang ang sinoman ay huwag magmapuri.",
+      "book": "Mga Taga Efeso"
+    },
+    "philippians-4-13": {
+      "reference": "Mga Taga Filipos 4:13",
+      "text": "Lahat ng mga bagay ay aking magagawa doon sa nagpapalakas sa akin.",
+      "book": "Mga Taga Filipos"
+    },
+    "2-timothy-3-16": {
+      "reference": "2 Timoteo 3:16",
+      "text": "Ang lahat ng mga kasulatan na kinasihan ng Dios ay mapapakinabangan din naman sa pagtuturo, sa pagsansala, sa pagsaway, sa ikatututo na nasa katuwiran:",
+      "book": "2 Timoteo"
+    },
+    "hebrews-11-1": {
+      "reference": "Mga Hebreo 11:1",
+      "text": "Ngayon, ang pananampalataya ay siyang kapanatagan sa mga bagay na hinihintay, ang katunayan ng mga bagay na hindi nakikita.",
+      "book": "Mga Hebreo"
+    },
+    "james-1-5": {
+      "reference": "Santiago 1:5",
+      "text": "Nguni't kung nagkukulang ng karunungan ang sinoman sa inyo, ay humingi sa Dios, na nagbibigay ng sagana sa lahat at hindi nanunumbat; at ito'y ibibigay sa kaniya.",
+      "book": "Santiago"
+    },
+    "1-john-1-9": {
+      "reference": "1 Juan 1:9",
+      "text": "Kung ipinahahayag natin ang ating mga kasalanan, ay tapat at banal siya na tayo'y patatawarin sa ating mga kasalanan, at tayo'y lilinisin sa lahat ng kalikuan.",
+      "book": "1 Juan"
+    },
+    "joshua-1-9": {
+      "reference": "Josue 1:9",
+      "text": "Hindi ba kita inutusan? Ikaw ay magpakalakas at magpakatapang na mabuti; huwag kang matakot, ni manglupaypay: sapagka't ang Panginoon mong Dios ay sumasa iyo saan ka man pumaroon.",
+      "book": "Josue"
+    },
+    "genesis-1-1": {
+      "reference": "Genesis 1:1",
+      "text": "¶ Nang pasimula ay nilikha ng Dios ang langit at ang lupa.",
+      "book": "Genesis"
+    },
+    "acts-1-8": {
+      "reference": "Mga Gawa 1:8",
+      "text": "Datapuwa't tatanggapin ninyo ang kapangyarihan, pagdating sa inyo ng Espiritu Santo: at kayo'y magiging mga saksi ko sa Jerusalem, at sa buong Judea at Samaria, at hanggang sa kahulihulihang hangganan ng lupa.",
+      "book": "Mga Gawa"
+    },
+    "acts-1-11": {
+      "reference": "Mga Gawa 1:11",
+      "text": "Na nangagsabi naman, Kayong mga lalaking taga Galilea, bakit kayo'y nangakatayong tumitingin sa langit? itong si Jesus, na tinanggap sa langit mula sa inyo, ay paparitong gaya rin ng inyong nakitang pagparoon niya sa langit.",
+      "book": "Mga Gawa"
+    },
+    "acts-2-21": {
+      "reference": "Mga Gawa 2:21",
+      "text": "At mangyayari na ang sinomang tumawag sa pangalan ng Panginoon, ay maliligtas.",
+      "book": "Mga Gawa"
+    },
+    "acts-2-38": {
+      "reference": "Mga Gawa 2:38",
+      "text": "At sinabi sa kanila ni Pedro, Mangagsisi kayo, at mangagbautismo ang bawa't isa sa inyo sa pangalan ni Jesucristo sa ikapagpapatawad ng inyong mga kasalanan; at tatanggapin ninyo ang kaloob ng Espiritu Santo.",
+      "book": "Mga Gawa"
+    },
+    "acts-2-42": {
+      "reference": "Mga Gawa 2:42",
+      "text": "At sila'y nagsipanatiling matibay sa turo ng mga apostol at sa pagsasamasama, sa pagpuputolputol ng tinapay at sa mga pananalangin.",
+      "book": "Mga Gawa"
+    },
+    "acts-4-12": {
+      "reference": "Mga Gawa 4:12",
+      "text": "At sa kanino mang iba ay walang kaligtasan: sapagka't walang ibang pangalan sa silong ng langit, na ibinigay sa mga tao, na sukat nating ikaligtas.",
+      "book": "Mga Gawa"
+    },
+    "acts-16-31": {
+      "reference": "Mga Gawa 16:31",
+      "text": "At kanilang sinabi, Manampalataya ka sa Panginoong Jesus, at maliligtas ka, ikaw at ang iyong sangbahayan.",
+      "book": "Mga Gawa"
+    },
+    "hebrews-4-12": {
+      "reference": "Mga Hebreo 4:12",
+      "text": "Sapagka't ang salita ng Dios ay buhay, at mabisa, at matalas kay sa alin mang tabak na may dalawang talim, at bumabaon hanggang sa paghihiwalay ng kaluluwa at espiritu, ng mga kasukasuan at ng utak, at madaling kumilala ng mga pagiisip at mga haka ng puso.",
+      "book": "Mga Hebreo"
+    },
+    "hebrews-4-16": {
+      "reference": "Mga Hebreo 4:16",
+      "text": "Magsilapit nga tayong may pagkakatiwala sa luklukan ng biyaya, upang tayo'y magsipagtamo ng awa, at mangakasumpong ng biyaya upang tumulong sa atin sa panahon ng pangangailangan.",
+      "book": "Mga Hebreo"
+    },
+    "hebrews-11-6": {
+      "reference": "Mga Hebreo 11:6",
+      "text": "At kung walang pananampalataya ay hindi maaaring maging kalugodlugod sa kaniya; sapagka't ang lumalapit sa Dios ay dapat sumampalatayang may Dios, at siya ang tagapagbigay ganti sa mga sa kaniya'y nagsisihanap.",
+      "book": "Mga Hebreo"
+    },
+    "hebrews-12-2": {
+      "reference": "Mga Hebreo 12:2",
+      "text": "Na masdan natin si Jesus na gumawa at sumakdal ng ating pananampalataya, na siya dahil sa kagalakang inilagay sa harapan niya ay nagtiis ng krus, na niwalang bahala ang kahihiyan, at umupo sa kanan ng luklukan ng Dios.",
+      "book": "Mga Hebreo"
+    },
+    "hebrews-13-5": {
+      "reference": "Mga Hebreo 13:5",
+      "text": "Mangilag kayo sa pagibig sa salapi; mangagkasiya kayo sa inyong tinatangkilik: sapagka't siya rin ang nagsabi, Sa anomang paraan ay hindi kita papagkukulangin, sa anomang paraan ni hindi kita pababayaan.",
+      "book": "Mga Hebreo"
+    },
+    "hebrews-13-8": {
+      "reference": "Mga Hebreo 13:8",
+      "text": "Si Jesucristo ay siya ring kahapon at ngayon, oo at magpakailan man.",
+      "book": "Mga Hebreo"
+    },
+    "james-1-17": {
+      "reference": "Santiago 1:17",
+      "text": "Ang bawa't mabuting kaloob at ang bawa't sakdal na kaloob ay pawang buhat sa itaas, na bumababa mula sa Ama ng mga ilaw, na walang pagbabago, ni kahit anino man ng pagiiba.",
+      "book": "Santiago"
+    },
+    "james-1-22": {
+      "reference": "Santiago 1:22",
+      "text": "Datapuwa't maging tagatupad kayo ng salita, at huwag tagapakinig lamang, na inyong dinadaya ang inyong sarili.",
+      "book": "Santiago"
+    },
+    "james-4-7": {
+      "reference": "Santiago 4:7",
+      "text": "Pasakop nga kayo sa Dios; datapuwa't magsisalangsang kayo sa diablo, at tatakas siya sa inyo.",
+      "book": "Santiago"
+    },
+    "james-5-16": {
+      "reference": "Santiago 5:16",
+      "text": "Mangagpahayagan nga kayo sa isa't isa ng inyong mga kasalanan, at ipanalangin ng isa't isa ang iba, upang kayo'y magsigaling. Malaki ang nagagawa ng maningas na panalangin ng taong matuwid.",
+      "book": "Santiago"
+    },
+    "1-peter-1-3": {
+      "reference": "1 Pedro 1:3",
+      "text": "Purihin nawa ang Dios at Ama ng ating Panginoong Jesucristo, na ayon sa kaniyang malaking awa ay ipinanganak na muli tayo sa isang buhay na pagasa sa pamamagitan ng pagkabuhay na maguli ni Jesucristo sa mga patay,",
+      "book": "1 Pedro"
+    },
+    "1-peter-2-9": {
+      "reference": "1 Pedro 2:9",
+      "text": "Datapuwa't kayo'y isang lahing hirang, isang makaharing pagkasaserdote, bansang banal, bayang pag-aaring sarili ng Dios, upang inyong ipahayag ang mga karangalan niyaong tumawag sa inyo mula sa kadiliman, hanggang sa kaniyang kagilagilalas na kaliwanagan:",
+      "book": "1 Pedro"
+    },
+    "1-peter-3-15": {
+      "reference": "1 Pedro 3:15",
+      "text": "Kundi inyong ariing banal si Cristo na Panginoon sa inyong mga puso: na lagi kayong handa ng pagsagot sa bawa't tao na humihingi sa inyo ng katuwiran tungkol sa pagasang nasa inyo, nguni't sa kaamuan at takot:",
+      "book": "1 Pedro"
+    },
+    "1-peter-5-7": {
+      "reference": "1 Pedro 5:7",
+      "text": "Na inyong ilagak sa kaniya ang lahat ng inyong kabalisahan, sapagka't kayo'y ipinagmamalasakit niya.",
+      "book": "1 Pedro"
+    },
+    "2-peter-1-21": {
+      "reference": "2 Pedro 1:21",
+      "text": "Sapagka't hindi sa kalooban ng tao dumating ang hula kailanman: kundi ang mga tao ay nagsalita buhat sa Dios, na nangaudyokan ng Espiritu Santo.",
+      "book": "2 Pedro"
+    },
+    "2-peter-3-9": {
+      "reference": "2 Pedro 3:9",
+      "text": "Hindi mapagpaliban ang Panginoon tungkol sa kaniyang pangako, na gaya ng pagpapalibang ipinalalagay ng iba; kundi mapagpahinuhod sa inyo, na hindi niya ibig na sinoman ay mapahamak, kundi ang lahat ay magsipagsisi.",
+      "book": "2 Pedro"
+    },
+    "2-peter-3-18": {
+      "reference": "2 Pedro 3:18",
+      "text": "Datapuwa't magsilago kayo sa biyaya at sa pagkakilala sa ating Panginoon at Tagapagligtas na si Jesucristo. Sumakaniya nawa ang kaluwalhatian ngayon at magpakailan man. Siya nawa.",
+      "book": "2 Pedro"
+    },
+    "1-john-3-1": {
+      "reference": "1 Juan 3:1",
+      "text": "Masdan ninyo kung gaanong pagibig ang ipinagkaloob sa atin ng Ama, upang tayo'y mangatawag na mga anak ng Dios; at tayo'y gayon nga. Dahil dito'y hindi tayo nakikilala ng sanglibutan, sapagka't siya'y hindi nakilala nito.",
+      "book": "1 Juan"
+    },
+    "1-john-4-8": {
+      "reference": "1 Juan 4:8",
+      "text": "Ang hindi umiibig ay hindi nakakakilala sa Dios; sapagka't ang Dios ay pagibig.",
+      "book": "1 Juan"
+    },
+    "1-john-4-19": {
+      "reference": "1 Juan 4:19",
+      "text": "Tayo'y nagsisiibig, sapagka't siya'y unang umibig sa atin.",
+      "book": "1 Juan"
+    },
+    "1-john-5-13": {
+      "reference": "1 Juan 5:13",
+      "text": "Ang mga bagay na ito ay isinulat ko sa inyo, upang inyong maalaman na kayo'y mayroong buhay na walang hanggan, sa makatuwid ay sa inyong nananampalataya sa pangalan ng Anak ng Dios.",
+      "book": "1 Juan"
+    },
+    "2-john-1-6": {
+      "reference": "2 Juan 1:6",
+      "text": "At ito ang pagibig, na tayo'y mangagsilakad ayon sa kaniyang mga utos. Ito ang utos, na tayo'y mangagsilakad sa kaniya, gaya ng inyong narinig nang pasimula.",
+      "book": "2 Juan"
+    },
+    "2-john-1-9": {
+      "reference": "2 Juan 1:9",
+      "text": "Ang sinomang nagpapatuloy at hindi nananahan sa aral ni Cristo, ay hindi kinaroroonan ng Dios: ang nananahan sa aral, ay kinaroroonan ng Ama at gayon din ng Anak.",
+      "book": "2 Juan"
+    },
+    "3-john-1-2": {
+      "reference": "3 Juan 1:2",
+      "text": "Minamahal, aking idinadalangin na sa lahat ng mga bagay ay guminhawa ka at bumuti ang iyong katawan, na gaya ng pagginhawa ng iyong kaluluwa.",
+      "book": "3 Juan"
+    },
+    "3-john-1-4": {
+      "reference": "3 Juan 1:4",
+      "text": "Wala nang dakilang kagalakan sa ganang akin na gaya nito, na marinig na ang aking mga anak ay nagsisilakad sa katotohanan.",
+      "book": "3 Juan"
+    },
+    "jude-1-3": {
+      "reference": "Judas 1:3",
+      "text": "Mga minamahal, samantalang ako'y totoong nagsisikap ng pagsulat sa inyo tungkol sa kaligtasan nating lahat, ay napilitan akong sumulat sa inyo na inaaralan kayong makipaglabang masikap dahil sa pananampalataya na ibinigay na minsan at magpakailan man sa mga banal.",
+      "book": "Judas"
+    },
+    "jude-1-24": {
+      "reference": "Judas 1:24",
+      "text": "Ngayon doon sa makapagiingat sa inyo mula sa pagkatisod, at sa inyo'y makapaghaharap na walang kapintasan na may malaking galak, sa harapan ng kaniyang kaluwalhatian.",
+      "book": "Judas"
+    },
+    "matthew-1-21": {
+      "reference": "Mateo 1:21",
+      "text": "At siya'y manganganak ng isang lalake; at ang pangalang itatawag mo sa kaniya'y JESUS; sapagka't ililigtas niya ang kaniyang bayan sa kanilang mga kasalanan.",
+      "book": "Mateo"
+    },
+    "matthew-4-4": {
+      "reference": "Mateo 4:4",
+      "text": "Datapuwa't siya'y sumagot, at sinabi, Nasusulat, Hindi sa tinapay lamang mabubuhay ang tao, kundi sa bawa't salitang lumalabas sa bibig ng Dios.",
+      "book": "Mateo"
+    },
+    "matthew-5-14": {
+      "reference": "Mateo 5:14",
+      "text": "Kayo ang ilaw ng sanglibutan. Ang isang bayan na natatayo sa ibabaw ng isang bundok ay hindi maitatago.",
+      "book": "Mateo"
+    },
+    "matthew-6-9": {
+      "reference": "Mateo 6:9",
+      "text": "Magsidalangin nga kayo ng ganito: Ama namin na nasa langit ka, Sambahin nawa ang pangalan mo.",
+      "book": "Mateo"
+    },
+    "matthew-7-7": {
+      "reference": "Mateo 7:7",
+      "text": "Magsihingi kayo, at kayo'y bibigyan; magsihanap kayo, at kayo'y mangakasusumpong; magsituktok kayo, at kayo'y bubuksan:",
+      "book": "Mateo"
+    },
+    "matthew-16-18": {
+      "reference": "Mateo 16:18",
+      "text": "At sinasabi ko naman sa iyo, na ikaw ay Pedro, at sa ibabaw ng batong ito ay itatayo ko ang aking iglesia; at ang mga pintuan ng Hades ay hindi magsisipanaig laban sa kaniya.",
+      "book": "Mateo"
+    },
+    "matthew-22-37": {
+      "reference": "Mateo 22:37",
+      "text": "At sinabi sa kaniya, Iibigin mo ang Panginoon mong Dios ng buong puso mo, at ng buong kaluluwa mo, at ng buong pagiisip mo.",
+      "book": "Mateo"
+    },
+    "matthew-24-30": {
+      "reference": "Mateo 24:30",
+      "text": "At kung magkagayo'y lilitaw ang tanda ng Anak ng tao sa langit: at kung magkagayo'y magsisitaghoy ang lahat ng mga angkan sa lupa, at mangakikita nila ang Anak ng tao na napaparitong sumasa mga alapaap ng langit na may kapangyarihan at dakilang kaluwalhatian.",
+      "book": "Mateo"
+    },
+    "matthew-28-18": {
+      "reference": "Mateo 28:18",
+      "text": "At lumapit si Jesus sa kanila at sila'y kaniyang kinausap, na sinasabi, Ang lahat ng kapamahalaan sa langit at sa ibabaw ng lupa ay naibigay na sa akin.",
+      "book": "Mateo"
+    },
+    "mark-1-15": {
+      "reference": "Marcos 1:15",
+      "text": "At sinasabi, Naganap na ang panahon, at malapit na ang kaharian ng Dios: kayo'y mangagsisi, at magsisampalataya sa evangelio.",
+      "book": "Marcos"
+    },
+    "mark-8-34": {
+      "reference": "Marcos 8:34",
+      "text": "At pinalapit niya sa kaniya ang karamihan pati ng kaniyang mga alagad, at sa kanila'y sinabi, Kung ang sinomang tao ay ibig sumunod sa akin, ay tumanggi sa kaniyang sarili, at pasanin ang kaniyang krus, at sumunod sa akin.",
+      "book": "Marcos"
+    },
+    "mark-10-45": {
+      "reference": "Marcos 10:45",
+      "text": "Sapagka't ang Anak ng tao rin naman ay hindi naparito upang paglingkuran, kundi upang maglingkod, at ibigay ang kaniyang buhay na pangtubos sa marami.",
+      "book": "Marcos"
+    },
+    "mark-16-15": {
+      "reference": "Marcos 16:15",
+      "text": "At sinabi niya sa kanila, Magsiyaon kayo sa buong sanglibutan, at inyong ipangaral ang evangelio sa lahat ng kinapal.",
+      "book": "Marcos"
+    },
+    "luke-1-37": {
+      "reference": "Lucas 1:37",
+      "text": "Sapagka't walang salitang mula sa Dios na di may kapangyarihan.",
+      "book": "Lucas"
+    },
+    "luke-2-11": {
+      "reference": "Lucas 2:11",
+      "text": "Sapagka't ipinanganak sa inyo ngayon sa bayan ni David ang isang Tagapagligtas, na siya ang Cristo ang Panginoon.",
+      "book": "Lucas"
+    },
+    "luke-6-31": {
+      "reference": "Lucas 6:31",
+      "text": "At kung ano ang ibig ninyong sa inyo'y gawin ng mga tao, gayon din ang gawin ninyo sa kanila.",
+      "book": "Lucas"
+    },
+    "luke-11-9": {
+      "reference": "Lucas 11:9",
+      "text": "At sinasabi ko sa inyo, Magsihingi kayo, at kayo'y bibigyan; magsihanap kayo, at kayo'y mangakakasumpong; magsituktok kayo, at kayo'y bubuksan.",
+      "book": "Lucas"
+    },
+    "luke-19-10": {
+      "reference": "Lucas 19:10",
+      "text": "Sapagka't ang Anak ng tao ay naparito upang hanapin at iligtas ang nawala.",
+      "book": "Lucas"
+    },
+    "luke-24-6": {
+      "reference": "Lucas 24:6",
+      "text": "Wala siya rito, datapuwa't nagbangon: alalahanin ninyo ang salita niya sa inyo nang siya'y nasa Galilea pa,",
+      "book": "Lucas"
+    },
+    "john-1-12": {
+      "reference": "Juan 1:12",
+      "text": "Datapuwa't ang lahat ng sa kaniya'y nagsitanggap, ay pinagkalooban niya sila ng karapatang maging mga anak ng Dios, sa makatuwid baga'y ang mga nagsisisampalataya sa kaniyang pangalan:",
+      "book": "Juan"
+    },
+    "john-1-14": {
+      "reference": "Juan 1:14",
+      "text": "At nagkatawang-tao ang Verbo, at tumahan sa gitna natin (at nakita namin ang kaniyang kaluwalhatian, kaluwalhatian gaya ng sa bugtong ng Ama), na puspos ng biyaya at katotohanan.",
+      "book": "Juan"
+    },
+    "john-8-32": {
+      "reference": "Juan 8:32",
+      "text": "At inyong makikilala ang katotohanan, at ang katotohana'y magpapalaya sa inyo.",
+      "book": "Juan"
+    },
+    "john-10-10": {
+      "reference": "Juan 10:10",
+      "text": "Hindi pumaparito ang magnanakaw, kundi upang magnakaw, at pumatay, at pumuksa: ako'y naparito upang sila'y magkaroon ng buhay, at magkaroon ng kasaganaan nito.",
+      "book": "Juan"
+    },
+    "john-11-25": {
+      "reference": "Juan 11:25",
+      "text": "Sinabi sa kaniya ni Jesus, Ako ang pagkabuhay na maguli, at ang kabuhayan: ang sumasampalataya sa akin, bagama't siya'y mamatay, gayon ma'y mabubuhay siya;",
+      "book": "Juan"
+    },
+    "john-14-3": {
+      "reference": "Juan 14:3",
+      "text": "At kung ako'y pumaroon at kayo'y maipaghanda ng kalalagyan, ay muling paririto ako, at kayo'y tatanggapin ko sa aking sarili; upang kung saan ako naroroon, kayo naman ay dumoon.",
+      "book": "Juan"
+    },
+    "john-14-27": {
+      "reference": "Juan 14:27",
+      "text": "Ang kapayapaan ay iniiwan ko sa inyo; ang aking kapayapaan ay ibinibigay ko sa inyo: hindi gaya ng ibinibigay ng sanglibutan, ang ibinibigay ko sa inyo. Huwag magulumihanan ang inyong puso, ni matakot man.",
+      "book": "Juan"
+    },
+    "john-15-13": {
+      "reference": "Juan 15:13",
+      "text": "Walang may lalong dakilang pagibig kay sa rito, na ibigay ng isang tao ang kaniyang buhay dahil sa kaniyang mga kaibigan.",
+      "book": "Juan"
+    },
+    "john-17-17": {
+      "reference": "Juan 17:17",
+      "text": "Pakabanalin mo sila sa katotohanan: ang salita mo'y katotohanan.",
+      "book": "Juan"
+    },
+    "joshua-1-8": {
+      "reference": "Josue 1:8",
+      "text": "Ang aklat na ito ng kautusan ay huwag mahihiwalay sa iyong bibig, kundi iyong pagbubulayan araw at gabi, upang iyong masunod na gawin ang ayon sa lahat na nakasulat dito: sapagka't kung magkagayo'y iyong pagiginhawahin ang iyong lakad, at kung magkagayo'y magtatamo ka ng mabuting kawakasan.",
+      "book": "Josue"
+    },
+    "joshua-24-15": {
+      "reference": "Josue 24:15",
+      "text": "At kung inaakala ninyong masama na maglingkod sa Panginoon, ay piliin ninyo sa araw na ito kung sino ang inyong paglilingkuran; kung ang mga dios ng inyong mga magulang na pinaglingkuran sa dako roon ng Ilog, o ang dios ng mga Amorrheo na ang lupain nila ay inyong tinatahanan: nguni't sa ganang akin at ng aking sangbahayan ay maglilingkod kami sa Panginoon.",
+      "book": "Josue"
+    },
+    "judges-6-12": {
+      "reference": "Mga Hukom 6:12",
+      "text": "At napakita ang anghel ng Panginoon sa kaniya, at sinabi sa kaniya, Ang Panginoo'y sumasaiyo, ikaw lalaking makapangyarihang may tapang.",
+      "book": "Mga Hukom"
+    },
+    "judges-6-16": {
+      "reference": "Mga Hukom 6:16",
+      "text": "At sinabi ng Panginoon sa kaniya, Walang pagsalang ako'y sasaiyo; at iyong sasaktan ang mga Madianita na parang isang lalake.",
+      "book": "Mga Hukom"
+    },
+    "judges-21-25": {
+      "reference": "Mga Hukom 21:25",
+      "text": "Nang mga araw na yao'y walang hari sa Israel: ginagawa ng bawa't isa ang matuwid sa kaniyang sariling mga mata.",
+      "book": "Mga Hukom"
+    },
+    "ruth-1-16": {
+      "reference": "Ruth 1:16",
+      "text": "At sinabi ni Ruth, Huwag mong ipamanhik na kita'y iwan, at bumalik na humiwalay sa iyo; sapagka't kung saan ka pumaroon, ay paroroon ako: at kung saan ka tumigil, ay titigil ako: ang iyong bayan ay magiging aking bayan, at ang iyong Dios ay aking Dios:",
+      "book": "Ruth"
+    },
+    "ruth-2-12": {
+      "reference": "Ruth 2:12",
+      "text": "Gantihin nawa ng Panginoon ang iyong gawa, at bigyan ka nawa ng lubos na ganting pala ng Panginoon, ng Dios ng Israel, sa ilalim ng mga pakpak niyaong iyong kakanlungan.",
+      "book": "Ruth"
+    },
+    "ruth-4-14": {
+      "reference": "Ruth 4:14",
+      "text": "At sinabi ng mga babae kay Noemi, Pagpalain ka nawa ng Panginoon na hindi ka binayaan sa araw na ito, na mawalan ng isang malapit na kamaganak; at maging bantog nawa ang kaniyang pangalan sa Israel.",
+      "book": "Ruth"
+    },
+    "1-samuel-2-2": {
+      "reference": "1 Samuel 2:2",
+      "text": "Walang banal na gaya ng Panginoon; Sapagka't walang iba liban sa iyo, Ni may bato mang gaya ng aming Dios.",
+      "book": "1 Samuel"
+    },
+    "1-samuel-3-10": {
+      "reference": "1 Samuel 3:10",
+      "text": "At ang Panginoon ay naparoon, at tumayo, at tumawag na gaya ng una, Samuel, Samuel. Nang magkagayo'y sinabi ni Samuel, Magsalita ka; sapagka't dinirinig ng iyong lingkod.",
+      "book": "1 Samuel"
+    },
+    "1-samuel-16-7": {
+      "reference": "1 Samuel 16:7",
+      "text": "Nguni't sinabi ng Panginoon kay Samuel, Huwag mong tingnan ang kaniyang mukha, o ang taas ng kaniyang kataasan; sapagka't aking itinakuwil siya: sapagka't hindi tumitingin ang Panginoon na gaya ng pagtingin ng tao: sapagka't ang tao ay tumitingin sa mukha, nguni't ang Panginoon ay tumitingin sa puso.",
+      "book": "1 Samuel"
+    },
+    "2-samuel-7-22": {
+      "reference": "2 Samuel 7:22",
+      "text": "Kaya't ikaw ay dakila, Oh Panginoong Dios: sapagka't walang gaya mo, o may ibang Dios pa bukod sa iyo, ayon sa lahat na aming naririnig ng aming mga pakinig.",
+      "book": "2 Samuel"
+    },
+    "2-samuel-22-2": {
+      "reference": "2 Samuel 22:2",
+      "text": "At kaniyang sinabi, Ang Panginoo'y aking malaking bato at aking katibayan, at tagapagligtas sa akin, sa makatuwid baga'y akin;",
+      "book": "2 Samuel"
+    },
+    "2-samuel-22-31": {
+      "reference": "2 Samuel 22:31",
+      "text": "Tungkol sa Dios, ang kaniyang lakad ay sakdal; Ang salita ng Panginoon ay subok; Siya'y kalasag sa lahat ng sa kaniya'y kumakanlong.",
+      "book": "2 Samuel"
+    },
+    "1-kings-8-23": {
+      "reference": "1 Mga Hari 8:23",
+      "text": "At kaniyang sinabi, Oh Panginoong Dios ng Israel, walang Dios na gaya mo, sa langit sa itaas, o sa lupa sa ibaba; na siyang nagiingat ng tipan at ng kaawaan sa iyong mga lingkod, na lumalakad sa harap mo ng kanilang buong puso.",
+      "book": "1 Mga Hari"
+    },
+    "1-kings-8-56": {
+      "reference": "1 Mga Hari 8:56",
+      "text": "Purihin ang Panginoon na nagbigay kapahingahan sa kaniyang bayang Israel, ayon sa lahat na kaniyang ipinangako: walang nagkulang na isang salita sa lahat niyang mabuting pangako, na kaniyang ipinangako sa pamamagitan ni Moises na kaniyang lingkod.",
+      "book": "1 Mga Hari"
+    },
+    "1-kings-18-21": {
+      "reference": "1 Mga Hari 18:21",
+      "text": "At si Elias ay lumapit sa buong bayan, at nagsabi, Hanggang kaylan kayo mangagaalinlangan sa dalawang isipan? kung ang Panginoon ay Dios, sumunod kayo sa kaniya: nguni't kung si Baal, sumunod nga kayo sa kaniya. At ang bayan ay hindi sumagot sa kaniya kahit isang salita.",
+      "book": "1 Mga Hari"
+    },
+    "2-kings-6-16": {
+      "reference": "2 Mga Hari 6:16",
+      "text": "At siya'y sumagot, Huwag kang matakot: sapagka't ang sumasaatin ay higit kay sa sumasa kanila.",
+      "book": "2 Mga Hari"
+    },
+    "2-kings-19-15": {
+      "reference": "2 Mga Hari 19:15",
+      "text": "At si Ezechias ay dumalangin sa harap ng Panginoon at nagsabi, Oh Panginoon, na Dios ng Israel na nauupo sa mga querubin, ikaw ang Dios, ikaw lamang sa lahat ng kaharian sa lupa; ikaw ang lumikha ng langit at lupa.",
+      "book": "2 Mga Hari"
+    },
+    "2-kings-22-19": {
+      "reference": "2 Mga Hari 22:19",
+      "text": "Sapagka't ang iyong puso ay malumanay, at ikaw ay nagpakababa sa harap ng Panginoon, nang iyong marinig ang aking sinalita laban sa dakong ito, at laban sa mga tagarito na sila'y magiging kagibaan, at sumpa, at hinapak mo ang iyong kasuutan, at umiyak sa harap ko: ay dininig naman kita, sabi ng Panginoon.",
+      "book": "2 Mga Hari"
+    },
+    "1-chronicles-16-11": {
+      "reference": "1 Cronicas 16:11",
+      "text": "Hanapin ninyo ang Panginoon at ang kaniyang lakas; Hanapin ninyo ang kaniyang mukha na palagi.",
+      "book": "1 Cronicas"
+    },
+    "1-chronicles-16-34": {
+      "reference": "1 Cronicas 16:34",
+      "text": "Oh mangagpasalamat kayo sa Panginoon; sapagka't siya'y mabuti: Sapagka't ang kaniyang kaawaan ay magpakailan man.",
+      "book": "1 Cronicas"
+    },
+    "1-chronicles-29-11": {
+      "reference": "1 Cronicas 29:11",
+      "text": "Iyo, Oh Panginoon ang kadakilaan, at ang kapangyarihan, at ang kaluwalhatian, at ang pagtatagumpay, at ang karangalan: sapagka't lahat na nangasa langit at nangasa lupa ay iyo: iyo ang kaharian, Oh Panginoon, at ikaw ay nataas na pangulo sa lahat.",
+      "book": "1 Cronicas"
+    },
+    "2-chronicles-7-14": {
+      "reference": "2 Cronicas 7:14",
+      "text": "Kung ang aking bayan na tinatawag sa pamamagitan ng aking pangalan ay magpakumbaba at dumalangin, at hanapin ang aking mukha, at talikuran ang kanilang masamang mga lakad; akin ngang didinggin sa langit, at ipatatawad ko ang kanilang kasalanan, at pagagalingin ko ang kanilang lupain.",
+      "book": "2 Cronicas"
+    },
+    "2-chronicles-16-9": {
+      "reference": "2 Cronicas 16:9",
+      "text": "Sapagka't ang mga mata ng Panginoon ay nagsisiyasat sa palibot ng buong lupa, upang pakilala na matibay sa ikagagaling ng mga yaon na ang puso ay sakdal sa kaniya. Ikaw ay gumawang may kamangmangan; sapagka't mula ngayo'y magkakaroon ka ng mga pakikipagdigma.",
+      "book": "2 Cronicas"
+    },
+    "2-chronicles-20-15": {
+      "reference": "2 Cronicas 20:15",
+      "text": "At kaniyang sinabi, Dinggin ninyo, buong Juda, at ninyong mga taga Jerusalem, at ikaw na haring Josaphat: ganito ang sabi ng Panginoon sa inyo, Huwag kayong mangatakot, o manglupaypay man dahil sa malaking karamihang ito; sapagka't ang pakikipagbaka ay hindi inyo, kundi sa Dios.",
+      "book": "2 Cronicas"
+    },
+    "ezra-3-11": {
+      "reference": "Ezra 3:11",
+      "text": "At sila'y nagawitang isa't isa sa pagpuri at pagpapasalamat sa Panginoon, na nangagsasabi: Sapagka't siya'y mabuti, sapagka't ang kaniyang kaawaan ay magpakailan man sa Israel. At ang buong bayan ay humiyaw ng malakas, nang sila'y magsipuri sa Panginoon, sapagka't ang tatagang-baon ng bahay ng Panginoon ay nalagay.",
+      "book": "Ezra"
+    },
+    "ezra-7-10": {
+      "reference": "Ezra 7:10",
+      "text": "Sapagka't inilagak ni Ezra ang kaniyang puso na hanapin ang kautusan ng Panginoon, at upang gawin, at upang magturo sa Israel ng mga palatuntunan at mga kahatulan.",
+      "book": "Ezra"
+    },
+    "ezra-8-22": {
+      "reference": "Ezra 8:22",
+      "text": "Sapagka't ako'y nahiyang humingi sa hari ng pulutong ng mga sundalo, at ng mga mangangabayo upang tulungan tayo laban sa mga kaaway sa daan: sapagka't aming sinalita sa hari, na sinasabi, Ang kamay ng ating Dios ay sumasa kanilang lahat na humahanap sa kaniya, sa ikabubuti; nguni't ang kaniyang kapangyarihan at ang pagiinit ay laban sa kanilang lahat na nagpapabaya sa kaniya.",
+      "book": "Ezra"
+    },
+    "nehemiah-4-14": {
+      "reference": "Nehemias 4:14",
+      "text": "At ako'y tumingin, at tumayo, at nagsabi sa mga mahal na tao, at sa mga pinuno, at sa nalabi sa bayan: Huwag kayong mangatakot sa kanila: inyong alalahanin ang Panginoon, na dakila at kakilakilabot, at ipakipaglaban ninyo ang inyong mga kapatid, ang inyong mga anak na lalake at babae, ang inyong mga asawa at ang inyong mga bahay.",
+      "book": "Nehemias"
+    },
+    "nehemiah-8-10": {
+      "reference": "Nehemias 8:10",
+      "text": "Nang magkagayo'y kaniyang sinabi sa kanila, Magsilakad kayo ng inyong lakad, magsikain kayo ng taba, at magsiinom kayo ng matamis; at mangagpadala kayo ng mga bahagi roon sa walang naihanda: sapagka't ang araw na ito ay banal sa ating Panginoon: huwag din kayong mangamanglaw; sapagka't ang kagalakan sa Panginoon ay inyong kalakasan.",
+      "book": "Nehemias"
+    },
+    "nehemiah-9-6": {
+      "reference": "Nehemias 9:6",
+      "text": "Ikaw ang Panginoon, ikaw lamang; ikaw ang lumikha ng langit, ng langit ng mga langit, pati ng lahat na natatanaw roon, ng lupa at ng lahat na bagay na nangaroon, ng mga dagat at ng lahat na nangaroon, at iyong pinamalaging lahat; at ang hukbo ng langit ay sumasamba sa iyo.",
+      "book": "Nehemias"
+    },
+    "esther-4-14": {
+      "reference": "Ester 4:14",
+      "text": "Sapagka't kung ikaw ay lubos na tumahimik sa panahong ito, ay magtataglay nga ng katiwasayan at kaligtasan ang mga Judio sa ibang dako, nguni't ikaw at ang sangbahayan ng iyong magulang ay mapapahamak: at sinong nakakaalam na kung kaya ka pinasapit sa kaharian ay dahil sa bagay na ito?",
+      "book": "Ester"
+    },
+    "esther-4-16": {
+      "reference": "Ester 4:16",
+      "text": "Ikaw ay yumaon, pisanin mo ang lahat na Judio, na nangakaharap sa Susan, at ipagayuno ninyo ako, at huwag kayong magsikain o magsiinom man na tatlong araw, gabi o araw; ako naman at ang aking mga dalaga ay mangagaayuno ng gayon ding paraan; at sa gayo'y papasukin ko ang hari, na hindi ayon sa kautusan: at kung ako'y mamatay ay mamatay.",
+      "book": "Ester"
+    },
+    "esther-9-22": {
+      "reference": "Ester 9:22",
+      "text": "Na mga pinakaaraw na ipinagkaroon ng kapahingahan ng mga Judio sa kanilang mga kaaway, at buwan ng ikinapaging kasayahan ng kapanglawan, at ikinapaging mabuting araw ng pagtangis: upang kanilang gawing mga araw ng pistahan at kasayahan, at ng pagpapadalahan ng mga bahagi ng isa't isa, at ng mga kaloob sa mga dukha.",
+      "book": "Ester"
+    },
+    "genesis-1-27": {
+      "reference": "Genesis 1:27",
+      "text": "At nilalang ng Dios ang tao ayon sa kaniyang sariling larawan, ayon sa larawan ng Dios siya nilalang; nilalang niya sila na lalake at babae.",
+      "book": "Genesis"
+    },
+    "genesis-12-2": {
+      "reference": "Genesis 12:2",
+      "text": "At gagawin kitang isang malaking bansa, at ikaw ay aking pagpapalain, at padadakilain ko ang iyong pangalan; at ikaw ay maging isang kapalaran:",
+      "book": "Genesis"
+    },
+    "genesis-15-6": {
+      "reference": "Genesis 15:6",
+      "text": "At sumampalataya siya sa Panginoon; at ito'y ibinilang na katuwiran sa kaniya.",
+      "book": "Genesis"
+    },
+    "genesis-28-15": {
+      "reference": "Genesis 28:15",
+      "text": "At, narito't ako'y sumasa iyo, at iingatan kita saan ka man pumaroon, at pababalikin kita sa lupaing ito sapagka't hindi kita iiwan hanggang hindi ko magawa ang sinalita ko sa iyo.",
+      "book": "Genesis"
+    },
+    "genesis-50-20": {
+      "reference": "Genesis 50:20",
+      "text": "At tungkol sa inyo ay inyong ipinalagay na kasamaan laban sa akin; nguni't ipinalagay ng Dios na kabutihan upang mangyari ang gaya sa araw na ito, na iligtas ang buhay ng maraming tao.",
+      "book": "Genesis"
+    },
+    "exodus-3-14": {
+      "reference": "Exodo 3:14",
+      "text": "At sinabi ng Dios kay Moises, AKO YAONG AKO NGA; at kaniyang sinabi, Ganito ang sasabihin mo sa mga anak ni Israel, Sinugo ako sa inyo ni AKO NGA.",
+      "book": "Exodo"
+    },
+    "exodus-14-14": {
+      "reference": "Exodo 14:14",
+      "text": "Ipakikipaglaban kayo ng Panginoon, at kayo'y tatahimik.",
+      "book": "Exodo"
+    },
+    "exodus-20-3": {
+      "reference": "Exodo 20:3",
+      "text": "Huwag kang magkakaroon ng ibang mga dios sa harap ko.",
+      "book": "Exodo"
+    },
+    "exodus-20-12": {
+      "reference": "Exodo 20:12",
+      "text": "Igalang mo ang iyong ama at ang iyong ina: upang ang iyong mga araw ay tumagal sa ibabaw ng lupa na ibinibigay sa iyo ng Panginoon mong Dios.",
+      "book": "Exodo"
+    },
+    "leviticus-19-2": {
+      "reference": "Levitico 19:2",
+      "text": "Salitain mo sa buong kapisanan ng mga anak ni Israel, at sabihin mo sa kanila, Kayo'y magpakabanal; sapagka't akong Panginoon ninyong Dios ay banal.",
+      "book": "Levitico"
+    },
+    "leviticus-19-18": {
+      "reference": "Levitico 19:18",
+      "text": "Huwag kayong manghihiganti o magtatanim laban sa mga anak ng inyong bayan, kungdi iibigin ninyo ang inyong kapuwa na gaya ng sa inyong sarili: ako ang Panginoon.",
+      "book": "Levitico"
+    },
+    "leviticus-17-11": {
+      "reference": "Levitico 17:11",
+      "text": "Sapagka't ang buhay ng laman ay nasa dugo; at aking ibinigay sa inyo sa ibabaw ng dambana upang itubos sa inyong mga kaluluwa: sapagka't ang dugo'y siyang tumutubos dahil sa buhay.",
+      "book": "Levitico"
+    },
+    "numbers-6-24": {
+      "reference": "Mga Bilang 6:24",
+      "text": "Pagpalain ka nawa ng Panginoon at ingatan ka:",
+      "book": "Mga Bilang"
+    },
+    "numbers-14-18": {
+      "reference": "Mga Bilang 14:18",
+      "text": "Ang Panginoon ay banayad sa pagkagalit at sagana sa kaawaan, na nagpapatawad ng kasamaan at ng pagsalangsang; at sa anomang paraan ay hindi aariing walang muang ang may sala, na dinadalaw ang kasamaan ng mga ama sa mga anak sa ikatlo at sa ikaapat na salin ng lahi.",
+      "book": "Mga Bilang"
+    },
+    "numbers-23-19": {
+      "reference": "Mga Bilang 23:19",
+      "text": "Ang Dios ay hindi tao na magsisinungaling, Ni anak ng tao na magsisisi; Sinabi ba niya, at hindi niya gagawin? O sinalita ba niya, at hindi niya isasagawa?",
+      "book": "Mga Bilang"
+    },
+    "deuteronomy-6-4": {
+      "reference": "Deuteronomio 6:4",
+      "text": "Dinggin mo, Oh Israel: ang Panginoon nating Dios ay isang Panginoon:",
+      "book": "Deuteronomio"
+    },
+    "deuteronomy-6-5": {
+      "reference": "Deuteronomio 6:5",
+      "text": "At iyong iibigin ang Panginoon mong Dios ng iyong buong puso, at ng iyong buong kaluluwa, at ng iyong buong lakas.",
+      "book": "Deuteronomio"
+    },
+    "deuteronomy-8-3": {
+      "reference": "Deuteronomio 8:3",
+      "text": "At ikaw ay pinapangumbaba niya, at pinapagdamdam ka niya ng gutom, at pinakain ka niya ng mana, na hindi mo nakilala, ni nakilala ng iyong mga magulang; upang kaniyang maipakilala sa iyo na hindi lamang sa tinapay nabubuhay ang tao, kundi sa bawa't bagay na nagmumula sa bibig ng Panginoon.",
+      "book": "Deuteronomio"
+    },
+    "deuteronomy-31-6": {
+      "reference": "Deuteronomio 31:6",
+      "text": "Kayo'y magpakalakas at magpakatapang, huwag kayong matakot, ni mangilabot sa kanila; sapagka't ang Panginoon mong Dios ay siyang yumayaong kasama mo; hindi ka niya iiwan ni pababayaan ka niya.",
+      "book": "Deuteronomio"
+    },
+    "isaiah-7-14": {
+      "reference": "Isaias 7:14",
+      "text": "Kaya't ang Panginoon nga ay magbibigay sa inyo ng tanda; narito, isang dalaga ay maglilihi, at manganganak ng isang lalake, at tatawagin ang kaniyang pangalan na Emmanuel.",
+      "book": "Isaias"
+    },
+    "isaiah-9-6": {
+      "reference": "Isaias 9:6",
+      "text": "Sapagka't sa atin ay ipinanganak ang isang bata, sa atin ay ibinigay ang isang anak na lalake; at ang pamamahala ay maaatang sa kaniyang balikat: at ang kaniyang pangalan ay tatawaging Kamanghamangha, Tagapayo, Makapangyarihang Dios, Walang hanggang Ama, Pangulo ng Kapayapaan.",
+      "book": "Isaias"
+    },
+    "isaiah-26-3": {
+      "reference": "Isaias 26:3",
+      "text": "Iyong iingatan siya sa lubos na kapayapaan, na ang pagiisip ay sumasa iyo: sapagka't siya'y tumitiwala sa iyo.",
+      "book": "Isaias"
+    },
+    "isaiah-40-8": {
+      "reference": "Isaias 40:8",
+      "text": "Ang damo ay natutuyo, ang bulaklak ay nalalanta; nguni't ang salita ng ating Dios ay mamamalagi magpakailan man.",
+      "book": "Isaias"
+    },
+    "isaiah-53-5": {
+      "reference": "Isaias 53:5",
+      "text": "Nguni't siya'y nasugatan dahil sa ating mga pagsalangsang, siya'y nabugbog dahil sa ating mga kasamaan, ang parusa ng tungkol sa ating kapayapaan ay nasa kaniya; at sa pamamagitan ng kaniyang mga latay ay nagsigaling tayo.",
+      "book": "Isaias"
+    },
+    "isaiah-53-6": {
+      "reference": "Isaias 53:6",
+      "text": "Tayong lahat na gaya ng mga tupa ay naligaw; tayo ay tumungo bawa't isa sa kaniyang sariling daan; at ipinasan sa kaniya ng Panginoon ang kasamaan nating lahat.",
+      "book": "Isaias"
+    },
+    "isaiah-55-8": {
+      "reference": "Isaias 55:8",
+      "text": "Sapagka't ang aking mga pagiisip ay hindi ninyo mga pagiisip, o ang inyo mang mga lakad ay aking mga lakad, sabi ng Panginoon.",
+      "book": "Isaias"
+    },
+    "jeremiah-17-7": {
+      "reference": "Jeremias 17:7",
+      "text": "Mapalad ang tao na tumitiwala sa Panginoon, at ang pagasa ay ang Panginoon.",
+      "book": "Jeremias"
+    },
+    "jeremiah-31-3": {
+      "reference": "Jeremias 31:3",
+      "text": "Ang Panginoon ay napakita nang una sa akin, na nagsasabi, Oo, inibig kita ng walang hanggang pagibig: kaya't ako'y lumapit sa iyo na may kagandahang-loob.",
+      "book": "Jeremias"
+    },
+    "jeremiah-32-17": {
+      "reference": "Jeremias 32:17",
+      "text": "Ah Panginoong Dios! narito, iyong ginawa ang langit at ang lupa sa pamamagitan ng iyong malaking kapangyarihan, at sa pamamagitan ng iyong unat na kamay; walang bagay na totoong napakahirap sa iyo:",
+      "book": "Jeremias"
+    },
+    "jeremiah-33-3": {
+      "reference": "Jeremias 33:3",
+      "text": "Tumawag ka sa akin, at ako'y sasagot sa iyo, at ako'y magpapakita sa iyo ng mga dakilang bagay, at mahihirap na hindi mo nangalalaman.",
+      "book": "Jeremias"
+    },
+    "lamentations-3-22": {
+      "reference": "Mga Panaghoy 3:22",
+      "text": "Sa mga kaawaan nga ng Panginoon ay hindi tayo nalipol, sapagka't ang kaniyang mga habag ay hindi nauubos.",
+      "book": "Mga Panaghoy"
+    },
+    "lamentations-3-23": {
+      "reference": "Mga Panaghoy 3:23",
+      "text": "Ang mga yao'y bago tuwing umaga, dakila ang inyong pagtatapat.",
+      "book": "Mga Panaghoy"
+    },
+    "lamentations-3-25": {
+      "reference": "Mga Panaghoy 3:25",
+      "text": "Ang Panginoon ay mabuti sa kanila na nangaghihintay sa kaniya, sa kaluluwa na humahanap sa kaniya.",
+      "book": "Mga Panaghoy"
+    },
+    "ezekiel-18-32": {
+      "reference": "Ezekiel 18:32",
+      "text": "Sapagka't wala akong kasayahan sa kamatayan niya na namamatay, sabi ng Panginoong Dios: kaya't magsipagbalik-loob kayo, at kayo'y mangabuhay.",
+      "book": "Ezekiel"
+    },
+    "ezekiel-36-26": {
+      "reference": "Ezekiel 36:26",
+      "text": "Bibigyan ko rin naman kayo ng bagong puso, at lalagyan ko ang loob ninyo ng bagong diwa; at aking aalisin ang batong puso sa inyong katawan, at aking bibigyan kayo ng pusong laman.",
+      "book": "Ezekiel"
+    },
+    "ezekiel-37-5": {
+      "reference": "Ezekiel 37:5",
+      "text": "Ganito ang sabi ng Panginoong Dios sa mga butong ito: Narito, aking papapasukin ang hinga sa inyo, at kayo'y mangabubuhay.",
+      "book": "Ezekiel"
+    },
+    "daniel-2-20": {
+      "reference": "Daniel 2:20",
+      "text": "Si Daniel ay sumagot, at nagsabi, Purihin ang pangalan ng Dios magpakailan man: sapagka't ang karunungan at kapangyarihan ay kaniya.",
+      "book": "Daniel"
+    },
+    "daniel-3-17": {
+      "reference": "Daniel 3:17",
+      "text": "Narito, ang aming Dios na aming pinaglilingkuran ay makapagliligtas sa amin sa mabangis na hurnong nagniningas; at ililigtas niya kami sa iyong kamay, Oh hari.",
+      "book": "Daniel"
+    },
+    "daniel-3-18": {
+      "reference": "Daniel 3:18",
+      "text": "Nguni't kung hindi, talastasin mo, Oh hari, na hindi kami mangaglilingkod sa iyong mga dios, ni magsisisamba man sa larawang ginto na iyong itinayo.",
+      "book": "Daniel"
+    },
+    "daniel-6-26": {
+      "reference": "Daniel 6:26",
+      "text": "Ako'y nagpapasiya, na sa lahat ng sakop ng aking kaharian ay magsipanginig at mangatakot ang mga tao sa harap ng Dios ni Daniel; sapagka't siya ang buhay na Dios, at namamalagi magpakailan man, at ang kaniyang kaharian ay hindi magigiba; at ang kaniyang kapangyarihan ay magiging hanggang sa wakas.",
+      "book": "Daniel"
+    },
+    "hosea-6-3": {
+      "reference": "Oseas 6:3",
+      "text": "At ating kilalanin, tayo'y magpatuloy upang makilala ang Panginoon: ang kaniyang paglabas ay tunay na parang umaga; at siya'y paririto sa atin na parang ulan, na parang huling ulan na dumidilig ng lupa.",
+      "book": "Oseas"
+    },
+    "hosea-6-6": {
+      "reference": "Oseas 6:6",
+      "text": "Sapagka't ako'y nagnanasa ng kaawaan, at hindi hain; at ng pagkakilala sa Dios higit kay sa mga handog na susunugin.",
+      "book": "Oseas"
+    },
+    "hosea-14-4": {
+      "reference": "Oseas 14:4",
+      "text": "Aking gagamutin ang kanilang pagtalikod, akin silang iibiging may kalayaan; sapagka't ang aking galit ay humiwalay sa kaniya.",
+      "book": "Oseas"
+    },
+    "joel-2-13": {
+      "reference": "Joel 2:13",
+      "text": "At papagdalamhatiin ninyo ang inyong puso, at hindi ang mga damit ang inyong hapakin, at kayo'y magsipanumbalik sa Panginoon ninyong Dios; sapagka't siya'y maawain at puspos ng kahabagan, banayad sa pagkagalit, at sagana sa kagandahang-loob, at nagsisisi siya sa kasamaan.",
+      "book": "Joel"
+    },
+    "joel-2-28": {
+      "reference": "Joel 2:28",
+      "text": "At mangyayari pagkatapos, na ibubuhos ko ang aking Espiritu sa lahat ng laman; at ang inyong mga anak na lalake at babae ay manganghuhula, ang inyong mga matanda ay magsisipanaginip ng mga panaginip, ang inyong mga binata ay mangakakakita ng mga pangitain:",
+      "book": "Joel"
+    },
+    "joel-2-32": {
+      "reference": "Joel 2:32",
+      "text": "At mangyayari na ang sinomang tumawag sa pangalan ng Panginoon ay maliligtas, sapagka't sa bundok ng Sion at sa Jerusalem doroon yaong nangakatanan, gaya ng sinabi ng Panginoon, at sa nangalabi ay yaong mga tinatawag ng Panginoon.",
+      "book": "Joel"
+    },
+    "amos-3-2": {
+      "reference": "Amos 3:2",
+      "text": "Kayo lamang ang aking nakilala sa lahat ng angkan sa lupa: kaya't aking dadalawin sa inyo ang lahat ninyong kasamaan.",
+      "book": "Amos"
+    },
+    "amos-5-4": {
+      "reference": "Amos 5:4",
+      "text": "Sapagka't ganito ang sabi ng Panginoon sa sangbahayan ni Israel; Hanapin ninyo ako, at kayo'y mangabubuhay;",
+      "book": "Amos"
+    },
+    "amos-5-24": {
+      "reference": "Amos 5:24",
+      "text": "Kundi bumugso ang katarungan na parang tubig, at ang katuwiran na parang malakas na agos.",
+      "book": "Amos"
+    },
+    "obadiah-1-15": {
+      "reference": "Obadias 1:15",
+      "text": "Sapagka't ang kaarawan ng Panginoon ay malapit na, laban sa lahat ng bansa: kung ano ang iyong gawin, ay siyang gagawin sa iyo; ang iyong gawa ay babalik sa iyong sariling ulo.",
+      "book": "Obadias"
+    },
+    "obadiah-1-17": {
+      "reference": "Obadias 1:17",
+      "text": "Nguni't sa bundok ng Sion ay doroon yaong nangakatatanan, at magiging banal; at aariin ng sangbahayan ni Jacob ang kaniyang mga pag-aari.",
+      "book": "Obadias"
+    },
+    "jonah-2-2": {
+      "reference": "Jonas 2:2",
+      "text": "At kaniyang sinabi, Tinawagan ko ang Panginoon dahil sa aking pagdadalamhati, At siya'y sumagot sa akin; Mula sa tiyan ng Sheol ako'y sumigaw, At iyong dininig ang aking tinig.",
+      "book": "Jonas"
+    },
+    "jonah-2-9": {
+      "reference": "Jonas 2:9",
+      "text": "Nguni't ako'y maghahain sa iyo ng tinig ng pasasalamat; Aking tutuparin yaong aking ipinanata. Kaligtasa'y sa Panginoon.",
+      "book": "Jonas"
+    },
+    "jonah-4-2": {
+      "reference": "Jonas 4:2",
+      "text": "At siya'y nanalangin sa Panginoon, at nagsabi, Ako'y nakikipanayam sa iyo, Oh Panginoon, di baga ito ang aking sinabi, nang ako'y nasa aking lupain pa? Kaya't ako'y nagmadaling tumakas na patungo sa Tarsis; sapagka't talastas ko na ikaw ay Dios na mapagbiyaya, at puspos ng kahabagan, banayad sa pagkagalit, at sagana sa kagandahang-loob, at nagsisisi ka sa kasamaan.",
+      "book": "Jonas"
+    },
+    "micah-5-2": {
+      "reference": "Mikas 5:2",
+      "text": "Nguni't ikaw, Beth-lehem Ephrata, na maliit upang lumagay sa libolibo ng Juda, mula sa iyo ay lalabas sa akin ang isa na magpupuno sa Israel; na ang pinagbuhatan niya ay mula nang una, mula nang walang hanggan.",
+      "book": "Mikas"
+    },
+    "micah-7-7": {
+      "reference": "Mikas 7:7",
+      "text": "Nguni't sa ganang akin, ako'y titingin sa Panginoon; ako'y maghihintay sa Dios ng aking kaligtasan: didinggin ako ng aking Dios.",
+      "book": "Mikas"
+    },
+    "micah-7-18": {
+      "reference": "Mikas 7:18",
+      "text": "Sino ang Dios na gaya mo, na nagpapatawad ng kasamaan, at pinalalagpas ang pagsalansang ng nalabi sa kaniyang mana? hindi niya pinipigil ang kaniyang galit ng magpakailan man, sapagka't siya'y nalulugod sa kagandahang-loob.",
+      "book": "Mikas"
+    },
+    "nahum-1-3": {
+      "reference": "Nahum 1:3",
+      "text": "Ang Panginoon ay banayad sa pagkagalit, at dakila sa kapangyarihan, at sa anomang paraan ay hindi aariing walang sala ang salarin: ang daan ng Panginoon ay sa ipoipo at sa bagyo, at ang mga ulap ay siyang alabok ng kaniyang mga paa.",
+      "book": "Nahum"
+    },
+    "nahum-1-7": {
+      "reference": "Nahum 1:7",
+      "text": "Ang Panginoo'y mabuti, katibayan sa kaarawan ng kabagabagan; at nakikilala niya yaong nangaglalagak ng kanilang tiwala sa kaniya.",
+      "book": "Nahum"
+    },
+    "habakkuk-2-4": {
+      "reference": "Habacuc 2:4",
+      "text": "Narito, ang kaniyang kaluluwa ay nagpapalalo, hindi tapat sa kaniya; nguni't ang ganap ay mabubuhay sa pamamagitan ng kaniyang pananampalataya.",
+      "book": "Habacuc"
+    },
+    "habakkuk-2-14": {
+      "reference": "Habacuc 2:14",
+      "text": "Sapagka't ang lupa ay mapupuno ng kaalaman ng kaluwalhatian ng Panginoon, gaya ng pagtakip ng tubig sa dagat.",
+      "book": "Habacuc"
+    },
+    "habakkuk-3-18": {
+      "reference": "Habacuc 3:18",
+      "text": "Gayon ma'y magagalak ako sa Panginoon, Ako'y magagalak sa Dios ng aking kaligtasan.",
+      "book": "Habacuc"
+    },
+    "zephaniah-3-17": {
+      "reference": "Zefanias 3:17",
+      "text": "Ang Panginoon mong Dios ay nasa gitna mo, na makapangyarihan na magliligtas; siya'y magagalak dahil sa iyo na may kagalakan; siya'y magpapahinga sa kaniyang pagibig; siya'y magagalak sa iyo na may pagawit.",
+      "book": "Zefanias"
+    },
+    "zephaniah-3-9": {
+      "reference": "Zefanias 3:9",
+      "text": "Sapagka't akin ngang sasaulian ang mga bayan ng dalisay na wika, upang silang lahat ay makatawag sa pangalan ng Panginoon; na paglingkuran siya na may pagkakaisa.",
+      "book": "Zefanias"
+    },
+    "zephaniah-3-14": {
+      "reference": "Zefanias 3:14",
+      "text": "Umawit ka, Oh anak na babae ng Sion; humiyaw ka; Oh Israel; ikaw ay matuwa at magalak ng buong puso, Oh anak na babae ng Jerusalem.",
+      "book": "Zefanias"
+    },
+    "haggai-1-5": {
+      "reference": "Hagai 1:5",
+      "text": "Ngayon nga'y ganito ang sabi ng Panginoon ng mga hukbo, Gunitain ninyo ang inyong mga lakad.",
+      "book": "Hagai"
+    },
+    "haggai-2-4": {
+      "reference": "Hagai 2:4",
+      "text": "Gayon ma'y magpakalakas ka ngayon, Oh Zorobabel, sabi ng Panginoon; at magpakalakas ka, Oh Josue, na anak ni Josadac, na pangulong saserdote; at mangagpakalakas kayo, kayong buong bayan sa lupain, sabi ng Panginoon, at kayo'y magsigawa: sapagka't ako'y sumasa inyo sabi ng Panginoon ng mga hukbo,",
+      "book": "Hagai"
+    },
+    "zechariah-1-3": {
+      "reference": "Zacarias 1:3",
+      "text": "Kaya't sabihin mo sa kanila, Ganito ang sabi ng Panginoon ng mga hukbo. Manumbalik kayo sa akin, sabi ng Panginoon ng mga hukbo, at ako'y manunumbalik sa inyo, sabi ng Panginoon ng mga hukbo.",
+      "book": "Zacarias"
+    },
+    "zechariah-4-6": {
+      "reference": "Zacarias 4:6",
+      "text": "Nang magkagayo'y siya'y sumagot at nagsalita sa akin, na nagsasabi, Ito ang salita ng Panginoon kay Zorobabel, na sinasabi, Hindi sa pamamagitan ng kalakasan, ni ng kapangyarihan, kundi sa pamamagitan ng aking Espiritu, sabi ng Panginoon ng mga hukbo.",
+      "book": "Zacarias"
+    },
+    "zechariah-9-9": {
+      "reference": "Zacarias 9:9",
+      "text": "Magalak kang mainam, Oh anak na babae ng Sion; humiyaw ka, Oh anak na babae ng Jerusalem: narito, ang iyong hari ay naparirito sa iyo; siya'y ganap at may pagliligtas; mapagmababa, at nakasakay sa isang asno, sa isang batang asno na anak ng asnong babae.",
+      "book": "Zacarias"
+    },
+    "malachi-3-6": {
+      "reference": "Malakias 3:6",
+      "text": "Sapagka't ako, ang Panginoon, ay hindi nababago, kaya't kayo, Oh mga anak na lalake ni Jacob ay hindi nangauubos.",
+      "book": "Malakias"
+    },
+    "malachi-3-10": {
+      "reference": "Malakias 3:10",
+      "text": "Dalhin ninyo ang buong ikasangpung bahagi sa kamalig, upang magkaroon ng pagkain sa aking bahay, at subukin ninyo ako ngayon sa bagay na ito, sabi ng Panginoon ng mga hukbo, kung hindi ko bubuksan sa inyo ang mga dungawan sa langit, at ihuhulog ko sa inyo ang isang pagpapala, na walang sapat na silid na kalalagyan.",
+      "book": "Malakias"
+    },
+    "malachi-4-2": {
+      "reference": "Malakias 4:2",
+      "text": "Nguni't sa inyo na nangatatakot sa aking pangalan ay sisikat ang araw ng katuwiran na may kagalingan sa kaniyang mga pakpak; at kayo'y magsisilabas, at magsisiluksong parang guya mula sa silungan.",
+      "book": "Malakias"
+    },
+    "romans-1-16": {
+      "reference": "Mga Taga Roma 1:16",
+      "text": "Sapagka't hindi ko ikinahihiya ang evangelio: sapagka't siyang kapangyarihan ng Dios sa ikaliligtas ng bawa't sumasampalataya; una'y sa Judio, at gayon din sa Griego.",
+      "book": "Mga Taga Roma"
+    },
+    "romans-5-1": {
+      "reference": "Mga Taga Roma 5:1",
+      "text": "Yaman nga na mga inaaring-ganap sa pananampalataya, mayroon tayong kapayapaan sa Dios sa pamamagitan ng ating Panginoong Jesucristo;",
+      "book": "Mga Taga Roma"
+    },
+    "romans-8-1": {
+      "reference": "Mga Taga Roma 8:1",
+      "text": "Ngayon nga'y wala nang anomang hatol sa mga na kay Cristo Jesus.",
+      "book": "Mga Taga Roma"
+    },
+    "romans-8-39": {
+      "reference": "Mga Taga Roma 8:39",
+      "text": "Kahit ang kataasan, kahit ang kababaan, kahit ang alin mang ibang nilalang, ay hindi makapaghihiwalay sa atin sa pagibig ng Dios, na nasa kay Cristo Jesus na Panginoon natin.",
+      "book": "Mga Taga Roma"
+    },
+    "romans-10-9": {
+      "reference": "Mga Taga Roma 10:9",
+      "text": "Sapagka't kung ipahahayag mo ng iyong bibig si Jesus na Panginoon, at sasampalataya ka sa iyong puso na binuhay siyang maguli ng Dios sa mga patay ay maliligtas ka:",
+      "book": "Mga Taga Roma"
+    },
+    "romans-10-13": {
+      "reference": "Mga Taga Roma 10:13",
+      "text": "Sapagka't, Ang lahat na nagsisitawag sa pangalan ng Panginoon ay mangaliligtas.",
+      "book": "Mga Taga Roma"
+    },
+    "romans-12-1": {
+      "reference": "Mga Taga Roma 12:1",
+      "text": "Kaya nga, mga kapatid, ipinamamanhik ko sa inyo, alangalang sa mga kahabagan ng Dios, na inyong iharap ang inyong mga katawan na isang haing buhay, banal, na kaayaaya sa Dios, na siya ninyong katampatang pagsamba.",
+      "book": "Mga Taga Roma"
+    },
+    "romans-12-2": {
+      "reference": "Mga Taga Roma 12:2",
+      "text": "At huwag kayong magsiayon sa sanglibutang ito: kundi magiba kayo sa pamamagitan ng pagbabago ng inyong pagiisip, upang mapatunayan ninyo kung alin ang mabuti at kaayaaya at lubos na kalooban ng Dios.",
+      "book": "Mga Taga Roma"
+    },
+    "1-corinthians-1-18": {
+      "reference": "1 Mga Taga Corinto 1:18",
+      "text": "Sapagka't ang salita ng krus ay kamangmangan sa kanila na nangapapahamak; nguni't ito'y kapangyarihan ng Dios sa atin na nangaliligtas.",
+      "book": "1 Mga Taga Corinto"
+    },
+    "1-corinthians-6-19": {
+      "reference": "1 Mga Taga Corinto 6:19",
+      "text": "O hindi baga ninyo nalalaman na ang inyong katawan ay templo ng Espiritu Santo na nasa inyo, na tinanggap ninyo sa Dios? at hindi kayo sa inyong sarili;",
+      "book": "1 Mga Taga Corinto"
+    },
+    "1-corinthians-10-13": {
+      "reference": "1 Mga Taga Corinto 10:13",
+      "text": "Hindi dumating sa inyo ang anomang tukso kundi yaong matitiis ng tao: datapuwa't tapat ang Dios, na hindi niya itutulot na kayo'y tuksuhin ng higit sa inyong makakaya; kundi kalakip din ng tukso ay gagawin naman ang paraan ng pagilag, upang ito'y inyong matiis.",
+      "book": "1 Mga Taga Corinto"
+    },
+    "1-corinthians-13-13": {
+      "reference": "1 Mga Taga Corinto 13:13",
+      "text": "Datapuwa't ngayo'y nanatili ang tatlong ito: ang pananampalataya, ang pagasa, at ang pagibig; nguni't ang pinakadakila sa mga ito ay ang pagibig.",
+      "book": "1 Mga Taga Corinto"
+    },
+    "1-corinthians-15-3": {
+      "reference": "1 Mga Taga Corinto 15:3",
+      "text": "Sapagka't ibinigay ko sa inyo una sa lahat, ang akin namang tinanggap: na si Cristo ay namatay dahil sa ating mga kasalanan, ayon sa mga kasulatan,",
+      "book": "1 Mga Taga Corinto"
+    },
+    "1-corinthians-15-22": {
+      "reference": "1 Mga Taga Corinto 15:22",
+      "text": "Sapagka't kung paanong kay Adam ang lahat ay nangamamatay, gayon din naman kay Cristo ang lahat ay bubuhayin.",
+      "book": "1 Mga Taga Corinto"
+    },
+    "2-corinthians-1-3": {
+      "reference": "2 Mga Taga Corinto 1:3",
+      "text": "Purihin nawa ang Dios at Ama ng ating Panginoong Jesucristo, ang Ama ng mga kaawaan at Dios ng buong kaaliwan;",
+      "book": "2 Mga Taga Corinto"
+    },
+    "2-corinthians-5-21": {
+      "reference": "2 Mga Taga Corinto 5:21",
+      "text": "Yaong hindi nakakilala ng kasalanan ay kaniyang inaring may sala dahil sa atin: upang tayo'y maging sa kaniya'y katuwiran ng Dios.",
+      "book": "2 Mga Taga Corinto"
+    },
+    "2-corinthians-12-9": {
+      "reference": "2 Mga Taga Corinto 12:9",
+      "text": "At siya'y nagsabi sa akin, Ang aking biyaya ay sapat na sa iyo: sapagka't ang aking kapangyarihan ay nagiging sakdal sa kahinaan. Kaya't bagkus akong magmamapuri na may malaking galak sa aking kahinaan upang manahan nawa sa akin ang kapangyarihan ni Cristo.",
+      "book": "2 Mga Taga Corinto"
+    },
+    "galatians-2-20": {
+      "reference": "Mga Taga Galacia 2:20",
+      "text": "Ako'y napako sa krus na kasama ni Cristo; at hindi na ako ang nabubuhay, kundi si Cristo ang nabubuhay sa akin: at ang buhay na ikinabubuhay ko ngayon sa laman ay ikinabubuhay ko sa pananampalataya, ang pananampalataya na ito'y sa Anak ng Dios, na sa akin ay umibig, at ibinigay ang kaniyang sarili dahil sa akin.",
+      "book": "Mga Taga Galacia"
+    },
+    "galatians-3-26": {
+      "reference": "Mga Taga Galacia 3:26",
+      "text": "Sapagka't kayong lahat ay mga anak ng Dios, sa pamamagitan ng pananampalataya, kay Cristo Jesus.",
+      "book": "Mga Taga Galacia"
+    },
+    "galatians-5-1": {
+      "reference": "Mga Taga Galacia 5:1",
+      "text": "Sa kalayaan ay pinalaya tayo ni Cristo: magsitibay nga kayo, at huwag na kayong pasakop na muli sa pamatok ng pagkaalipin.",
+      "book": "Mga Taga Galacia"
+    },
+    "galatians-5-22": {
+      "reference": "Mga Taga Galacia 5:22",
+      "text": "Datapuwa't ang bunga ng Espiritu ay pagibig, katuwaan, kapayapaan, pagpapahinuhod, kagandahang-loob, kabutihan, pagtatapat,",
+      "book": "Mga Taga Galacia"
+    },
+    "galatians-6-9": {
+      "reference": "Mga Taga Galacia 6:9",
+      "text": "At huwag tayong mangapagod sa paggawa ng mabuti: sapagka't sa kapanahunan ay magsisipagani tayo, kung hindi tayo manganghihimagod.",
+      "book": "Mga Taga Galacia"
+    },
+    "ephesians-1-7": {
+      "reference": "Mga Taga Efeso 1:7",
+      "text": "Na sa kaniya'y mayroon tayo ng ating katubusan sa pamamagitan ng kaniyang dugo, na kapatawaran ng ating mga kasalanan, ayon sa mga kayamanan ng kaniyang biyaya,",
+      "book": "Mga Taga Efeso"
+    },
+    "ephesians-2-10": {
+      "reference": "Mga Taga Efeso 2:10",
+      "text": "Sapagka't tayo'y kaniyang gawa, na nilalang kay Cristo Jesus para sa mabubuting gawa, na mga inihanda ng Dios nang una upang siya nating lakaran.",
+      "book": "Mga Taga Efeso"
+    },
+    "ephesians-4-32": {
+      "reference": "Mga Taga Efeso 4:32",
+      "text": "At magmagandang-loob kayo sa isa't isa, mga mahabagin, na mangagpatawaran kayo sa isa't isa, gaya naman ng pagpapatawad sa inyo ng Dios kay Cristo.",
+      "book": "Mga Taga Efeso"
+    },
+    "ephesians-6-10": {
+      "reference": "Mga Taga Efeso 6:10",
+      "text": "Sa katapustapusa'y magpakalakas kayo sa Panginoon, at sa kapangyarihan ng kaniyang kalakasan.",
+      "book": "Mga Taga Efeso"
+    },
+    "philippians-1-6": {
+      "reference": "Mga Taga Filipos 1:6",
+      "text": "Na ako'y may lubos na pagkakatiwala sa bagay na ito, na ang nagpasimula sa inyo ng mabuting gawa, ay lulubusin hanggang sa araw ni Jesucristo:",
+      "book": "Mga Taga Filipos"
+    },
+    "philippians-2-10": {
+      "reference": "Mga Taga Filipos 2:10",
+      "text": "Upang sa pangalan ni Jesus ay iluhod ang lahat ng tuhod, ng nangasa langit, at ng nangasa ibabaw ng lupa, at ng nangasa ilalim ng lupa,",
+      "book": "Mga Taga Filipos"
+    },
+    "philippians-4-6": {
+      "reference": "Mga Taga Filipos 4:6",
+      "text": "Huwag kayong mangabalisa sa anomang bagay; kundi sa lahat ng mga bagay sa pamamagitan ng panalangin at daing na may pagpapasalamat ay ipakilala ninyo ang inyong mga kahilingan sa Dios.",
+      "book": "Mga Taga Filipos"
+    },
+    "philippians-4-7": {
+      "reference": "Mga Taga Filipos 4:7",
+      "text": "At ang kapayapaan ng Dios, na di masayod ng pagiisip, ay magiingat ng inyong mga puso at ng inyong mga pagiisip kay Cristo Jesus.",
+      "book": "Mga Taga Filipos"
+    },
+    "philippians-4-19": {
+      "reference": "Mga Taga Filipos 4:19",
+      "text": "At pupunan ng aking Dios ang bawa't kailangan ninyo ayon sa kaniyang mga kayamanan sa kaluwalhatian kay Cristo Jesus.",
+      "book": "Mga Taga Filipos"
+    },
+    "colossians-1-16": {
+      "reference": "Mga Taga Colosas 1:16",
+      "text": "Sapagka't sa kaniya nilalang ang lahat na mga bagay, sa sangkalangitan at sa sangkalupaan, na mga bagay na nakikita at ang mga bagay na di nakikita, maging mga luklukan o mga pagsakop o mga pamunuan o mga kapangyarihan; lahat ng mga bagay ay nilalang sa pamamagitan niya at ukol sa kaniya;",
+      "book": "Mga Taga Colosas"
+    },
+    "colossians-3-2": {
+      "reference": "Mga Taga Colosas 3:2",
+      "text": "Ilagak ninyo ang inyong pagiisip sa mga bagay na nangasa itaas, huwag sa mga bagay na nangasa ibabaw ng lupa.",
+      "book": "Mga Taga Colosas"
+    },
+    "colossians-3-23": {
+      "reference": "Mga Taga Colosas 3:23",
+      "text": "Anomang inyong ginagawa, ay inyong gawin ng buong puso, na gaya ng sa Panginoon, at hindi sa mga tao;",
+      "book": "Mga Taga Colosas"
+    },
+    "1-thessalonians-4-16": {
+      "reference": "1 Mga Taga Tesalonica 4:16",
+      "text": "Sapagka't ang Panginoon din ang bababang mula sa langit, na may isang sigaw, may tinig ng arkanghel, at may pakakak ng Dios: at ang nangamatay kay Cristo ay unang mangabubuhay na maguli;",
+      "book": "1 Mga Taga Tesalonica"
+    },
+    "1-thessalonians-5-16": {
+      "reference": "1 Mga Taga Tesalonica 5:16",
+      "text": "Mangagalak kayong lagi;",
+      "book": "1 Mga Taga Tesalonica"
+    },
+    "1-thessalonians-5-17": {
+      "reference": "1 Mga Taga Tesalonica 5:17",
+      "text": "Magsipanalangin kayong walang patid;",
+      "book": "1 Mga Taga Tesalonica"
+    },
+    "1-thessalonians-5-18": {
+      "reference": "1 Mga Taga Tesalonica 5:18",
+      "text": "Sa lahat ng mga bagay ay magpasalamat kayo; sapagka't ito ang kalooban ng Dios kay Cristo tungkol sa inyo.",
+      "book": "1 Mga Taga Tesalonica"
+    },
+    "2-thessalonians-3-3": {
+      "reference": "2 Mga Taga Tesalonica 3:3",
+      "text": "Nguni't tapat ang Panginoon na magpapatibay sa inyo, at sa inyo'y magiingat sa masama.",
+      "book": "2 Mga Taga Tesalonica"
+    },
+    "2-thessalonians-3-13": {
+      "reference": "2 Mga Taga Tesalonica 3:13",
+      "text": "Nguni't kayo, mga kapatid, huwag kayong mangapagod sa paggawa ng mabuti.",
+      "book": "2 Mga Taga Tesalonica"
+    },
+    "2-thessalonians-2-16": {
+      "reference": "2 Mga Taga Tesalonica 2:16",
+      "text": "Ngayon ang ating Panginoong Jesucristo rin, at ang Dios na ating Ama na sa amin ay umibig at sa amin ay nagbigay ng walang hanggang kaaliwan at mabuting pagasa sa pamamagitan ng biyaya,",
+      "book": "2 Mga Taga Tesalonica"
+    },
+    "1-timothy-1-15": {
+      "reference": "1 Timoteo 1:15",
+      "text": "Tapat ang pasabi, at nararapat tanggapin ng lahat, na si Cristo Jesus ay naparito sa sanglibutan upang iligtas ang mga makasalanan; na ako ang pangulo sa mga ito;",
+      "book": "1 Timoteo"
+    },
+    "1-timothy-2-5": {
+      "reference": "1 Timoteo 2:5",
+      "text": "Sapagka't may isang Dios at may isang Tagapamagitan sa Dios at sa mga tao, ang taong si Cristo Jesus,",
+      "book": "1 Timoteo"
+    },
+    "1-timothy-4-12": {
+      "reference": "1 Timoteo 4:12",
+      "text": "Huwag hamakin ng sinoman ang iyong kabataan; kundi ikaw ay maging uliran ng mga nagsisisampalataya, sa pananalita, sa pamumuhay, sa pagibig, sa pananampalataya, sa kalinisan.",
+      "book": "1 Timoteo"
+    },
+    "2-timothy-1-7": {
+      "reference": "2 Timoteo 1:7",
+      "text": "Sapagka't hindi tayo binigyan ng Dios ng espiritu ng katakutan; kundi ng kapangyarihan at ng pagibig at ng kahusayan.",
+      "book": "2 Timoteo"
+    },
+    "2-timothy-2-15": {
+      "reference": "2 Timoteo 2:15",
+      "text": "Pagsikapan mong humarap na subok sa Dios, manggagawang walang anomang ikahihiya, na gumagamit na matuwid ng salita ng katotohanan.",
+      "book": "2 Timoteo"
+    },
+    "2-timothy-4-7": {
+      "reference": "2 Timoteo 4:7",
+      "text": "Nakipagbaka ako ng mabuting pakikipagbaka, natapos ko na ang aking takbo, iningatan ko ang pananampalataya:",
+      "book": "2 Timoteo"
+    },
+    "titus-2-11": {
+      "reference": "Tito 2:11",
+      "text": "Sapagka't napakita ang biyaya ng Dios, na may dalang kaligtasan sa lahat ng mga tao,",
+      "book": "Tito"
+    },
+    "titus-2-13": {
+      "reference": "Tito 2:13",
+      "text": "Na hintayin yaong mapalad na pagasa at ang pagpapakita ng kaluwalhatian ng ating dakilang Dios at Tagapagligtas na si Jesucristo;",
+      "book": "Tito"
+    },
+    "titus-3-5": {
+      "reference": "Tito 3:5",
+      "text": "Na hindi dahil sa mga gawa sa katuwiran na ginawa nating sarili, kundi ayon sa kaniyang kaawaan ay kaniyang iniligtas tayo, sa pamamagitan ng paghuhugas sa muling kapanganakan at ng pagbabago sa Espiritu Santo,",
+      "book": "Tito"
+    },
+    "philemon-1-4": {
+      "reference": "Filemon 1:4",
+      "text": "Nagpapasalamat akong lagi sa aking Dios, na ikaw ay binabanggit ko sa aking mga panalangin,",
+      "book": "Filemon"
+    },
+    "philemon-1-6": {
+      "reference": "Filemon 1:6",
+      "text": "Upang ang pakikipagkaisa ng iyong pananampalataya, ay maging mabisa sa pagkaalam ng bawa't mabuting bagay na nasa iyo, sa kay Cristo.",
+      "book": "Filemon"
+    },
+    "revelation-1-7": {
+      "reference": "Pahayag 1:7",
+      "text": "Narito, siya'y pumaparitong nasasa mga alapaap; at makikita siya ng bawa't mata, at ng nangagsiulos sa kaniya; at ang lahat ng mga angkan sa lupa ay magsisitaghoy dahil sa kaniya. Gayon din, Siya nawa.",
+      "book": "Pahayag"
+    },
+    "revelation-1-8": {
+      "reference": "Pahayag 1:8",
+      "text": "Ako ang Alpha at ang Omega, sabi ng Panginoong Dios, ngayon at nang nakaraan at sa darating, ang Makapangyarihan sa lahat.",
+      "book": "Pahayag"
+    },
+    "revelation-3-20": {
+      "reference": "Pahayag 3:20",
+      "text": "Narito ako'y nakatayo sa pintuan at tumutuktok: kung ang sinoman ay duminig ng aking tinig at magbukas ng pinto, ako'y papasok sa kaniya, at hahapong kasalo niya, at siya'y kasalo ko.",
+      "book": "Pahayag"
+    },
+    "revelation-4-11": {
+      "reference": "Pahayag 4:11",
+      "text": "Marapat ka, Oh Panginoon namin at Dios namin, na tumanggap ng kaluwalhatian at ng kapurihan at ng kapangyarihan: sapagka't nilikha mo ang lahat ng mga bagay at dahil sa iyong kalooban ay nangagsilitaw, at nangalikha.",
+      "book": "Pahayag"
+    },
+    "revelation-21-4": {
+      "reference": "Pahayag 21:4",
+      "text": "At papahirin niya ang bawa't luha sa kanilang mga mata; at hindi na magkakaroon ng kamatayan; hindi na magkakaroon pa ng dalamhati, o ng pananambitan man, o ng hirap pa man: ang mga bagay nang una ay naparam na.",
+      "book": "Pahayag"
+    },
+    "revelation-22-13": {
+      "reference": "Pahayag 22:13",
+      "text": "Ako ang Alpha at ang Omega, at ang una at ang huli, ang pasimula at ang wakas.",
+      "book": "Pahayag"
+    },
+    "revelation-22-20": {
+      "reference": "Pahayag 22:20",
+      "text": "Ang sumasaksi sa mga bagay na ito ay nagsasabi, Oo: ako'y madaling pumaparito. Siya nawa: pumarito ka Panginoong Jesus.",
+      "book": "Pahayag"
+    },
+    "job-1-21": {
+      "reference": "Job 1:21",
+      "text": "At sinabi niya, Hubad akong lumabas sa bahay-bata ng aking ina, at hubad na babalik ako roon: ang Panginoon ang nagbigay, at ang Panginoon ang nagalis; purihin ang pangalan ng Panginoon.",
+      "book": "Job"
+    },
+    "job-19-25": {
+      "reference": "Job 19:25",
+      "text": "Nguni't talastas ko na manunubos sa akin ay buhay, at siya'y tatayo sa lupa sa kahulihulihan:",
+      "book": "Job"
+    },
+    "job-23-10": {
+      "reference": "Job 23:10",
+      "text": "Nguni't nalalaman niya ang daang aking nilalakaran; pagka kaniyang nasubok ako ay lalabas akong parang ginto.",
+      "book": "Job"
+    },
+    "job-42-2": {
+      "reference": "Job 42:2",
+      "text": "Nalalaman ko na magagawa mo ang lahat ng mga bagay, at wala kang akala na mapipigil.",
+      "book": "Job"
+    },
+    "psalm-1-2": {
+      "reference": "Mga Awit 1:2",
+      "text": "Kundi ang kaniyang kasayahan ay nasa kautusan ng Panginoon; at sa kautusan niya nagbubulaybulay siya araw at gabi.",
+      "book": "Mga Awit"
+    },
+    "psalm-19-1": {
+      "reference": "Mga Awit 19:1",
+      "text": "Ang kalangitan ay nagpapahayag ng kaluwalhatian ng Dios; at ipinakikilala ng kalawakan ang gawa ng kaniyang kamay.",
+      "book": "Mga Awit"
+    },
+    "psalm-27-1": {
+      "reference": "Mga Awit 27:1",
+      "text": "Ang Panginoon ay aking liwanag, at aking kaligtasan: kanino ako matatakot? Ang Panginoon, ay katibayan ng aking buhay; kanino ako masisindak?",
+      "book": "Mga Awit"
+    },
+    "psalm-34-8": {
+      "reference": "Mga Awit 34:8",
+      "text": "Oh inyong tikman at tingnan ninyo na ang Panginoon ay mabuti: mapalad ang tao na nanganganlong sa kaniya.",
+      "book": "Mga Awit"
+    },
+    "psalm-37-4": {
+      "reference": "Mga Awit 37:4",
+      "text": "Magpakaligaya ka naman sa Panginoon; at bibigyan ka niya ng nasa ng iyong puso.",
+      "book": "Mga Awit"
+    },
+    "psalm-51-10": {
+      "reference": "Mga Awit 51:10",
+      "text": "Likhaan mo ako ng isang malinis na puso, Oh Dios; at magbago ka ng isang matuwid na espiritu sa loob ko.",
+      "book": "Mga Awit"
+    },
+    "psalm-103-12": {
+      "reference": "Mga Awit 103:12",
+      "text": "Kung gaano ang layo ng silanganan sa kalunuran, gayon inilayo niya ang mga pagsalangsang natin sa atin.",
+      "book": "Mga Awit"
+    },
+    "psalm-121-1": {
+      "reference": "Mga Awit 121:1",
+      "text": "Ititingin ko ang aking mga mata sa mga bundok; saan baga manggagaling ang aking saklolo?",
+      "book": "Mga Awit"
+    },
+    "psalm-121-2": {
+      "reference": "Mga Awit 121:2",
+      "text": "Ang saklolo sa akin ay nanggagaling sa Panginoon, na gumawa ng langit at lupa.",
+      "book": "Mga Awit"
+    },
+    "psalm-139-14": {
+      "reference": "Mga Awit 139:14",
+      "text": "Ako'y magpapasalamat sa iyo; sapagka't nilalang ako na kakilakilabot at kagilagilalas: kagilagilalas ang iyong mga gawa; at nalalamang mabuti ng aking kaluluwa.",
+      "book": "Mga Awit"
+    },
+    "proverbs-1-7": {
+      "reference": "Mga Kawikaan 1:7",
+      "text": "Ang takot sa Panginoon ay pasimula ng kaalaman: nguni't ang mangmang ay humahamak sa karunungan at turo.",
+      "book": "Mga Kawikaan"
+    },
+    "proverbs-4-23": {
+      "reference": "Mga Kawikaan 4:23",
+      "text": "Ingatan mo ang iyong puso ng buong sikap; sapagka't dinadaluyan ng buhay,",
+      "book": "Mga Kawikaan"
+    },
+    "proverbs-9-10": {
+      "reference": "Mga Kawikaan 9:10",
+      "text": "Ang pagkatakot sa Panginoon ay pasimula ng karunungan: at ang pagkakilala sa Banal ay kaunawaan.",
+      "book": "Mga Kawikaan"
+    },
+    "proverbs-16-3": {
+      "reference": "Mga Kawikaan 16:3",
+      "text": "Iukol mo sa Panginoon ang iyong mga gawa, at ang iyong mga panukala ay matatatag.",
+      "book": "Mga Kawikaan"
+    },
+    "proverbs-18-10": {
+      "reference": "Mga Kawikaan 18:10",
+      "text": "Ang pangalan ng Panginoon ay matibay na moog: tinatakbuhan ng matuwid at naliligtas.",
+      "book": "Mga Kawikaan"
+    },
+    "ecclesiastes-3-1": {
+      "reference": "Ang Mangangaral 3:1",
+      "text": "Sa bawa't bagay ay may kapanahunan, at panahon sa bawa't panukala sa silong ng langit:",
+      "book": "Ang Mangangaral"
+    },
+    "ecclesiastes-3-11": {
+      "reference": "Ang Mangangaral 3:11",
+      "text": "Ginawa niya ang bawa't bagay na maganda sa kapanahunan niyaon: inilagay rin niya ang sanglibutan sa kanilang puso, na anopa't hindi matalos ng tao ang gawa na ginawa ng Dios mula sa pasimula hanggang sa wakas.",
+      "book": "Ang Mangangaral"
+    },
+    "ecclesiastes-12-13": {
+      "reference": "Ang Mangangaral 12:13",
+      "text": "Ito ang wakas ng bagay; lahat ay narinig: ikaw ay matakot sa Dios, at sundin mo ang kaniyang mga utos; sapagka't ito ang buong katungkulan ng tao.",
+      "book": "Ang Mangangaral"
+    },
+    "song-of-solomon-2-1": {
+      "reference": "Ang Awit ni Salomon 2:1",
+      "text": "Ako'y rosa ng Saron, lila ng mga libis.",
+      "book": "Ang Awit ni Salomon"
+    },
+    "song-of-solomon-2-4": {
+      "reference": "Ang Awit ni Salomon 2:4",
+      "text": "Dinala niya sa bahay na may pigingan, at ang kaniyang watawat sa akin ay pagsinta.",
+      "book": "Ang Awit ni Salomon"
+    },
+    "song-of-solomon-8-7": {
+      "reference": "Ang Awit ni Salomon 8:7",
+      "text": "Ang maraming tubig ay hindi makapapatay sa pagsinta, ni mapauurong man ng mga baha; kung ibigay ng lalake ang lahat na laman ng kaniyang bahay dahil sa pagsinta, siya'y lubos na kukutyain.",
+      "book": "Ang Awit ni Salomon"
+    },
+    "charter-prayer-9": {
+      "reference": "Mateo 6:9",
+      "text": "Magsidalangin nga kayo ng ganito: Ama namin na nasa langit ka, Sambahin nawa ang pangalan mo.",
+      "book": "Mateo"
+    },
+    "charter-prayer-10": {
+      "reference": "Mateo 6:10",
+      "text": "Dumating nawa ang kaharian mo. Gawin nawa ang iyong kalooban, kung paano sa langit, gayon din naman sa lupa.",
+      "book": "Mateo"
+    },
+    "charter-prayer-11": {
+      "reference": "Mateo 6:11",
+      "text": "Ibigay mo sa amin ngayon ang aming kakanin sa araw-araw.",
+      "book": "Mateo"
+    },
+    "charter-prayer-12": {
+      "reference": "Mateo 6:12",
+      "text": "At ipatawad mo sa amin ang aming mga utang, gaya naman namin na nagpatawad sa mga may utang sa amin.",
+      "book": "Mateo"
+    },
+    "charter-prayer-13": {
+      "reference": "Mateo 6:13",
+      "text": "At huwag mo kaming ihatid sa tukso, kundi iligtas mo kami sa masama. Sapagka't iyo ang kaharian, at ang kapangyarihan, at ang kaluwalhatian, magpakailan man. Siya nawa.",
+      "book": "Mateo"
+    },
+    "charter-prayer-portion": {
+      "reference": "Mateo 6:9-13",
+      "text": "Magsidalangin nga kayo ng ganito: Ama namin na nasa langit ka, Sambahin nawa ang pangalan mo. Dumating nawa ang kaharian mo. Gawin nawa ang iyong kalooban, kung paano sa langit, gayon din naman sa lupa. Ibigay mo sa amin ngayon ang aming kakanin sa araw-araw. At ipatawad mo sa amin ang aming mga utang, gaya naman namin na nagpatawad sa mga may utang sa amin. At huwag mo kaming ihatid sa tukso, kundi iligtas mo kami sa masama. Sapagka't iyo ang kaharian, at ang kapangyarihan, at ang kaluwalhatian, magpakailan man. Siya nawa.",
+      "book": "Mateo"
+    },
+    "charter-command-2": {
+      "reference": "Exodo 20:2",
+      "text": "Ako ang Panginoon mong Dios, na naglabas sa iyo sa lupain ng Egipto, sa bahay ng pagkaalipin.",
+      "book": "Exodo"
+    },
+    "charter-command-3": {
+      "reference": "Exodo 20:3",
+      "text": "Huwag kang magkakaroon ng ibang mga dios sa harap ko.",
+      "book": "Exodo"
+    },
+    "charter-command-4": {
+      "reference": "Exodo 20:4",
+      "text": "Huwag kang gagawa para sa iyo ng larawang inanyuan o ng kawangis man ng anomang anyong nasa itaas sa langit, o ng nasa ibaba sa lupa, o ng nasa tubig sa ilalim ng lupa:",
+      "book": "Exodo"
+    },
+    "charter-command-5": {
+      "reference": "Exodo 20:5",
+      "text": "Huwag mong yuyukuran sila, o paglingkuran man sila; sapagka't akong Panginoon mong Dios, ay Dios na mapanibughuin, na aking dinadalaw ang katampalasanan ng mga magulang sa mga anak, hanggang sa ikatlo at ikaapat na salin ng lahi ng mga napopoot sa akin;",
+      "book": "Exodo"
+    },
+    "charter-command-6": {
+      "reference": "Exodo 20:6",
+      "text": "At pinagpapakitaan ko ng kaawaan ang libolibong umiibig sa akin at tumutupad ng aking mga utos.",
+      "book": "Exodo"
+    },
+    "charter-command-7": {
+      "reference": "Exodo 20:7",
+      "text": "Huwag mong babanggitin ang pangalan ng Panginoon mong Dios sa walang kabuluhan; sapagka't hindi aariin ng Panginoong walang sala ang bumanggit ng kaniyang pangalan sa walang kabuluhan.",
+      "book": "Exodo"
+    },
+    "charter-command-8": {
+      "reference": "Exodo 20:8",
+      "text": "Alalahanin mo ang araw ng sabbath upang ipangilin.",
+      "book": "Exodo"
+    },
+    "charter-command-9": {
+      "reference": "Exodo 20:9",
+      "text": "Anim na araw na gagawa ka at iyong gagawin ang lahat ng iyong gawain.",
+      "book": "Exodo"
+    },
+    "charter-command-10": {
+      "reference": "Exodo 20:10",
+      "text": "Nguni't ang ikapitong araw ay sabbath sa Panginoon mong Dios: sa araw na iyan ay huwag kang gagawa ng anomang gawa, ikaw, ni ang iyong anak na lalake ni babae, ni ang iyong aliping lalake ni babae, ni ang iyong baka, ni ang iyong tagaibang lupa na nasa loob ng iyong mga pintuang daan:",
+      "book": "Exodo"
+    },
+    "charter-command-11": {
+      "reference": "Exodo 20:11",
+      "text": "Sapagka't sa anim na araw ay ginawa ng Panginoon ang langit at lupa, ang dagat, at lahat ng nangaroon, at nagpahinga sa ikapitong araw; na ano pa't pinagpala ng Panginoon ang araw ng sabbath, at pinakabanal.",
+      "book": "Exodo"
+    },
+    "charter-command-12": {
+      "reference": "Exodo 20:12",
+      "text": "Igalang mo ang iyong ama at ang iyong ina: upang ang iyong mga araw ay tumagal sa ibabaw ng lupa na ibinibigay sa iyo ng Panginoon mong Dios.",
+      "book": "Exodo"
+    },
+    "charter-command-13": {
+      "reference": "Exodo 20:13",
+      "text": "Huwag kang papatay.",
+      "book": "Exodo"
+    },
+    "charter-command-14": {
+      "reference": "Exodo 20:14",
+      "text": "Huwag kang mangangalunya.",
+      "book": "Exodo"
+    },
+    "charter-command-15": {
+      "reference": "Exodo 20:15",
+      "text": "Huwag kang magnanakaw.",
+      "book": "Exodo"
+    },
+    "charter-command-16": {
+      "reference": "Exodo 20:16",
+      "text": "Huwag kang magbibintang sa iyong kapuwa.",
+      "book": "Exodo"
+    },
+    "charter-command-17": {
+      "reference": "Exodo 20:17",
+      "text": "Huwag mong iimbutin ang bahay ng iyong kapuwa, huwag mong iimbutin ang asawa ng iyong kapuwa, ni ang kaniyang aliping lalake o babae, ni ang kaniyang baka, ni ang kaniyang asno, ni anomang bagay ng iyong kapuwa.",
+      "book": "Exodo"
+    }
+  }
+}

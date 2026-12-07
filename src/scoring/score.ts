@@ -18,6 +18,8 @@ import {
   tokensOf,
 } from "./normalize.ts";
 import { getActiveLocale } from "../i18n/active.ts";
+import type { Locale } from "../i18n/detect.ts";
+import { foldLocale, tokensForLocale } from "./fold.ts";
 import { normalizeSpanish, spanishLemma } from "./spanish.ts";
 
 const OVERLAP_STOP = new Set([
@@ -209,17 +211,17 @@ function resolveConfig(override?: Partial<ScoreConfig>): ScoreConfig {
   return { ...DEFAULT_SCORE_CONFIG, ...override };
 }
 
-export type ScoreOverride = Partial<ScoreConfig> & { language?: "en" | "es" };
+export type ScoreOverride = Partial<ScoreConfig> & { language?: Locale };
 
 export function scoreVerse(verse: Verse, attempt: string, override?: ScoreOverride): ScoreResult {
-  const language = override?.language ?? "en";
+  const language: Locale = override?.language ?? "en";
   const configOverride = { ...(override ?? {}) };
   delete configOverride.language;
   const config = resolveConfig(configOverride);
-  const normalizedVerse = language === "es" ? normalizeSpanish(verse.text) : normalize(verse.text);
-  const normalizedAttempt = language === "es" ? normalizeSpanish(attempt) : normalize(attempt);
-  const verseTokens = tokensOf(normalizedVerse);
-  const attemptTokens = tokensOf(normalizedAttempt);
+  const normalizedVerse = foldLocale(language, verse.text);
+  const normalizedAttempt = foldLocale(language, attempt);
+  const verseTokens = tokensForLocale(language, normalizedVerse, tokensOf(normalizedVerse));
+  const attemptTokens = tokensForLocale(language, normalizedAttempt, tokensOf(normalizedAttempt));
   const ideaTokens = language === "es" ? attemptTokens.map(spanishLemma) : attemptTokens;
   const ideas: IdeaResult[] = verse.ideas.map((idea) => ({
     id: idea.id,
@@ -243,6 +245,7 @@ export function scoreVerse(verse: Verse, attempt: string, override?: ScoreOverri
 
   let tier: Tier;
   if (contradicted || attemptTokens.length === 0) tier = "miss";
+  else if (language !== "en" && exact) tier = "perfect";
   else if (required.length > 0 && captured.length === required.length && exact) tier = "perfect";
   else if (required.length > 0 && captured.length === required.length) tier = "meaning";
   else if (
@@ -262,7 +265,7 @@ export function scoreVerse(verse: Verse, attempt: string, override?: ScoreOverri
     ideas,
     normalizedAttempt,
     normalizedVerse,
-    judgeId: language === "es" ? "rule-es-v1" : "rule-v1",
+    judgeId: language === "en" ? "rule-v1" : `rule-${language}-v1`,
   };
 }
 
@@ -273,7 +276,8 @@ export const ruleJudge: MeaningJudge = {
 
 /** A single carved word, accepting archaic twins, typos, and a short synonym list. */
 export function acceptsGap(expected: string, given: string): boolean {
-  const fold = getActiveLocale() === "es" ? normalizeSpanish : normalize;
+  const locale = getActiveLocale();
+  const fold = locale === "en" ? normalize : locale === "es" ? normalizeSpanish : (value: string) => foldLocale(locale, value);
   const attempt = fold(given);
   const target = fold(expected);
   if (!attempt || !target) return false;

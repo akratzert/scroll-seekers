@@ -1,0 +1,1546 @@
+{
+  "id": "pt",
+  "translation": "Almeida Revista e Corrigida, Lisboa, 1911",
+  "license": "Public domain",
+  "source": "Almeida Revista e Corrigida, Lisbon edition of 1911, public domain. Text from bible-api.com translation arc1911, which names that edition and marks it Public Domain. John 3:16 was checked for the 1911 spelling (unigenito, aquelle, n'elle). Bible SuperSearch almeida_rc.json was not used: its John 3:16 uses later spelling (unigénito) and is a later Almeida revision.",
+  "deuterocanon": "english-fallback",
+  "charterCreeds": "english-fallback",
+  "verseCount": 307,
+  "verses": {
+    "john-3-16": {
+      "reference": "João 3:16",
+      "text": "Porque Deus amou o mundo de tal maneira, que deu o seu Filho unigenito, para que todo aquelle que n’elle crê não pereça, mas tenha a vida eterna.",
+      "book": "João"
+    },
+    "psalm-23-1": {
+      "reference": "Salmos 23:1",
+      "text": "O Senhor é o meu pastor, nada me faltará.",
+      "book": "Salmos"
+    },
+    "psalm-32-7": {
+      "reference": "Salmos 32:7",
+      "text": "Tu és o logar em que me escondo, tu me preservas da angustia: tu me cinges d’alegres cantos de livramento (Selah).",
+      "book": "Salmos"
+    },
+    "psalm-46-10": {
+      "reference": "Salmos 46:10",
+      "text": "Aquietae-vos, e sabei que eu sou Deus; serei exaltado entre as nações; serei exaltado sobre a terra.",
+      "book": "Salmos"
+    },
+    "psalm-56-3": {
+      "reference": "Salmos 56:3",
+      "text": "Em qualquer tempo que eu temer, me confiarei de ti.",
+      "book": "Salmos"
+    },
+    "psalm-119-11": {
+      "reference": "Salmos 119:11",
+      "text": "A tua palavra tenho eu escondido no meu coração, para não peccar contra ti.",
+      "book": "Salmos"
+    },
+    "psalm-119-105": {
+      "reference": "Salmos 119:105",
+      "text": "A tua palavra é uma lampada para os meus pés e uma luz para o meu caminho.",
+      "book": "Salmos"
+    },
+    "proverbs-3-5-6": {
+      "reference": "Provérbios 3:5-6",
+      "text": "Confia no Senhor com todo o teu coração, e não te estribes no teu proprio entendimento. Reconhece-o em todos os teus caminhos, e elle endireitará as tuas veredas.",
+      "book": "Provérbios"
+    },
+    "isaiah-40-31": {
+      "reference": "Isaías 40:31",
+      "text": "Mas os que esperam no Senhor renovarão as forças, subirão com azas como aguias: correrão, e não se cançarão; caminharão, e não se fatigarão.",
+      "book": "Isaías"
+    },
+    "isaiah-41-10": {
+      "reference": "Isaías 41:10",
+      "text": "Não temas, porque eu estou comtigo; não te assombres, porque eu sou teu Deus: eu te esforço, e te ajudo, e te sustento com a dextra da minha justiça.",
+      "book": "Isaías"
+    },
+    "jeremiah-29-11": {
+      "reference": "Jeremias 29:11",
+      "text": "Porque eu bem sei os pensamentos que eu penso de vós, diz o Senhor; pensamentos de paz, e não de mal, para vos dar o fim que esperaes.",
+      "book": "Jeremias"
+    },
+    "micah-6-8": {
+      "reference": "Miquéias 6:8",
+      "text": "Elle te declarou, ó homem, o que é bom; e que é o que o Senhor pede de ti, senão que pratiques a justiça, e ames a beneficencia, e andes humildemente com o teu Deus?",
+      "book": "Miquéias"
+    },
+    "matthew-5-16": {
+      "reference": "Mateus 5:16",
+      "text": "Assim resplandeça a vossa luz diante dos homens, para que vejam as vossas boas obras, e glorifiquem a vosso Pae, que está nos céus.",
+      "book": "Mateus"
+    },
+    "matthew-6-33": {
+      "reference": "Mateus 6:33",
+      "text": "Mas buscae primeiro o reino de Deus, e a sua justiça, e todas estas coisas vos serão accrescentadas.",
+      "book": "Mateus"
+    },
+    "matthew-11-28": {
+      "reference": "Mateus 11:28",
+      "text": "Vinde a mim, todos os que estaes cançados e opprimidos, e eu vos alliviarei.",
+      "book": "Mateus"
+    },
+    "matthew-28-19": {
+      "reference": "Mateus 28:19",
+      "text": "Portanto ide, ensinae todas as nações, baptizando-as em nome do Pae, e do Filho e do Espirito Sancto;",
+      "book": "Mateus"
+    },
+    "john-1-1": {
+      "reference": "João 1:1",
+      "text": "No principio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus.",
+      "book": "João"
+    },
+    "john-14-6": {
+      "reference": "João 14:6",
+      "text": "Disse-lhe Jesus: Eu sou o caminho, e a verdade e a vida. Ninguem vem ao Pae, senão por mim.",
+      "book": "João"
+    },
+    "romans-3-23": {
+      "reference": "Romanos 3:23",
+      "text": "Porque todos peccaram e destituidos estão da gloria de Deus;",
+      "book": "Romanos"
+    },
+    "romans-5-8": {
+      "reference": "Romanos 5:8",
+      "text": "Mas Deus recommenda o seu amor para comnosco, em que Christo morreu por nós, sendo nós ainda peccadores.",
+      "book": "Romanos"
+    },
+    "romans-6-23": {
+      "reference": "Romanos 6:23",
+      "text": "Porque o salario do peccado é a morte, mas o dom gratuito de Deus é a vida eterna, por Christo Jesus nosso Senhor.",
+      "book": "Romanos"
+    },
+    "romans-8-28": {
+      "reference": "Romanos 8:28",
+      "text": "E sabemos que todas as coisas contribuem juntamente para o bem d’aquelles que amam a Deus, d’aquelles que são chamados por seu decreto.",
+      "book": "Romanos"
+    },
+    "2-corinthians-5-17": {
+      "reference": "2 Coríntios 5:17",
+      "text": "Assim que, se alguem está em Christo, nova creatura é: as coisas velhas já passaram; eis que tudo está feito novo.",
+      "book": "2 Coríntios"
+    },
+    "ephesians-2-8-9": {
+      "reference": "Efésios 2:8-9",
+      "text": "Porque pela graça sois salvos, por meio da fé; e isto não vem de vós; é dom de Deus. Não vem das obras, para que ninguem se glorie.",
+      "book": "Efésios"
+    },
+    "philippians-4-13": {
+      "reference": "Filipenses 4:13",
+      "text": "Posso todas as coisas n’aquelle que me fortalece.",
+      "book": "Filipenses"
+    },
+    "2-timothy-3-16": {
+      "reference": "2 Timóteo 3:16",
+      "text": "Toda a Escriptura divinamente inspirada é proveitosa para ensinar, para redarguir, para corrigir, para instruir em justiça;",
+      "book": "2 Timóteo"
+    },
+    "hebrews-11-1": {
+      "reference": "Hebreus 11:1",
+      "text": "Ora, a fé é o firme fundamento das coisas que se esperam, e a prova das coisas que se não vêem.",
+      "book": "Hebreus"
+    },
+    "james-1-5": {
+      "reference": "Tiago 1:5",
+      "text": "E, se algum de vós tem falta de sabedoria, peça-a a Deus, que a todos dá liberalmente, e o não lança em rosto, e ser-lhe-ha dada.",
+      "book": "Tiago"
+    },
+    "1-john-1-9": {
+      "reference": "1 João 1:9",
+      "text": "Se confessarmos os nossos peccados, elle é fiel e justo, para nos perdoar os peccados, e purificar-nos de toda a injustiça.",
+      "book": "1 João"
+    },
+    "joshua-1-9": {
+      "reference": "Josué 1:9",
+      "text": "Não t’o mandei eu? esforça-te, e tem bom animo; não pasmes, nem te espantes: porque o Senhor teu Deus é comtigo, por onde quer que andares.",
+      "book": "Josué"
+    },
+    "genesis-1-1": {
+      "reference": "Genesis 1:1",
+      "text": "No principio creou Deus os céus e a terra.",
+      "book": "Genesis"
+    },
+    "acts-1-8": {
+      "reference": "Atos 1:8",
+      "text": "Mas recebereis a virtude do Espirito Sancto, que ha de vir sobre vós; e ser-me-heis testemunhas, tanto em Jerusalem como em toda a Judea e Samaria, e até aos confins da terra.",
+      "book": "Atos"
+    },
+    "acts-1-11": {
+      "reference": "Atos 1:11",
+      "text": "Os quaes então disseram: Varões galileos, porque estaes olhando para o céu? Esse Jesus, que d’entre vós foi recebido acima no céu, ha de vir assim como para o céu o vistes ir.",
+      "book": "Atos"
+    },
+    "acts-2-21": {
+      "reference": "Atos 2:21",
+      "text": "E acontecerá que todo aquelle que invocar o nome do Senhor será salvo.",
+      "book": "Atos"
+    },
+    "acts-2-38": {
+      "reference": "Atos 2:38",
+      "text": "E disse-lhes Pedro: Arrependei-vos, e cada um de vós seja baptizado em nome de Jesus Christo, para perdão dos peccados; e recebereis o dom do Espirito Sancto;",
+      "book": "Atos"
+    },
+    "acts-2-42": {
+      "reference": "Atos 2:42",
+      "text": "E perseveravam na doutrina dos apostolos, e na communhão, e no partir do pão e nas orações.",
+      "book": "Atos"
+    },
+    "acts-4-12": {
+      "reference": "Atos 4:12",
+      "text": "E em nenhum outro ha salvação, porque tambem debaixo do céu nenhum outro nome ha, dado entre os homens, em que devamos ser salvos.",
+      "book": "Atos"
+    },
+    "acts-16-31": {
+      "reference": "Atos 16:31",
+      "text": "E elles disseram: Crê no Senhor Jesus Christo, e serás salvo, tu e a tua casa.",
+      "book": "Atos"
+    },
+    "hebrews-4-12": {
+      "reference": "Hebreus 4:12",
+      "text": "Porque a palavra de Deus é viva e efficaz, e mais penetrante do que espada alguma de dois gumes, e penetra até á divisão da alma e do espirito, e das junturas e medullas, e é apta para discernir os pensamentos e intenções do coração.",
+      "book": "Hebreus"
+    },
+    "hebrews-4-16": {
+      "reference": "Hebreus 4:16",
+      "text": "Cheguemos pois com confiança ao throno da graça, para que possamos alcançar misericordia e achar graça, para sermos ajudados em tempo opportuno.",
+      "book": "Hebreus"
+    },
+    "hebrews-11-6": {
+      "reference": "Hebreus 11:6",
+      "text": "Ora, sem fé é impossivel agradar a Deus: porque é necessario que aquelle que se approxima de Deus creia que elle existe, e que é galardoador dos que o buscam.",
+      "book": "Hebreus"
+    },
+    "hebrews-12-2": {
+      "reference": "Hebreus 12:2",
+      "text": "Olhando para Jesus, auctor e consummador da fé, o qual pelo gozo que lhe estava proposto supportou a cruz, desprezando a affronta, e assentou-se á dextra do throno de Deus.",
+      "book": "Hebreus"
+    },
+    "hebrews-13-5": {
+      "reference": "Hebreus 13:5",
+      "text": "Sejam os vossos costumes sem avareza, contentando-vos com o presente; porque elle disse: Não te deixarei, nem te desampararei.",
+      "book": "Hebreus"
+    },
+    "hebrews-13-8": {
+      "reference": "Hebreus 13:8",
+      "text": "Jesus Christo é o mesmo hontem, e hoje, e eternamente.",
+      "book": "Hebreus"
+    },
+    "james-1-17": {
+      "reference": "Tiago 1:17",
+      "text": "Toda a boa dadiva e todo o dom perfeito é do alto, e desce do Pae das luzes, em quem não ha mudança nem sombra de variação,",
+      "book": "Tiago"
+    },
+    "james-1-22": {
+      "reference": "Tiago 1:22",
+      "text": "E sêde obradores da palavra, e não sómente ouvintes, enganando-vos com falsos discursos.",
+      "book": "Tiago"
+    },
+    "james-4-7": {
+      "reference": "Tiago 4:7",
+      "text": "Sujeitae-vos pois a Deus, resisti ao diabo, e elle fugirá de vós.",
+      "book": "Tiago"
+    },
+    "james-5-16": {
+      "reference": "Tiago 5:16",
+      "text": "Confessae as vossas culpas uns aos outros, e orae uns pelos outros para que sareis: a oração efficaz do justo pode muito.",
+      "book": "Tiago"
+    },
+    "1-peter-1-3": {
+      "reference": "1 Pedro 1:3",
+      "text": "Bemdito seja o Deus e Pae de nosso Senhor Jesus Christo, que, segundo a sua grande misericordia, nos gerou de novo para uma viva esperança, pela resurreição de Jesus Christo d’entre os mortos,",
+      "book": "1 Pedro"
+    },
+    "1-peter-2-9": {
+      "reference": "1 Pedro 2:9",
+      "text": "Mas vós sois a geração eleita, o sacerdocio real, a nação sancta, o povo adquirido, para que annuncieis as virtudes d’aquelle que vos chamou das trevas para a sua maravilhosa luz:",
+      "book": "1 Pedro"
+    },
+    "1-peter-3-15": {
+      "reference": "1 Pedro 3:15",
+      "text": "Antes sanctificae o Senhor Deus em vossos corações; e estae sempre preparados para responder com mansidão e temor a qualquer que vos pedir a razão da esperança que ha em vós:",
+      "book": "1 Pedro"
+    },
+    "1-peter-5-7": {
+      "reference": "1 Pedro 5:7",
+      "text": "Lançando sobre elle toda a vossa solicitude, porque elle tem cuidado de vós.",
+      "book": "1 Pedro"
+    },
+    "2-peter-1-21": {
+      "reference": "2 Pedro 1:21",
+      "text": "Porque a prophecia não foi antigamente produzida por vontade de homem algum, mas os homens sanctos de Deus fallaram inspirados pelo Espirito Sancto.",
+      "book": "2 Pedro"
+    },
+    "2-peter-3-9": {
+      "reference": "2 Pedro 3:9",
+      "text": "O Senhor não retarda a sua promessa, como alguns a teem por tardia; mas é longanimo para comnosco, não querendo que alguns se percam, senão que todos venham a arrepender-se.",
+      "book": "2 Pedro"
+    },
+    "2-peter-3-18": {
+      "reference": "2 Pedro 3:18",
+      "text": "Antes crescei na graça e conhecimento de nosso Senhor e Salvador, Jesus Christo. A elle seja a gloria, assim agora, como no dia da eternidade. Amen.",
+      "book": "2 Pedro"
+    },
+    "1-john-3-1": {
+      "reference": "1 João 3:1",
+      "text": "Vêde quão grande caridade nos tem dado o Pae, que fossemos chamados filhos de Deus. Por isso o mundo nos não conhece; porque o não conhece a elle.",
+      "book": "1 João"
+    },
+    "1-john-4-8": {
+      "reference": "1 João 4:8",
+      "text": "Aquelle que não ama não tem conhecido a Deus; porque Deus é caridade.",
+      "book": "1 João"
+    },
+    "1-john-4-19": {
+      "reference": "1 João 4:19",
+      "text": "Nós o amamos a elle porque elle nos amou primeiro.",
+      "book": "1 João"
+    },
+    "1-john-5-13": {
+      "reference": "1 João 5:13",
+      "text": "Estas coisas vos escrevi, a vós que crêdes no nome do Filho de Deus, para que saibaes que tendes a vida eterna, e para que creiaes no nome do Filho de Deus.",
+      "book": "1 João"
+    },
+    "2-john-1-6": {
+      "reference": "2 João 1:6",
+      "text": "E a caridade é esta: que andemos segundo os seus mandamentos. Este é o mandamento, como já desde o principio ouvistes, que n’elle andeis.",
+      "book": "2 João"
+    },
+    "2-john-1-9": {
+      "reference": "2 João 1:9",
+      "text": "Todo aquelle que prevarica, e não persevera na doutrina de Christo, não tem a Deus: quem persevera na doutrina de Christo, esse tem assim ao Pae como ao Filho.",
+      "book": "2 João"
+    },
+    "3-john-1-2": {
+      "reference": "3 João 1:2",
+      "text": "Amado, antes de tudo desejo que te vá bem, e que tenhas saude, assim como bem vae á tua alma.",
+      "book": "3 João"
+    },
+    "3-john-1-4": {
+      "reference": "3 João 1:4",
+      "text": "Não tenho maior gozo do que n’isto, de ouvir que os meus filhos andam na verdade.",
+      "book": "3 João"
+    },
+    "jude-1-3": {
+      "reference": "Judas 1:3",
+      "text": "Amados, procurando eu escrever-vos com toda a diligencia ácerca da salvação commum, tive por necessidade escrever-vos, e exhortar-vos a batalhar pela fé que uma vez foi entregue aos sanctos.",
+      "book": "Judas"
+    },
+    "jude-1-24": {
+      "reference": "Judas 1:24",
+      "text": "Ora, áquelle que é poderoso para vos guardar de tropeçar, e apresentar-vos irreprehensiveis, com alegria, perante a sua gloria,",
+      "book": "Judas"
+    },
+    "matthew-1-21": {
+      "reference": "Mateus 1:21",
+      "text": "E dará á luz um filho e chamarás o seu nome JESUS; porque elle salvará o seu povo dos seus peccados.",
+      "book": "Mateus"
+    },
+    "matthew-4-4": {
+      "reference": "Mateus 4:4",
+      "text": "Elle, porém, respondendo, disse: Está escripto: Nem só de pão viverá o homem, mas de toda a palavra que sae da bocca de Deus.",
+      "book": "Mateus"
+    },
+    "matthew-5-14": {
+      "reference": "Mateus 5:14",
+      "text": "Vós sois a luz do mundo: não se pode esconder uma cidade edificada sobre um monte,",
+      "book": "Mateus"
+    },
+    "matthew-6-9": {
+      "reference": "Mateus 6:9",
+      "text": "Portanto, vós orareis assim: Pae nosso, que estás nos céus, sanctificado seja o teu nome;",
+      "book": "Mateus"
+    },
+    "matthew-7-7": {
+      "reference": "Mateus 7:7",
+      "text": "Pedi, e dar-se-vos-ha; buscae, e encontrareis; batei, e abrir-se-vos-ha.",
+      "book": "Mateus"
+    },
+    "matthew-16-18": {
+      "reference": "Mateus 16:18",
+      "text": "E tambem eu te digo que tu és Pedro, e sobre esta pedra edificarei a minha egreja, e as portas do inferno não prevalecerão contra ella:",
+      "book": "Mateus"
+    },
+    "matthew-22-37": {
+      "reference": "Mateus 22:37",
+      "text": "E Jesus disse-lhe: Amarás o Senhor teu Deus de todo o teu coração, e de toda a tua alma, e de todo o teu pensamento.",
+      "book": "Mateus"
+    },
+    "matthew-24-30": {
+      "reference": "Mateus 24:30",
+      "text": "Então apparecerá no céu o signal do Filho do homem; e todas as tribus da terra se lamentarão, e verão o Filho do homem, vindo sobre as nuvens do céu, com poder e grande gloria.",
+      "book": "Mateus"
+    },
+    "matthew-28-18": {
+      "reference": "Mateus 28:18",
+      "text": "E, chegando-se Jesus, fallou-lhes, dizendo: É-me dado todo o poder no céu e na terra.",
+      "book": "Mateus"
+    },
+    "mark-1-15": {
+      "reference": "Marcos 1:15",
+      "text": "E dizendo: O tempo está cumprido, e o reino de Deus está proximo. Arrependei-vos, e crede no Evangelho.",
+      "book": "Marcos"
+    },
+    "mark-8-34": {
+      "reference": "Marcos 8:34",
+      "text": "E, chamando a si a multidão, com os seus discipulos, disse-lhes: Se alguem quizer vir após mim, negue-se a si mesmo, e tome a sua cruz, e siga-me.",
+      "book": "Marcos"
+    },
+    "mark-10-45": {
+      "reference": "Marcos 10:45",
+      "text": "Porque o Filho do homem tambem não veiu para ser servido, mas para servir e dar a sua vida em resgate por muitos.",
+      "book": "Marcos"
+    },
+    "mark-16-15": {
+      "reference": "Marcos 16:15",
+      "text": "E disse-lhes: Ide por todo o mundo, prégae o evangelho a toda a creatura:",
+      "book": "Marcos"
+    },
+    "luke-1-37": {
+      "reference": "Lucas 1:37",
+      "text": "Porque para Deus nada será impossivel.",
+      "book": "Lucas"
+    },
+    "luke-2-11": {
+      "reference": "Lucas 2:11",
+      "text": "Que hoje, na cidade de David, vos nasceu o Salvador, que é Christo, o Senhor.",
+      "book": "Lucas"
+    },
+    "luke-6-31": {
+      "reference": "Lucas 6:31",
+      "text": "E, como vós quereis que os homens vos façam, tambem da mesma maneira lhes fazei vós.",
+      "book": "Lucas"
+    },
+    "luke-11-9": {
+      "reference": "Lucas 11:9",
+      "text": "E eu digo-vos, a vós: Pedi, e dar-se-vos-ha: buscae, e achareis: batei, e abrir-se-vos-ha;",
+      "book": "Lucas"
+    },
+    "luke-19-10": {
+      "reference": "Lucas 19:10",
+      "text": "Porque o Filho do homem veiu buscar e salvar o que se havia perdido.",
+      "book": "Lucas"
+    },
+    "luke-24-6": {
+      "reference": "Lucas 24:6",
+      "text": "Não está aqui, porém já resuscitou. Lembrae-vos como vos fallou, estando ainda na Galilea,",
+      "book": "Lucas"
+    },
+    "john-1-12": {
+      "reference": "João 1:12",
+      "text": "Mas, a todos quantos o receberam, deu-lhes o poder de serem feitos filhos de Deus, a saber, aos que crêem no seu nome;",
+      "book": "João"
+    },
+    "john-1-14": {
+      "reference": "João 1:14",
+      "text": "E o Verbo se fez carne, e habitou entre nós, e vimos a sua gloria, como a gloria do unigenito do Pae, cheio de graça e de verdade.",
+      "book": "João"
+    },
+    "john-8-32": {
+      "reference": "João 8:32",
+      "text": "E conhecereis a verdade, e a verdade vos libertará.",
+      "book": "João"
+    },
+    "john-10-10": {
+      "reference": "João 10:10",
+      "text": "O ladrão não vem senão a roubar, a matar, e a destruir: eu vim para que tenham vida, e a tenham com abundancia.",
+      "book": "João"
+    },
+    "john-11-25": {
+      "reference": "João 11:25",
+      "text": "Disse-lhe Jesus: Eu sou a resurreição e a vida; quem crê em mim, ainda que esteja morto, viverá;",
+      "book": "João"
+    },
+    "john-14-3": {
+      "reference": "João 14:3",
+      "text": "E, se eu fôr, e vos preparar logar, virei outra vez, e vos levarei para mim mesmo, para que onde eu estiver estejaes vós tambem.",
+      "book": "João"
+    },
+    "john-14-27": {
+      "reference": "João 14:27",
+      "text": "Deixo-vos a paz, a minha paz vos dou: não vol-a dou como o mundo a dá. Não se turbe o vosso coração, nem se atemorize.",
+      "book": "João"
+    },
+    "john-15-13": {
+      "reference": "João 15:13",
+      "text": "Ninguem tem maior amor do que este: de dar alguem a sua vida pelos seus amigos.",
+      "book": "João"
+    },
+    "john-17-17": {
+      "reference": "João 17:17",
+      "text": "Sanctifica-os na tua verdade: a tua palavra é a verdade.",
+      "book": "João"
+    },
+    "joshua-1-8": {
+      "reference": "Josué 1:8",
+      "text": "Não se aparte da tua bocca o livro d’esta lei; antes medita n’elle dia e noite, para que tenhas cuidado de fazer conforme a tudo quanto n’elle está escripto; porque então farás prosperar o teu caminho, e então prudentemente te conduzirás.",
+      "book": "Josué"
+    },
+    "joshua-24-15": {
+      "reference": "Josué 24:15",
+      "text": "Porém, se vos parece mal aos vossos olhos servir ao Senhor, escolhei-vos hoje a quem sirvaes: se os deuses a quem serviram vossos paes, que estavam d’além do rio, ou os deuses dos amorrheos, em cuja terra habitaes: porém eu e a minha casa serviremos ao Senhor.",
+      "book": "Josué"
+    },
+    "judges-6-12": {
+      "reference": "Juízes 6:12",
+      "text": "Então o anjo do Senhor lhe appareceu, e lhe disse: O Senhor é comtigo, varão valoroso.",
+      "book": "Juízes"
+    },
+    "judges-6-16": {
+      "reference": "Juízes 6:16",
+      "text": "E o Senhor lhe disse: Porquanto eu hei de ser comtigo, tu ferirás aos midianitas como se fossem um só homem.",
+      "book": "Juízes"
+    },
+    "judges-21-25": {
+      "reference": "Juízes 21:25",
+      "text": "N’aquelles dias não havia rei em Israel: porém cada um fazia o que parecia recto aos seus olhos.",
+      "book": "Juízes"
+    },
+    "ruth-1-16": {
+      "reference": "Rute 1:16",
+      "text": "Disse porém Ruth: Não me instes para que te deixe, e me torne de detraz de ti; porque aonde quer que tu fores irei eu, e onde quer que pousares á noite ali pousarei eu; o teu povo é o meu povo, o teu Deus é o meu Deus;",
+      "book": "Rute"
+    },
+    "ruth-2-12": {
+      "reference": "Rute 2:12",
+      "text": "O Senhor galardoe o teu feito: e seja cumprido o teu galardão do Senhor Deus de Israel, sob cujas azas te vieste abrigar.",
+      "book": "Rute"
+    },
+    "ruth-4-14": {
+      "reference": "Rute 4:14",
+      "text": "Então as mulheres disseram a Noemi: Bemdito seja o Senhor, que não deixou hoje de te dar remidor, e seja o seu nome afamado em Israel.",
+      "book": "Rute"
+    },
+    "1-samuel-2-2": {
+      "reference": "1 Samuel 2:2",
+      "text": "Não ha sancto como é o Senhor; porque não ha outro fóra de ti: e rocha nenhuma ha como o nosso Deus.",
+      "book": "1 Samuel"
+    },
+    "1-samuel-3-10": {
+      "reference": "1 Samuel 3:10",
+      "text": "Então veiu o Senhor, e poz-se ali, e chamou como das outras vezes: Samuel, Samuel. E disse Samuel: Falla, porque o teu servo ouve.",
+      "book": "1 Samuel"
+    },
+    "1-samuel-16-7": {
+      "reference": "1 Samuel 16:7",
+      "text": "Porém o Senhor disse a Samuel: Não attentes para a sua apparencia, nem para a altura da sua estatura, porque o tenho rejeitado, porque o Senhor não vê como vê o homem, pois o homem vê o que está diante dos olhos, porém o Senhor olha para o coração.",
+      "book": "1 Samuel"
+    },
+    "2-samuel-7-22": {
+      "reference": "2 Samuel 7:22",
+      "text": "Portanto, grandioso és, ó Senhor JEHOVAH, porque não ha similhante a ti, e não ha outro Deus senão tu só, segundo tudo o que temos ouvido com os nossos ouvidos.",
+      "book": "2 Samuel"
+    },
+    "2-samuel-22-2": {
+      "reference": "2 Samuel 22:2",
+      "text": "Disse pois: O Senhor é o meu rochedo, e o meu logar forte, e o meu libertador.",
+      "book": "2 Samuel"
+    },
+    "2-samuel-22-31": {
+      "reference": "2 Samuel 22:31",
+      "text": "O caminho de Deus é perfeito, e a palavra do Senhor refinada; e é o escudo de todos os que n’elle confiam.",
+      "book": "2 Samuel"
+    },
+    "1-kings-8-23": {
+      "reference": "1 Reis 8:23",
+      "text": "E disse: Ó Senhor Deus de Israel, não ha Deus como tu, em cima nos céus nem em baixo na terra: que guardas o concerto e a beneficencia a teus servos que andam com todo o seu coração diante de ti.",
+      "book": "1 Reis"
+    },
+    "1-kings-8-56": {
+      "reference": "1 Reis 8:56",
+      "text": "Bemdito seja o Senhor, que deu repouso ao seu povo Israel, segundo tudo o que disse: nem uma só palavra caiu de todas as suas boas palavras que fallou pelo ministerio de Moysés, seu servo.",
+      "book": "1 Reis"
+    },
+    "1-kings-18-21": {
+      "reference": "1 Reis 18:21",
+      "text": "Então Elias se chegou a todo o povo, e disse: Até quando coxeareis entre dois pensamentos? se o Senhor é Deus, segui-o; e se Baal, segui-o. Porém o povo lhe não respondeu nada.",
+      "book": "1 Reis"
+    },
+    "2-kings-6-16": {
+      "reference": "2 Reis 6:16",
+      "text": "E elle disse: Não temas; porque mais são os que estão comnosco do que os que estão com elles.",
+      "book": "2 Reis"
+    },
+    "2-kings-19-15": {
+      "reference": "2 Reis 19:15",
+      "text": "E orou Ezequias perante o Senhor, e disse: Ó Senhor Deus de Israel, que habitas entre os cherubins, tu mesmo, só tu és Deus de todos os reinos da terra: tu fizeste os céus e a terra.",
+      "book": "2 Reis"
+    },
+    "2-kings-22-19": {
+      "reference": "2 Reis 22:19",
+      "text": "Porquanto o teu coração se enterneceu, e te humilhaste perante o Senhor, quando ouviste o que fallei contra este logar, e contra os seus moradores, que seria para assolação e para maldição, e que rasgaste os teus vestidos, e choraste perante mim, tambem eu te ouvi, diz o Senhor.",
+      "book": "2 Reis"
+    },
+    "1-chronicles-16-11": {
+      "reference": "1 Crônicas 16:11",
+      "text": "Buscae ao Senhor, e a sua força; buscae a sua face continuamente.",
+      "book": "1 Crônicas"
+    },
+    "1-chronicles-16-34": {
+      "reference": "1 Crônicas 16:34",
+      "text": "Louvae ao Senhor, porque é bom; pois a sua benignidade dura perpetuamente.",
+      "book": "1 Crônicas"
+    },
+    "1-chronicles-29-11": {
+      "reference": "1 Crônicas 29:11",
+      "text": "Tua é, Senhor, a magnificencia, e o poder, e a honra, e a victoria, e a magestade; porque teu é tudo quanto ha nos céus e na terra; teu é, Senhor, o reino, e tu te exaltaste sobre todos por chefe.",
+      "book": "1 Crônicas"
+    },
+    "2-chronicles-7-14": {
+      "reference": "2 Crônicas 7:14",
+      "text": "E se o meu povo, que se chama pelo meu nome, se humilhar, e orar, e buscar a minha face e se converter dos seus maus caminhos, então eu ouvirei dos céus, e perdoarei os seus peccados, e sararei a sua terra.",
+      "book": "2 Crônicas"
+    },
+    "2-chronicles-16-9": {
+      "reference": "2 Crônicas 16:9",
+      "text": "Porque, quanto ao Senhor, seus olhos passam por toda a terra, para mostrar-se forte para com aquelles cujo coração é perfeito para com elle; n’isto pois fizeste loucamente porque desde agora haverá guerras contra ti.",
+      "book": "2 Crônicas"
+    },
+    "2-chronicles-20-15": {
+      "reference": "2 Crônicas 20:15",
+      "text": "E disse: Dae ouvidos todo o Judah, e vós, moradores de Jerusalem, e tu, ó rei Josaphat: assim o Senhor vos diz: Não temaes, nem vos assusteis por causa d’esta grande multidão; pois a peleja não é vossa, senão de Deus.",
+      "book": "2 Crônicas"
+    },
+    "ezra-3-11": {
+      "reference": "Esdras 3:11",
+      "text": "E cantavam a revezes, louvando e celebrando ao Senhor; porque é bom; porque a sua benignidade dura para sempre sobre Israel. E todo o povo jubilou com grande jubilo, quando louvaram ao Senhor, pela fundação da casa do Senhor.",
+      "book": "Esdras"
+    },
+    "ezra-7-10": {
+      "reference": "Esdras 7:10",
+      "text": "Porque Esdras tinha preparado o seu coração para buscar a lei do Senhor e para fazel-a e para ensinar em Israel os seus estatutos e os seus direitos.",
+      "book": "Esdras"
+    },
+    "ezra-8-22": {
+      "reference": "Esdras 8:22",
+      "text": "Porque me envergonhei de pedir ao rei exercito e cavalleiros para nos defenderem do inimigo no caminho: porquanto tinhamos fallado ao rei, dizendo: A mão do nosso Deus é sobre todos os que o buscam para o bem d’elles, mas a sua força e a sua ira sobre todos os que o deixam.",
+      "book": "Esdras"
+    },
+    "nehemiah-4-14": {
+      "reference": "Neemias 4:14",
+      "text": "E olhei, e levantei-me, e disse aos nobres, e aos magistrados, e ao resto do povo: Não os temaes: lembrae-vos do grande e terrivel Senhor, e pelejae pelos vossos irmãos, vossos filhos, vossas mulheres e vossas casas.",
+      "book": "Neemias"
+    },
+    "nehemiah-8-10": {
+      "reference": "Neemias 8:10",
+      "text": "Disse-lhes mais: Ide, comei as gorduras, e bebei as doçuras, e enviae porções aos que não teem nada preparado para si; porque este dia é consagrado ao nosso Senhor: portanto não vos entristeçaes: porque a alegria do Senhor é a vossa força.",
+      "book": "Neemias"
+    },
+    "nehemiah-9-6": {
+      "reference": "Neemias 9:6",
+      "text": "Tu só és Senhor, tu fizeste o céu, o céu dos céus, e todo o seu exercito; a terra e tudo quanto n’ella ha; os mares e tudo quanto n’elles ha, e tu os guardas em vida a todos; e o exercito dos céus te adora.",
+      "book": "Neemias"
+    },
+    "esther-4-14": {
+      "reference": "Ester 4:14",
+      "text": "Porque, se de todo te calares n’este tempo, soccorro e livramento d’outra parte sairá para os judeos, mas tu e a casa de teu pae perecereis: e quem sabe se para tal tempo como este chegaste a este reino?",
+      "book": "Ester"
+    },
+    "esther-4-16": {
+      "reference": "Ester 4:16",
+      "text": "Vae, ajunta a todos os judeos que se acharem em Susan, e jejuae por mim, e não comaes nem bebaes por tres dias, nem de dia nem de noite, e eu e as minhas moças tambem assim jejuaremos: e assim entrarei a ter com o rei, ainda que não é segundo a lei; e, perecendo, pereça.",
+      "book": "Ester"
+    },
+    "esther-9-22": {
+      "reference": "Ester 9:22",
+      "text": "Conforme aos dias em que os judeos tiveram repouso dos seus inimigos; e ao mez que se lhes mudou de tristeza em alegria, e de luto em dia de folguedo; para que os fizessem dias de banquetes e d’alegria, e de mandarem presentes uns aos outros, e aos pobres dadivas.",
+      "book": "Ester"
+    },
+    "genesis-1-27": {
+      "reference": "Genesis 1:27",
+      "text": "E creou Deus o homem á sua imagem: á imagem de Deus o creou: macho e femea os creou.",
+      "book": "Genesis"
+    },
+    "genesis-12-2": {
+      "reference": "Genesis 12:2",
+      "text": "E far-te-hei uma grande nação, e abençoar-te-hei, e engrandecerei o teu nome; e tu serás uma benção.",
+      "book": "Genesis"
+    },
+    "genesis-15-6": {
+      "reference": "Genesis 15:6",
+      "text": "E creu elle no Senhor, e imputou-lhe isto por justiça.",
+      "book": "Genesis"
+    },
+    "genesis-28-15": {
+      "reference": "Genesis 28:15",
+      "text": "E eis que estou comtigo, e te guardarei por onde quer que fores, e te farei tornar a esta terra: porque te não deixarei, até que te haja feito o que te tenho dito.",
+      "book": "Genesis"
+    },
+    "genesis-50-20": {
+      "reference": "Genesis 50:20",
+      "text": "Vós bem intentastes mal contra mim, porém Deus o intentou para bem, para fazer como está n’este dia, para conservar em vida a um povo grande:",
+      "book": "Genesis"
+    },
+    "exodus-3-14": {
+      "reference": "Êxodo 3:14",
+      "text": "E disse Deus a Moysés: SEREI O QUE SEREI. Disse mais: Assim dirás aos filhos d’Israel: SEREI me enviou a vós.",
+      "book": "Êxodo"
+    },
+    "exodus-14-14": {
+      "reference": "Êxodo 14:14",
+      "text": "O Senhor pelejará por vós, e vos calareis.",
+      "book": "Êxodo"
+    },
+    "exodus-20-3": {
+      "reference": "Êxodo 20:3",
+      "text": "Não terás outros deuses diante de mim.",
+      "book": "Êxodo"
+    },
+    "exodus-20-12": {
+      "reference": "Êxodo 20:12",
+      "text": "Honra a teu pae e a tua mãe, para que se prolonguem os teus dias na terra que o Senhor teu Deus te dá.",
+      "book": "Êxodo"
+    },
+    "leviticus-19-2": {
+      "reference": "Levítico 19:2",
+      "text": "Falla a toda a congregação dos filhos de Israel, e dize-lhes: Sanctos sereis, porque Eu, o Senhor vosso Deus, sou sancto.",
+      "book": "Levítico"
+    },
+    "leviticus-19-18": {
+      "reference": "Levítico 19:18",
+      "text": "Não te vingarás nem guardarás ira contra os filhos do teu povo; mas amarás o teu proximo como a ti mesmo: Eu sou o Senhor.",
+      "book": "Levítico"
+    },
+    "leviticus-17-11": {
+      "reference": "Levítico 17:11",
+      "text": "Porque a alma da carne está no sangue; pelo que vol o tenho dado sobre o altar, para fazer expiação pelas vossas almas: porquanto é o sangue que fará expiação pela alma.",
+      "book": "Levítico"
+    },
+    "numbers-6-24": {
+      "reference": "Números 6:24",
+      "text": "O Senhor te abençoe e te guarde:",
+      "book": "Números"
+    },
+    "numbers-14-18": {
+      "reference": "Números 14:18",
+      "text": "O Senhor é longanimo, e grande em beneficencia, que perdôa a iniquidade e a transgressão, que o culpado não tem por innocente, e visita a iniquidade dos paes sobre os filhos até á terceira e quarta geração.",
+      "book": "Números"
+    },
+    "numbers-23-19": {
+      "reference": "Números 23:19",
+      "text": "Deus não é homem, para que minta; nem filho do homem, para que se arrependa: porventura diria elle, e não o faria? ou fallaria, e não o confirmaria?",
+      "book": "Números"
+    },
+    "deuteronomy-6-4": {
+      "reference": "Deuteronômio 6:4",
+      "text": "Ouve, Israel, o Senhor nosso Deus é o unico Senhor.",
+      "book": "Deuteronômio"
+    },
+    "deuteronomy-6-5": {
+      "reference": "Deuteronômio 6:5",
+      "text": "Amarás pois o Senhor teu Deus de todo o teu coração, e de toda a tua alma, e de todo o teu poder.",
+      "book": "Deuteronômio"
+    },
+    "deuteronomy-8-3": {
+      "reference": "Deuteronômio 8:3",
+      "text": "E te humilhou, e te deixou ter fome, e te sustentou com o manná, que tu não conheceste, nem teus paes o conheceram: para te dar a entender que o homem não viverá só de pão, mas que de tudo o que sae da bocca do Senhor viverá o homem.",
+      "book": "Deuteronômio"
+    },
+    "deuteronomy-31-6": {
+      "reference": "Deuteronômio 31:6",
+      "text": "Esforçae-vos, e animae-vos; não temaes, nem vos espanteis diante d’elles: porque o Senhor teu Deus é o que vae comtigo: não te deixará nem te desamparará.",
+      "book": "Deuteronômio"
+    },
+    "isaiah-7-14": {
+      "reference": "Isaías 7:14",
+      "text": "Portanto o mesmo Senhor vos dará um signal: Eis que a virgem conceberá, e parirá um filho, e chamará o seu nome EMMANUEL.",
+      "book": "Isaías"
+    },
+    "isaiah-9-6": {
+      "reference": "Isaías 9:6",
+      "text": "Porque um menino nos nasceu, um filho se nos deu, e o principado está sobre os seus hombros, e o seu nome se chama Maravilhoso, Conselheiro, Deus forte, Pae da eternidade, Principe da paz.",
+      "book": "Isaías"
+    },
+    "isaiah-26-3": {
+      "reference": "Isaías 26:3",
+      "text": "Tu conservarás em paz aquelle cuja mente está firme em ti, porque confiará em ti.",
+      "book": "Isaías"
+    },
+    "isaiah-40-8": {
+      "reference": "Isaías 40:8",
+      "text": "Secca-se a herva, e caem as flores, porém a palavra de nosso Deus subsiste eternamente.",
+      "book": "Isaías"
+    },
+    "isaiah-53-5": {
+      "reference": "Isaías 53:5",
+      "text": "Porém elle foi ferido pelas nossas transgressões, e moido pelas nossas iniquidades: o castigo que nos traz a paz estava sobre elle, e pelas suas pisaduras fomos sarados.",
+      "book": "Isaías"
+    },
+    "isaiah-53-6": {
+      "reference": "Isaías 53:6",
+      "text": "Todos nós andavamos desgarrados como ovelhas; cada um se desviava pelo seu caminho: porém o Senhor fez cair sobre elle a iniquidade de nós todos.",
+      "book": "Isaías"
+    },
+    "isaiah-55-8": {
+      "reference": "Isaías 55:8",
+      "text": "Porque os meus pensamentos não são os vossos pensamentos, nem os vossos caminhos os meus caminhos, diz o Senhor.",
+      "book": "Isaías"
+    },
+    "jeremiah-17-7": {
+      "reference": "Jeremias 17:7",
+      "text": "Porém bemdito o varão que confia no Senhor, e cuja confiança é o Senhor.",
+      "book": "Jeremias"
+    },
+    "jeremiah-31-3": {
+      "reference": "Jeremias 31:3",
+      "text": "Ha muito que o Senhor me appareceu, dizendo: Porquanto com amor eterno te amei, por isso com benevolencia te attrahi.",
+      "book": "Jeremias"
+    },
+    "jeremiah-32-17": {
+      "reference": "Jeremias 32:17",
+      "text": "Ah SENHOR JEHOVAH! eis que tu fizeste os céus e a terra com a tua grande potencia, e com o teu braço estendido: não te é maravilhosa coisa alguma:",
+      "book": "Jeremias"
+    },
+    "jeremiah-33-3": {
+      "reference": "Jeremias 33:3",
+      "text": "Clama a mim, e responder-te-hei, e annunciar-te-hei coisas grandes e firmes que não sabes.",
+      "book": "Jeremias"
+    },
+    "lamentations-3-22": {
+      "reference": "Lamentações 3:22",
+      "text": "As misericordias do Senhor são a causa de não sermos consumidos; porque as suas misericordias não teem fim.",
+      "book": "Lamentações"
+    },
+    "lamentations-3-23": {
+      "reference": "Lamentações 3:23",
+      "text": "Novas são cada manhã; grande é a tua fidelidade.",
+      "book": "Lamentações"
+    },
+    "lamentations-3-25": {
+      "reference": "Lamentações 3:25",
+      "text": "Bom é o Senhor para os que se ateem a elle, para a alma que o busca.",
+      "book": "Lamentações"
+    },
+    "ezekiel-18-32": {
+      "reference": "Ezequiel 18:32",
+      "text": "Porque não tomo prazer na morte do que morre, diz o Senhor JEHOVAH: convertei-vos, pois, e vivei.",
+      "book": "Ezequiel"
+    },
+    "ezekiel-36-26": {
+      "reference": "Ezequiel 36:26",
+      "text": "E vos darei um coração novo, e porei dentro de vós um espirito novo; e tirarei o coração de pedra da vossa carne, e vos darei um coração de carne.",
+      "book": "Ezequiel"
+    },
+    "ezekiel-37-5": {
+      "reference": "Ezequiel 37:5",
+      "text": "Assim diz o Senhor JEHOVAH a estes ossos: Eis que farei entrar em vós o espirito, e vivereis.",
+      "book": "Ezequiel"
+    },
+    "daniel-2-20": {
+      "reference": "Daniel 2:20",
+      "text": "Fallou Daniel, e disse: Seja bemdito o nome de Deus desde o seculo até ao seculo, porque d’elle é a sabedoria e a força;",
+      "book": "Daniel"
+    },
+    "daniel-3-17": {
+      "reference": "Daniel 3:17",
+      "text": "Eis que é nosso Deus, a quem nós servimos, que nos pode livrar; elle nos livrará do forno de fogo ardente, e da tua mão, ó rei.",
+      "book": "Daniel"
+    },
+    "daniel-3-18": {
+      "reference": "Daniel 3:18",
+      "text": "E, se não, sabe tu, ó rei, que não serviremos a teus deuses nem adoraremos a estatua de oiro que levantaste.",
+      "book": "Daniel"
+    },
+    "daniel-6-26": {
+      "reference": "Daniel 6:26",
+      "text": "Da minha parte é feito um decreto, que em todo o dominio do meu reino tremam todos e temam perante o Deus de Daniel; porque elle é o Deus vivo e permanecente para sempre, e o seu reino não se pode destruir, e o seu dominio dura até ao fim.",
+      "book": "Daniel"
+    },
+    "hosea-6-3": {
+      "reference": "Oséias 6:3",
+      "text": "Então conheceremos, e proseguiremos em conhecer, ao Senhor: como a alva, está apparelhada a sua saida: e elle a nós virá como a chuva, como chuva serodia que rega a terra.",
+      "book": "Oséias"
+    },
+    "hosea-6-6": {
+      "reference": "Oséias 6:6",
+      "text": "Porque o que eu quero é a misericordia, e não o sacrificio; e o conhecimento de Deus, mais do que os holocaustos.",
+      "book": "Oséias"
+    },
+    "hosea-14-4": {
+      "reference": "Oséias 14:4",
+      "text": "Eu sararei a sua perversão, eu voluntariamente os amarei; porque a minha ira se apartou d’elles.",
+      "book": "Oséias"
+    },
+    "joel-2-13": {
+      "reference": "Joel 2:13",
+      "text": "E rasgae o vosso coração, e não os vossos vestidos, e convertei-vos ao Senhor vosso Deus; porque elle é misericordioso, e é clemente, e tardio em irar-se, e grande em beneficencia, e se arrepende do mal.",
+      "book": "Joel"
+    },
+    "joel-2-28": {
+      "reference": "Joel 2:28",
+      "text": "E ha de ser que, depois, derramarei o meu Espirito sobre toda a carne, e vossos filhos e vossas filhas prophetizarão, os vossos velhos sonharão sonhos, os vossos mancebos verão visões.",
+      "book": "Joel"
+    },
+    "joel-2-32": {
+      "reference": "Joel 2:32",
+      "text": "E ha de ser que todo aquelle que invocar o nome do Senhor escapará; porque no monte de Sião e em Jerusalem haverá livramento, assim como o Senhor tem dito, e nos que restarem, os quaes o Senhor chamará.",
+      "book": "Joel"
+    },
+    "amos-3-2": {
+      "reference": "Amós 3:2",
+      "text": "De todas as gerações da terra a vós vos conheci só; portanto, todas as vossas injustiças visitarei sobre vós.",
+      "book": "Amós"
+    },
+    "amos-5-4": {
+      "reference": "Amós 5:4",
+      "text": "Porque assim diz o Senhor á casa de Israel: Buscae-me, e vivei.",
+      "book": "Amós"
+    },
+    "amos-5-24": {
+      "reference": "Amós 5:24",
+      "text": "Corra porém o juizo como as aguas, e a justiça como o ribeiro impetuoso.",
+      "book": "Amós"
+    },
+    "obadiah-1-15": {
+      "reference": "Obadias 1:15",
+      "text": "Porque o dia do Senhor está perto, sobre todas as nações: como tu fizeste, assim se fará comtigo: a tua recompensa tornará sobre a tua cabeça.",
+      "book": "Obadias"
+    },
+    "obadiah-1-17": {
+      "reference": "Obadias 1:17",
+      "text": "Porém no monte de Sião haverá livramento; e elle será sanctidade; e os da casa de Jacob possuirão as suas herdades.",
+      "book": "Obadias"
+    },
+    "jonah-2-2": {
+      "reference": "Jonas 2:2",
+      "text": "E disse: Da minha angustia clamei ao Senhor, e elle me respondeu; do ventre do inferno gritei, e tu ouviste a minha voz.",
+      "book": "Jonas"
+    },
+    "jonah-2-9": {
+      "reference": "Jonas 2:9",
+      "text": "Mas eu te sacrificarei com a voz do agradecimento; o que votei pagarei: do Senhor vem a salvação.",
+      "book": "Jonas"
+    },
+    "jonah-4-2": {
+      "reference": "Jonas 4:2",
+      "text": "E orou ao Senhor, e disse: Ah! Senhor! não foi esta a minha palavra, estando eu ainda na minha terra? por isto é que me preveni, fugindo para Tarsis, pois sabia que és Deus piedoso, e misericordioso, longanimo e grande em benignidade, e que te arrependes do mal.",
+      "book": "Jonas"
+    },
+    "micah-5-2": {
+      "reference": "Miquéias 5:2",
+      "text": "E tu, Beth-lehem Ephrata, ainda que és pequena entre os milhares de Judah, de ti me sairá o que será Senhor em Israel, e cujas saidas são desde os tempos antigos, desde os dias da eternidade.",
+      "book": "Miquéias"
+    },
+    "micah-7-7": {
+      "reference": "Miquéias 7:7",
+      "text": "Eu, porém, esperarei no Senhor; esperei no Deus da minha salvação: o meu Deus me ouvirá.",
+      "book": "Miquéias"
+    },
+    "micah-7-18": {
+      "reference": "Miquéias 7:18",
+      "text": "Quem é Deus similhante a ti, que perdoa a iniquidade, e que passa pela rebellião do restante da sua herança? não retem a sua ira para sempre, porque tem prazer na benignidade.",
+      "book": "Miquéias"
+    },
+    "nahum-1-3": {
+      "reference": "Naum 1:3",
+      "text": "O Senhor é tardio em irar-se, porém grande em força, e ao culpado não tem por innocente: o Senhor, cujo caminho é na tormenta, e na tempestade, e as nuvens são o pó dos seus pés.",
+      "book": "Naum"
+    },
+    "nahum-1-7": {
+      "reference": "Naum 1:7",
+      "text": "O Senhor é bom, elle serve de fortaleza no dia da angustia, e conhece aos que confiam n’elle.",
+      "book": "Naum"
+    },
+    "habakkuk-2-4": {
+      "reference": "Habacuque 2:4",
+      "text": "Eis que de preguiça se retira, não é recta n’elle; mas o justo pela sua fé viverá.",
+      "book": "Habacuque"
+    },
+    "habakkuk-2-14": {
+      "reference": "Habacuque 2:14",
+      "text": "Porque a terra sera cheia do conhecimento da gloria do Senhor, como as aguas cobrem o mar.",
+      "book": "Habacuque"
+    },
+    "habakkuk-3-18": {
+      "reference": "Habacuque 3:18",
+      "text": "Todavia eu me alegrarei no Senhor: gozar-me-hei no Deus da minha salvação.",
+      "book": "Habacuque"
+    },
+    "zephaniah-3-17": {
+      "reference": "Sofonias 3:17",
+      "text": "O Senhor teu Deus está no meio de ti, poderoso te salvará; elle se deleitará em ti com alegria; calar-se-ha por seu amor, regozijar-se-ha em ti com jubilo.",
+      "book": "Sofonias"
+    },
+    "zephaniah-3-9": {
+      "reference": "Sofonias 3:9",
+      "text": "Porque então darei beiço puro aos povos, para que todos invoquem o nome do Senhor, para que o sirvam com um mesmo hombro.",
+      "book": "Sofonias"
+    },
+    "zephaniah-3-14": {
+      "reference": "Sofonias 3:14",
+      "text": "Canta alegremente, ó filha de Sião: jubila, ó Israel: goza-te, e exulta de todo o coração, ó filha de Jerusalem.",
+      "book": "Sofonias"
+    },
+    "haggai-1-5": {
+      "reference": "Ageu 1:5",
+      "text": "Ora pois, assim diz o Senhor dos Exercitos: Applicae os vossos corações aos vossos caminhos.",
+      "book": "Ageu"
+    },
+    "haggai-2-4": {
+      "reference": "Ageu 2:4",
+      "text": "Ora, pois, esforça-te, Zorobabel, diz o Senhor, e esforça-te, Josué, filho de Josadac, summo sacerdote, e esforça-te, todo o povo da terra, diz o Senhor, e obra; porque eu sou comvosco, diz o Senhor dos Exercitos,",
+      "book": "Ageu"
+    },
+    "zechariah-1-3": {
+      "reference": "Zacarias 1:3",
+      "text": "Portanto dize-lhes: Assim diz o Senhor dos Exercitos: Tornae para mim, diz o Senhor dos Exercitos, e eu tornarei para vós, diz o Senhor dos Exercitos.",
+      "book": "Zacarias"
+    },
+    "zechariah-4-6": {
+      "reference": "Zacarias 4:6",
+      "text": "E respondeu, e me fallou, dizendo: Esta é a palavra do Senhor a Zorobabel, dizendo: Não por força nem por violencia, mas sim pelo meu Espirito, diz o Senhor dos Exercitos.",
+      "book": "Zacarias"
+    },
+    "zechariah-9-9": {
+      "reference": "Zacarias 9:9",
+      "text": "Alegra-te muito, ó filha de Sião; exulta, ó filha de Jerusalem: eis que o teu rei virá a ti, justo e Salvador, pobre, e montado sobre um jumento, sobre um asninho, filho de jumenta.",
+      "book": "Zacarias"
+    },
+    "malachi-3-6": {
+      "reference": "Malaquias 3:6",
+      "text": "Porque eu, o Senhor, não mudo; por isso vós, ó filhos de Jacob, não sois consumidos.",
+      "book": "Malaquias"
+    },
+    "malachi-3-10": {
+      "reference": "Malaquias 3:10",
+      "text": "Trazei todos os dizimos á casa do thesouro, para que haja mantimento na minha casa, e provae-me n’isto, diz o Senhor dos Exercitos, se eu então não vos abrirei as janellas do céu, e não vasarei sobre vós uma benção até que não caiba mais.",
+      "book": "Malaquias"
+    },
+    "malachi-4-2": {
+      "reference": "Malaquias 4:2",
+      "text": "Mas a vós, que temeis o meu nome, nascerá o sol da justiça, e saude trará debaixo das suas azas; e saireis, e crescereis como os bezerros do cevadouro.",
+      "book": "Malaquias"
+    },
+    "romans-1-16": {
+      "reference": "Romanos 1:16",
+      "text": "Porque não me envergonho do evangelho de Christo, pois é o poder de Deus para salvação a todo aquelle que crê; primeiro ao judeo, e tambem ao grego.",
+      "book": "Romanos"
+    },
+    "romans-5-1": {
+      "reference": "Romanos 5:1",
+      "text": "Sendo pois justificados pela fé, temos paz com Deus, por nosso Senhor Jesus Christo;",
+      "book": "Romanos"
+    },
+    "romans-8-1": {
+      "reference": "Romanos 8:1",
+      "text": "Assim que agora nenhuma condemnação ha para os que estão em Christo Jesus, que não andam segundo a carne, mas segundo o espirito.",
+      "book": "Romanos"
+    },
+    "romans-8-39": {
+      "reference": "Romanos 8:39",
+      "text": "Nem a altura, nem a profundidade, nem alguma outra creatura nos poderá separar do amor de Deus, que está em Christo Jesus nosso Senhor.",
+      "book": "Romanos"
+    },
+    "romans-10-9": {
+      "reference": "Romanos 10:9",
+      "text": "A saber: Se com a tua bocca confessares ao Senhor Jesus, e em teu coração crêres que Deus o resuscitou dos mortos, serás salvo.",
+      "book": "Romanos"
+    },
+    "romans-10-13": {
+      "reference": "Romanos 10:13",
+      "text": "Porque todo aquelle que invocar o nome do Senhor será salvo.",
+      "book": "Romanos"
+    },
+    "romans-12-1": {
+      "reference": "Romanos 12:1",
+      "text": "Rogo-vos pois, irmãos, pela compaixão de Deus, que apresenteis os vossos corpos em sacrificio vivo, sancto e agradavel a Deus, que é o vosso culto racional.",
+      "book": "Romanos"
+    },
+    "romans-12-2": {
+      "reference": "Romanos 12:2",
+      "text": "E não vos conformeis com este mundo, mas transformae-vos pela renovação do vosso entendimento, para que experimenteis qual seja a boa, agradavel, e perfeita vontade de Deus.",
+      "book": "Romanos"
+    },
+    "1-corinthians-1-18": {
+      "reference": "1 Coríntios 1:18",
+      "text": "Porque a palavra da cruz é loucura para os que perecem; mas para nós, que somos salvos, é o poder de Deus.",
+      "book": "1 Coríntios"
+    },
+    "1-corinthians-6-19": {
+      "reference": "1 Coríntios 6:19",
+      "text": "Ou não sabeis que o nosso corpo é o templo do Espirito Sancto, que habita em vós, o qual tendes de Deus, e que não sois de vós mesmos?",
+      "book": "1 Coríntios"
+    },
+    "1-corinthians-10-13": {
+      "reference": "1 Coríntios 10:13",
+      "text": "Não vos tomou tentação, senão humana; porém fiel é Deus, que vos não deixará tentar acima do que podeis, antes com a tentação dará tambem saida, para que a possaes supportar.",
+      "book": "1 Coríntios"
+    },
+    "1-corinthians-13-13": {
+      "reference": "1 Coríntios 13:13",
+      "text": "Agora, pois, permanecem estas tres: a fé, a esperança e a caridade; porém a maior d’estas é a caridade.",
+      "book": "1 Coríntios"
+    },
+    "1-corinthians-15-3": {
+      "reference": "1 Coríntios 15:3",
+      "text": "Porque primeiramente vos entreguei o que tambem recebi: que Christo morreu por nossos peccados, segundo as Escripturas,",
+      "book": "1 Coríntios"
+    },
+    "1-corinthians-15-22": {
+      "reference": "1 Coríntios 15:22",
+      "text": "Porque, assim como todos morrem em Adão, assim tambem todos serão vivificados em Christo.",
+      "book": "1 Coríntios"
+    },
+    "2-corinthians-1-3": {
+      "reference": "2 Coríntios 1:3",
+      "text": "Bemdito seja o Deus e Pae de nosso Senhor Jesus Christo, o Pae das misericordias e o Deus de toda a consolação;",
+      "book": "2 Coríntios"
+    },
+    "2-corinthians-5-21": {
+      "reference": "2 Coríntios 5:21",
+      "text": "Áquelle que não conheceu peccado, fel-o peccado por nós; para que n’elle fossemos feitos justiça de Deus.",
+      "book": "2 Coríntios"
+    },
+    "2-corinthians-12-9": {
+      "reference": "2 Coríntios 12:9",
+      "text": "E disse-me: A minha graça te basta, porque o meu poder se aperfeiçoa na fraqueza. De boa vontade pois me gloriarei nas minhas fraquezas, para que em mim habite o poder de Christo.",
+      "book": "2 Coríntios"
+    },
+    "galatians-2-20": {
+      "reference": "Gálatas 2:20",
+      "text": "Já estou crucificado com Christo; e vivo, não mais eu, mas Christo vive em mim; e a vida que agora vivo na carne vivo a na fé do Filho de Deus, o qual me amou, e se entregou a si mesmo por mim.",
+      "book": "Gálatas"
+    },
+    "galatians-3-26": {
+      "reference": "Gálatas 3:26",
+      "text": "Porque todos sois filhos de Deus pela fé em Christo Jesus.",
+      "book": "Gálatas"
+    },
+    "galatians-5-1": {
+      "reference": "Gálatas 5:1",
+      "text": "Estae pois firmes na liberdade com que Christo nos libertou, e não torneis a metter-vos debaixo do jugo da servidão.",
+      "book": "Gálatas"
+    },
+    "galatians-5-22": {
+      "reference": "Gálatas 5:22",
+      "text": "Mas o fructo do Espirito é caridade, gozo, paz, longanimidade, benignidade, bondade, fé, mansidão, temperança.",
+      "book": "Gálatas"
+    },
+    "galatians-6-9": {
+      "reference": "Gálatas 6:9",
+      "text": "E não nos cancemos de fazer bem, porque a seu tempo ceifaremos, se não houvermos desfallecido.",
+      "book": "Gálatas"
+    },
+    "ephesians-1-7": {
+      "reference": "Efésios 1:7",
+      "text": "Em quem temos a redempção pelo seu sangue, a saber, a remissão das offensas, segundo as riquezas da sua graça.",
+      "book": "Efésios"
+    },
+    "ephesians-2-10": {
+      "reference": "Efésios 2:10",
+      "text": "Porque somos feitura sua, creados em Christo Jesus para as boas obras, as quaes Deus preparou para que andassemos n’ellas.",
+      "book": "Efésios"
+    },
+    "ephesians-4-32": {
+      "reference": "Efésios 4:32",
+      "text": "Antes sêde uns para com os outros benignos, misericordiosos, perdoando-vos uns aos outros, como tambem Deus vos perdoou em Christo.",
+      "book": "Efésios"
+    },
+    "ephesians-6-10": {
+      "reference": "Efésios 6:10",
+      "text": "No demais, irmãos meus, fortalecei-vos no Senhor e na força do seu poder.",
+      "book": "Efésios"
+    },
+    "philippians-1-6": {
+      "reference": "Filipenses 1:6",
+      "text": "Tendo por certo isto mesmo, que aquelle que em vós começou a boa obra, a aperfeiçoará até ao dia de Jesus Christo;",
+      "book": "Filipenses"
+    },
+    "philippians-2-10": {
+      "reference": "Filipenses 2:10",
+      "text": "Para que ao nome de Jesus se dobre todo o joelho dos que estão nos céus, e na terra, e debaixo da terra,",
+      "book": "Filipenses"
+    },
+    "philippians-4-6": {
+      "reference": "Filipenses 4:6",
+      "text": "De nada estejaes solicitos: antes as vossas petições sejam em tudo conhecidas diante de Deus pela oração e supplicas com acção de graças.",
+      "book": "Filipenses"
+    },
+    "philippians-4-7": {
+      "reference": "Filipenses 4:7",
+      "text": "E a paz de Deus, que excede todo o entendimento, guardará os vossos corações e os vossos sentimentos em Christo Jesus.",
+      "book": "Filipenses"
+    },
+    "philippians-4-19": {
+      "reference": "Filipenses 4:19",
+      "text": "Porém o meu Deus, segundo as suas riquezas, supprirá todas as vossas necessidades em gloria, por Christo Jesus.",
+      "book": "Filipenses"
+    },
+    "colossians-1-16": {
+      "reference": "Colossenses 1:16",
+      "text": "Porque por elle foram creadas todas as coisas que ha nos céus e na terra, visiveis e invisiveis, sejam thronos, sejam dominações, sejam principados, sejam potestades: todas as coisas foram creadas por elle e para elle.",
+      "book": "Colossenses"
+    },
+    "colossians-3-2": {
+      "reference": "Colossenses 3:2",
+      "text": "Pensae nas coisas que são de cima, e não nas que são da terra;",
+      "book": "Colossenses"
+    },
+    "colossians-3-23": {
+      "reference": "Colossenses 3:23",
+      "text": "E, tudo quanto fizerdes, fazei-o do coração, como ao Senhor, e não aos homens:",
+      "book": "Colossenses"
+    },
+    "1-thessalonians-4-16": {
+      "reference": "1 Tessalonicenses 4:16",
+      "text": "Porque o mesmo Senhor descerá do céu com alarido, e com voz de archanjo, e com a trombeta de Deus; e os que morreram em Christo resuscitarão primeiro.",
+      "book": "1 Tessalonicenses"
+    },
+    "1-thessalonians-5-16": {
+      "reference": "1 Tessalonicenses 5:16",
+      "text": "Regozijae-vos sempre.",
+      "book": "1 Tessalonicenses"
+    },
+    "1-thessalonians-5-17": {
+      "reference": "1 Tessalonicenses 5:17",
+      "text": "Orae sem cessar.",
+      "book": "1 Tessalonicenses"
+    },
+    "1-thessalonians-5-18": {
+      "reference": "1 Tessalonicenses 5:18",
+      "text": "Em tudo dae graças; porque esta é a vontade de Deus em Christo Jesus para comvosco.",
+      "book": "1 Tessalonicenses"
+    },
+    "2-thessalonians-3-3": {
+      "reference": "2 Tessalonicenses 3:3",
+      "text": "Mas fiel é o Senhor, que vos confortará, e guardará do maligno.",
+      "book": "2 Tessalonicenses"
+    },
+    "2-thessalonians-3-13": {
+      "reference": "2 Tessalonicenses 3:13",
+      "text": "E vós, irmãos, não vos canceis de fazer bem.",
+      "book": "2 Tessalonicenses"
+    },
+    "2-thessalonians-2-16": {
+      "reference": "2 Tessalonicenses 2:16",
+      "text": "E nosso Senhor Jesus Christo mesmo, o nosso Deus e Pae, que nos amou, e em graça nos deu uma eterna consolação, e boa esperança,",
+      "book": "2 Tessalonicenses"
+    },
+    "1-timothy-1-15": {
+      "reference": "1 Timóteo 1:15",
+      "text": "Esta é uma palavra fiel, e digna de toda a acceitação, que Christo Jesus veiu ao mundo, para salvar os peccadores, dos quaes eu sou o principal.",
+      "book": "1 Timóteo"
+    },
+    "1-timothy-2-5": {
+      "reference": "1 Timóteo 2:5",
+      "text": "Porque ha um só Deus, e um só Mediador entre Deus e os homens, Jesus Christo homem.",
+      "book": "1 Timóteo"
+    },
+    "1-timothy-4-12": {
+      "reference": "1 Timóteo 4:12",
+      "text": "Ninguem despreze a tua mocidade: mas sê o exemplo dos fieis, na palavra, no trato, na caridade, no espirito, na fé, na pureza.",
+      "book": "1 Timóteo"
+    },
+    "2-timothy-1-7": {
+      "reference": "2 Timóteo 1:7",
+      "text": "Porque Deus não nos deu o espirito de temor, mas de fortaleza, e de amor, e de moderação.",
+      "book": "2 Timóteo"
+    },
+    "2-timothy-2-15": {
+      "reference": "2 Timóteo 2:15",
+      "text": "Procura apresentar-te a Deus approvado, como obreiro que não tem de que se envergonhar, que maneja bem a palavra da verdade.",
+      "book": "2 Timóteo"
+    },
+    "2-timothy-4-7": {
+      "reference": "2 Timóteo 4:7",
+      "text": "Combati o bom combate, acabei a carreira, guardei a fé.",
+      "book": "2 Timóteo"
+    },
+    "titus-2-11": {
+      "reference": "Tito 2:11",
+      "text": "Porque a graça de Deus se ha manifestado, trazendo salvação a todos os homens,",
+      "book": "Tito"
+    },
+    "titus-2-13": {
+      "reference": "Tito 2:13",
+      "text": "Aguardando a bemaventurada esperança e o apparecimento da gloria do grande Deus e nosso Senhor Jesus Christo;",
+      "book": "Tito"
+    },
+    "titus-3-5": {
+      "reference": "Tito 3:5",
+      "text": "Não pelas obras de justiça que houvessemos feito, mas segundo a sua misericordia, nos salvou pela lavagem da regeneração e da renovação do Espirito Sancto;",
+      "book": "Tito"
+    },
+    "philemon-1-4": {
+      "reference": "Filemom 1:4",
+      "text": "Graças dou ao meu Deus, lembrando-me sempre de ti nas minhas orações;",
+      "book": "Filemom"
+    },
+    "philemon-1-6": {
+      "reference": "Filemom 1:6",
+      "text": "Para que a communicação da tua fé seja efficaz no conhecimento de todo o bem que em vós ha por Christo Jesus.",
+      "book": "Filemom"
+    },
+    "revelation-1-7": {
+      "reference": "Apocalipse 1:7",
+      "text": "Eis que vem com as nuvens, e todo o olho o verá, até os mesmos que o traspassaram, e todas as tribus da terra se lamentarão sobre elle. Sim. Amen.",
+      "book": "Apocalipse"
+    },
+    "revelation-1-8": {
+      "reference": "Apocalipse 1:8",
+      "text": "Eu sou o Alpha e o Omega, o principio e o fim, diz o Senhor, que é, e que era, e que ha de vir, o Todo-poderoso.",
+      "book": "Apocalipse"
+    },
+    "revelation-3-20": {
+      "reference": "Apocalipse 3:20",
+      "text": "Eis que estou á porta, e bato: se alguem ouvir a minha voz, e abrir a porta, entrarei em sua casa, e com elle cearei, e elle comigo.",
+      "book": "Apocalipse"
+    },
+    "revelation-4-11": {
+      "reference": "Apocalipse 4:11",
+      "text": "Digno és, Senhor, de receber gloria, e honra, e poder; porque tu creaste todas as coisas, e por tua vontade são e foram creadas.",
+      "book": "Apocalipse"
+    },
+    "revelation-21-4": {
+      "reference": "Apocalipse 21:4",
+      "text": "E Deus alimpará de seus olhos toda a lagrima; e não haverá mais morte, nem pranto, nem clamor, nem dôr; porque já as primeiras coisas são passadas.",
+      "book": "Apocalipse"
+    },
+    "revelation-22-13": {
+      "reference": "Apocalipse 22:13",
+      "text": "Eu sou o Alpha e o Omega, o principio e o fim, o primeiro e o derradeiro.",
+      "book": "Apocalipse"
+    },
+    "revelation-22-20": {
+      "reference": "Apocalipse 22:20",
+      "text": "Aquelle que testifica estas coisas diz: Certamente presto venho. Amen: ora vem, Senhor Jesus.",
+      "book": "Apocalipse"
+    },
+    "job-1-21": {
+      "reference": "Jó 1:21",
+      "text": "E disse: Nu sahi do ventre de minha mãe, e nu tornarei para lá; o Senhor o deu, e o Senhor o tomou: bemdito seja o nome do Senhor.",
+      "book": "Jó"
+    },
+    "job-19-25": {
+      "reference": "Jó 19:25",
+      "text": "Porque eu sei que o meu Redemptor vive, e que estará em pé no derradeiro dia sobre o pó.",
+      "book": "Jó"
+    },
+    "job-23-10": {
+      "reference": "Jó 23:10",
+      "text": "Porém elle sabe o meu caminho: prove-me, e sairei como o oiro.",
+      "book": "Jó"
+    },
+    "job-42-2": {
+      "reference": "Jó 42:2",
+      "text": "Bem sei eu que tudo podes, e nenhum dos teus pensamentos pode ser impedido.",
+      "book": "Jó"
+    },
+    "psalm-1-2": {
+      "reference": "Salmos 1:2",
+      "text": "Antes tem o seu prazer na lei do Senhor, e na sua lei medita de dia e de noite.",
+      "book": "Salmos"
+    },
+    "psalm-19-1": {
+      "reference": "Salmos 19:1",
+      "text": "Os céus declararam a gloria de Deus e o firmamento annuncia a obra das suas mãos.",
+      "book": "Salmos"
+    },
+    "psalm-27-1": {
+      "reference": "Salmos 27:1",
+      "text": "O Senhor é a minha luz e a minha salvação; a quem temerei? O Senhor é a força da minha vida; de quem me receiarei?",
+      "book": "Salmos"
+    },
+    "psalm-34-8": {
+      "reference": "Salmos 34:8",
+      "text": "Provae, e vêde que o Senhor é bom; bemaventurado o homem que n’elle confia.",
+      "book": "Salmos"
+    },
+    "psalm-37-4": {
+      "reference": "Salmos 37:4",
+      "text": "Deleita-te tambem no Senhor, e te concederá os desejos do teu coração.",
+      "book": "Salmos"
+    },
+    "psalm-51-10": {
+      "reference": "Salmos 51:10",
+      "text": "Cria em mim, ó Deus, um coração puro, e renova em mim um espirito recto.",
+      "book": "Salmos"
+    },
+    "psalm-103-12": {
+      "reference": "Salmos 103:12",
+      "text": "Assim como está longe o oriente do occidente, assim affasta de nós as nossas transgressões.",
+      "book": "Salmos"
+    },
+    "psalm-121-1": {
+      "reference": "Salmos 121:1",
+      "text": "Levantarei os meus olhos para os montes, de onde vem a minha salvação.",
+      "book": "Salmos"
+    },
+    "psalm-121-2": {
+      "reference": "Salmos 121:2",
+      "text": "O meu soccorro vem do Senhor, que fez o céu e a terra.",
+      "book": "Salmos"
+    },
+    "psalm-139-14": {
+      "reference": "Salmos 139:14",
+      "text": "Eu te louvarei, porque de um modo terrivel, e tão maravilhoso fui feito; maravilhosas são as tuas obras, e a minha alma o sabe muito bem.",
+      "book": "Salmos"
+    },
+    "proverbs-1-7": {
+      "reference": "Provérbios 1:7",
+      "text": "O temor do Senhor é o principio da sciencia: os loucos desprezam a sabedoria e a instrucção.",
+      "book": "Provérbios"
+    },
+    "proverbs-4-23": {
+      "reference": "Provérbios 4:23",
+      "text": "Sobre tudo o que se deve guardar, guarda o teu coração, porque d’elle procedem as saidas da vida.",
+      "book": "Provérbios"
+    },
+    "proverbs-9-10": {
+      "reference": "Provérbios 9:10",
+      "text": "O temor do Senhor é o principio da sabedoria, e a sciencia do Sancto a prudencia.",
+      "book": "Provérbios"
+    },
+    "proverbs-16-3": {
+      "reference": "Provérbios 16:3",
+      "text": "Confia do Senhor as tuas obras, e teus pensamentos serão estabelecidos.",
+      "book": "Provérbios"
+    },
+    "proverbs-18-10": {
+      "reference": "Provérbios 18:10",
+      "text": "Torre forte é o nome do Senhor; a elle correrá o justo, e estará em alto retiro.",
+      "book": "Provérbios"
+    },
+    "ecclesiastes-3-1": {
+      "reference": "Eclesiastes 3:1",
+      "text": "Tudo tem o seu tempo determinado, e todo o proposito debaixo do céu tem o seu tempo:",
+      "book": "Eclesiastes"
+    },
+    "ecclesiastes-3-11": {
+      "reference": "Eclesiastes 3:11",
+      "text": "Tudo fez formoso em seu tempo: tambem poz o seculo no coração d’elles, sem que o homem possa descobrir a obra que Deus fez desde o principio até ao fim.",
+      "book": "Eclesiastes"
+    },
+    "ecclesiastes-12-13": {
+      "reference": "Eclesiastes 12:13",
+      "text": "De tudo o que se tem ouvido, o fim da coisa é: Teme a Deus, e guarda os seus mandamentos; porque isto é o dever de todo o homem.",
+      "book": "Eclesiastes"
+    },
+    "song-of-solomon-2-1": {
+      "reference": "Cantares 2:1",
+      "text": "Eu sou a rosa de Saron, o lyrio dos valles.",
+      "book": "Cantares"
+    },
+    "song-of-solomon-2-4": {
+      "reference": "Cantares 2:4",
+      "text": "Levou-me á sala do banquete, e o seu estandarte sobre mim era o amor.",
+      "book": "Cantares"
+    },
+    "song-of-solomon-8-7": {
+      "reference": "Cantares 8:7",
+      "text": "As muitas aguas não poderiam apagar este amor, nem os rios afogal-o: ainda que desse alguem toda a fazenda de sua casa por este amor, certamente a desprezariam.",
+      "book": "Cantares"
+    },
+    "charter-prayer-9": {
+      "reference": "Mateus 6:9",
+      "text": "Portanto, vós orareis assim: Pae nosso, que estás nos céus, sanctificado seja o teu nome;",
+      "book": "Mateus"
+    },
+    "charter-prayer-10": {
+      "reference": "Mateus 6:10",
+      "text": "Venha o teu reino, seja feita a tua vontade, assim na terra como no céu;",
+      "book": "Mateus"
+    },
+    "charter-prayer-11": {
+      "reference": "Mateus 6:11",
+      "text": "O pão nosso de cada dia nos dá hoje;",
+      "book": "Mateus"
+    },
+    "charter-prayer-12": {
+      "reference": "Mateus 6:12",
+      "text": "E perdoa-nos as nossas dividas, assim como nós perdoamos aos nossos devedores;",
+      "book": "Mateus"
+    },
+    "charter-prayer-13": {
+      "reference": "Mateus 6:13",
+      "text": "E não nos induzas á tentação; mas livra-nos do mal; porque teu é o reino, e o poder, e a gloria, para sempre. Amen.",
+      "book": "Mateus"
+    },
+    "charter-prayer-portion": {
+      "reference": "Mateus 6:9-13",
+      "text": "Portanto, vós orareis assim: Pae nosso, que estás nos céus, sanctificado seja o teu nome; Venha o teu reino, seja feita a tua vontade, assim na terra como no céu; O pão nosso de cada dia nos dá hoje; E perdoa-nos as nossas dividas, assim como nós perdoamos aos nossos devedores; E não nos induzas á tentação; mas livra-nos do mal; porque teu é o reino, e o poder, e a gloria, para sempre. Amen.",
+      "book": "Mateus"
+    },
+    "charter-command-2": {
+      "reference": "Êxodo 20:2",
+      "text": "Eu sou o Senhor teu Deus, que te tirei da terra do Egypto, da casa da servidão.",
+      "book": "Êxodo"
+    },
+    "charter-command-3": {
+      "reference": "Êxodo 20:3",
+      "text": "Não terás outros deuses diante de mim.",
+      "book": "Êxodo"
+    },
+    "charter-command-4": {
+      "reference": "Êxodo 20:4",
+      "text": "Não farás para ti imagem d’esculptura, nem alguma similhança do que ha em cima nos céus, nem em baixo na terra, nem nas aguas debaixo da terra.",
+      "book": "Êxodo"
+    },
+    "charter-command-5": {
+      "reference": "Êxodo 20:5",
+      "text": "Não te encurvarás a ellas nem as servirás: porque eu, o Senhor teu Deus, sou Deus zeloso, que visito a maldade dos paes nos filhos, até á terceira e quarta geração d’aquelles que me aborrecem,",
+      "book": "Êxodo"
+    },
+    "charter-command-6": {
+      "reference": "Êxodo 20:6",
+      "text": "E faço misericordia em milhares, aos que me amam, e aos que guardam os meus mandamentos.",
+      "book": "Êxodo"
+    },
+    "charter-command-7": {
+      "reference": "Êxodo 20:7",
+      "text": "Não tomarás o nome do Senhor teu Deus em vão: porque o Senhor não terá por innocente o que tomar o seu nome em vão.",
+      "book": "Êxodo"
+    },
+    "charter-command-8": {
+      "reference": "Êxodo 20:8",
+      "text": "Lembra-te do dia do sabbado, para o sanctificar.",
+      "book": "Êxodo"
+    },
+    "charter-command-9": {
+      "reference": "Êxodo 20:9",
+      "text": "Seis dias trabalharás, e farás toda a tua obra,",
+      "book": "Êxodo"
+    },
+    "charter-command-10": {
+      "reference": "Êxodo 20:10",
+      "text": "Mas o setimo dia é o sabbado do Senhor teu Deus: não farás nenhuma obra, nem tu, nem teu filho, nem tua filha, nem o teu servo, nem a tua serva, nem a tua besta, nem o teu estrangeiro, que está dentro das tuas portas.",
+      "book": "Êxodo"
+    },
+    "charter-command-11": {
+      "reference": "Êxodo 20:11",
+      "text": "Porque em seis dias fez o Senhor os céus e a terra, o mar e tudo que n’elles ha, e ao setimo dia descançou: portanto abençoou o Senhor o dia do sabbado, e o sanctificou,",
+      "book": "Êxodo"
+    },
+    "charter-command-12": {
+      "reference": "Êxodo 20:12",
+      "text": "Honra a teu pae e a tua mãe, para que se prolonguem os teus dias na terra que o Senhor teu Deus te dá.",
+      "book": "Êxodo"
+    },
+    "charter-command-13": {
+      "reference": "Êxodo 20:13",
+      "text": "Não matarás.",
+      "book": "Êxodo"
+    },
+    "charter-command-14": {
+      "reference": "Êxodo 20:14",
+      "text": "Não adulterarás.",
+      "book": "Êxodo"
+    },
+    "charter-command-15": {
+      "reference": "Êxodo 20:15",
+      "text": "Não furtarás.",
+      "book": "Êxodo"
+    },
+    "charter-command-16": {
+      "reference": "Êxodo 20:16",
+      "text": "Não dirás falso testemunho contra o teu proximo.",
+      "book": "Êxodo"
+    },
+    "charter-command-17": {
+      "reference": "Êxodo 20:17",
+      "text": "Não cubiçarás a casa do teu proximo, não cubiçarás a mulher do teu proximo, nem o seu servo, nem a sua serva, nem o seu boi, nem o seu jumento, nem coisa alguma do teu proximo.",
+      "book": "Êxodo"
+    }
+  }
+}

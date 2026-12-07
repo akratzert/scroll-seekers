@@ -1,0 +1,1546 @@
+{
+  "id": "fr",
+  "translation": "Louis Segond 1910",
+  "license": "Public domain",
+  "source": "Bible Louis Segond, 1910, public domain. Machine-readable copy: Bible SuperSearch segond_1910.json. John 3:16 was checked in that file. This Protestant edition does not include the deuterocanon.",
+  "deuterocanon": "english-fallback",
+  "charterCreeds": "english-fallback",
+  "verseCount": 307,
+  "verses": {
+    "john-3-16": {
+      "reference": "Jean 3:16",
+      "text": "Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin que quiconque croit en lui ne périsse point, mais qu'il ait la vie éternelle.",
+      "book": "Jean"
+    },
+    "psalm-23-1": {
+      "reference": "Psaume 23:1",
+      "text": "¶ Cantique de David. L'Eternel est mon berger: je ne manquerai de rien.",
+      "book": "Psaume"
+    },
+    "psalm-32-7": {
+      "reference": "Psaume 32:7",
+      "text": "¶ Tu es un asile pour moi, tu me garantis de la détresse, Tu m'entoures de chants de délivrance. -Pause.",
+      "book": "Psaume"
+    },
+    "psalm-46-10": {
+      "reference": "Psaume 46:10",
+      "text": "Arrêtez, et sachez que je suis Dieu: Je domine sur les nations, je domine sur la terre. -",
+      "book": "Psaume"
+    },
+    "psalm-56-3": {
+      "reference": "Psaume 56:3",
+      "text": "Quand je suis dans la crainte, En toi je me confie.",
+      "book": "Psaume"
+    },
+    "psalm-119-11": {
+      "reference": "Psaume 119:11",
+      "text": "¶ Je serre ta parole dans mon coeur, Afin de ne pas pécher contre toi.",
+      "book": "Psaume"
+    },
+    "psalm-119-105": {
+      "reference": "Psaume 119:105",
+      "text": "¶ Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier.",
+      "book": "Psaume"
+    },
+    "proverbs-3-5-6": {
+      "reference": "Proverbes 3:5-6",
+      "text": "Confie-toi en l'Eternel de tout ton coeur, Et ne t'appuie pas sur ta sagesse; Reconnais-le dans toutes tes voies, Et il aplanira tes sentiers.",
+      "book": "Proverbes"
+    },
+    "isaiah-40-31": {
+      "reference": "Ésaïe 40:31",
+      "text": "Mais ceux qui se confient en l'Eternel renouvellent leur force. Ils prennent le vol comme les aigles; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point.",
+      "book": "Ésaïe"
+    },
+    "isaiah-41-10": {
+      "reference": "Ésaïe 41:10",
+      "text": "¶ Ne crains rien, car je suis avec toi; Ne promène pas des regards inquiets, car je suis ton Dieu; Je te fortifie, je viens à ton secours, Je te soutiens de ma droite triomphante.",
+      "book": "Ésaïe"
+    },
+    "jeremiah-29-11": {
+      "reference": "Jérémie 29:11",
+      "text": "Car je connais les projets que j'ai formés sur vous, dit l'Eternel, projets de paix et non de malheur, afin de vous donner un avenir et de l'espérance.",
+      "book": "Jérémie"
+    },
+    "micah-6-8": {
+      "reference": "Michée 6:8",
+      "text": "On t'a fait connaître, ô homme, ce qui est bien; Et ce que l'Eternel demande de toi, C'est que tu pratiques la justice, Que tu aimes la miséricorde, Et que tu marches humblement avec ton Dieu.",
+      "book": "Michée"
+    },
+    "matthew-5-16": {
+      "reference": "Matthieu 5:16",
+      "text": "Que votre lumière luise ainsi devant les hommes, afin qu'ils voient vos bonnes oeuvres, et qu'ils glorifient votre Père qui est dans les cieux.",
+      "book": "Matthieu"
+    },
+    "matthew-6-33": {
+      "reference": "Matthieu 6:33",
+      "text": "Cherchez premièrement le royaume et la justice de Dieu; et toutes ces choses vous seront données par-dessus.",
+      "book": "Matthieu"
+    },
+    "matthew-11-28": {
+      "reference": "Matthieu 11:28",
+      "text": "Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos.",
+      "book": "Matthieu"
+    },
+    "matthew-28-19": {
+      "reference": "Matthieu 28:19",
+      "text": "Allez, faites de toutes les nations des disciples, les baptisant au nom du Père, du Fils et du Saint-Esprit,",
+      "book": "Matthieu"
+    },
+    "john-1-1": {
+      "reference": "Jean 1:1",
+      "text": "¶ Au commencement était la Parole, et la Parole était avec Dieu, et la Parole était Dieu.",
+      "book": "Jean"
+    },
+    "john-14-6": {
+      "reference": "Jean 14:6",
+      "text": "Jésus lui dit: Je suis le chemin, la vérité, et la vie. Nul ne vient au Père que par moi.",
+      "book": "Jean"
+    },
+    "romans-3-23": {
+      "reference": "Romains 3:23",
+      "text": "Car tous ont péché et sont privés de la gloire de Dieu;",
+      "book": "Romains"
+    },
+    "romans-5-8": {
+      "reference": "Romains 5:8",
+      "text": "Mais Dieu prouve son amour envers nous, en ce que, lorsque nous étions encore des pécheurs, Christ est mort pour nous.",
+      "book": "Romains"
+    },
+    "romans-6-23": {
+      "reference": "Romains 6:23",
+      "text": "Car le salaire du péché, c'est la mort; mais le don gratuit de Dieu, c'est la vie éternelle en Jésus-Christ notre Seigneur.",
+      "book": "Romains"
+    },
+    "romans-8-28": {
+      "reference": "Romains 8:28",
+      "text": "Nous savons, du reste, que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son dessein.",
+      "book": "Romains"
+    },
+    "2-corinthians-5-17": {
+      "reference": "2 Corinthiens 5:17",
+      "text": "Si quelqu'un est en Christ, il est une nouvelle créature. Les choses anciennes sont passées; voici, toutes choses sont devenues nouvelles.",
+      "book": "2 Corinthiens"
+    },
+    "ephesians-2-8-9": {
+      "reference": "Éphésiens 2:8-9",
+      "text": "Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu. Ce n'est point par les oeuvres, afin que personne ne se glorifie.",
+      "book": "Éphésiens"
+    },
+    "philippians-4-13": {
+      "reference": "Philippiens 4:13",
+      "text": "Je puis tout par celui qui me fortifie.",
+      "book": "Philippiens"
+    },
+    "2-timothy-3-16": {
+      "reference": "2 Timothée 3:16",
+      "text": "Toute Ecriture est inspirée de Dieu, et utile pour enseigner, pour convaincre, pour corriger, pour instruire dans la justice,",
+      "book": "2 Timothée"
+    },
+    "hebrews-11-1": {
+      "reference": "Hébreux 11:1",
+      "text": "¶ Or la foi est une ferme assurance des choses qu'on espère, une démonstration de celles qu'on ne voit pas.",
+      "book": "Hébreux"
+    },
+    "james-1-5": {
+      "reference": "Jacques 1:5",
+      "text": "Si quelqu'un d'entre vous manque de sagesse, qu'il la demande à Dieu, qui donne à tous simplement et sans reproche, et elle lui sera donnée.",
+      "book": "Jacques"
+    },
+    "1-john-1-9": {
+      "reference": "1 Jean 1:9",
+      "text": "Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité.",
+      "book": "1 Jean"
+    },
+    "joshua-1-9": {
+      "reference": "Josué 1:9",
+      "text": "Ne t'ai-je pas donné cet ordre: Fortifie-toi et prends courage? Ne t'effraie point et ne t'épouvante point, car l'Eternel, ton Dieu, est avec toi dans tout ce que tu entreprendras.",
+      "book": "Josué"
+    },
+    "genesis-1-1": {
+      "reference": "Genèse 1:1",
+      "text": "¶ Au commencement, Dieu créa les cieux et la terre.",
+      "book": "Genèse"
+    },
+    "acts-1-8": {
+      "reference": "Actes 1:8",
+      "text": "Mais vous recevrez une puissance, le Saint-Esprit survenant sur vous, et vous serez mes témoins à Jérusalem, dans toute la Judée, dans la Samarie, et jusqu'aux extrémités de la terre.",
+      "book": "Actes"
+    },
+    "acts-1-11": {
+      "reference": "Actes 1:11",
+      "text": "et dirent: Hommes Galiléens, pourquoi vous arrêtez-vous à regarder au ciel? Ce Jésus, qui a été enlevé au ciel du milieu de vous, viendra de la même manière que vous l'avez vu allant au ciel.",
+      "book": "Actes"
+    },
+    "acts-2-21": {
+      "reference": "Actes 2:21",
+      "text": "Alors quiconque invoquera le nom du Seigneur sera sauvé.",
+      "book": "Actes"
+    },
+    "acts-2-38": {
+      "reference": "Actes 2:38",
+      "text": "Pierre leur dit: Repentez-vous, et que chacun de vous soit baptisé au nom de Jésus-Christ, pour le pardon de vos péchés; et vous recevrez le don du Saint-Esprit.",
+      "book": "Actes"
+    },
+    "acts-2-42": {
+      "reference": "Actes 2:42",
+      "text": "¶ Ils persévéraient dans l'enseignement des apôtres, dans la communion fraternelle, dans la fraction du pain, et dans les prières.",
+      "book": "Actes"
+    },
+    "acts-4-12": {
+      "reference": "Actes 4:12",
+      "text": "Il n'y a de salut en aucun autre; car il n'y a sous le ciel aucun autre nom qui ait été donné parmi les hommes, par lequel nous devions être sauvés.",
+      "book": "Actes"
+    },
+    "acts-16-31": {
+      "reference": "Actes 16:31",
+      "text": "Paul et Silas répondirent: Crois au Seigneur Jésus, et tu seras sauvé, toi et ta famille.",
+      "book": "Actes"
+    },
+    "hebrews-4-12": {
+      "reference": "Hébreux 4:12",
+      "text": "Car la parole de Dieu est vivante et efficace, plus tranchante qu'une épée quelconque à deux tranchants, pénétrante jusqu'à partager âme et esprit, jointures et moelles; elle juge les sentiments et les pensées du coeur.",
+      "book": "Hébreux"
+    },
+    "hebrews-4-16": {
+      "reference": "Hébreux 4:16",
+      "text": "Approchons-nous donc avec assurance du trône de la grâce, afin d'obtenir miséricorde et de trouver grâce, pour être secourus dans nos besoins.",
+      "book": "Hébreux"
+    },
+    "hebrews-11-6": {
+      "reference": "Hébreux 11:6",
+      "text": "Or sans la foi il est impossible de lui être agréable; car il faut que celui qui s'approche de Dieu croie que Dieu existe, et qu'il est le rémunérateur de ceux qui le cherchent.",
+      "book": "Hébreux"
+    },
+    "hebrews-12-2": {
+      "reference": "Hébreux 12:2",
+      "text": "ayant les regards sur Jésus, le chef et le consommateur de la foi, qui, en vue de la joie qui lui était réservée, a souffert la croix, méprisé l'ignominie, et s'est assis à la droite du trône de Dieu.",
+      "book": "Hébreux"
+    },
+    "hebrews-13-5": {
+      "reference": "Hébreux 13:5",
+      "text": "Ne vous livrez pas à l'amour de l'argent; contentez- vous de ce que vous avez; car Dieu lui-même a dit: Je ne te délaisserai point, et je ne t'abandonnerai point.",
+      "book": "Hébreux"
+    },
+    "hebrews-13-8": {
+      "reference": "Hébreux 13:8",
+      "text": "Jésus-Christ est le même hier, aujourd'hui, et éternellement.",
+      "book": "Hébreux"
+    },
+    "james-1-17": {
+      "reference": "Jacques 1:17",
+      "text": "toute grâce excellente et tout don parfait descendent d'en haut, du Père des lumières, chez lequel il n'y a ni changement ni ombre de variation.",
+      "book": "Jacques"
+    },
+    "james-1-22": {
+      "reference": "Jacques 1:22",
+      "text": "Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements.",
+      "book": "Jacques"
+    },
+    "james-4-7": {
+      "reference": "Jacques 4:7",
+      "text": "Soumettez-vous donc à Dieu; résistez au diable, et il fuira loin de vous.",
+      "book": "Jacques"
+    },
+    "james-5-16": {
+      "reference": "Jacques 5:16",
+      "text": "Confessez donc vos péchés les uns aux autres, et priez les uns pour les autres, afin que vous soyez guéris. La prière fervente du juste a une grande efficace.",
+      "book": "Jacques"
+    },
+    "1-peter-1-3": {
+      "reference": "1 Pierre 1:3",
+      "text": "¶ Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, qui, selon sa grande miséricorde, nous a régénérés, pour une espérance vivante, par la résurrection de Jésus-Christ d'entre les morts,",
+      "book": "1 Pierre"
+    },
+    "1-peter-2-9": {
+      "reference": "1 Pierre 2:9",
+      "text": "Vous, au contraire, vous êtes une race élue, un sacerdoce royal, une nation sainte, un peuple acquis, afin que vous annonciez les vertus de celui qui vous a appelés des ténèbres à son admirable lumière,",
+      "book": "1 Pierre"
+    },
+    "1-peter-3-15": {
+      "reference": "1 Pierre 3:15",
+      "text": "Mais sanctifiez dans vos coeurs Christ le Seigneur, étant toujours prêts à vous défendre, avec douceur et respect, devant quiconque vous demande raison de l'espérance qui est en vous,",
+      "book": "1 Pierre"
+    },
+    "1-peter-5-7": {
+      "reference": "1 Pierre 5:7",
+      "text": "et déchargez-vous sur lui de tous vos soucis, car lui-même prend soin de vous.",
+      "book": "1 Pierre"
+    },
+    "2-peter-1-21": {
+      "reference": "2 Pierre 1:21",
+      "text": "car ce n'est pas par une volonté d'homme qu'une prophétie a jamais été apportée, mais c'est poussés par le Saint-Esprit que des hommes ont parlé de la part de Dieu.",
+      "book": "2 Pierre"
+    },
+    "2-peter-3-9": {
+      "reference": "2 Pierre 3:9",
+      "text": "Le Seigneur ne tarde pas dans l'accomplissement de la promesse, comme quelques-uns le croient; mais il use de patience envers vous, ne voulant pas qu'aucun périsse, mais voulant que tous arrivent à la repentance.",
+      "book": "2 Pierre"
+    },
+    "2-peter-3-18": {
+      "reference": "2 Pierre 3:18",
+      "text": "Mais croissez dans la grâce et dans la connaissance de notre Seigneur et Sauveur Jésus-Christ. A lui soit la gloire, maintenant et pour l'éternité! Amen!",
+      "book": "2 Pierre"
+    },
+    "1-john-3-1": {
+      "reference": "1 Jean 3:1",
+      "text": "¶ Voyez quel amour le Père nous a témoigné, pour que nous soyons appelés enfants de Dieu! Et nous le sommes. Si le monde ne nous connaît pas, c'est qu'il ne l'a pas connu.",
+      "book": "1 Jean"
+    },
+    "1-john-4-8": {
+      "reference": "1 Jean 4:8",
+      "text": "Celui qui n'aime pas n'a pas connu Dieu, car Dieu est amour.",
+      "book": "1 Jean"
+    },
+    "1-john-4-19": {
+      "reference": "1 Jean 4:19",
+      "text": "Pour nous, nous l'aimons, parce qu'il nous a aimés le premier.",
+      "book": "1 Jean"
+    },
+    "1-john-5-13": {
+      "reference": "1 Jean 5:13",
+      "text": "Je vous ai écrit ces choses, afin que vous sachiez que vous avez la vie éternelle, vous qui croyez au nom du Fils de Dieu.",
+      "book": "1 Jean"
+    },
+    "2-john-1-6": {
+      "reference": "2 Jean 1:6",
+      "text": "Et l'amour consiste à marcher selon ses commandements. C'est là le commandement dans lequel vous devez marcher, comme vous l'avez appris dès le commencement.",
+      "book": "2 Jean"
+    },
+    "2-john-1-9": {
+      "reference": "2 Jean 1:9",
+      "text": "Quiconque va plus loin et ne demeure pas dans la doctrine de Christ n'a point Dieu; celui qui demeure dans cette doctrine a le Père et le Fils.",
+      "book": "2 Jean"
+    },
+    "3-john-1-2": {
+      "reference": "3 Jean 1:2",
+      "text": "Bien-aimé, je souhaite que tu prospères à tous égards et sois en bonne santé, comme prospère l'état de ton âme.",
+      "book": "3 Jean"
+    },
+    "3-john-1-4": {
+      "reference": "3 Jean 1:4",
+      "text": "Je n'ai pas de plus grande joie que d'apprendre que mes enfants marchent dans la vérité.",
+      "book": "3 Jean"
+    },
+    "jude-1-3": {
+      "reference": "Jude 1:3",
+      "text": "¶ Bien-aimés, comme je désirais vivement vous écrire au sujet de notre salut commun, je me suis senti obligé de le faire afin de vous exhorter à combattre pour la foi qui a été transmise aux saints une fois pour toutes.",
+      "book": "Jude"
+    },
+    "jude-1-24": {
+      "reference": "Jude 1:24",
+      "text": "Or, à celui qui peut vous préserver de toute chute et vous faire paraître devant sa gloire irrépréhensibles et dans l'allégresse,",
+      "book": "Jude"
+    },
+    "matthew-1-21": {
+      "reference": "Matthieu 1:21",
+      "text": "elle enfantera un fils, et tu lui donneras le nom de Jésus; c'est lui qui sauvera son peuple de ses péchés.",
+      "book": "Matthieu"
+    },
+    "matthew-4-4": {
+      "reference": "Matthieu 4:4",
+      "text": "Jésus répondit: Il est écrit: L'homme ne vivra pas de pain seulement, mais de toute parole qui sort de la bouche de Dieu.",
+      "book": "Matthieu"
+    },
+    "matthew-5-14": {
+      "reference": "Matthieu 5:14",
+      "text": "Vous êtes la lumière du monde. Une ville située sur une montagne ne peut être cachée;",
+      "book": "Matthieu"
+    },
+    "matthew-6-9": {
+      "reference": "Matthieu 6:9",
+      "text": "¶ Voici donc comment vous devez prier: Notre Père qui es aux cieux! Que ton nom soit sanctifié;",
+      "book": "Matthieu"
+    },
+    "matthew-7-7": {
+      "reference": "Matthieu 7:7",
+      "text": "¶ Demandez, et l'on vous donnera; cherchez, et vous trouverez; frappez, et l'on vous ouvrira.",
+      "book": "Matthieu"
+    },
+    "matthew-16-18": {
+      "reference": "Matthieu 16:18",
+      "text": "Et moi, je te dis que tu es Pierre, et que sur cette pierre je bâtirai mon Eglise, et que les portes du séjour des morts ne prévaudront point contre elle.",
+      "book": "Matthieu"
+    },
+    "matthew-22-37": {
+      "reference": "Matthieu 22:37",
+      "text": "Jésus lui répondit: Tu aimeras le Seigneur, ton Dieu, de tout ton coeur, de toute ton âme, et de toute ta pensée.",
+      "book": "Matthieu"
+    },
+    "matthew-24-30": {
+      "reference": "Matthieu 24:30",
+      "text": "Alors le signe du Fils de l'homme paraîtra dans le ciel, toutes les tribus de la terre se lamenteront, et elles verront le Fils de l'homme venant sur les nuées du ciel avec puissance et une grande gloire.",
+      "book": "Matthieu"
+    },
+    "matthew-28-18": {
+      "reference": "Matthieu 28:18",
+      "text": "Jésus, s'étant approché, leur parla ainsi: Tout pouvoir m'a été donné dans le ciel et sur la terre.",
+      "book": "Matthieu"
+    },
+    "mark-1-15": {
+      "reference": "Marc 1:15",
+      "text": "Il disait: Le temps est accompli, et le royaume de Dieu est proche. Repentez-vous, et croyez à la bonne nouvelle.",
+      "book": "Marc"
+    },
+    "mark-8-34": {
+      "reference": "Marc 8:34",
+      "text": "Puis, ayant appelé la foule avec ses disciples, il leur dit: Si quelqu'un veut venir après moi, qu'il renonce à lui-même, qu'il se charge de sa croix, et qu'il me suive.",
+      "book": "Marc"
+    },
+    "mark-10-45": {
+      "reference": "Marc 10:45",
+      "text": "Car le Fils de l'homme est venu, non pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs.",
+      "book": "Marc"
+    },
+    "mark-16-15": {
+      "reference": "Marc 16:15",
+      "text": "Puis il leur dit: Allez par tout le monde, et prêchez la bonne nouvelle à toute la création.",
+      "book": "Marc"
+    },
+    "luke-1-37": {
+      "reference": "Luc 1:37",
+      "text": "Car rien n'est impossible à Dieu.",
+      "book": "Luc"
+    },
+    "luke-2-11": {
+      "reference": "Luc 2:11",
+      "text": "c'est qu'aujourd'hui, dans la ville de David, il vous est né un Sauveur, qui est le Christ, le Seigneur.",
+      "book": "Luc"
+    },
+    "luke-6-31": {
+      "reference": "Luc 6:31",
+      "text": "Ce que vous voulez que les hommes fassent pour vous, faites-le de même pour eux.",
+      "book": "Luc"
+    },
+    "luke-11-9": {
+      "reference": "Luc 11:9",
+      "text": "Et moi, je vous dis: Demandez, et l'on vous donnera; cherchez, et vous trouverez; frappez, et l'on vous ouvrira.",
+      "book": "Luc"
+    },
+    "luke-19-10": {
+      "reference": "Luc 19:10",
+      "text": "Car le Fils de l'homme est venu chercher et sauver ce qui était perdu.",
+      "book": "Luc"
+    },
+    "luke-24-6": {
+      "reference": "Luc 24:6",
+      "text": "Il n'est point ici, mais il est ressuscité. Souvenez-vous de quelle manière il vous a parlé, lorsqu'il était encore en Galilée,",
+      "book": "Luc"
+    },
+    "john-1-12": {
+      "reference": "Jean 1:12",
+      "text": "Mais à tous ceux qui l'ont reçue, à ceux qui croient en son nom, elle a donné le pouvoir de devenir enfants de Dieu,",
+      "book": "Jean"
+    },
+    "john-1-14": {
+      "reference": "Jean 1:14",
+      "text": "Et la parole a été faite chair, et elle a habité parmi nous, pleine de grâce et de vérité; et nous avons contemplé sa gloire, une gloire comme la gloire du Fils unique venu du Père.",
+      "book": "Jean"
+    },
+    "john-8-32": {
+      "reference": "Jean 8:32",
+      "text": "vous connaîtrez la vérité, et la vérité vous affranchira.",
+      "book": "Jean"
+    },
+    "john-10-10": {
+      "reference": "Jean 10:10",
+      "text": "Le voleur ne vient que pour dérober, égorger et détruire; moi, je suis venu afin que les brebis aient la vie, et qu'elles soient dans l'abondance.",
+      "book": "Jean"
+    },
+    "john-11-25": {
+      "reference": "Jean 11:25",
+      "text": "Jésus lui dit: Je suis la résurrection et la vie. Celui qui croit en moi vivra, quand même il serait mort;",
+      "book": "Jean"
+    },
+    "john-14-3": {
+      "reference": "Jean 14:3",
+      "text": "Et, lorsque je m'en serai allé, et que je vous aurai préparé une place, je reviendrai, et je vous prendrai avec moi, afin que là où je suis vous y soyez aussi.",
+      "book": "Jean"
+    },
+    "john-14-27": {
+      "reference": "Jean 14:27",
+      "text": "Je vous laisse la paix, je vous donne ma paix. Je ne vous donne pas comme le monde donne. Que votre coeur ne se trouble point, et ne s'alarme point.",
+      "book": "Jean"
+    },
+    "john-15-13": {
+      "reference": "Jean 15:13",
+      "text": "Il n'y a pas de plus grand amour que de donner sa vie pour ses amis.",
+      "book": "Jean"
+    },
+    "john-17-17": {
+      "reference": "Jean 17:17",
+      "text": "¶ Sanctifie-les par ta vérité: ta parole est la vérité.",
+      "book": "Jean"
+    },
+    "joshua-1-8": {
+      "reference": "Josué 1:8",
+      "text": "Que ce livre de la loi ne s'éloigne point de ta bouche; médite-le jour et nuit, pour agir fidèlement selon tout ce qui y est écrit; car c'est alors que tu auras du succès dans tes entreprises, c'est alors que tu réussiras.",
+      "book": "Josué"
+    },
+    "joshua-24-15": {
+      "reference": "Josué 24:15",
+      "text": "¶ Et si vous ne trouvez pas bon de servir l'Eternel, choisissez aujourd'hui qui vous voulez servir, ou les dieux que servaient vos pères au delà du fleuve, ou les dieux des Amoréens dans le pays desquels vous habitez. Moi et ma maison, nous servirons l'Eternel.",
+      "book": "Josué"
+    },
+    "judges-6-12": {
+      "reference": "Juges 6:12",
+      "text": "L'ange de l'Eternel lui apparut, et lui dit: L'Eternel est avec toi, vaillant héros!",
+      "book": "Juges"
+    },
+    "judges-6-16": {
+      "reference": "Juges 6:16",
+      "text": "L'Eternel lui dit: Mais je serai avec toi, et tu battras Madian comme un seul homme.",
+      "book": "Juges"
+    },
+    "judges-21-25": {
+      "reference": "Juges 21:25",
+      "text": "En ce temps-là, il n'y avait point de roi en Israël. Chacun faisait ce qui lui semblait bon.",
+      "book": "Juges"
+    },
+    "ruth-1-16": {
+      "reference": "Ruth 1:16",
+      "text": "Ruth répondit: Ne me presse pas de te laisser, de retourner loin de toi! Où tu iras j'irai, où tu demeureras je demeurerai; ton peuple sera mon peuple, et ton Dieu sera mon Dieu;",
+      "book": "Ruth"
+    },
+    "ruth-2-12": {
+      "reference": "Ruth 2:12",
+      "text": "Que l'Eternel te rende ce que tu as fait, et que ta récompense soit entière de la part de l'Eternel, le Dieu d'Israël, sous les ailes duquel tu es venue te réfugier!",
+      "book": "Ruth"
+    },
+    "ruth-4-14": {
+      "reference": "Ruth 4:14",
+      "text": "Les femmes dirent à Naomi: Béni soit l'Eternel, qui ne t'a point laissé manquer aujourd'hui d'un homme ayant droit de rachat, et dont le nom sera célébré en Israël!",
+      "book": "Ruth"
+    },
+    "1-samuel-2-2": {
+      "reference": "1 Samuel 2:2",
+      "text": "Nul n'est saint comme l'Eternel; Il n'y a point d'autre Dieu que toi; Il n'y a point de rocher comme notre Dieu.",
+      "book": "1 Samuel"
+    },
+    "1-samuel-3-10": {
+      "reference": "1 Samuel 3:10",
+      "text": "L'Eternel vint et se présenta, et il appela comme les autres fois: Samuel, Samuel! Et Samuel répondit: Parle, car ton serviteur écoute.",
+      "book": "1 Samuel"
+    },
+    "1-samuel-16-7": {
+      "reference": "1 Samuel 16:7",
+      "text": "Et l'Eternel dit à Samuel: Ne prends point garde à son apparence et à la hauteur de sa taille, car je l'ai rejeté. L'Eternel ne considère pas ce que l'homme considère; l'homme regarde à ce qui frappe les yeux, mais l'Eternel regarde au coeur.",
+      "book": "1 Samuel"
+    },
+    "2-samuel-7-22": {
+      "reference": "2 Samuel 7:22",
+      "text": "Que tu es donc grand, Eternel Dieu! car nul n'est semblable à toi, et il n'y a point d'autre Dieu que toi, d'après tout ce que nous avons entendu de nos oreilles.",
+      "book": "2 Samuel"
+    },
+    "2-samuel-22-2": {
+      "reference": "2 Samuel 22:2",
+      "text": "Il dit: L'Eternel est mon rocher, ma forteresse, mon libérateur.",
+      "book": "2 Samuel"
+    },
+    "2-samuel-22-31": {
+      "reference": "2 Samuel 22:31",
+      "text": "Les voies de Dieu sont parfaites, La parole de l'Eternel est éprouvée; Il est un bouclier pour tous ceux qui se confient en lui.",
+      "book": "2 Samuel"
+    },
+    "1-kings-8-23": {
+      "reference": "1 Rois 8:23",
+      "text": "et il dit: O Eternel, Dieu d'Israël! Il n'y a point de Dieu semblable à toi, ni en haut dans les cieux, ni en bas sur la terre: tu gardes l'alliance et la miséricorde envers tes serviteurs qui marchent en ta présence de tout leur coeur!",
+      "book": "1 Rois"
+    },
+    "1-kings-8-56": {
+      "reference": "1 Rois 8:56",
+      "text": "Béni soit l'Eternel, qui a donné du repos à son peuple d'Israël, selon toutes ses promesses! De toutes les bonnes paroles qu'il avait prononcées par Moïse, son serviteur, aucune n'est restée sans effet.",
+      "book": "1 Rois"
+    },
+    "1-kings-18-21": {
+      "reference": "1 Rois 18:21",
+      "text": "¶ Alors Elie s'approcha de tout le peuple, et dit: Jusqu'à quand clocherez-vous des deux côtés? Si l'Eternel est Dieu, allez après lui; si c'est Baal, allez après lui! Le peuple ne lui répondit rien.",
+      "book": "1 Rois"
+    },
+    "2-kings-6-16": {
+      "reference": "2 Rois 6:16",
+      "text": "Il répondit: Ne crains point, car ceux qui sont avec nous sont en plus grand nombre que ceux qui sont avec eux.",
+      "book": "2 Rois"
+    },
+    "2-kings-19-15": {
+      "reference": "2 Rois 19:15",
+      "text": "qui il adressa cette prière: Eternel, Dieu d'Israël, assis sur les chérubins! C'est toi qui es le seul Dieu de tous les royaumes de la terre, c'est toi qui as fait les cieux et la terre.",
+      "book": "2 Rois"
+    },
+    "2-kings-22-19": {
+      "reference": "2 Rois 22:19",
+      "text": "Parce que ton coeur a été touché, parce que tu t'es humilié devant l'Eternel en entendant ce que j'ai prononcé contre ce lieu et contre ses habitants, qui seront un objet d'épouvante et de malédiction, et parce que tu as déchiré tes vêtements et que tu as pleuré devant moi, moi aussi, j'ai entendu, dit l'Eternel.",
+      "book": "2 Rois"
+    },
+    "1-chronicles-16-11": {
+      "reference": "1 Chroniques 16:11",
+      "text": "Ayez recours à l'Eternel et à son appui, Cherchez continuellement sa face!",
+      "book": "1 Chroniques"
+    },
+    "1-chronicles-16-34": {
+      "reference": "1 Chroniques 16:34",
+      "text": "Louez l'Eternel, car il est bon, Car sa miséricorde dure à toujours!",
+      "book": "1 Chroniques"
+    },
+    "1-chronicles-29-11": {
+      "reference": "1 Chroniques 29:11",
+      "text": "A toi, Eternel, la grandeur, la force et la magnificence, l'éternité et la gloire, car tout ce qui est au ciel et sur la terre t'appartient; à toi, Eternel, le règne, car tu t'élèves souverainement au-dessus de tout!",
+      "book": "1 Chroniques"
+    },
+    "2-chronicles-7-14": {
+      "reference": "2 Chroniques 7:14",
+      "text": "si mon peuple sur qui est invoqué mon nom s'humilie, prie, et cherche ma face, et s'il se détourne de ses mauvaises voies, -je l'exaucerai des cieux, je lui pardonnerai son péché, et je guérirai son pays.",
+      "book": "2 Chroniques"
+    },
+    "2-chronicles-16-9": {
+      "reference": "2 Chroniques 16:9",
+      "text": "Car l'Eternel étend ses regards sur toute la terre, pour soutenir ceux dont le coeur est tout entier à lui. Tu as agi en insensé dans cette affaire, car dès à présent tu auras des guerres.",
+      "book": "2 Chroniques"
+    },
+    "2-chronicles-20-15": {
+      "reference": "2 Chroniques 20:15",
+      "text": "Et Jachaziel dit: Soyez attentifs, tout Juda et habitants de Jérusalem, et toi, roi Josaphat! Ainsi vous parle l'Eternel: Ne craignez point et ne vous effrayez point devant cette multitude nombreuse, car ce ne sera pas vous qui combattrez, ce sera Dieu.",
+      "book": "2 Chroniques"
+    },
+    "ezra-3-11": {
+      "reference": "Esdras 3:11",
+      "text": "Ils chantaient, célébrant et louant l'Eternel par ces paroles: Car il est bon, car sa miséricorde pour Israël dure à toujours! Et tout le peuple poussait de grands cris de joie en célébrant l'Eternel, parce qu'on posait les fondements de la maison de l'Eternel.",
+      "book": "Esdras"
+    },
+    "ezra-7-10": {
+      "reference": "Esdras 7:10",
+      "text": "Car Esdras avait appliqué son coeur à étudier et à mettre en pratique la loi de l'Eternel, et à enseigner au milieu d'Israël les lois et les ordonnances.",
+      "book": "Esdras"
+    },
+    "ezra-8-22": {
+      "reference": "Esdras 8:22",
+      "text": "J'aurais eu honte de demander au roi une escorte et des cavaliers pour nous protéger contre l'ennemi pendant la route, car nous avions dit au roi: La main de notre Dieu est pour leur bien sur tous ceux qui le cherchent, mais sa force et sa colère sont sur tous ceux qui l'abandonnent.",
+      "book": "Esdras"
+    },
+    "nehemiah-4-14": {
+      "reference": "Néhémie 4:14",
+      "text": "Je regardai, et m'étant levé, je dis aux grands, aux magistrats, et au reste du peuple: Ne les craignez pas! Souvenez-vous du Seigneur, grand et redoutable, et combattez pour vos frères, pour vos fils et vos filles, pour vos femmes et pour vos maisons!",
+      "book": "Néhémie"
+    },
+    "nehemiah-8-10": {
+      "reference": "Néhémie 8:10",
+      "text": "Ils leur dirent: Allez, mangez des viandes grasses et buvez des liqueurs douces, et envoyez des portions à ceux qui n'ont rien de préparé, car ce jour est consacré à notre Seigneur; ne vous affligez pas, car la joie de l'Eternel sera votre force.",
+      "book": "Néhémie"
+    },
+    "nehemiah-9-6": {
+      "reference": "Néhémie 9:6",
+      "text": "C'est toi, Eternel, toi seul, qui as fait les cieux, les cieux des cieux et toute leur armée, la terre et tout ce qui est sur elle, les mers et tout ce qu'elles renferment. Tu donnes la vie à toutes ces choses, et l'armée des cieux se prosterne devant toi.",
+      "book": "Néhémie"
+    },
+    "esther-4-14": {
+      "reference": "Esther 4:14",
+      "text": "car, si tu te tais maintenant, le secours et la délivrance surgiront d'autre part pour les Juifs, et toi et la maison de ton père vous périrez. Et qui sait si ce n'est pas pour un temps comme celui-ci que tu es parvenue à la royauté?",
+      "book": "Esther"
+    },
+    "esther-4-16": {
+      "reference": "Esther 4:16",
+      "text": "Va, rassemble tous les Juifs qui se trouvent à Suse, et jeûnez pour moi, sans manger ni boire pendant trois jours, ni la nuit ni le jour. Moi aussi, je jeûnerai de même avec mes servantes, puis j'entrerai chez le roi, malgré la loi; et si je dois périr, je périrai.",
+      "book": "Esther"
+    },
+    "esther-9-22": {
+      "reference": "Esther 9:22",
+      "text": "comme les jours où ils avaient obtenu du repos en se délivrant de leurs ennemis, de célébrer le mois où leur tristesse avait été changée en joie et leur désolation en jour de fête, et de faire de ces jours des jours de festin et de joie où l'on s'envoie des portions les uns aux autres et où l'on distribue des dons aux indigents.",
+      "book": "Esther"
+    },
+    "genesis-1-27": {
+      "reference": "Genèse 1:27",
+      "text": "Dieu créa l'homme à son image, il le créa à l'image de Dieu, il créa l'homme et la femme.",
+      "book": "Genèse"
+    },
+    "genesis-12-2": {
+      "reference": "Genèse 12:2",
+      "text": "Je ferai de toi une grande nation, et je te bénirai; je rendrai ton nom grand, et tu seras une source de bénédiction.",
+      "book": "Genèse"
+    },
+    "genesis-15-6": {
+      "reference": "Genèse 15:6",
+      "text": "Abram eut confiance en l'Eternel, qui le lui imputa à justice.",
+      "book": "Genèse"
+    },
+    "genesis-28-15": {
+      "reference": "Genèse 28:15",
+      "text": "Voici, je suis avec toi, je te garderai partout où tu iras, et je te ramènerai dans ce pays; car je ne t'abandonnerai point, que je n'aie exécuté ce que je te dis.",
+      "book": "Genèse"
+    },
+    "genesis-50-20": {
+      "reference": "Genèse 50:20",
+      "text": "Vous aviez médité de me faire du mal: Dieu l'a changé en bien, pour accomplir ce qui arrive aujourd'hui, pour sauver la vie à un peuple nombreux.",
+      "book": "Genèse"
+    },
+    "exodus-3-14": {
+      "reference": "Exode 3:14",
+      "text": "Dieu dit à Moïse: Je suis celui qui suis. Et il ajouta: C'est ainsi que tu répondras aux enfants d'Israël: Celui qui s'appelle \"je suis\" m'a envoyé vers vous.",
+      "book": "Exode"
+    },
+    "exodus-14-14": {
+      "reference": "Exode 14:14",
+      "text": "L'Eternel combattra pour vous; et vous, gardez le silence.",
+      "book": "Exode"
+    },
+    "exodus-20-3": {
+      "reference": "Exode 20:3",
+      "text": "Tu n'auras pas d'autres dieux devant ma face.",
+      "book": "Exode"
+    },
+    "exodus-20-12": {
+      "reference": "Exode 20:12",
+      "text": "¶ Honore ton père et ta mère, afin que tes jours se prolongent dans le pays que l'Eternel, ton Dieu, te donne.",
+      "book": "Exode"
+    },
+    "leviticus-19-2": {
+      "reference": "Lévitique 19:2",
+      "text": "Parle à toute l'assemblée des enfants d'Israël, et tu leur diras: Soyez saints, car je suis saint, moi, l'Eternel, votre Dieu.",
+      "book": "Lévitique"
+    },
+    "leviticus-19-18": {
+      "reference": "Lévitique 19:18",
+      "text": "Tu ne te vengeras point, et tu ne garderas point de rancune contre les enfants de ton peuple. Tu aimeras ton prochain comme toi-même. Je suis l'Eternel.",
+      "book": "Lévitique"
+    },
+    "leviticus-17-11": {
+      "reference": "Lévitique 17:11",
+      "text": "Car l'âme de la chair est dans le sang. Je vous l'ai donné sur l'autel, afin qu'il servît d'expiation pour vos âmes, car c'est par l'âme que le sang fait l'expiation.",
+      "book": "Lévitique"
+    },
+    "numbers-6-24": {
+      "reference": "Nombres 6:24",
+      "text": "Que l'Eternel te bénisse, et qu'il te garde!",
+      "book": "Nombres"
+    },
+    "numbers-14-18": {
+      "reference": "Nombres 14:18",
+      "text": "L'Eternel est lent à la colère et riche en bonté, il pardonne l'iniquité et la rébellion; mais il ne tient point le coupable pour innocent, et il punit l'iniquité des pères sur les enfants jusqu'à la troisième et la quatrième génération.",
+      "book": "Nombres"
+    },
+    "numbers-23-19": {
+      "reference": "Nombres 23:19",
+      "text": "Dieu n'est point un homme pour mentir, Ni fils d'un homme pour se repentir. Ce qu'il a dit, ne le fera-t-il pas? Ce qu'il a déclaré, ne l'exécutera-t il pas?",
+      "book": "Nombres"
+    },
+    "deuteronomy-6-4": {
+      "reference": "Deutéronome 6:4",
+      "text": "¶ Ecoute, Israël! l'Eternel, notre Dieu, est le seul Eternel.",
+      "book": "Deutéronome"
+    },
+    "deuteronomy-6-5": {
+      "reference": "Deutéronome 6:5",
+      "text": "Tu aimeras l'Eternel, ton Dieu, de tout ton coeur, de toute ton âme et de toute ta force.",
+      "book": "Deutéronome"
+    },
+    "deuteronomy-8-3": {
+      "reference": "Deutéronome 8:3",
+      "text": "Il t'a humilié, il t'a fait souffrir de la faim, et il t'a nourri de la manne, que tu ne connaissais pas et que n'avaient pas connue tes pères, afin de t'apprendre que l'homme ne vit pas de pain seulement, mais que l'homme vit de tout ce qui sort de la bouche de l'Eternel.",
+      "book": "Deutéronome"
+    },
+    "deuteronomy-31-6": {
+      "reference": "Deutéronome 31:6",
+      "text": "Fortifiez-vous et ayez du courage! Ne craignez point et ne soyez point effrayés devant eux; car l'Eternel, ton Dieu, marchera lui-même avec toi, il ne te délaissera point, il ne t'abandonnera point.",
+      "book": "Deutéronome"
+    },
+    "isaiah-7-14": {
+      "reference": "Ésaïe 7:14",
+      "text": "C'est pourquoi le Seigneur lui-même vous donnera un signe, Voici, la jeune fille deviendra enceinte, elle enfantera un fils, Et elle lui donnera le nom d'Emmanuel.",
+      "book": "Ésaïe"
+    },
+    "isaiah-9-6": {
+      "reference": "Ésaïe 9:6",
+      "text": "Car un enfant nous est né, un fils nous est donné, Et la domination reposera sur son épaule; On l'appellera Admirable, Conseiller, Dieu puissant, Père éternel, Prince de la paix.",
+      "book": "Ésaïe"
+    },
+    "isaiah-26-3": {
+      "reference": "Ésaïe 26:3",
+      "text": "A celui qui est ferme dans ses sentiments Tu assures la paix, la paix, Parce qu'il se confie en toi.",
+      "book": "Ésaïe"
+    },
+    "isaiah-40-8": {
+      "reference": "Ésaïe 40:8",
+      "text": "L'herbe sèche, la fleur tombe; Mais la parole de notre Dieu subsiste éternellement.",
+      "book": "Ésaïe"
+    },
+    "isaiah-53-5": {
+      "reference": "Ésaïe 53:5",
+      "text": "Mais il était blessé pour nos péchés, Brisé pour nos iniquités; Le châtiment qui nous donne la paix est tombé sur lui, Et c'est par ses meurtrissures que nous sommes guéris.",
+      "book": "Ésaïe"
+    },
+    "isaiah-53-6": {
+      "reference": "Ésaïe 53:6",
+      "text": "Nous étions tous errants comme des brebis, Chacun suivait sa propre voie; Et l'Eternel a fait retomber sur lui l'iniquité de nous tous.",
+      "book": "Ésaïe"
+    },
+    "isaiah-55-8": {
+      "reference": "Ésaïe 55:8",
+      "text": "Car mes pensées ne sont pas vos pensées, Et vos voies ne sont pas mes voies, Dit l'Eternel.",
+      "book": "Ésaïe"
+    },
+    "jeremiah-17-7": {
+      "reference": "Jérémie 17:7",
+      "text": "Béni soit l'homme qui se confie dans l'Eternel, Et dont l'Eternel est l'espérance!",
+      "book": "Jérémie"
+    },
+    "jeremiah-31-3": {
+      "reference": "Jérémie 31:3",
+      "text": "De loin l'Eternel se montre à moi: Je t'aime d'un amour éternel; C'est pourquoi je te conserve ma bonté.",
+      "book": "Jérémie"
+    },
+    "jeremiah-32-17": {
+      "reference": "Jérémie 32:17",
+      "text": "Ah! Seigneur Eternel, Voici, tu as fait les cieux et la terre Par ta grande puissance et par ton bras étendu: Rien n'est étonnant de ta part.",
+      "book": "Jérémie"
+    },
+    "jeremiah-33-3": {
+      "reference": "Jérémie 33:3",
+      "text": "Invoque-moi, et je te répondrai; Je t'annoncerai de grandes choses, des choses cachées, Que tu ne connais pas.",
+      "book": "Jérémie"
+    },
+    "lamentations-3-22": {
+      "reference": "Lamentations 3:22",
+      "text": "Les bontés de l'Eternel ne sont pas épuisées, Ses compassions ne sont pas à leur terme;",
+      "book": "Lamentations"
+    },
+    "lamentations-3-23": {
+      "reference": "Lamentations 3:23",
+      "text": "Elles se renouvellent chaque matin. Oh! que ta fidélité est grande!",
+      "book": "Lamentations"
+    },
+    "lamentations-3-25": {
+      "reference": "Lamentations 3:25",
+      "text": "L'Eternel a de la bonté pour qui espère en lui, Pour l'âme qui le cherche.",
+      "book": "Lamentations"
+    },
+    "ezekiel-18-32": {
+      "reference": "Ézéchiel 18:32",
+      "text": "Car je ne désire pas la mort de celui qui meurt, dit le Seigneur, l'Eternel. Convertissez-vous donc, et vivez.",
+      "book": "Ézéchiel"
+    },
+    "ezekiel-36-26": {
+      "reference": "Ézéchiel 36:26",
+      "text": "Je vous donnerai un coeur nouveau, et je mettrai en vous un esprit nouveau; j'ôterai de votre corps le coeur de pierre, et je vous donnerai un coeur de chair.",
+      "book": "Ézéchiel"
+    },
+    "ezekiel-37-5": {
+      "reference": "Ézéchiel 37:5",
+      "text": "Ainsi parle le Seigneur, l'Eternel, à ces os: Voici, je vais faire entrer en vous un esprit, et vous vivrez;",
+      "book": "Ézéchiel"
+    },
+    "daniel-2-20": {
+      "reference": "Daniel 2:20",
+      "text": "Daniel prit la parole et dit: Béni soit le nom de Dieu, d'éternité en éternité! A lui appartiennent la sagesse et la force.",
+      "book": "Daniel"
+    },
+    "daniel-3-17": {
+      "reference": "Daniel 3:17",
+      "text": "Voici, notre Dieu que nous servons peut nous délivrer de la fournaise ardente, et il nous délivrera de ta main, ô roi.",
+      "book": "Daniel"
+    },
+    "daniel-3-18": {
+      "reference": "Daniel 3:18",
+      "text": "Sinon, sache, ô roi, que nous ne servirons pas tes dieux, et que nous n'adorerons pas la statue d'or que tu as élevée.",
+      "book": "Daniel"
+    },
+    "daniel-6-26": {
+      "reference": "Daniel 6:26",
+      "text": "J'ordonne que, dans toute l'étendue de mon royaume, on ait de la crainte et de la frayeur pour le Dieu de Daniel. Car il est le Dieu vivant, et il subsiste éternellement; son royaume ne sera jamais détruit, et sa domination durera jusqu'à la fin.",
+      "book": "Daniel"
+    },
+    "hosea-6-3": {
+      "reference": "Osée 6:3",
+      "text": "Connaissons, cherchons à connaître l'Eternel; Sa venue est aussi certaine que celle de l'aurore. Il viendra pour nous comme la pluie, Comme la pluie du printemps qui arrose la terre.",
+      "book": "Osée"
+    },
+    "hosea-6-6": {
+      "reference": "Osée 6:6",
+      "text": "Car j'aime la piété et non les sacrifices, Et la connaissance de Dieu plus que les holocaustes.",
+      "book": "Osée"
+    },
+    "hosea-14-4": {
+      "reference": "Osée 14:4",
+      "text": "¶ Je réparerai leur infidélité, J'aurai pour eux un amour sincère; Car ma colère s'est détournée d'eux.",
+      "book": "Osée"
+    },
+    "joel-2-13": {
+      "reference": "Joël 2:13",
+      "text": "Déchirez vos coeurs et non vos vêtements, Et revenez à l'Eternel, votre Dieu; Car il est compatissant et miséricordieux, Lent à la colère et riche en bonté, Et il se repent des maux qu'il envoie.",
+      "book": "Joël"
+    },
+    "joel-2-28": {
+      "reference": "Joël 2:28",
+      "text": "¶ Après cela, je répandrai mon esprit sur toute chair; Vos fils et vos filles prophétiseront, Vos vieillards auront des songes, Et vos jeunes gens des visions.",
+      "book": "Joël"
+    },
+    "joel-2-32": {
+      "reference": "Joël 2:32",
+      "text": "Alors quiconque invoquera le nom de l'Eternel sera sauvé; Le salut sera sur la montagne de Sion et à Jérusalem, Comme a dit l'Eternel, Et parmi les réchappés que l'Eternel appellera.",
+      "book": "Joël"
+    },
+    "amos-3-2": {
+      "reference": "Amos 3:2",
+      "text": "Je vous ai choisis, vous seuls parmi toutes les familles de la terre; C'est pourquoi je vous châtierai pour toutes vos iniquités.",
+      "book": "Amos"
+    },
+    "amos-5-4": {
+      "reference": "Amos 5:4",
+      "text": "¶ Car ainsi parle l'Eternel à la maison d'Israël: Cherchez-moi, et vous vivrez!",
+      "book": "Amos"
+    },
+    "amos-5-24": {
+      "reference": "Amos 5:24",
+      "text": "Mais que la droiture soit comme un courant d'eau, Et la justice comme un torrent qui jamais ne tarit.",
+      "book": "Amos"
+    },
+    "obadiah-1-15": {
+      "reference": "Abdias 1:15",
+      "text": "Car le jour de l'Eternel est proche, pour toutes les nations; Il te sera fait comme tu as fait, Tes oeuvres retomberont sur ta tête.",
+      "book": "Abdias"
+    },
+    "obadiah-1-17": {
+      "reference": "Abdias 1:17",
+      "text": "¶ Mais le salut sera sur la montagne de Sion, elle sera sainte, Et la maison de Jacob reprendra ses possessions.",
+      "book": "Abdias"
+    },
+    "jonah-2-2": {
+      "reference": "Jonas 2:2",
+      "text": "Il dit: Dans ma détresse, j'ai invoqué l'Eternel, Et il m'a exaucé; Du sein du séjour des morts j'ai crié, Et tu as entendu ma voix.",
+      "book": "Jonas"
+    },
+    "jonah-2-9": {
+      "reference": "Jonas 2:9",
+      "text": "Pour moi, je t'offrirai des sacrifices avec un cri d'actions de grâces, J'accomplirai les voeux que j'ai faits: Le salut vient de l'Eternel.",
+      "book": "Jonas"
+    },
+    "jonah-4-2": {
+      "reference": "Jonas 4:2",
+      "text": "Il implora l'Eternel, et il dit: Ah! Eternel, n'est-ce pas ce que je disais quand j'étais encore dans mon pays? C'est ce que je voulais prévenir en fuyant à Tarsis. Car je savais que tu es un Dieu compatissant et miséricordieux, lent à la colère et riche en bonté, et qui te repens du mal.",
+      "book": "Jonas"
+    },
+    "micah-5-2": {
+      "reference": "Michée 5:2",
+      "text": "Et toi, Bethléhem Ephrata, Petite entre les milliers de Juda, De toi sortira pour moi Celui qui dominera sur Israël, Et dont l'origine remonte aux temps anciens, Aux jours de l'éternité.",
+      "book": "Michée"
+    },
+    "micah-7-7": {
+      "reference": "Michée 7:7",
+      "text": "¶ Pour moi, je regarderai vers l'Eternel, Je mettrai mon espérance dans le Dieu de mon salut; Mon Dieu m'exaucera.",
+      "book": "Michée"
+    },
+    "micah-7-18": {
+      "reference": "Michée 7:18",
+      "text": "Quel Dieu est semblable à toi, Qui pardonnes l'iniquité, qui oublies les péchés Du reste de ton héritage? Il ne garde pas sa colère à toujours, Car il prend plaisir à la miséricorde.",
+      "book": "Michée"
+    },
+    "nahum-1-3": {
+      "reference": "Nahum 1:3",
+      "text": "L'Eternel est lent à la colère, il est grand par sa force; Il ne laisse pas impuni. L'Eternel marche dans la tempête, dans le tourbillon; Les nuées sont la poussière de ses pieds.",
+      "book": "Nahum"
+    },
+    "nahum-1-7": {
+      "reference": "Nahum 1:7",
+      "text": "L'Eternel est bon, Il est un refuge au jour de la détresse; Il connaît ceux qui se confient en lui.",
+      "book": "Nahum"
+    },
+    "habakkuk-2-4": {
+      "reference": "Habacuc 2:4",
+      "text": "Voici, son âme s'est enflée, elle n'est pas droite en lui; Mais le juste vivra par sa foi.",
+      "book": "Habacuc"
+    },
+    "habakkuk-2-14": {
+      "reference": "Habacuc 2:14",
+      "text": "Car la terre sera remplie de la connaissance de la gloire de l'Eternel, Comme le fond de la mer par les eaux qui le couvrent.",
+      "book": "Habacuc"
+    },
+    "habakkuk-3-18": {
+      "reference": "Habacuc 3:18",
+      "text": "Toutefois, je veux me réjouir en l'Eternel, Je veux me réjouir dans le Dieu de mon salut.",
+      "book": "Habacuc"
+    },
+    "zephaniah-3-17": {
+      "reference": "Sophonie 3:17",
+      "text": "L'Eternel, ton Dieu, est au milieu de toi, comme un héros qui sauve; Il fera de toi sa plus grande joie; Il gardera le silence dans son amour; Il aura pour toi des transports d'allégresse.",
+      "book": "Sophonie"
+    },
+    "zephaniah-3-9": {
+      "reference": "Sophonie 3:9",
+      "text": "Alors je donnerai aux peuples des lèvres pures, Afin qu'ils invoquent tous le nom de l'Eternel, Pour le servir d'un commun accord.",
+      "book": "Sophonie"
+    },
+    "zephaniah-3-14": {
+      "reference": "Sophonie 3:14",
+      "text": "¶ Pousse des cris de joie, fille de Sion! Pousse des cris d'allégresse, Israël! Réjouis-toi et triomphe de tout ton coeur, fille de Jérusalem!",
+      "book": "Sophonie"
+    },
+    "haggai-1-5": {
+      "reference": "Aggée 1:5",
+      "text": "Ainsi parle maintenant l'Eternel des armées: Considérez attentivement vos voies!",
+      "book": "Aggée"
+    },
+    "haggai-2-4": {
+      "reference": "Aggée 2:4",
+      "text": "Maintenant fortifie-toi, Zorobabel! dit l'Eternel. Fortifie-toi, Josué, fils de Jotsadak, souverain sacrificateur! Fortifie-toi, peuple entier du pays! dit l'Eternel. Et travaillez! Car je suis avec vous, Dit l'Eternel des armées.",
+      "book": "Aggée"
+    },
+    "zechariah-1-3": {
+      "reference": "Zacharie 1:3",
+      "text": "Dis-leur donc: Ainsi parle l'Eternel des armées: Revenez à moi, dit l'Eternel des armées, et je reviendrai à vous, dit l'Eternel des armées.",
+      "book": "Zacharie"
+    },
+    "zechariah-4-6": {
+      "reference": "Zacharie 4:6",
+      "text": "Alors il reprit et me dit: C'est ici la parole que l'Eternel adresse à Zorobabel: Ce n'est ni par la puissance ni par la force, mais c'est par mon esprit, dit l'Eternel des armées.",
+      "book": "Zacharie"
+    },
+    "zechariah-9-9": {
+      "reference": "Zacharie 9:9",
+      "text": "¶ Sois transportée d'allégresse, fille de Sion! Pousse des cris de joie, fille de Jérusalem! Voici, ton roi vient à toi; Il est juste et victorieux, Il est humble et monté sur un âne, Sur un âne, le petit d'une ânesse.",
+      "book": "Zacharie"
+    },
+    "malachi-3-6": {
+      "reference": "Malachie 3:6",
+      "text": "Car je suis l'Eternel, je ne change pas; Et vous, enfants de Jacob, vous n'avez pas été consumés.",
+      "book": "Malachie"
+    },
+    "malachi-3-10": {
+      "reference": "Malachie 3:10",
+      "text": "Apportez à la maison du trésor toutes les dîmes, Afin qu'il y ait de la nourriture dans ma maison; Mettez-moi de la sorte à l'épreuve, Dit l'Eternel des armées. Et vous verrez si je n'ouvre pas pour vous les écluses des cieux, Si je ne répands pas sur vous la bénédiction en abondance.",
+      "book": "Malachie"
+    },
+    "malachi-4-2": {
+      "reference": "Malachie 4:2",
+      "text": "Mais pour vous qui craignez mon nom, se lèvera Le soleil de la justice, Et la guérison sera sous ses ailes; Vous sortirez, et vous sauterez comme les veaux d'une étable,",
+      "book": "Malachie"
+    },
+    "romans-1-16": {
+      "reference": "Romains 1:16",
+      "text": "¶ Car je n'ai point honte de l'Evangile: c'est une puissance de Dieu pour le salut de quiconque croit, du Juif premièrement, puis du Grec,",
+      "book": "Romains"
+    },
+    "romans-5-1": {
+      "reference": "Romains 5:1",
+      "text": "¶ Etant donc justifiés par la foi, nous avons la paix avec Dieu par notre Seigneur Jésus-Christ,",
+      "book": "Romains"
+    },
+    "romans-8-1": {
+      "reference": "Romains 8:1",
+      "text": "¶ Il n'y a donc maintenant aucune condamnation pour ceux qui sont en Jésus-Christ.",
+      "book": "Romains"
+    },
+    "romans-8-39": {
+      "reference": "Romains 8:39",
+      "text": "ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l'amour de Dieu manifesté en Jésus-Christ notre Seigneur.",
+      "book": "Romains"
+    },
+    "romans-10-9": {
+      "reference": "Romains 10:9",
+      "text": "Si tu confesses de ta bouche le Seigneur Jésus, et si tu crois dans ton coeur que Dieu l'a ressuscité des morts, tu seras sauvé.",
+      "book": "Romains"
+    },
+    "romans-10-13": {
+      "reference": "Romains 10:13",
+      "text": "Car quiconque invoquera le nom du Seigneur sera sauvé.",
+      "book": "Romains"
+    },
+    "romans-12-1": {
+      "reference": "Romains 12:1",
+      "text": "¶ Je vous exhorte donc, frères, par les compassions de Dieu, à offrir vos corps comme un sacrifice vivant, saint, agréable à Dieu, ce qui sera de votre part un culte raisonnable.",
+      "book": "Romains"
+    },
+    "romans-12-2": {
+      "reference": "Romains 12:2",
+      "text": "Ne vous conformez pas au siècle présent, mais soyez transformés par le renouvellement de l'intelligence, afin que vous discerniez quelle est la volonté de Dieu, ce qui est bon, agréable et parfait.",
+      "book": "Romains"
+    },
+    "1-corinthians-1-18": {
+      "reference": "1 Corinthiens 1:18",
+      "text": "Car la prédication de la croix est une folie pour ceux qui périssent; mais pour nous qui sommes sauvés, elle est une puissance de Dieu.",
+      "book": "1 Corinthiens"
+    },
+    "1-corinthians-6-19": {
+      "reference": "1 Corinthiens 6:19",
+      "text": "Ne savez-vous pas que votre corps est le temple du Saint-Esprit qui est en vous, que vous avez reçu de Dieu, et que vous ne vous appartenez point à vous-mêmes?",
+      "book": "1 Corinthiens"
+    },
+    "1-corinthians-10-13": {
+      "reference": "1 Corinthiens 10:13",
+      "text": "Aucune tentation ne vous est survenue qui n'ait été humaine, et Dieu, qui est fidèle, ne permettra pas que vous soyez tentés au delà de vos forces; mais avec la tentation il préparera aussi le moyen d'en sortir, afin que vous puissiez la supporter.",
+      "book": "1 Corinthiens"
+    },
+    "1-corinthians-13-13": {
+      "reference": "1 Corinthiens 13:13",
+      "text": "Maintenant donc ces trois choses demeurent: la foi, l'espérance, la charité; mais la plus grande de ces choses, c'est la charité.",
+      "book": "1 Corinthiens"
+    },
+    "1-corinthians-15-3": {
+      "reference": "1 Corinthiens 15:3",
+      "text": "Je vous ai enseigné avant tout, comme je l'avais aussi reçu, que Christ est mort pour nos péchés, selon les Ecritures;",
+      "book": "1 Corinthiens"
+    },
+    "1-corinthians-15-22": {
+      "reference": "1 Corinthiens 15:22",
+      "text": "Et comme tous meurent en Adam, de même aussi tous revivront en Christ,",
+      "book": "1 Corinthiens"
+    },
+    "2-corinthians-1-3": {
+      "reference": "2 Corinthiens 1:3",
+      "text": "¶ Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, le Père des miséricordes et le Dieu de toute consolation,",
+      "book": "2 Corinthiens"
+    },
+    "2-corinthians-5-21": {
+      "reference": "2 Corinthiens 5:21",
+      "text": "Celui qui n'a point connu le péché, il l'a fait devenir péché pour nous, afin que nous devenions en lui justice de Dieu.",
+      "book": "2 Corinthiens"
+    },
+    "2-corinthians-12-9": {
+      "reference": "2 Corinthiens 12:9",
+      "text": "et il m'a dit: Ma grâce te suffit, car ma puissance s'accomplit dans la faiblesse. Je me glorifierai donc bien plus volontiers de mes faiblesses, afin que la puissance de Christ repose sur moi.",
+      "book": "2 Corinthiens"
+    },
+    "galatians-2-20": {
+      "reference": "Galates 2:20",
+      "text": "J'ai été crucifié avec Christ; et si je vis, ce n'est plus moi qui vis, c'est Christ qui vit en moi; si je vis maintenant dans la chair, je vis dans la foi au Fils de Dieu, qui m'a aimé et qui s'est livré lui-même pour moi.",
+      "book": "Galates"
+    },
+    "galatians-3-26": {
+      "reference": "Galates 3:26",
+      "text": "Car vous êtes tous fils de Dieu par la foi en Jésus-Christ;",
+      "book": "Galates"
+    },
+    "galatians-5-1": {
+      "reference": "Galates 5:1",
+      "text": "¶ C'est pour la liberté que Christ nous a affranchis. Demeurez donc fermes, et ne vous laissez pas mettre de nouveau sous le joug de la servitude.",
+      "book": "Galates"
+    },
+    "galatians-5-22": {
+      "reference": "Galates 5:22",
+      "text": "Mais le fruit de l'Esprit, c'est l'amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité,",
+      "book": "Galates"
+    },
+    "galatians-6-9": {
+      "reference": "Galates 6:9",
+      "text": "Ne nous lassons pas de faire le bien; car nous moissonnerons au temps convenable, si nous ne nous relâchons pas.",
+      "book": "Galates"
+    },
+    "ephesians-1-7": {
+      "reference": "Éphésiens 1:7",
+      "text": "En lui nous avons la rédemption par son sang, la rémission des péchés, selon la richesse de sa grâce,",
+      "book": "Éphésiens"
+    },
+    "ephesians-2-10": {
+      "reference": "Éphésiens 2:10",
+      "text": "Car nous sommes son ouvrage, ayant été créés en Jésus-Christ pour de bonnes oeuvres, que Dieu a préparées d'avance, afin que nous les pratiquions.",
+      "book": "Éphésiens"
+    },
+    "ephesians-4-32": {
+      "reference": "Éphésiens 4:32",
+      "text": "Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ.",
+      "book": "Éphésiens"
+    },
+    "ephesians-6-10": {
+      "reference": "Éphésiens 6:10",
+      "text": "¶ Au reste, fortifiez-vous dans le Seigneur, et par sa force toute-puissante.",
+      "book": "Éphésiens"
+    },
+    "philippians-1-6": {
+      "reference": "Philippiens 1:6",
+      "text": "Je suis persuadé que celui qui a commencé en vous cette bonne oeuvre la rendra parfaite pour le jour de Jésus-Christ.",
+      "book": "Philippiens"
+    },
+    "philippians-2-10": {
+      "reference": "Philippiens 2:10",
+      "text": "afin qu'au nom de Jésus tout genou fléchisse dans les cieux, sur la terre et sous la terre,",
+      "book": "Philippiens"
+    },
+    "philippians-4-6": {
+      "reference": "Philippiens 4:6",
+      "text": "Ne vous inquiétez de rien; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces.",
+      "book": "Philippiens"
+    },
+    "philippians-4-7": {
+      "reference": "Philippiens 4:7",
+      "text": "Et la paix de Dieu, qui surpasse toute intelligence, gardera vos coeurs et vos pensées en Jésus-Christ.",
+      "book": "Philippiens"
+    },
+    "philippians-4-19": {
+      "reference": "Philippiens 4:19",
+      "text": "Et mon Dieu pourvoira à tous vos besoins selon sa richesse, avec gloire, en Jésus-Christ.",
+      "book": "Philippiens"
+    },
+    "colossians-1-16": {
+      "reference": "Colossiens 1:16",
+      "text": "Car en lui ont été créées toutes les choses qui sont dans les cieux et sur la terre, les visibles et les invisibles, trônes, dignités, dominations, autorités. Tout a été créé par lui et pour lui.",
+      "book": "Colossiens"
+    },
+    "colossians-3-2": {
+      "reference": "Colossiens 3:2",
+      "text": "Affectionnez-vous aux choses d'en haut, et non à celles qui sont sur la terre.",
+      "book": "Colossiens"
+    },
+    "colossians-3-23": {
+      "reference": "Colossiens 3:23",
+      "text": "Tout ce que vous faites, faites-le de bon coeur, comme pour le Seigneur et non pour des hommes,",
+      "book": "Colossiens"
+    },
+    "1-thessalonians-4-16": {
+      "reference": "1 Thessaloniciens 4:16",
+      "text": "Car le Seigneur lui-même, à un signal donné, à la voix d'un archange, et au son de la trompette de Dieu, descendra du ciel, et les morts en Christ ressusciteront premièrement.",
+      "book": "1 Thessaloniciens"
+    },
+    "1-thessalonians-5-16": {
+      "reference": "1 Thessaloniciens 5:16",
+      "text": "¶ Soyez toujours joyeux.",
+      "book": "1 Thessaloniciens"
+    },
+    "1-thessalonians-5-17": {
+      "reference": "1 Thessaloniciens 5:17",
+      "text": "Priez sans cesse.",
+      "book": "1 Thessaloniciens"
+    },
+    "1-thessalonians-5-18": {
+      "reference": "1 Thessaloniciens 5:18",
+      "text": "Rendez grâces en toutes choses, car c'est à votre égard la volonté de Dieu en Jésus-Christ.",
+      "book": "1 Thessaloniciens"
+    },
+    "2-thessalonians-3-3": {
+      "reference": "2 Thessaloniciens 3:3",
+      "text": "Le Seigneur est fidèle, il vous affermira et vous préservera du malin.",
+      "book": "2 Thessaloniciens"
+    },
+    "2-thessalonians-3-13": {
+      "reference": "2 Thessaloniciens 3:13",
+      "text": "Pour vous, frères, ne vous lassez pas de faire le bien.",
+      "book": "2 Thessaloniciens"
+    },
+    "2-thessalonians-2-16": {
+      "reference": "2 Thessaloniciens 2:16",
+      "text": "¶ Que notre Seigneur Jésus-Christ lui-même, et Dieu notre Père, qui nous a aimés, et qui nous a donné par sa grâce une consolation éternelle et une bonne espérance,",
+      "book": "2 Thessaloniciens"
+    },
+    "1-timothy-1-15": {
+      "reference": "1 Timothée 1:15",
+      "text": "C'est une parole certaine et entièrement digne d'être reçue, que Jésus-Christ est venu dans le monde pour sauver les pécheurs, dont je suis le premier.",
+      "book": "1 Timothée"
+    },
+    "1-timothy-2-5": {
+      "reference": "1 Timothée 2:5",
+      "text": "Car il y a un seul Dieu, et aussi un seul médiateur entre Dieu et les hommes, Jésus-Christ homme,",
+      "book": "1 Timothée"
+    },
+    "1-timothy-4-12": {
+      "reference": "1 Timothée 4:12",
+      "text": "Que personne ne méprise ta jeunesse; mais sois un modèle pour les fidèles, en parole, en conduite, en charité, en foi, en pureté.",
+      "book": "1 Timothée"
+    },
+    "2-timothy-1-7": {
+      "reference": "2 Timothée 1:7",
+      "text": "Car ce n'est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d'amour et de sagesse.",
+      "book": "2 Timothée"
+    },
+    "2-timothy-2-15": {
+      "reference": "2 Timothée 2:15",
+      "text": "Efforce-toi de te présenter devant Dieu comme un homme éprouvé, un ouvrier qui n'a point à rougir, qui dispense droitement la parole de la vérité.",
+      "book": "2 Timothée"
+    },
+    "2-timothy-4-7": {
+      "reference": "2 Timothée 4:7",
+      "text": "J'ai combattu le bon combat, j'ai achevé la course, j'ai gardé la foi.",
+      "book": "2 Timothée"
+    },
+    "titus-2-11": {
+      "reference": "Tite 2:11",
+      "text": "¶ Car la grâce de Dieu, source de salut pour tous les hommes, a été manifestée.",
+      "book": "Tite"
+    },
+    "titus-2-13": {
+      "reference": "Tite 2:13",
+      "text": "en attendant la bienheureuse espérance, et la manifestation de la gloire du grand Dieu et de notre Sauveur Jésus-Christ,",
+      "book": "Tite"
+    },
+    "titus-3-5": {
+      "reference": "Tite 3:5",
+      "text": "il nous a sauvés, non à cause des oeuvres de justice que nous aurions faites, mais selon sa miséricorde, par le baptême de la régénération et le renouvellement du Saint-Esprit,",
+      "book": "Tite"
+    },
+    "philemon-1-4": {
+      "reference": "Philémon 1:4",
+      "text": "Je rends continuellement grâces à mon Dieu, faisant mention de toi dans mes prières,",
+      "book": "Philémon"
+    },
+    "philemon-1-6": {
+      "reference": "Philémon 1:6",
+      "text": "Je lui demande que ta participation à la foi soit efficace pour la cause de Christ, en faisant reconnaître en nous toute espèce de bien.",
+      "book": "Philémon"
+    },
+    "revelation-1-7": {
+      "reference": "Apocalypse 1:7",
+      "text": "Voici, il vient avec les nuées. Et tout oeil le verra, même ceux qui l'ont percé; et toutes les tribus de la terre se lamenteront à cause de lui. Oui. Amen!",
+      "book": "Apocalypse"
+    },
+    "revelation-1-8": {
+      "reference": "Apocalypse 1:8",
+      "text": "Je suis l'alpha et l'oméga, dit le Seigneur Dieu, celui qui est, qui était, et qui vient, le Tout-Puissant.",
+      "book": "Apocalypse"
+    },
+    "revelation-3-20": {
+      "reference": "Apocalypse 3:20",
+      "text": "Voici, je me tiens à la porte, et je frappe. Si quelqu'un entend ma voix et ouvre la porte, j'entrerai chez lui, je souperai avec lui, et lui avec moi.",
+      "book": "Apocalypse"
+    },
+    "revelation-4-11": {
+      "reference": "Apocalypse 4:11",
+      "text": "Tu es digne, notre Seigneur et notre Dieu, de recevoir la gloire et l'honneur et la puissance; car tu as créé toutes choses, et c'est par ta volonté qu'elles existent et qu'elles ont été créées.",
+      "book": "Apocalypse"
+    },
+    "revelation-21-4": {
+      "reference": "Apocalypse 21:4",
+      "text": "Il essuiera toute larme de leurs yeux, et la mort ne sera plus, et il n'y aura plus ni deuil, ni cri, ni douleur, car les premières choses ont disparu.",
+      "book": "Apocalypse"
+    },
+    "revelation-22-13": {
+      "reference": "Apocalypse 22:13",
+      "text": "Je suis l'alpha et l'oméga, le premier et le dernier, le commencement et la fin.",
+      "book": "Apocalypse"
+    },
+    "revelation-22-20": {
+      "reference": "Apocalypse 22:20",
+      "text": "¶ Celui qui atteste ces choses dit: Oui, je viens bientôt. Amen! Viens, Seigneur Jésus!",
+      "book": "Apocalypse"
+    },
+    "job-1-21": {
+      "reference": "Job 1:21",
+      "text": "et dit: Je suis sorti nu du sein de ma mère, et nu je retournerai dans le sein de la terre. L'Eternel a donné, et l'Eternel a ôté; que le nom de l'Eternel soit béni!",
+      "book": "Job"
+    },
+    "job-19-25": {
+      "reference": "Job 19:25",
+      "text": "Mais je sais que mon rédempteur est vivant, Et qu'il se lèvera le dernier sur la terre.",
+      "book": "Job"
+    },
+    "job-23-10": {
+      "reference": "Job 23:10",
+      "text": "Il sait néanmoins quelle voie j'ai suivie; Et, s'il m'éprouvait, je sortirais pur comme l'or.",
+      "book": "Job"
+    },
+    "job-42-2": {
+      "reference": "Job 42:2",
+      "text": "Je reconnais que tu peux tout, Et que rien ne s'oppose à tes pensées.",
+      "book": "Job"
+    },
+    "psalm-1-2": {
+      "reference": "Psaume 1:2",
+      "text": "Mais qui trouve son plaisir dans la loi de l'Eternel, Et qui la médite jour et nuit!",
+      "book": "Psaume"
+    },
+    "psalm-19-1": {
+      "reference": "Psaume 19:1",
+      "text": "¶ Au chef des chantres. Psaume de David. Les cieux racontent la gloire de Dieu, Et l'étendue manifeste l'oeuvre de ses mains.",
+      "book": "Psaume"
+    },
+    "psalm-27-1": {
+      "reference": "Psaume 27:1",
+      "text": "¶ De David. L'Eternel est ma lumière et mon salut: De qui aurais-je crainte? L'Eternel est le soutien de ma vie: De qui aurais-je peur?",
+      "book": "Psaume"
+    },
+    "psalm-34-8": {
+      "reference": "Psaume 34:8",
+      "text": "Sentez et voyez combien l'Eternel est bon! Heureux l'homme qui cherche en lui son refuge!",
+      "book": "Psaume"
+    },
+    "psalm-37-4": {
+      "reference": "Psaume 37:4",
+      "text": "Fais de l'Eternel tes délices, Et il te donnera ce que ton coeur désire.",
+      "book": "Psaume"
+    },
+    "psalm-51-10": {
+      "reference": "Psaume 51:10",
+      "text": "O Dieu! crée en moi un coeur pur, Renouvelle en moi un esprit bien disposé.",
+      "book": "Psaume"
+    },
+    "psalm-103-12": {
+      "reference": "Psaume 103:12",
+      "text": "Autant l'orient est éloigné de l'occident, Autant il éloigne de nous nos transgressions.",
+      "book": "Psaume"
+    },
+    "psalm-121-1": {
+      "reference": "Psaume 121:1",
+      "text": "¶ Cantique des degrés. Je lève mes yeux vers les montagnes... D'où me viendra le secours?",
+      "book": "Psaume"
+    },
+    "psalm-121-2": {
+      "reference": "Psaume 121:2",
+      "text": "Le secours me vient de l'Eternel, Qui a fait les cieux et la terre.",
+      "book": "Psaume"
+    },
+    "psalm-139-14": {
+      "reference": "Psaume 139:14",
+      "text": "Je te loue de ce que je suis une créature si merveilleuse. Tes oeuvres sont admirables, Et mon âme le reconnaît bien.",
+      "book": "Psaume"
+    },
+    "proverbs-1-7": {
+      "reference": "Proverbes 1:7",
+      "text": "¶ La crainte de l'Eternel est le commencement de la science; Les insensés méprisent la sagesse et l'instruction.",
+      "book": "Proverbes"
+    },
+    "proverbs-4-23": {
+      "reference": "Proverbes 4:23",
+      "text": "Garde ton coeur plus que toute autre chose, Car de lui viennent les sources de la vie.",
+      "book": "Proverbes"
+    },
+    "proverbs-9-10": {
+      "reference": "Proverbes 9:10",
+      "text": "Le commencement de la sagesse, c'est la crainte de l'Eternel; Et la science des saints, c'est l'intelligence.",
+      "book": "Proverbes"
+    },
+    "proverbs-16-3": {
+      "reference": "Proverbes 16:3",
+      "text": "¶ Recommande à l'Eternel tes oeuvres, Et tes projets réussiront.",
+      "book": "Proverbes"
+    },
+    "proverbs-18-10": {
+      "reference": "Proverbes 18:10",
+      "text": "¶ Le nom de l'Eternel est une tour forte; Le juste s'y réfugie, et se trouve en sûreté.",
+      "book": "Proverbes"
+    },
+    "ecclesiastes-3-1": {
+      "reference": "Ecclésiaste 3:1",
+      "text": "¶ Il y a un temps pour tout, un temps pour toute chose sous les cieux:",
+      "book": "Ecclésiaste"
+    },
+    "ecclesiastes-3-11": {
+      "reference": "Ecclésiaste 3:11",
+      "text": "¶ Il fait toute chose bonne en son temps; même il a mis dans leur coeur la pensée de l'éternité, bien que l'homme ne puisse pas saisir l'oeuvre que Dieu fait, du commencement jusqu'à la fin.",
+      "book": "Ecclésiaste"
+    },
+    "ecclesiastes-12-13": {
+      "reference": "Ecclésiaste 12:13",
+      "text": "¶ Ecoutons la fin du discours: Crains Dieu et observe ses commandements. C'est là ce que doit faire tout homme.",
+      "book": "Ecclésiaste"
+    },
+    "song-of-solomon-2-1": {
+      "reference": "Cantique 2:1",
+      "text": "¶ Je suis un narcisse de Saron, Un lis des vallées. -",
+      "book": "Cantique"
+    },
+    "song-of-solomon-2-4": {
+      "reference": "Cantique 2:4",
+      "text": "Il m'a fait entrer dans la maison du vin; Et la bannière qu'il déploie sur moi, c'est l'amour.",
+      "book": "Cantique"
+    },
+    "song-of-solomon-8-7": {
+      "reference": "Cantique 8:7",
+      "text": "Les grandes eaux ne peuvent éteindre l'amour, Et les fleuves ne le submergeraient pas; Quand un homme offrirait tous les biens de sa maison contre l'amour, Il ne s'attirerait que le mépris.",
+      "book": "Cantique"
+    },
+    "charter-prayer-9": {
+      "reference": "Matthieu 6:9",
+      "text": "¶ Voici donc comment vous devez prier: Notre Père qui es aux cieux! Que ton nom soit sanctifié;",
+      "book": "Matthieu"
+    },
+    "charter-prayer-10": {
+      "reference": "Matthieu 6:10",
+      "text": "que ton règne vienne; que ta volonté soit faite sur la terre comme au ciel.",
+      "book": "Matthieu"
+    },
+    "charter-prayer-11": {
+      "reference": "Matthieu 6:11",
+      "text": "Donne-nous aujourd'hui notre pain quotidien;",
+      "book": "Matthieu"
+    },
+    "charter-prayer-12": {
+      "reference": "Matthieu 6:12",
+      "text": "pardonne-nous nos offenses, comme nous aussi nous pardonnons à ceux qui nous ont offensés;",
+      "book": "Matthieu"
+    },
+    "charter-prayer-13": {
+      "reference": "Matthieu 6:13",
+      "text": "ne nous induis pas en tentation, mais délivre-nous du malin. Car c'est à toi qu'appartiennent, dans tous les siècles, le règne, la puissance et la gloire. Amen!",
+      "book": "Matthieu"
+    },
+    "charter-prayer-portion": {
+      "reference": "Matthieu 6:9-13",
+      "text": "¶ Voici donc comment vous devez prier: Notre Père qui es aux cieux! Que ton nom soit sanctifié; que ton règne vienne; que ta volonté soit faite sur la terre comme au ciel. Donne-nous aujourd'hui notre pain quotidien; pardonne-nous nos offenses, comme nous aussi nous pardonnons à ceux qui nous ont offensés; ne nous induis pas en tentation, mais délivre-nous du malin. Car c'est à toi qu'appartiennent, dans tous les siècles, le règne, la puissance et la gloire. Amen!",
+      "book": "Matthieu"
+    },
+    "charter-command-2": {
+      "reference": "Exode 20:2",
+      "text": "Je suis l'Eternel, ton Dieu, qui t'ai fait sortir du pays d'Egypte, de la maison de servitude.",
+      "book": "Exode"
+    },
+    "charter-command-3": {
+      "reference": "Exode 20:3",
+      "text": "Tu n'auras pas d'autres dieux devant ma face.",
+      "book": "Exode"
+    },
+    "charter-command-4": {
+      "reference": "Exode 20:4",
+      "text": "Tu ne te feras point d'image taillée, ni de représentation quelconque des choses qui sont en haut dans les cieux, qui sont en bas sur la terre, et qui sont dans les eaux plus bas que la terre.",
+      "book": "Exode"
+    },
+    "charter-command-5": {
+      "reference": "Exode 20:5",
+      "text": "Tu ne te prosterneras point devant elles, et tu ne les serviras point; car moi, l'Eternel, ton Dieu, je suis un Dieu jaloux, qui punis l'iniquité des pères sur les enfants jusqu'à la troisième et la quatrième génération de ceux qui me haïssent,",
+      "book": "Exode"
+    },
+    "charter-command-6": {
+      "reference": "Exode 20:6",
+      "text": "et qui fais miséricorde jusqu'en mille générations à ceux qui m'aiment et qui gardent mes commandements.",
+      "book": "Exode"
+    },
+    "charter-command-7": {
+      "reference": "Exode 20:7",
+      "text": "Tu ne prendras point le nom de l'Eternel, ton Dieu, en vain; car l'Eternel ne laissera point impuni celui qui prendra son nom en vain.",
+      "book": "Exode"
+    },
+    "charter-command-8": {
+      "reference": "Exode 20:8",
+      "text": "Souviens-toi du jour du repos, pour le sanctifier.",
+      "book": "Exode"
+    },
+    "charter-command-9": {
+      "reference": "Exode 20:9",
+      "text": "Tu travailleras six jours, et tu feras tout ton ouvrage.",
+      "book": "Exode"
+    },
+    "charter-command-10": {
+      "reference": "Exode 20:10",
+      "text": "Mais le septième jour est le jour du repos de l'Eternel, ton Dieu: tu ne feras aucun ouvrage, ni toi, ni ton fils, ni ta fille, ni ton serviteur, ni ta servante, ni ton bétail, ni l'étranger qui est dans tes portes.",
+      "book": "Exode"
+    },
+    "charter-command-11": {
+      "reference": "Exode 20:11",
+      "text": "Car en six jours l'Eternel a fait les cieux, la terre et la mer, et tout ce qui y est contenu, et il s'est reposé le septième jour: c'est pourquoi l'Eternel a béni le jour du repos et l'a sanctifié.",
+      "book": "Exode"
+    },
+    "charter-command-12": {
+      "reference": "Exode 20:12",
+      "text": "¶ Honore ton père et ta mère, afin que tes jours se prolongent dans le pays que l'Eternel, ton Dieu, te donne.",
+      "book": "Exode"
+    },
+    "charter-command-13": {
+      "reference": "Exode 20:13",
+      "text": "Tu ne tueras point.",
+      "book": "Exode"
+    },
+    "charter-command-14": {
+      "reference": "Exode 20:14",
+      "text": "Tu ne commettras point d'adultère.",
+      "book": "Exode"
+    },
+    "charter-command-15": {
+      "reference": "Exode 20:15",
+      "text": "Tu ne déroberas point.",
+      "book": "Exode"
+    },
+    "charter-command-16": {
+      "reference": "Exode 20:16",
+      "text": "Tu ne porteras point de faux témoignage contre ton prochain.",
+      "book": "Exode"
+    },
+    "charter-command-17": {
+      "reference": "Exode 20:17",
+      "text": "Tu ne convoiteras point la maison de ton prochain; tu ne convoiteras point la femme de ton prochain, ni son serviteur, ni sa servante, ni son boeuf, ni son âne, ni aucune chose qui appartienne à ton prochain.",
+      "book": "Exode"
+    }
+  }
+}

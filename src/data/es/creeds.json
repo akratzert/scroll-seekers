@@ -1,0 +1,92 @@
+{
+  "translation": "Traditional Spanish liturgical text",
+  "license": "Public domain",
+  "source": "Apostles' Creed in the wording of Jerónimo de Ripalda, Catecismo y exposición breve de la doctrina cristiana (1591; the form printed through the 17th century), public domain. Split onto the same line ids as the 1662 English text. Nicene Creed in the traditional Spanish of 19th-century missals (fué, á, consubstancial), public domain, aligned to the same line ids as the English Nicene lines. The Athanasian Creed, Heidelberg Catechism, Keach's Catechism, and the Westminster Shorter Catechism stay in English: a public-domain Spanish edition aligned to these line ids was not verified.",
+  "verses": {
+    "charter-apostles-1": {
+      "reference": "Credo de los Apóstoles · 1",
+      "text": "Creo en Dios Padre todopoderoso, Criador del cielo y de la tierra.",
+      "book": "Credo de los Apóstoles"
+    },
+    "charter-apostles-2": {
+      "reference": "Credo de los Apóstoles · 2",
+      "text": "Y en Jesucristo, su único Hijo, nuestro Señor, que fue concebido por obra y gracia del Espíritu Santo, y nació de Santa María Virgen, padeció debajo del poder de Poncio Pilato, fue crucificado, muerto y sepultado.",
+      "book": "Credo de los Apóstoles"
+    },
+    "charter-apostles-3": {
+      "reference": "Credo de los Apóstoles · 3",
+      "text": "Descendió a los infiernos, y al tercer día resucitó de entre los muertos.",
+      "book": "Credo de los Apóstoles"
+    },
+    "charter-apostles-4": {
+      "reference": "Credo de los Apóstoles · 4",
+      "text": "Subió a los cielos, y está sentado a la diestra de Dios Padre todopoderoso.",
+      "book": "Credo de los Apóstoles"
+    },
+    "charter-apostles-5": {
+      "reference": "Credo de los Apóstoles · 5",
+      "text": "Desde allí ha de venir a juzgar a los vivos y a los muertos.",
+      "book": "Credo de los Apóstoles"
+    },
+    "charter-apostles-6": {
+      "reference": "Credo de los Apóstoles · 6",
+      "text": "Creo en el Espíritu Santo, la santa Iglesia católica, la comunión de los santos, el perdón de los pecados, la resurrección de la carne y la vida perdurable. Amén.",
+      "book": "Credo de los Apóstoles"
+    },
+    "charter-apostles-portion": {
+      "reference": "Credo de los Apóstoles",
+      "text": "Creo en Dios Padre todopoderoso, Criador del cielo y de la tierra. Y en Jesucristo, su único Hijo, nuestro Señor, que fue concebido por obra y gracia del Espíritu Santo, y nació de Santa María Virgen, padeció debajo del poder de Poncio Pilato, fue crucificado, muerto y sepultado. Descendió a los infiernos, y al tercer día resucitó de entre los muertos. Subió a los cielos, y está sentado a la diestra de Dios Padre todopoderoso. Desde allí ha de venir a juzgar a los vivos y a los muertos. Creo en el Espíritu Santo, la santa Iglesia católica, la comunión de los santos, el perdón de los pecados, la resurrección de la carne y la vida perdurable. Amén.",
+      "book": "Credo de los Apóstoles"
+    },
+    "charter-nicene-1": {
+      "reference": "Credo Niceno · 1",
+      "text": "Creo en un solo Dios, Padre todopoderoso, creador del cielo y de la tierra, de todas las cosas visibles é invisibles.",
+      "book": "Credo Niceno"
+    },
+    "charter-nicene-2": {
+      "reference": "Credo Niceno · 2",
+      "text": "Y en un solo Señor Jesucristo, Hijo unigénito de Dios, y nacido del Padre antes de todos los siglos: Dios de Dios, luz de luz, Dios verdadero de Dios verdadero, engendrado, no hecho, consubstancial al Padre, por quien todas las cosas fueron hechas.",
+      "book": "Credo Niceno"
+    },
+    "charter-nicene-3": {
+      "reference": "Credo Niceno · 3",
+      "text": "El cual por nosotros los hombres, y por nuestra salud, descendió de los cielos, y encarnó por el Espíritu Santo de María Virgen, y se hizo hombre, y fué crucificado también por nosotros bajo el poder de Poncio Pilato.",
+      "book": "Credo Niceno"
+    },
+    "charter-nicene-4": {
+      "reference": "Credo Niceno · 4",
+      "text": "Padeció y fué sepultado, y resucitó al tercer día según las Escrituras, y subió al cielo, y está sentado á la diestra del Padre.",
+      "book": "Credo Niceno"
+    },
+    "charter-nicene-5": {
+      "reference": "Credo Niceno · 5",
+      "text": "Y otra vez ha de venir con gloria á juzgar á los vivos y á los muertos:",
+      "book": "Credo Niceno"
+    },
+    "charter-nicene-6": {
+      "reference": "Credo Niceno · 6",
+      "text": "Y su reino no tendrá fin.",
+      "book": "Credo Niceno"
+    },
+    "charter-nicene-7": {
+      "reference": "Credo Niceno · 7",
+      "text": "Y en el Espíritu Santo, Señor y vivificador, que procede del Padre y del Hijo, que con el Padre y el Hijo es juntamente adorado y glorificado, que habló por los profetas.",
+      "book": "Credo Niceno"
+    },
+    "charter-nicene-8": {
+      "reference": "Credo Niceno · 8",
+      "text": "Y en la Iglesia una, santa, católica y apostólica.",
+      "book": "Credo Niceno"
+    },
+    "charter-nicene-9": {
+      "reference": "Credo Niceno · 9",
+      "text": "Confieso un bautismo para la remisión de los pecados, y espero la resurrección de los muertos, y la vida del siglo venidero. Amén.",
+      "book": "Credo Niceno"
+    },
+    "charter-nicene-portion": {
+      "reference": "Credo Niceno",
+      "text": "Creo en un solo Dios, Padre todopoderoso, creador del cielo y de la tierra, de todas las cosas visibles é invisibles. Y en un solo Señor Jesucristo, Hijo unigénito de Dios, y nacido del Padre antes de todos los siglos: Dios de Dios, luz de luz, Dios verdadero de Dios verdadero, engendrado, no hecho, consubstancial al Padre, por quien todas las cosas fueron hechas. El cual por nosotros los hombres, y por nuestra salud, descendió de los cielos, y encarnó por el Espíritu Santo de María Virgen, y se hizo hombre, y fué crucificado también por nosotros bajo el poder de Poncio Pilato. Padeció y fué sepultado, y resucitó al tercer día según las Escrituras, y subió al cielo, y está sentado á la diestra del Padre. Y otra vez ha de venir con gloria á juzgar á los vivos y á los muertos: y su reino no tendrá fin. Y en el Espíritu Santo, Señor y vivificador, que procede del Padre y del Hijo, que con el Padre y el Hijo es juntamente adorado y glorificado, que habló por los profetas. Y en la Iglesia una, santa, católica y apostólica. Confieso un bautismo para la remisión de los pecados, y espero la resurrección de los muertos, y la vida del siglo venidero. Amén.",
+      "book": "Credo Niceno"
+    }
+  }
+}
