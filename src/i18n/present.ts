@@ -13,6 +13,9 @@ import ruFile from "../data/texts/ru.json";
 import tlFile from "../data/texts/tl.json";
 import zhHansFile from "../data/texts/zh-Hans.json";
 import zhFile from "../data/texts/zh.json";
+import originalFile from "../data/texts/original.json";
+import vulgateFile from "../data/texts/vulgate.json";
+import type { HardMode } from "../game/settings.ts";
 import type { Verse } from "../scoring/types.ts";
 import type { Locale } from "./detect.ts";
 import { placeName } from "./names.ts";
@@ -21,8 +24,11 @@ const englishVerse = new Map<string, Verse>(
   [...builtinVerses, ...charterItems, ...deuterocanonVerses].map((verse) => [verse.id, verse]),
 );
 
-type Row = { reference: string; text: string; book: string };
+type Row = { reference: string; text: string; book: string; script?: "greek" | "hebrew" | "latin" };
 type CorpusFile = { verses: Record<string, Row> };
+
+const original = (originalFile as CorpusFile).verses;
+const vulgate = (vulgateFile as CorpusFile).verses;
 
 const canon: Partial<Record<Locale, Record<string, Row>>> = {
   es: (rvFile as CorpusFile).verses,
@@ -58,6 +64,28 @@ export function lookupVerse(locale: Locale, id: string): Row | null {
 
 export function spanishVerse(id: string): Row | null {
   return lookupVerse("es", id);
+}
+
+/**
+ * Locale text first, then a Hard Mode corpus when that line exists.
+ * The translation stays on the verse as a hint. Creeds with no Greek,
+ * Hebrew, or Latin line stay in the active language.
+ */
+export function presentVerse(verse: Verse, locale: Locale, hardMode: HardMode = "off"): Verse {
+  const translated = localizeVerse(verse, locale);
+  if (hardMode === "off") return translated;
+  const row = (hardMode === "latin" ? vulgate : original)[verse.id];
+  if (!row?.script) return translated;
+  return {
+    ...translated,
+    text: row.text,
+    reference: row.reference,
+    book: row.book,
+    script: row.script,
+    hintText: translated.text,
+    hintReference: translated.reference,
+    awardId: `${verse.id}#${hardMode === "latin" ? "latin" : "original"}`,
+  };
 }
 
 export function localizeVerse(verse: Verse, locale: Locale): Verse {

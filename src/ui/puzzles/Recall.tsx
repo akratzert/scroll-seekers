@@ -3,6 +3,7 @@ import { displayWords } from "../../scoring/normalize.ts";
 import type { Verse } from "../../scoring/types.ts";
 import { scoreAttempt, type FeedbackView } from "../feedback.ts";
 import { FeedbackPanel } from "../FeedbackPanel.tsx";
+import { ScriptKeyboard } from "../ScriptKeyboard.tsx";
 
 type Props = {
   verse: Verse;
@@ -19,10 +20,12 @@ export function Recall({ verse, initialPeeked, offerScaffold, help, submitLabel,
   const [revealed, setRevealed] = useState(0);
   const [peeked, setPeeked] = useState(initialPeeked);
   const [letters, setLetters] = useState(false);
+  const [hint, setHint] = useState(false);
   const [view, setView] = useState<FeedbackView | null>(null);
+  const hard = verse.script === "greek" || verse.script === "hebrew" || verse.script === "latin";
 
   function submit() {
-    const next = scoreAttempt(verse, value, peeked || revealed > 0);
+    const next = scoreAttempt(verse, value, peeked || revealed > 0 || hint);
     setPeeked(true);
     setView(next);
     onGraded(next);
@@ -52,15 +55,26 @@ export function Recall({ verse, initialPeeked, offerScaffold, help, submitLabel,
       )}
       <label className="recall-label" htmlFor={`recall-${verse.id}`}>
         {verse.reference}
+        {hard && <span className="tag hard-badge">Hard Mode</span>}
       </label>
       <textarea
         id={`recall-${verse.id}`}
         className="recall-input"
+        dir={verse.script === "hebrew" ? "rtl" : "ltr"}
+        lang={verse.script === "greek" ? "grc" : verse.script === "hebrew" ? "hbo" : verse.script === "latin" ? "la" : undefined}
         value={value}
         rows={5}
-        placeholder={verse.prompt ? "Write the answer. Today's words are welcome." : "Write it as you remember it. Today's words are welcome."}
+        spellCheck={false}
+        placeholder={hard ? "Write the line word for word." : verse.prompt ? "Write the answer. Today's words are welcome." : "Write it as you remember it. Today's words are welcome."}
         onChange={(event) => setValue(event.target.value)}
       />
+      {verse.script && verse.script !== "latin" && (
+        <ScriptKeyboard
+          script={verse.script}
+          onInsert={(text) => setValue((current) => current + text)}
+          onBackspace={() => setValue((current) => [...current].slice(0, -1).join(""))}
+        />
+      )}
       <div className="puzzle-actions">
         <button type="submit" className="btn btn-primary" disabled={value.trim() === ""}>
           {submitLabel}
@@ -75,6 +89,18 @@ export function Recall({ verse, initialPeeked, offerScaffold, help, submitLabel,
             }}
           >
             Uncover one word
+          </button>
+        )}
+        {verse.hintText && (
+          <button
+            type="button"
+            className="btn btn-ghost"
+            onClick={() => {
+              setHint((on) => !on);
+              setPeeked(true);
+            }}
+          >
+            {hint ? "Hide the translation" : "Show the translation"}
           </button>
         )}
         {!offerScaffold && !letters && (
@@ -98,6 +124,9 @@ export function Recall({ verse, initialPeeked, offerScaffold, help, submitLabel,
             </span>
           ))}
         </p>
+      )}
+      {hint && verse.hintText && (
+        <blockquote className="hint-line" dir="auto">{verse.hintText}</blockquote>
       )}
       {view && <FeedbackPanel view={view} />}
     </form>

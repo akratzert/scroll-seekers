@@ -117,11 +117,13 @@ function Game() {
             selection={game.selection}
             fullVersion={fullVersion}
             showDeuterocanon={game.settings.showDeuterocanon}
+            hardMode={game.settings.hardMode}
             onBack={game.closeOptions}
             onToggle={game.toggleVerse}
             onToggleMany={game.toggleMany}
             onSelectAll={game.selectAll}
             onShowDeuterocanon={game.setShowDeuterocanon}
+            onHardMode={game.setHardMode}
             onUpgrade={() => game.goUpgrade("options")}
           />
         )}

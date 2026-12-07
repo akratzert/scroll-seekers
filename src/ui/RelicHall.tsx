@@ -1,4 +1,4 @@
-import { earnedCount, relicName, type Awards } from "../game/awards.ts";
+import { awardScript, earnedCount, relicName, type Awards } from "../game/awards.ts";
 import type { Verse } from "../scoring/types.ts";
 
 type Props = {
@@ -47,8 +47,8 @@ export function RelicHall({ items, awards, onBack }: Props) {
       ) : (
         <ul className="collection-grid">
           {relics.map(([id, relic]) => {
-            const item = byId.get(id);
-            const name = item ? relicName(item.reference, item.collection) : id;
+            const item = byId.get(id.replace(/#(original|latin)$/, ""));
+            const name = item ? relicName(item.reference, item.collection, awardScript(id)) : id;
             return (
               <li key={id} className={relic.dimmed ? "collection-card is-dim" : "collection-card"}>
                 <strong>{name}</strong>

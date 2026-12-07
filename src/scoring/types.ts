@@ -63,6 +63,13 @@ export type Verse = {
   portion?: boolean;
   /** Bible verses omit this. Charter and deuterocanon items set it. */
   collection?: "bible" | "charter" | "deuterocanon";
+  /** Set when Hard Mode is showing this line in Greek, Hebrew, or Latin. */
+  script?: "greek" | "hebrew" | "latin";
+  /** The active-locale line, kept so Hard Mode can offer it as a hint. */
+  hintText?: string;
+  hintReference?: string;
+  /** Relic id when this line is memorised apart from the translation. */
+  awardId?: string;
 };
 
 export type VersePack = {

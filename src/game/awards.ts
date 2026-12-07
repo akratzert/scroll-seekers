@@ -37,6 +37,8 @@ export type AwardEvent =
   | { kind: "badge"; id: string; name: string };
 
 const BADGES: { id: string; name: string; test: (awards: Awards) => boolean }[] = [
+  { id: "hard-original", name: "Original lamp", test: (awards) => earnedScript(awards, "#original") },
+  { id: "hard-latin", name: "Latin lamp", test: (awards) => earnedScript(awards, "#latin") },
   { id: "first-line", name: "First lamp", test: (awards) => earnedCount(awards) >= 1 },
   { id: "lines-10", name: "Ten lines kept", test: (awards) => earnedCount(awards) >= 10 },
   { id: "lines-50", name: "Fifty lines kept", test: (awards) => earnedCount(awards) >= 50 },
@@ -49,8 +51,20 @@ export function emptyAwards(): Awards {
   return { relics: {}, trophies: [], badges: [], lastSuccessDay: "", streak: 0 };
 }
 
-export function relicName(reference: string, collection: string | undefined): string {
+export function relicName(reference: string, collection: string | undefined, script?: string): string {
+  if (script === "latin") return `Latin lamp of ${reference}`;
+  if (script === "original" || script === "greek" || script === "hebrew") return `Original lamp of ${reference}`;
   return collection === "charter" ? `Seal of ${reference}` : `Lamp of ${reference}`;
+}
+
+export function awardScript(id: string): "original" | "latin" | undefined {
+  if (id.endsWith("#latin")) return "latin";
+  if (id.endsWith("#original")) return "original";
+  return undefined;
+}
+
+function earnedScript(awards: Awards, suffix: "#original" | "#latin"): boolean {
+  return Object.entries(awards.relics).some(([id, relic]) => relic.earned && id.endsWith(suffix));
 }
 
 export function earnedCount(awards: Awards): number {
@@ -96,7 +110,7 @@ export function recordRecall(input: {
   const relic = { ...(awards.relics[input.itemId] ?? blank()) };
   const clean = (input.tier === "perfect" || input.tier === "meaning") && !input.peeked;
   const hard = isHardKind(input.kind);
-  const name = relicName(input.reference, input.collection);
+  const name = relicName(input.reference, input.collection, awardScript(input.itemId));
 
   if (clean) {
     relic.clears += 1;

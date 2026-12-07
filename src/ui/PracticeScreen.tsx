@@ -23,7 +23,7 @@ export function PracticeScreen({ verse, onBack, onGraded }: Props) {
           verse={verse}
           initialPeeked={false}
           offerScaffold={false}
-          help="Say the verse from memory. Meaning is enough. The King James line appears after you try."
+          help={verse.script ? "Write the line word for word. The translation is a hint." : "Say the verse from memory. Meaning is enough. The King James line appears after you try."}
           submitLabel="Check the meaning"
           onGraded={(view) => onGraded(view.tier, view.peeked)}
         />

@@ -30,8 +30,10 @@ import {
   saveTreasures,
 } from "./storage.ts";
 import { getActiveLocale } from "../i18n/active.ts";
+import { setActiveHard } from "../i18n/active.ts";
 import { localizeContent } from "../i18n/flavor.ts";
-import { localizeVerse } from "../i18n/present.ts";
+import { presentVerse } from "../i18n/present.ts";
+import type { HardMode } from "./settings.ts";
 import { addTreasure, rollTreasure } from "./treasures.ts";
 import type { DoorLink, ExpeditionScope, Run } from "./types.ts";
 
@@ -274,7 +276,7 @@ export function useGame() {
     const record = applyMastery(progressRef.current.verses[verse.id], tier, kind);
     const result = recordRecall({
       awards: awardsRef.current,
-      itemId: verse.id,
+      itemId: verse.awardId ?? verse.id,
       reference: verse.reference,
       collection: verse.collection,
       tier,
@@ -327,8 +329,9 @@ export function useGame() {
 
   function begin(pool: Verse[], scope: ExpeditionScope, seedInput?: string) {
     const locale = getActiveLocale();
+    const hardMode = settingsRef.current.hardMode;
     const entitled = pool
-      .map((verse) => localizeVerse(verse, locale))
+      .map((verse) => presentVerse(verse, locale, hardMode))
       .filter((verse) => isEntitled(verse, entitlementRef.current.fullVersion));
     if (entitled.length === 0) return;
     const seed = normalizeSeed(seedInput) ?? randomSeed();
@@ -462,14 +465,16 @@ export function useGame() {
   }
 
   const locale = getActiveLocale();
-  const visibleVerses = bibleShelf(verses, settings.showDeuterocanon).map((verse) => localizeVerse(verse, locale));
+  setActiveHard(settings.hardMode);
+  const visibleVerses = bibleShelf(verses, settings.showDeuterocanon).map((verse) => presentVerse(verse, locale, settings.hardMode));
   const activeLink: DoorLink | null = run?.links.find((link) => link.id === activeLinkId) ?? null;
-  const practiceVerse = [...visibleVerses, ...charterItems].find((verse) => verse.id === practiceId) ?? null;
+  const presentedCharter = charterItems.map((verse) => presentVerse(verse, locale, settings.hardMode));
+  const practiceVerse = [...visibleVerses, ...presentedCharter].find((verse) => verse.id === practiceId) ?? null;
 
   return {
     screen,
     verses: visibleVerses,
-    charter: charterItems.map((verse) => localizeVerse(verse, locale)),
+    charter: presentedCharter,
     progress,
     run,
     settings,
@@ -561,6 +566,13 @@ export function useGame() {
     },
     closeShelf() {
       setScreen(backDestination("profile") ?? "title");
+    },
+    setHardMode(mode: HardMode) {
+      const next = { ...settingsRef.current, hardMode: mode };
+      settingsRef.current = next;
+      setActiveHard(mode);
+      setSettings(next);
+      saveSettings(next);
     },
     setShowDeuterocanon(on: boolean) {
       const next = { ...settingsRef.current, showDeuterocanon: on };

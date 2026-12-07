@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { atlas, atlasStops } from "../data/atlas.ts";
 import { useI18n } from "../i18n/context.tsx";
 import { LOCALE_CHOICES, type Locale } from "../i18n/detect.ts";
+import type { HardMode } from "../game/settings.ts";
 import { placeName } from "../i18n/names.ts";
 import { charterAtlas } from "../data/charter.ts";
 import { isEntitled } from "../game/access.ts";
@@ -14,6 +15,8 @@ type Props = {
   selection: Selection;
   fullVersion: boolean;
   showDeuterocanon: boolean;
+  hardMode: HardMode;
+  onHardMode: (mode: HardMode) => void;
   onBack: () => void;
   onToggle: (verseId: string, on: boolean) => void;
   onToggleMany: (verseIds: string[], on: boolean) => void;
@@ -22,7 +25,7 @@ type Props = {
   onUpgrade: () => void;
 };
 
-export function OptionsScreen({ verses, charter, selection, fullVersion, showDeuterocanon, onBack, onToggle, onToggleMany, onSelectAll, onShowDeuterocanon, onUpgrade }: Props) {
+export function OptionsScreen({ verses, charter, selection, fullVersion, showDeuterocanon, hardMode, onBack, onToggle, onToggleMany, onSelectAll, onShowDeuterocanon, onHardMode, onUpgrade }: Props) {
   const { t, locale, setLocale } = useI18n();
   const [query, setQuery] = useState("");
   const [topic, setTopic] = useState<string | null>(null);
@@ -65,6 +68,21 @@ export function OptionsScreen({ verses, charter, selection, fullVersion, showDeu
           {LOCALE_CHOICES.map((choice) => (
             <option key={choice.id} value={choice.id}>{choice.name}</option>
           ))}
+        </select>
+      </label>
+      <label className="options-head" htmlFor="hard-mode">
+        <span>
+          <strong>{t("options.hard")}</strong>
+          <span className="quiet">{t("options.hardNote")}</span>
+        </span>
+        <select
+          id="hard-mode"
+          value={hardMode}
+          onChange={(event) => onHardMode(event.target.value as HardMode)}
+        >
+          <option value="off">{t("options.hardOff")}</option>
+          <option value="original">{t("options.hardOriginal")}</option>
+          <option value="latin">{t("options.hardLatin")}</option>
         </select>
       </label>
       <p className="lede">{t("options.lede")}</p>

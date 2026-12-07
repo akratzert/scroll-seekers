@@ -17,9 +17,10 @@ import {
   tokenHit,
   tokensOf,
 } from "./normalize.ts";
-import { getActiveLocale } from "../i18n/active.ts";
+import { getActiveHard, getActiveLocale } from "../i18n/active.ts";
 import type { Locale } from "../i18n/detect.ts";
 import { foldLocale, tokensForLocale } from "./fold.ts";
+import { foldScript, minorWordSlip, scriptTokens, type HardScript } from "./scripts.ts";
 import { normalizeSpanish, spanishLemma } from "./spanish.ts";
 
 const OVERLAP_STOP = new Set([
@@ -213,7 +214,28 @@ function resolveConfig(override?: Partial<ScoreConfig>): ScoreConfig {
 
 export type ScoreOverride = Partial<ScoreConfig> & { language?: Locale };
 
+function scoreHard(verse: Verse, attempt: string, script: HardScript): ScoreResult {
+  const verseTokens = scriptTokens(script, verse.text);
+  const attemptTokens = scriptTokens(script, attempt);
+  const exact = verseTokens.length > 0 && verseTokens.join(" ") === attemptTokens.join(" ");
+  const slip = !exact && minorWordSlip(verseTokens, attemptTokens);
+  const tier: Tier = exact ? "perfect" : slip ? "meaning" : "miss";
+  return {
+    tier,
+    opensDoor: tier === "perfect" || tier === "meaning",
+    meaningScore: exact ? 1 : slip ? 0.9 : 0,
+    overlapScore: exact ? 1 : slip ? 0.9 : 0,
+    combinedScore: exact ? 1 : slip ? 0.9 : 0,
+    similarity: exact ? 1 : slip ? 0.9 : 0,
+    ideas: [],
+    normalizedAttempt: attemptTokens.join(" "),
+    normalizedVerse: verseTokens.join(" "),
+    judgeId: `rule-hard-${script}`,
+  };
+}
+
 export function scoreVerse(verse: Verse, attempt: string, override?: ScoreOverride): ScoreResult {
+  if (verse.script) return scoreHard(verse, attempt, verse.script);
   const language: Locale = override?.language ?? "en";
   const configOverride = { ...(override ?? {}) };
   delete configOverride.language;
@@ -275,9 +297,22 @@ export const ruleJudge: MeaningJudge = {
 };
 
 /** A single carved word, accepting archaic twins, typos, and a short synonym list. */
-export function acceptsGap(expected: string, given: string): boolean {
+function foldGap(expected: string, value: string): string {
+  if (/[\u0370-\u03FF\u1F00-\u1FFF]/.test(expected)) return foldScript("greek", value);
+  if (/[\u0590-\u05FF]/.test(expected)) return foldScript("hebrew", value);
+  if (getActiveHard() === "latin" && !/[\u0370-\u03FF\u0590-\u05FF]/.test(expected)) return foldScript("latin", value);
   const locale = getActiveLocale();
-  const fold = locale === "en" ? normalize : locale === "es" ? normalizeSpanish : (value: string) => foldLocale(locale, value);
+  if (locale === "es") return normalizeSpanish(value);
+  if (locale === "en") return normalize(value);
+  return foldLocale(locale, value);
+}
+
+export function wordsMatch(expected: string, given: string): boolean {
+  return given.trim() !== "" && foldGap(expected, given) === foldGap(expected, expected);
+}
+
+export function acceptsGap(expected: string, given: string): boolean {
+  const fold = (value: string) => foldGap(expected, value);
   const attempt = fold(given);
   const target = fold(expected);
   if (!attempt || !target) return false;

@@ -2,7 +2,7 @@ import { emptyAwards, type Awards } from "./awards.ts";
 import { emptyEntitlement, type Entitlement } from "./entitlement.ts";
 import { emptyProgress, type Progress } from "./mastery.ts";
 import { defaultSelection, type Selection } from "./selection.ts";
-import { defaultSettings, type Settings } from "./settings.ts";
+import { defaultSettings, readHardMode, type Settings } from "./settings.ts";
 import { emptyScrolls, type ScrollState } from "./scrolls.ts";
 import { emptyTreasures, type TreasureState } from "./treasures.ts";
 import type { Run } from "./types.ts";
@@ -123,7 +123,7 @@ export function loadSettings(): Settings {
   if (!raw) return defaultSettings();
   try {
     const parsed = JSON.parse(raw) as Settings;
-    return { showDeuterocanon: parsed?.showDeuterocanon === true };
+    return { showDeuterocanon: parsed?.showDeuterocanon === true, hardMode: readHardMode(parsed?.hardMode) };
   } catch {
     return defaultSettings();
   }

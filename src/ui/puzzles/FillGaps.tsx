@@ -1,6 +1,5 @@
 import { useState } from "react";
-import { acceptsGap } from "../../scoring/score.ts";
-import { normalize } from "../../scoring/normalize.ts";
+import { acceptsGap, wordsMatch } from "../../scoring/score.ts";
 import type { FeedbackView } from "../feedback.ts";
 import { FeedbackPanel } from "../FeedbackPanel.tsx";
 
@@ -25,7 +24,7 @@ export function FillGaps({ tokens, reference, kjv, initialPeeked, onGraded }: Pr
       const expected = tokens[index]!.text;
       const given = answers[index] ?? "";
       const accepted = acceptsGap(expected, given);
-      const exact = normalize(given) === normalize(expected) && given.trim() !== "";
+      const exact = wordsMatch(expected, given);
       return { index, expected, given, accepted, exact };
     });
     const allAccepted = checks.every((check) => check.accepted);

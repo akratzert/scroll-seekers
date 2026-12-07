@@ -38,6 +38,8 @@ Bible text is public domain, or, for Korean and Japanese, a text whose economic 
 
 The Lord’s Prayer and the Ten Commandments are Bible verses, so they use that locale’s Bible. Other Charter Stones stay in English until a public-domain text is lined up with the same line ids. Room descriptions are translated for Spanish. The buttons, doors, and screens are translated for every locale.
 
+Hard Mode, in Options, is a second text on the same verse ids. Original languages use Scrivener’s 1894 Textus Receptus for the New Testament and the Westminster Leningrad Codex for the Old Testament. Latin uses the Clementine Vulgate, including the deuterocanon, with Clementine verse numbers where they differ from the King James. A public-domain machine text of Swete’s Septuagint was not found, so the Greek Hidden Archive is not bundled. Hard Mode is word for word. Hebrew lines stay right to left inside an English screen, and the translation remains a hint.
+
 ## Play
 
 ```bash
