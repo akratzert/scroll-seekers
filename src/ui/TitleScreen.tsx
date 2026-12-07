@@ -28,7 +28,7 @@ export function TitleScreen({ progress, run, packNote, verseCount, selectedCount
       <p className="kicker">A family expedition</p>
       <h1>Scroll Seekers</h1>
       <p className="store-line">Scripture Memory</p>
-      <p className="tagline">Carry a lamp through a sealed library. Every door opens by heart.</p>
+      <p className="tagline">The Word of God shall be your light to guide you to priceless treasures of wisdom and knowledge of the truth.</p>
       <RuinHero />
       <div className="title-grid">
         <section className="panel">
