@@ -7,7 +7,7 @@
     "dev": "vite --host 127.0.0.1 --port 4317",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview --host 127.0.0.1 --port 4317",
+    "preview": "vite preview --base /scroll-seekers/ --host 127.0.0.1 --port 4317",
     "test": "vitest run"
   },
   "dependencies": {

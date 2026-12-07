@@ -99,7 +99,8 @@ export async function loadOptionalPacks(): Promise<{
   let verses: Verse[] = [];
   let content: ContentPack | null = null;
 
-  const load = async (path: string) => {
+  const load = async (file: string) => {
+    const path = `${import.meta.env.BASE_URL}${file}`;
     const response = await fetch(path, { cache: "no-store", signal: AbortSignal.timeout(2500) });
     if (!response.ok) return null;
     const type = response.headers.get("content-type") ?? "";
@@ -108,7 +109,7 @@ export async function loadOptionalPacks(): Promise<{
   };
 
   try {
-    const raw = await load("/packs/verses.json");
+    const raw = await load("packs/verses.json");
     if (raw) {
       const parsed = parseVersePack(raw);
       if (parsed.ok) verses = parsed.value.verses;
@@ -119,7 +120,7 @@ export async function loadOptionalPacks(): Promise<{
   }
 
   try {
-    const raw = await load("/packs/content.json");
+    const raw = await load("packs/content.json");
     if (raw) {
       const parsed = parseContentPack(raw);
       if (parsed.ok) content = parsed.value;

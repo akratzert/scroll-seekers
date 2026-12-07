@@ -2,13 +2,13 @@
   "name": "Scroll Seekers: Scripture Memory",
   "short_name": "Scroll Seekers",
   "description": "A lamp through a sealed library. Scripture opens the doors.",
-  "start_url": "/",
+  "start_url": ".",
   "display": "standalone",
   "background_color": "#f3e6d0",
   "theme_color": "#1f4d38",
   "icons": [
     {
-      "src": "/favicon.svg",
+      "src": "favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"

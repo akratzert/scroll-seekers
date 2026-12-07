@@ -1,7 +1,9 @@
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vitest/config";
 
-export default defineConfig({
+export default defineConfig(({ command }) => ({
+  // GitHub Pages serves this repo at /scroll-seekers/. Dev stays at /.
+  base: command === "build" ? "/scroll-seekers/" : "/",
   plugins: [react()],
   server: {
     host: "127.0.0.1",
@@ -17,4 +19,4 @@ export default defineConfig({
     environment: "node",
     include: ["src/**/*.test.ts"],
   },
-});
+}));
