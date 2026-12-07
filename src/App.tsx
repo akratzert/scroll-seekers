@@ -1,4 +1,7 @@
 import { Component, type ReactNode } from "react";
+import { getActiveLocale } from "./i18n/active.ts";
+import { LocaleProvider } from "./i18n/context.tsx";
+import { translate } from "./i18n/messages.ts";
 import { charterItems } from "./data/packs.ts";
 import { isEntitled } from "./game/access.ts";
 import { isSelected } from "./game/selection.ts";
@@ -19,9 +22,11 @@ import { UpgradeScreen } from "./ui/UpgradeScreen.tsx";
 
 export default function App() {
   return (
-    <ErrorBoundary>
-      <Game />
-    </ErrorBoundary>
+    <LocaleProvider>
+      <ErrorBoundary>
+        <Game />
+      </ErrorBoundary>
+    </LocaleProvider>
   );
 }
 
@@ -206,10 +211,10 @@ class ErrorBoundary extends Component<{ children: ReactNode }, BoundaryState> {
       return (
         <div className="app">
           <main className="panel error-panel">
-            <h1>The lamp flickered</h1>
-            <p>This room failed to render. Your shelf is still saved on this device.</p>
+            <h1>{translate(getActiveLocale(), "error.title")}</h1>
+            <p>{translate(getActiveLocale(), "error.body")}</p>
             <button type="button" className="btn btn-primary" onClick={() => window.location.reload()}>
-              Relight the lamp
+              {translate(getActiveLocale(), "error.relight")}
             </button>
           </main>
         </div>

@@ -1,5 +1,8 @@
 import { useMemo, useState } from "react";
 import { atlas, atlasStops } from "../data/atlas.ts";
+import { useI18n } from "../i18n/context.tsx";
+import type { Locale } from "../i18n/detect.ts";
+import { placeName } from "../i18n/names.ts";
 import { charterAtlas } from "../data/charter.ts";
 import { isEntitled } from "../game/access.ts";
 import { selectionState, type Selection } from "../game/selection.ts";
@@ -20,6 +23,7 @@ type Props = {
 };
 
 export function OptionsScreen({ verses, charter, selection, fullVersion, showDeuterocanon, onBack, onToggle, onToggleMany, onSelectAll, onShowDeuterocanon, onUpgrade }: Props) {
+  const { t, locale, setLocale } = useI18n();
   const [query, setQuery] = useState("");
   const [topic, setTopic] = useState<string | null>(null);
   const needle = query.trim().toLowerCase();
@@ -44,11 +48,24 @@ export function OptionsScreen({ verses, charter, selection, fullVersion, showDeu
   return (
     <div className="road-screen" data-screen="options">
       <div className="screen-top">
-        <button type="button" className="btn btn-ghost" onClick={onBack}>Back</button>
+        <button type="button" className="btn btn-ghost" onClick={onBack}>{t("options.back")}</button>
         <p className="seed-chip">{selectedCount} of {verses.length} selected</p>
       </div>
-      <p className="kicker">Options</p>
-      <h1>Verses on the road</h1>
+      <p className="kicker">{t("options.kicker")}</p>
+      <h1>{t("options.title")}</h1>
+      <label className="options-head" htmlFor="language">
+        <span>
+          <strong>{t("options.language")}</strong>
+        </span>
+        <select
+          id="language"
+          value={locale}
+          onChange={(event) => setLocale(event.target.value as Locale)}
+        >
+          <option value="en">{t("options.english")}</option>
+          <option value="es">{t("options.spanish")}</option>
+        </select>
+      </label>
       <p className="lede">
         Runs only draw from the verses you leave checked. A book, a region, or a shrine with none of its verses checked cannot be started.
       </p>
@@ -59,20 +76,20 @@ export function OptionsScreen({ verses, charter, selection, fullVersion, showDeu
           onChange={() => onShowDeuterocanon(!showDeuterocanon)}
         />
         <span>
-          <strong>Show Deuterocanonical books</strong>
+          <strong>{t("options.deut")}</strong>
           <span className="quiet">
             Off unless you turn it on, so a Protestant shelf is not surprised. Catholic and Orthodox players can show The Hidden Archive. Those books are part of the full expedition.
           </span>
         </span>
       </label>
       {!fullVersion && (
-        <button type="button" className="btn btn-ghost" onClick={onUpgrade}>Unlock the full expedition</button>
+        <button type="button" className="btn btn-ghost" onClick={onUpgrade}>{t("options.unlock")}</button>
       )}
       <div className="puzzle-actions">
-        <button type="button" className="btn btn-primary" onClick={onSelectAll}>Select all</button>
-        <button type="button" className="btn btn-ghost" onClick={onSelectAll}>Reset to defaults</button>
+        <button type="button" className="btn btn-primary" onClick={onSelectAll}>{t("options.selectAll")}</button>
+        <button type="button" className="btn btn-ghost" onClick={onSelectAll}>{t("options.reset")}</button>
       </div>
-      <label className="recall-label" htmlFor="verse-search">Search</label>
+      <label className="recall-label" htmlFor="verse-search">{t("options.search")}</label>
       <input
         id="verse-search"
         className="search-input"
@@ -129,7 +146,7 @@ export function OptionsScreen({ verses, charter, selection, fullVersion, showDeu
                 />
                 <span>
                   <span className="kicker">{section.canon}</span>
-                  <strong>{section.name}</strong>
+                  <strong>{placeName(locale, "section", section.id, section.name)}</strong>
                 </span>
               </label>
             </header>
@@ -153,7 +170,7 @@ export function OptionsScreen({ verses, charter, selection, fullVersion, showDeu
                       }}
                       disabled={editableIds(bookIds, verses).length === 0}
                     />
-                    <strong>{book.name}</strong>
+                    <strong>{placeName(locale, "book", book.id, book.name)}</strong>
                   </label>
                   <ul className="options-verses">
                     {bookVerses.map((verse) => {

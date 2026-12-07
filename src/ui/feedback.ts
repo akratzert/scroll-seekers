@@ -1,3 +1,4 @@
+import { getActiveLocale } from "../i18n/active.ts";
 import { capTier, scoreVerse } from "../scoring/score.ts";
 import type { IdeaResult, ScoreResult, Tier, Verse } from "../scoring/types.ts";
 
@@ -74,5 +75,6 @@ export function fromScore(verse: Verse, result: ScoreResult, peeked: boolean): F
 }
 
 export function scoreAttempt(verse: Verse, attempt: string, peeked: boolean): FeedbackView {
-  return fromScore(verse, scoreVerse(verse, attempt), peeked);
+  const language = getActiveLocale();
+  return fromScore(verse, scoreVerse(verse, attempt, { language }), peeked);
 }

@@ -17,6 +17,8 @@ import {
   tokenHit,
   tokensOf,
 } from "./normalize.ts";
+import { getActiveLocale } from "../i18n/active.ts";
+import { normalizeSpanish, spanishLemma } from "./spanish.ts";
 
 const OVERLAP_STOP = new Set([
   "the", "a", "an", "and", "or", "of", "to", "in", "on", "for", "with", "that",
@@ -207,22 +209,24 @@ function resolveConfig(override?: Partial<ScoreConfig>): ScoreConfig {
   return { ...DEFAULT_SCORE_CONFIG, ...override };
 }
 
-export function scoreVerse(
-  verse: Verse,
-  attempt: string,
-  override?: Partial<ScoreConfig>,
-): ScoreResult {
-  const config = resolveConfig(override);
-  const normalizedVerse = normalize(verse.text);
-  const normalizedAttempt = normalize(attempt);
+export type ScoreOverride = Partial<ScoreConfig> & { language?: "en" | "es" };
+
+export function scoreVerse(verse: Verse, attempt: string, override?: ScoreOverride): ScoreResult {
+  const language = override?.language ?? "en";
+  const configOverride = { ...(override ?? {}) };
+  delete configOverride.language;
+  const config = resolveConfig(configOverride);
+  const normalizedVerse = language === "es" ? normalizeSpanish(verse.text) : normalize(verse.text);
+  const normalizedAttempt = language === "es" ? normalizeSpanish(attempt) : normalize(attempt);
   const verseTokens = tokensOf(normalizedVerse);
   const attemptTokens = tokensOf(normalizedAttempt);
+  const ideaTokens = language === "es" ? attemptTokens.map(spanishLemma) : attemptTokens;
   const ideas: IdeaResult[] = verse.ideas.map((idea) => ({
     id: idea.id,
     label: idea.label,
     weight: idea.weight,
     required: idea.required,
-    status: attemptTokens.length === 0 ? "missed" : ideaStatus(idea, attemptTokens, config),
+    status: ideaTokens.length === 0 ? "missed" : ideaStatus(idea, ideaTokens, config),
   }));
   const totalWeight = ideas.reduce((sum, idea) => sum + idea.weight, 0) || 1;
   const capturedWeight = ideas
@@ -258,7 +262,7 @@ export function scoreVerse(
     ideas,
     normalizedAttempt,
     normalizedVerse,
-    judgeId: "rule-v1",
+    judgeId: language === "es" ? "rule-es-v1" : "rule-v1",
   };
 }
 
@@ -269,8 +273,9 @@ export const ruleJudge: MeaningJudge = {
 
 /** A single carved word, accepting archaic twins, typos, and a short synonym list. */
 export function acceptsGap(expected: string, given: string): boolean {
-  const attempt = normalize(given);
-  const target = normalize(expected);
+  const fold = getActiveLocale() === "es" ? normalizeSpanish : normalize;
+  const attempt = fold(given);
+  const target = fold(expected);
   if (!attempt || !target) return false;
   if (attempt === target) return true;
   if (!attempt.includes(" ") && !target.includes(" ") && fuzzyEqual(attempt, target)) return true;

@@ -6,6 +6,22 @@ The in-game name is **Scroll Seekers**. The store title is **Scroll Seekers: Scr
 
 Scroll Seekers is a static site. It has no account, no server, and no runtime AI. Progress stays in `localStorage` on the device. Older saves under the `lintel.*` keys are copied forward to `scrollseekers.*` and the old keys are left in place. The King James text, and the public-domain creeds and catechisms, are stored in JSON. They are never generated.
 
+## Languages
+
+The first launch follows the device language when it is one this build supports. On the web that is `navigator.languages`, then `navigator.language`, matched by the base tag (`es-MX` is Spanish). A future native wrapper can pass the same list into `detectLocale` in `src/i18n/detect.ts` (for example Capacitor `Device.getLanguageCode()`). If the language is missing or not supported yet, the game stays in English.
+
+Choosing a language in Options saves `scrollseekers.locale.v1`. That saved choice wins over detection until it is changed again.
+
+To add a locale:
+
+1. Add its code to `LOCALES` in `src/i18n/detect.ts`, and teach `localeFromTag` to recognize the base language.
+2. Copy the English catalog in `src/i18n/messages.ts` and translate every key.
+3. Add place and book names in `src/i18n/names.ts`.
+4. Add a verse overlay beside `src/data/es/rv1909.json`. Each entry is keyed by the verse id already in the game, with `reference`, `book`, and `text`. Do not generate Scripture. Record the public-domain source and licence next to the file.
+5. Deuterocanonical lines for Spanish live in `src/data/es/torres-amat.json` (Félix Torres Amat, public domain). A line with no overlay stays in English, and the Charter Stones screen says so.
+
+Bible text in Spanish is the Reina-Valera 1909 (public domain), not the 1960 revision. The Hidden Archive uses Torres Amat (1823–1825, public domain). Creeds and catechisms that are not Bible verses stay in English until a public-domain Spanish text is lined up with them. The Lord’s Prayer and the Ten Commandments are Bible verses, so they use the 1909 text.
+
 ## Play
 
 ```bash

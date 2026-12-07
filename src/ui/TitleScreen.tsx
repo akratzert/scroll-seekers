@@ -1,4 +1,5 @@
 import { useRef, useState } from "react";
+import { useI18n } from "../i18n/context.tsx";
 import type { Progress } from "../game/mastery.ts";
 import type { Run } from "../game/types.ts";
 import { RuinHero } from "./art.tsx";
@@ -21,14 +22,15 @@ type Props = {
 export function TitleScreen({ progress, run, packNote, verseCount, selectedCount, onStart, onContinue, onProgress, onModes, onOptions, onProfile, onRelics }: Props) {
   const [seed, setSeed] = useState("");
   const dialog = useRef<HTMLDialogElement>(null);
+  const { t } = useI18n();
   const practiced = Object.values(progress.verses).filter((record) => record.attempts > 0).length;
 
   return (
     <div className="title-screen" data-screen="title">
-      <p className="kicker">A family expedition</p>
+      <p className="kicker">{t("title.kicker")}</p>
       <h1>Scroll Seekers</h1>
-      <p className="store-line">Scripture Memory</p>
-      <p className="tagline">The Word of God shall be your light to guide you to priceless treasures of wisdom and knowledge of the truth.</p>
+      <p className="store-line">{t("title.store")}</p>
+      <p className="tagline">{t("title.tagline")}</p>
       <RuinHero />
       <div className="title-grid">
         <section className="panel">
@@ -39,14 +41,14 @@ export function TitleScreen({ progress, run, packNote, verseCount, selectedCount
           </p>
           <div className="puzzle-actions">
             <button type="button" className="btn btn-primary" onClick={onModes}>
-              Choose a road
+              {t("title.choose")}
             </button>
             <button type="button" className="btn btn-ghost" onClick={onOptions}>
-              Options
+              {t("title.options")}
             </button>
             {run && (
               <button type="button" className="btn btn-gold" onClick={onContinue}>
-                {run.completed ? "Review the last expedition" : "Continue"}
+                {run.completed ? t("title.review") : t("title.continue")}
               </button>
             )}
           </div>

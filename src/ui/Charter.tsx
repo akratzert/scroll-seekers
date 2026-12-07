@@ -6,6 +6,9 @@ import { masteryLabel } from "../game/mastery.ts";
 import { UNAVAILABLE_NOTE, type Selection } from "../game/selection.ts";
 import type { Verse } from "../scoring/types.ts";
 import type { ExpeditionScope } from "../game/types.ts";
+import { useI18n } from "../i18n/context.tsx";
+import { placeName } from "../i18n/names.ts";
+import { verseInEnglish } from "../i18n/present.ts";
 import { useEscape } from "./useEscape.ts";
 
 type Props = {
@@ -24,6 +27,8 @@ export function CharterScreen({ items, progress, selection, fullVersion, onBack,
   const picked = sectionId ? charterSection(sectionId) : undefined;
   const members = picked ? items.filter((item) => item.section === picked.section.id && !item.portion) : [];
   const gate = picked ? charterGate(members, selection, fullVersion) : undefined;
+  const { t, locale } = useI18n();
+  const showEnglishNote = locale === "es" && items.some((item) => verseInEnglish(item, locale));
   useEscape(() => {
     if (sectionId) setSectionId(null);
     else onBack();
@@ -31,11 +36,12 @@ export function CharterScreen({ items, progress, selection, fullVersion, onBack,
   return (
     <div className="road-screen" data-screen="charter">
       <div className="screen-top">
-        <button type="button" className="btn btn-ghost" onClick={onBack}>Roads</button>
+        <button type="button" className="btn btn-ghost" onClick={onBack}>{t("common.roads")}</button>
       </div>
       <p className="kicker">{charterAtlas.mode.kicker}</p>
-      <h1>{charterAtlas.mode.name}</h1>
+      <h1>{placeName(locale, "mode", "charter", charterAtlas.mode.name)}</h1>
       <p className="lede">{charterAtlas.mode.blurb}</p>
+      {showEnglishNote && <p className="pack-note">{t("charter.note")}</p>}
       {charterAtlas.documents.map((document) => (
         <section key={document.id}>
           <h2>{document.name}</h2>

@@ -1,6 +1,9 @@
 import type { AwardEvent } from "../game/awards.ts";
 import type { ScrollEntry } from "../game/scrolls.ts";
-import { treasureFindLine, type TreasureDef } from "../game/treasures.ts";
+import { useI18n } from "../i18n/context.tsx";
+import { rarityLine } from "../i18n/messages.ts";
+import { treasureCopy } from "../i18n/names.ts";
+import type { TreasureDef } from "../game/treasures.ts";
 import { ScrollGlyph, TreasureIcon } from "./TreasureIcon.tsx";
 
 export type Notice =
@@ -60,12 +63,14 @@ function AwardBody({ event }: { event: AwardEvent }) {
 }
 
 function TreasureBody({ treasure }: { treasure: TreasureDef }) {
+  const { locale } = useI18n();
+  const copy = treasureCopy(locale, treasure.id, { name: treasure.name, note: treasure.note });
   return (
     <>
-      <p className={`find-announce rarity-label rarity-${treasure.rarity}`}>{treasureFindLine(treasure.rarity)}</p>
+      <p className={`find-announce rarity-label rarity-${treasure.rarity}`}>{rarityLine(locale, treasure.rarity)}</p>
       <TreasureIcon id={treasure.id} />
-      <h2 id="find-title">{treasure.name}</h2>
-      <p>{treasure.note}</p>
+      <h2 id="find-title">{copy.name}</h2>
+      <p>{copy.note}</p>
       <figure className="kjv-block">
         <figcaption>{treasure.reference}</figcaption>
         <blockquote>{treasure.quote}</blockquote>

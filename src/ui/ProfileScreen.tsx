@@ -2,7 +2,10 @@ import { useState } from "react";
 import { earnedCount, type Awards } from "../game/awards.ts";
 import type { Progress } from "../game/mastery.ts";
 import { scrollCatalog, scrollPacks, type ScrollEntry, type ScrollState } from "../game/scrolls.ts";
-import { treasureCatalog, treasureRarityTitle, type TreasureState } from "../game/treasures.ts";
+import { treasureCatalog, type TreasureState } from "../game/treasures.ts";
+import { useI18n } from "../i18n/context.tsx";
+import { rarityTitle } from "../i18n/messages.ts";
+import { treasureCopy } from "../i18n/names.ts";
 import { ScrollGlyph, TreasureIcon } from "./TreasureIcon.tsx";
 import { useEscape } from "./useEscape.ts";
 
@@ -20,6 +23,7 @@ export function ProfileScreen({ progress, awards, treasures, scrolls, onBack, on
   const foundScrolls = new Set(scrolls.found);
   const treasureCount = Object.values(treasures.counts).reduce((sum, count) => sum + count, 0);
   const kinds = Object.keys(treasures.counts).length;
+  const { locale } = useI18n();
   useEscape(() => {
     if (reading) setReading(null);
     else onBack();
@@ -45,17 +49,18 @@ export function ProfileScreen({ progress, awards, treasures, scrolls, onBack, on
           {treasureCatalog.map((treasure) => {
             const count = treasures.counts[treasure.id] ?? 0;
             const found = count > 0;
-            const rarityLabel = treasureRarityTitle(treasure.rarity);
+            const rarityLabel = rarityTitle(locale, treasure.rarity);
+            const copy = treasureCopy(locale, treasure.id, { name: treasure.name, note: treasure.note });
             return (
               <li
                 key={treasure.id}
                 className={found ? `collection-card rarity-frame rarity-${treasure.rarity}` : "collection-card is-silhouette"}
-                aria-label={found ? `${treasure.name}, ${rarityLabel}` : "Undiscovered treasure"}
+                aria-label={found ? `${copy.name}, ${rarityLabel}` : "Undiscovered treasure"}
               >
                 <TreasureIcon id={treasure.id} muted={!found} />
                 {found ? (
                   <>
-                    <strong>{treasure.name}</strong>
+                    <strong>{copy.name}</strong>
                     <span className={`rarity-label rarity-${treasure.rarity}`}>{rarityLabel}{count > 1 ? ` · ${count}` : ""}</span>
                     <span className="shelf-excerpt">{treasure.reference}</span>
                   </>

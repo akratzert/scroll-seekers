@@ -29,6 +29,8 @@ import {
   saveSettings,
   saveTreasures,
 } from "./storage.ts";
+import { getActiveLocale } from "../i18n/active.ts";
+import { localizeVerse } from "../i18n/present.ts";
 import { addTreasure, rollTreasure } from "./treasures.ts";
 import type { DoorLink, ExpeditionScope, Run } from "./types.ts";
 
@@ -323,7 +325,10 @@ export function useGame() {
   }
 
   function begin(pool: Verse[], scope: ExpeditionScope, seedInput?: string) {
-    const entitled = pool.filter((verse) => isEntitled(verse, entitlementRef.current.fullVersion));
+    const locale = getActiveLocale();
+    const entitled = pool
+      .map((verse) => localizeVerse(verse, locale))
+      .filter((verse) => isEntitled(verse, entitlementRef.current.fullVersion));
     if (entitled.length === 0) return;
     const seed = normalizeSeed(seedInput) ?? randomSeed();
     const next = generateRun({
@@ -455,14 +460,15 @@ export function useGame() {
     if (remembered.streakGrew) giveTreasure("practice", `streak:${localDay()}`, "streak");
   }
 
-  const visibleVerses = bibleShelf(verses, settings.showDeuterocanon);
+  const locale = getActiveLocale();
+  const visibleVerses = bibleShelf(verses, settings.showDeuterocanon).map((verse) => localizeVerse(verse, locale));
   const activeLink: DoorLink | null = run?.links.find((link) => link.id === activeLinkId) ?? null;
   const practiceVerse = [...visibleVerses, ...charterItems].find((verse) => verse.id === practiceId) ?? null;
 
   return {
     screen,
     verses: visibleVerses,
-    charter: charterItems,
+    charter: charterItems.map((verse) => localizeVerse(verse, locale)),
     progress,
     run,
     settings,

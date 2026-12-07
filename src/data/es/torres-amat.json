@@ -1,0 +1,296 @@
+{
+  "translation": "Torres Amat",
+  "license": "Public domain",
+  "source": "La Sagrada Biblia traducida de la Vulgata latina al español por Félix Torres Amat (publicada en 1823-1825; edición de Barcelona, Montaner y Simón, 1883-1884). Dominio público. El texto se tomó de la edición digital de edicionescatolicas.org, que moderniza la ortografía de esa edición de 1884 sin cambiar la sintaxis, y se cotejó con el sentido de los versículos de la Biblia del Rey Jacobo usados en El Archivo Oculto. Donde la numeración de la Vulgata no coincide con la del Rey Jacobo, la cita española es la de Torres Amat.",
+  "numberingNotes": [
+    "Tobías 4:16 corresponde a Tobit 4:15 (la regla de oro). La Vulgata no trae en el mismo versículo la advertencia sobre el vino.",
+    "Judit 8:15 corresponde a Judith 8:16.",
+    "Judit 9:16 corresponde a Judith 9:11.",
+    "Judit 16:15 y 16:17 corresponden a Judith 16:13 y 16:14.",
+    "Sabiduría 6:13 corresponde a Wisdom 6:12.",
+    "Sabiduría 11:25 corresponde a Wisdom 11:24.",
+    "Eclesiástico 2:13 corresponde a Sirach 2:11.",
+    "Baruc 3:38 corresponde a Baruch 3:37.",
+    "Baruc 6:5 corresponde a Baruch 6:6 (Carta de Jeremías).",
+    "El cántico de los tres jóvenes, Susana y Bel están dentro de Daniel 3, 13 y 14.",
+    "2 Macabeos 12:45-46 cubre 2 Maccabees 12:45."
+  ],
+  "verses": {
+    "deut-tobit-4-15": {
+      "reference": "Tobías 4:16",
+      "text": "Guárdate de hacer jamás a otro lo que no quisieras que otro te hiciese a ti.",
+      "book": "Tobías",
+      "torres": "tobias 4:16"
+    },
+    "deut-tobit-4-7": {
+      "reference": "Tobías 4:7",
+      "text": "Haz limosna de aquello que tengas, y no vuelvas tus espaldas a ningún pobre: que así conseguirás que tampoco el Señor aparte de ti su rostro.",
+      "book": "Tobías",
+      "torres": "tobias 4:7"
+    },
+    "deut-tobit-12-8": {
+      "reference": "Tobías 12:8",
+      "text": "Buena es la oración acompañada del ayuno; y el dar limosna, mucho mejor que tener guardados los tesoros de orob:",
+      "book": "Tobías",
+      "torres": "tobias 12:8"
+    },
+    "deut-tobit-12-15": {
+      "reference": "Tobías 12:15",
+      "text": "Porque yo soy el ángel Rafael, uno de los siete espíritus principales que asistimos delante del Señord.",
+      "book": "Tobías",
+      "torres": "tobias 12:15"
+    },
+    "deut-tobit-13-1": {
+      "reference": "Tobías 13:1",
+      "text": "Y abriendo su boca el viejo Tobías, bendijo al Señor, diciendo: Grande eres tú, oh Señor, desde la eternidad; y tu reino dura por todos los siglos.",
+      "book": "Tobías",
+      "torres": "tobias 13:1"
+    },
+    "deut-judith-8-16": {
+      "reference": "Judit 8:15",
+      "text": "Porque no son las amenazas de Dios como las de los hombres, ni él se enciende en cólera como los hijos de los hombres.",
+      "book": "Judit",
+      "torres": "judit 8:15"
+    },
+    "deut-judith-9-11": {
+      "reference": "Judit 9:16",
+      "text": "Que no consiste, Señor, tu poder en la multitud de escuadrones, ni te complaces en la fuerza de la caballería: desde el principio del mundo te han desagradado los soberbios, habiéndote sido siempre acepta la oración de los humildes y mansos.",
+      "book": "Judit",
+      "torres": "judit 9:16"
+    },
+    "deut-judith-16-13": {
+      "reference": "Judit 16:15",
+      "text": "Cantemos un himno al Señor: cantémosle a nuestro Dios un himno nuevo.",
+      "book": "Judit",
+      "torres": "judit 16:15"
+    },
+    "deut-judith-16-14": {
+      "reference": "Judit 16:17",
+      "text": "Obedézcante todas tus criaturas, pues fueron hechas con un solo decir tuyo: enviaste tu espíritu, y fueron criadas: ninguna puede resistir a tu voz.",
+      "book": "Judit",
+      "torres": "judit 16:17"
+    },
+    "deut-wisdom-solomon-3-1": {
+      "reference": "Sabiduría 3:1",
+      "text": "Las almas empero de los justos están en la mano de Dios; y no llegará a ellas el tormento de la muerte eterna.",
+      "book": "Sabiduría",
+      "torres": "sabiduria 3:1"
+    },
+    "deut-wisdom-solomon-6-12": {
+      "reference": "Sabiduría 6:13",
+      "text": "Porque luminosa es e inmarcesible la sabiduría; y se deja ver fácilmente de los que la aman, y hallar de los que la buscan.",
+      "book": "Sabiduría",
+      "torres": "sabiduria 6:13"
+    },
+    "deut-wisdom-solomon-7-7": {
+      "reference": "Sabiduría 7:7",
+      "text": "Por esto deseé yo la inteligencia, y me fue concedida; e invoqué del Señor el espíritu de sabiduría, y se me dio.",
+      "book": "Sabiduría",
+      "torres": "sabiduria 7:7"
+    },
+    "deut-wisdom-solomon-7-26": {
+      "reference": "Sabiduría 7:26",
+      "text": "Como que es el resplandor de la luz eternae, y un espejo sin mancilla de la majestad de Dios, y una imagen de su bondad.",
+      "book": "Sabiduría",
+      "torres": "sabiduria 7:26"
+    },
+    "deut-wisdom-solomon-11-24": {
+      "reference": "Sabiduría 11:25",
+      "text": "Porque tú amas todo cuanto tiene ser, y nada aborreces de todo lo que has hecho; que si alguna cosa aborrecieras, nunca la hubieras ordenado ni hechoe.",
+      "book": "Sabiduría",
+      "torres": "sabiduria 11:25"
+    },
+    "deut-sirach-2-1": {
+      "reference": "Eclesiástico 2:1",
+      "text": "Hijo, en entrando en el servicio de Dios, persevera firme en la justicia y en el temor, y prepara tu alma para la tentacióna.",
+      "book": "Eclesiástico",
+      "torres": "eclesiastico 2:1"
+    },
+    "deut-sirach-2-11": {
+      "reference": "Eclesiástico 2:13",
+      "text": "Pues Dios es benigno y misericordioso, y en el día de la tribulación perdonará los pecados; y es el protector de todos los que de veras le buscan.",
+      "book": "Eclesiástico",
+      "torres": "eclesiastico 2:13"
+    },
+    "deut-sirach-6-14": {
+      "reference": "Eclesiástico 6:14",
+      "text": "El amigo fiel es una defensa poderosa: quien le halla, ha hallado un tesoro.",
+      "book": "Eclesiástico",
+      "torres": "eclesiastico 6:14"
+    },
+    "deut-sirach-6-16": {
+      "reference": "Eclesiástico 6:16",
+      "text": "Bálsamo de vida y de inmortalidad es un fiel amigo; y aquellos que temen al Señor le encontrarán.",
+      "book": "Eclesiástico",
+      "torres": "eclesiastico 6:16"
+    },
+    "deut-sirach-6-37": {
+      "reference": "Eclesiástico 6:37",
+      "text": "Fija tu atención en los preceptos de Dios, y medita continuamente sus mandamientosf; y él te dará un corazón firme en el bien, y te cumplirá el deseo de la sabiduría.",
+      "book": "Eclesiástico",
+      "torres": "eclesiastico 6:37"
+    },
+    "deut-baruch-3-9": {
+      "reference": "Baruc 3:9",
+      "text": "Escucha, oh Israel, los mandamientos de vida: aplica tus oídos para aprender la prudencia.",
+      "book": "Baruc",
+      "torres": "baruc 3:9"
+    },
+    "deut-baruch-3-37": {
+      "reference": "Baruc 3:38",
+      "text": "Después de tales cosas, él se ha dejado ver sobre la tierra, y ha conversado con los hombresi.",
+      "book": "Baruc",
+      "torres": "baruc 3:38"
+    },
+    "deut-baruch-4-4": {
+      "reference": "Baruc 4:4",
+      "text": "Dichosos somos nosotros, oh Israel; porque sabemos las cosas que son del agrado de Diosa.",
+      "book": "Baruc",
+      "torres": "baruc 4:4"
+    },
+    "deut-baruch-6-6": {
+      "reference": "Baruc 6:5",
+      "text": "Cuando veáis, pues, detrás y delante de ellos la turba que los adora, decid allá en vuestro corazón: Oh Señor, solo a ti se debe adorar.",
+      "book": "Baruc",
+      "torres": "baruc 6:5"
+    },
+    "deut-1-maccabees-2-50": {
+      "reference": "1 Macabeos 2:50",
+      "text": "Por lo mismo ahora, oh hijos míos, sed celosos de la Ley, y dad vuestras vidas en defensa del Testamento de vuestros padres:",
+      "book": "1 Macabeos",
+      "torres": "1-macabeos 2:50"
+    },
+    "deut-1-maccabees-3-19": {
+      "reference": "1 Macabeos 3:19",
+      "text": "Porque el triunfo no depende en los combates de la multitud de las tropas, sino del cielo, que es de donde dimana toda fortaleza.",
+      "book": "1 Macabeos",
+      "torres": "1-macabeos 3:19"
+    },
+    "deut-1-maccabees-3-59": {
+      "reference": "1 Macabeos 3:59",
+      "text": "Porque más nos vale morir en el combate, que ver el exterminio de nuestra nación, y del Santuario.",
+      "book": "1 Macabeos",
+      "torres": "1-macabeos 3:59"
+    },
+    "deut-1-maccabees-4-36": {
+      "reference": "1 Macabeos 4:36",
+      "text": "Entonces Judas y sus hermanos dijeron: Ya que quedan destruidos nuestros enemigos, vamos ahora a purificar y restaurar el templo.",
+      "book": "1 Macabeos",
+      "torres": "1-macabeos 4:36"
+    },
+    "deut-2-maccabees-7-9": {
+      "reference": "2 Macabeos 7:9",
+      "text": "Y cuando estaba ya para espirar, dijo: Tú, oh perversísimo príncipe, nos quitas la vida presente; pero el Rey del universo nos resucitará algún día para la vida eternag, por haber muerto en defensa de sus leyes.",
+      "book": "2 Macabeos",
+      "torres": "2-macabeos 7:9"
+    },
+    "deut-2-maccabees-7-28": {
+      "reference": "2 Macabeos 7:28",
+      "text": "Ruégote, hijo mío, que mires al cielo y a la tierra, y a todas las cosas que en ellas se contienen; y que entiendas bien que Dios las ha criado todas de la nada, como igualmente al linaje humano.",
+      "book": "2 Macabeos",
+      "torres": "2-macabeos 7:28"
+    },
+    "deut-2-maccabees-12-44": {
+      "reference": "2 Macabeos 12:44",
+      "text": "(Pues si no esperara que los que habían muerto habían de resucitar, habría tenido por cosa superflua e inútil el rogar por los difuntos);",
+      "book": "2 Macabeos",
+      "torres": "2-macabeos 12:44"
+    },
+    "deut-2-maccabees-12-45": {
+      "reference": "2 Macabeos 12:45-46",
+      "text": "Y porque consideraba que a los que habían muerto después de una vida piadosa, les estaba reservada una grande misericordia. Es pues un pensamiento santo y saludable el rogar por los difuntos, a fin de que sean libres de las penas de sus pecadosn.",
+      "book": "2 Macabeos",
+      "torres": "2-macabeos 12:45"
+    },
+    "deut-song-of-the-three-1-3": {
+      "reference": "Daniel 3:26",
+      "text": "Bendito eres, oh Señor Dios de nuestros padres, y digno es de alabanza tu Nombre, y glorioso por todos los siglos.",
+      "book": "Daniel",
+      "torres": "daniel 3:26"
+    },
+    "deut-song-of-the-three-1-6": {
+      "reference": "Daniel 3:29",
+      "text": "Puesto que nosotros hemos pecado y obrado inicuamente, apostatando de ti, y en todo hemos faltado;",
+      "book": "Daniel",
+      "torres": "daniel 3:29"
+    },
+    "deut-song-of-the-three-1-35": {
+      "reference": "Daniel 3:57",
+      "text": "Obras todas del Señor, bendecid al Señor, y loadle y ensalzadle sobre todas las cosas por todos los siglos.",
+      "book": "Daniel",
+      "torres": "daniel 3:57"
+    },
+    "deut-song-of-the-three-1-67": {
+      "reference": "Daniel 3:89",
+      "text": "Tributad las gracias al Señor: porque es tan bueno, y por ser eterna su misericordia.",
+      "book": "Daniel",
+      "torres": "daniel 3:89"
+    },
+    "deut-susanna-1-23": {
+      "reference": "Daniel 13:23",
+      "text": "Pero mejor es para mí el caer en vuestras manos sin haber hecho tal cosa, que el pecar en la presencia del Señor.",
+      "book": "Susana",
+      "torres": "daniel 13:23"
+    },
+    "deut-susanna-1-45": {
+      "reference": "Daniel 13:45",
+      "text": "Y cuando la conducían al suplicio, el Señor manifestó el santo espíritu de profecía en un tierno jovencito llamado Daniel:",
+      "book": "Susana",
+      "torres": "daniel 13:45"
+    },
+    "deut-susanna-1-46": {
+      "reference": "Daniel 13:46",
+      "text": "El cual, a grandes voces, comenzó a gritar: Inocente seré yo de la sangre de ésta.",
+      "book": "Susana",
+      "torres": "daniel 13:46"
+    },
+    "deut-susanna-1-62": {
+      "reference": "Daniel 13:62",
+      "text": "Y poniendo en ejecución la Ley de Moisés, los mataron: con lo que fue salvada en aquel día la sangre inocente.",
+      "book": "Susana",
+      "torres": "daniel 13:62"
+    },
+    "deut-bel-1-5": {
+      "reference": "Daniel 14:4",
+      "text": "A lo que respondió, diciendo: Porque yo no adoro a los ídolos hechos de mano de hombres, sino al Dios vivo, que crió el cielo y la tierra, y es Señor de todo viviente.",
+      "book": "Bel y el dragón",
+      "torres": "daniel 14:4"
+    },
+    "deut-bel-1-25": {
+      "reference": "Daniel 14:24",
+      "text": "A lo que respondió Daniel: Yo adoro al Señor mi Dios, porque él es el Dios vivo; mas ese no es el Dios vivo.",
+      "book": "Bel y el dragón",
+      "torres": "daniel 14:24"
+    },
+    "deut-bel-1-41": {
+      "reference": "Daniel 14:40",
+      "text": "Entonces exclamó el rey en alta voz diciendo: Grande eres, oh Señor Dios de Daniel. Y le hizo sacar del lago de los leones.",
+      "book": "Bel y el dragón",
+      "torres": "daniel 14:40"
+    },
+    "deut-esther-additions-14-3": {
+      "reference": "Ester 14:3",
+      "text": "Y hacía oración al Señor Dios de Israel, diciendo: Oh Señor mío, tú que eres el único Rey nuestro, socórreme en el desamparo en que me hallo, pues no tengo otro protector fuera de ti.",
+      "book": "Ester",
+      "torres": "ester 14:3"
+    },
+    "deut-esther-additions-14-12": {
+      "reference": "Ester 14:12",
+      "text": "Acuérdate, Señor, de nosotros, y muéstranos tu rostro en el tiempo de nuestra tribulación, y dame a mí firme esperanza, oh Señor, Rey de los dioses, y de todas las potestades.",
+      "book": "Ester",
+      "torres": "ester 14:12"
+    },
+    "deut-esther-additions-14-14": {
+      "reference": "Ester 14:14",
+      "text": "Y líbranos con tu mano poderosa, y asísteme a mí, oh Señor, tú que eres mi único auxilio, tú que conoces todas las cosas,",
+      "book": "Ester",
+      "torres": "ester 14:14"
+    },
+    "deut-esther-additions-10-4": {
+      "reference": "Ester 10:4",
+      "text": "Entonces Mardoqueoc dijo: Esto es obra de Dios.",
+      "book": "Ester",
+      "torres": "ester 10:4"
+    }
+  }
+}
