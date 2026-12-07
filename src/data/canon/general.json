@@ -1,0 +1,1290 @@
+{
+  "id": "kjv-general",
+  "name": "The Shared Porch",
+  "translation": "KJV",
+  "source": "King James Version, public domain. Wording copied from the public-domain KJV JSON corpus at github.com/thiagobodruk/bible (cross-checked earlier against bible-api.com). No verse text was generated. A stray space before punctuation in that corpus was removed; the words were not changed.",
+  "verses": [
+    {
+      "id": "hebrews-4-12",
+      "reference": "Hebrews 4:12",
+      "text": "For the word of God is quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of the joints and marrow, and is a discerner of the thoughts and intents of the heart.",
+      "bookId": "hebrews",
+      "book": "Hebrews",
+      "section": "general",
+      "topics": [
+        "scripture",
+        "character"
+      ],
+      "clues": [
+        "A Hebrews line: the word of God is quick, and powerful.",
+        "A discerner of the thoughts and intents of the heart."
+      ],
+      "ideas": [
+        {
+          "id": "quick",
+          "label": "The word of God is quick, and powerful",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "word",
+              "of",
+              "god",
+              "is",
+              "quick"
+            ]
+          ]
+        },
+        {
+          "id": "discerner",
+          "label": "A discerner of the thoughts and intents of the heart",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "discerner",
+              "of",
+              "the",
+              "thoughts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hebrews-4-16",
+      "reference": "Hebrews 4:16",
+      "text": "Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need.",
+      "bookId": "hebrews",
+      "book": "Hebrews",
+      "section": "general",
+      "topics": [
+        "prayer",
+        "grace",
+        "courage"
+      ],
+      "clues": [
+        "A Hebrews line: let us therefore come boldly unto the throne of grace.",
+        "That we may obtain mercy, and find grace to help."
+      ],
+      "ideas": [
+        {
+          "id": "boldly",
+          "label": "Let us therefore come boldly unto the throne of grace",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "come",
+              "boldly",
+              "unto",
+              "the",
+              "throne",
+              "of",
+              "grace"
+            ]
+          ]
+        },
+        {
+          "id": "mercy",
+          "label": "That we may obtain mercy, and find grace to help",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "obtain",
+              "mercy",
+              "and",
+              "find",
+              "grace"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hebrews-11-6",
+      "reference": "Hebrews 11:6",
+      "text": "But without faith it is impossible to please him: for he that cometh to God must believe that he is, and that he is a rewarder of them that diligently seek him.",
+      "bookId": "hebrews",
+      "book": "Hebrews",
+      "section": "general",
+      "topics": [
+        "faith"
+      ],
+      "clues": [
+        "A Hebrews line: without faith it is impossible to please him.",
+        "He is a rewarder of them that diligently seek him."
+      ],
+      "ideas": [
+        {
+          "id": "impossible",
+          "label": "Without faith it is impossible to please him",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "without",
+              "faith",
+              "it",
+              "is",
+              "impossible"
+            ]
+          ]
+        },
+        {
+          "id": "rewarder",
+          "label": "He is a rewarder of them that diligently seek him",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "rewarder",
+              "of",
+              "them",
+              "that",
+              "diligently",
+              "seek"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hebrews-12-2",
+      "reference": "Hebrews 12:2",
+      "text": "Looking unto Jesus the author and finisher of our faith; who for the joy that was set before him endured the cross, despising the shame, and is set down at the right hand of the throne of God.",
+      "bookId": "hebrews",
+      "book": "Hebrews",
+      "section": "general",
+      "topics": [
+        "faith",
+        "christ"
+      ],
+      "clues": [
+        "A Hebrews line: looking unto Jesus the author and finisher of our faith.",
+        "Who for the joy that was set before him endured the cross."
+      ],
+      "ideas": [
+        {
+          "id": "looking",
+          "label": "Looking unto Jesus the author and finisher of our faith",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "looking",
+              "unto",
+              "jesus"
+            ]
+          ]
+        },
+        {
+          "id": "cross",
+          "label": "Who for the joy that was set before him endured the cross",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "endured",
+              "the",
+              "cross"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hebrews-13-5",
+      "reference": "Hebrews 13:5",
+      "text": "Let your conversation be without covetousness; and be content with such things as ye have: for he hath said, I will never leave thee, nor forsake thee.",
+      "bookId": "hebrews",
+      "book": "Hebrews",
+      "section": "general",
+      "topics": [
+        "courage",
+        "character"
+      ],
+      "clues": [
+        "A Hebrews line: be content with such things as ye have.",
+        "I will never leave thee, nor forsake thee."
+      ],
+      "ideas": [
+        {
+          "id": "content",
+          "label": "Be content with such things as ye have",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "be",
+              "content"
+            ]
+          ]
+        },
+        {
+          "id": "leave",
+          "label": "I will never leave thee, nor forsake thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "never",
+              "leave",
+              "thee",
+              "nor",
+              "forsake"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hebrews-13-8",
+      "reference": "Hebrews 13:8",
+      "text": "Jesus Christ the same yesterday, and to day, and for ever.",
+      "bookId": "hebrews",
+      "book": "Hebrews",
+      "section": "general",
+      "topics": [
+        "christ",
+        "character"
+      ],
+      "clues": [
+        "A Hebrews line: jesus Christ the same yesterday, and to day, and for ever.",
+        "Yesterday, and to day, and for ever."
+      ],
+      "ideas": [
+        {
+          "id": "same",
+          "label": "Jesus Christ the same yesterday, and to day, and for ever",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "jesus",
+              "christ",
+              "the",
+              "same"
+            ]
+          ]
+        },
+        {
+          "id": "yesterday",
+          "label": "Yesterday, and to day, and for ever",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "yesterday",
+              "and",
+              "to",
+              "day",
+              "and",
+              "for",
+              "ever"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "james-1-17",
+      "reference": "James 1:17",
+      "text": "Every good gift and every perfect gift is from above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning.",
+      "bookId": "james",
+      "book": "James",
+      "section": "general",
+      "topics": [
+        "character",
+        "creation"
+      ],
+      "clues": [
+        "A James line: every good gift and every perfect gift is from above.",
+        "With whom is no variableness, neither shadow of turning."
+      ],
+      "ideas": [
+        {
+          "id": "gift",
+          "label": "Every good gift and every perfect gift is from above",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "every",
+              "good",
+              "gift"
+            ]
+          ]
+        },
+        {
+          "id": "shadow",
+          "label": "With whom is no variableness, neither shadow of turning",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "no",
+              "variableness",
+              "neither",
+              "shadow",
+              "of",
+              "turning"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "james-1-22",
+      "reference": "James 1:22",
+      "text": "But be ye doers of the word, and not hearers only, deceiving your own selves.",
+      "bookId": "james",
+      "book": "James",
+      "section": "general",
+      "topics": [
+        "scripture",
+        "wisdom"
+      ],
+      "clues": [
+        "A James line: be ye doers of the word, and not hearers only.",
+        "And not hearers only."
+      ],
+      "ideas": [
+        {
+          "id": "doers",
+          "label": "Be ye doers of the word, and not hearers only",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "doers",
+              "of",
+              "the",
+              "word"
+            ]
+          ]
+        },
+        {
+          "id": "hearers",
+          "label": "And not hearers only",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "hearers",
+              "only"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "james-4-7",
+      "reference": "James 4:7",
+      "text": "Submit yourselves therefore to God. Resist the devil, and he will flee from you.",
+      "bookId": "james",
+      "book": "James",
+      "section": "general",
+      "topics": [
+        "courage",
+        "faith"
+      ],
+      "clues": [
+        "A James line: submit yourselves therefore to God.",
+        "Resist the devil, and he will flee from you."
+      ],
+      "ideas": [
+        {
+          "id": "submit",
+          "label": "Submit yourselves therefore to God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "submit",
+              "yourselves",
+              "therefore",
+              "to",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "resist",
+          "label": "Resist the devil, and he will flee from you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "resist",
+              "the",
+              "devil"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "james-5-16",
+      "reference": "James 5:16",
+      "text": "Confess your faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.",
+      "bookId": "james",
+      "book": "James",
+      "section": "general",
+      "topics": [
+        "prayer",
+        "church",
+        "repentance"
+      ],
+      "clues": [
+        "A James line: confess your faults one to another, and pray one for another.",
+        "The effectual fervent prayer of a righteous man availeth much."
+      ],
+      "ideas": [
+        {
+          "id": "confess",
+          "label": "Confess your faults one to another, and pray one for another",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "confess",
+              "your",
+              "faults"
+            ]
+          ]
+        },
+        {
+          "id": "effectual",
+          "label": "The effectual fervent prayer of a righteous man availeth much",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "effectual",
+              "fervent",
+              "prayer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-peter-1-3",
+      "reference": "1 Peter 1:3",
+      "text": "Blessed be the God and Father of our Lord Jesus Christ, which according to his abundant mercy hath begotten us again unto a lively hope by the resurrection of Jesus Christ from the dead,",
+      "bookId": "1-peter",
+      "book": "1 Peter",
+      "section": "general",
+      "topics": [
+        "salvation",
+        "eternity",
+        "character"
+      ],
+      "clues": [
+        "A 1 Peter line: hath begotten us again unto a lively hope.",
+        "By the resurrection of Jesus Christ from the dead."
+      ],
+      "ideas": [
+        {
+          "id": "begotten",
+          "label": "Hath begotten us again unto a lively hope",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "begotten",
+              "us",
+              "again",
+              "unto",
+              "a",
+              "lively",
+              "hope"
+            ]
+          ]
+        },
+        {
+          "id": "resurrection",
+          "label": "By the resurrection of Jesus Christ from the dead",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "resurrection",
+              "of",
+              "jesus",
+              "christ"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-peter-2-9",
+      "reference": "1 Peter 2:9",
+      "text": "But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light:",
+      "bookId": "1-peter",
+      "book": "1 Peter",
+      "section": "general",
+      "topics": [
+        "church",
+        "israel",
+        "character"
+      ],
+      "clues": [
+        "A 1 Peter line: ye are a chosen generation, a royal priesthood.",
+        "That ye should shew forth the praises of him."
+      ],
+      "ideas": [
+        {
+          "id": "chosen",
+          "label": "Ye are a chosen generation, a royal priesthood",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "chosen",
+              "generation",
+              "a",
+              "royal",
+              "priesthood"
+            ]
+          ]
+        },
+        {
+          "id": "praises",
+          "label": "That ye should shew forth the praises of him",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "shew",
+              "forth",
+              "the",
+              "praises"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-peter-3-15",
+      "reference": "1 Peter 3:15",
+      "text": "But sanctify the Lord God in your hearts: and be ready always to give an answer to every man that asketh you a reason of the hope that is in you with meekness and fear:",
+      "bookId": "1-peter",
+      "book": "1 Peter",
+      "section": "general",
+      "topics": [
+        "faith",
+        "courage",
+        "church"
+      ],
+      "clues": [
+        "A 1 Peter line: be ready always to give an answer.",
+        "A reason of the hope that is in you."
+      ],
+      "ideas": [
+        {
+          "id": "ready",
+          "label": "Be ready always to give an answer",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "be",
+              "ready",
+              "always",
+              "to",
+              "give",
+              "an",
+              "answer"
+            ]
+          ]
+        },
+        {
+          "id": "hope",
+          "label": "A reason of the hope that is in you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "hope",
+              "that",
+              "is",
+              "in",
+              "you"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-peter-5-7",
+      "reference": "1 Peter 5:7",
+      "text": "Casting all your care upon him; for he careth for you.",
+      "bookId": "1-peter",
+      "book": "1 Peter",
+      "section": "general",
+      "topics": [
+        "prayer",
+        "courage",
+        "love"
+      ],
+      "clues": [
+        "A 1 Peter line: casting all your care upon him.",
+        "For he careth for you."
+      ],
+      "ideas": [
+        {
+          "id": "casting",
+          "label": "Casting all your care upon him",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "casting",
+              "all",
+              "your",
+              "care",
+              "upon",
+              "him"
+            ]
+          ]
+        },
+        {
+          "id": "careth",
+          "label": "For he careth for you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "he",
+              "careth",
+              "for",
+              "you"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-peter-1-21",
+      "reference": "2 Peter 1:21",
+      "text": "For the prophecy came not in old time by the will of man: but holy men of God spake as they were moved by the Holy Ghost.",
+      "bookId": "2-peter",
+      "book": "2 Peter",
+      "section": "general",
+      "topics": [
+        "scripture",
+        "spirit"
+      ],
+      "clues": [
+        "A 2 Peter line: prophecy came not in old time by the will of man.",
+        "Holy men of God spake as they were moved by the Holy Ghost."
+      ],
+      "ideas": [
+        {
+          "id": "prophecy",
+          "label": "Prophecy came not in old time by the will of man",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "prophecy",
+              "came",
+              "not"
+            ]
+          ]
+        },
+        {
+          "id": "holy",
+          "label": "Holy men of God spake as they were moved by the Holy Ghost",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "moved",
+              "by",
+              "the",
+              "holy",
+              "ghost"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-peter-3-9",
+      "reference": "2 Peter 3:9",
+      "text": "The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance.",
+      "bookId": "2-peter",
+      "book": "2 Peter",
+      "section": "general",
+      "topics": [
+        "character",
+        "repentance",
+        "salvation"
+      ],
+      "clues": [
+        "A 2 Peter line: the Lord is not slack concerning his promise.",
+        "Not willing that any should perish, but that all should come to repentance."
+      ],
+      "ideas": [
+        {
+          "id": "slack",
+          "label": "The Lord is not slack concerning his promise",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "is",
+              "not",
+              "slack"
+            ]
+          ]
+        },
+        {
+          "id": "repentance",
+          "label": "Not willing that any should perish, but that all should come to repentance",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "all",
+              "should",
+              "come",
+              "to",
+              "repentance"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-peter-3-18",
+      "reference": "2 Peter 3:18",
+      "text": "But grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ. To him be glory both now and for ever. Amen.",
+      "bookId": "2-peter",
+      "book": "2 Peter",
+      "section": "general",
+      "topics": [
+        "grace",
+        "wisdom",
+        "christ"
+      ],
+      "clues": [
+        "A 2 Peter line: grow in grace, and in the knowledge of our Lord.",
+        "And in the knowledge of our Lord and Saviour Jesus Christ."
+      ],
+      "ideas": [
+        {
+          "id": "grow",
+          "label": "Grow in grace, and in the knowledge of our Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "grow",
+              "in",
+              "grace"
+            ]
+          ]
+        },
+        {
+          "id": "knowledge",
+          "label": "And in the knowledge of our Lord and Saviour Jesus Christ",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "knowledge",
+              "of",
+              "our",
+              "lord"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-john-3-1",
+      "reference": "1 John 3:1",
+      "text": "Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not.",
+      "bookId": "1-john",
+      "book": "1 John",
+      "section": "general",
+      "topics": [
+        "love",
+        "church"
+      ],
+      "clues": [
+        "A 1 John line: behold, what manner of love the Father hath bestowed upon us.",
+        "That we should be called the sons of God."
+      ],
+      "ideas": [
+        {
+          "id": "manner",
+          "label": "Behold, what manner of love the Father hath bestowed upon us",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "what",
+              "manner",
+              "of",
+              "love"
+            ]
+          ]
+        },
+        {
+          "id": "sons",
+          "label": "That we should be called the sons of God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "called",
+              "the",
+              "sons",
+              "of",
+              "god"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-john-4-8",
+      "reference": "1 John 4:8",
+      "text": "He that loveth not knoweth not God; for God is love.",
+      "bookId": "1-john",
+      "book": "1 John",
+      "section": "general",
+      "topics": [
+        "love",
+        "character"
+      ],
+      "clues": [
+        "A 1 John line: he that loveth not knoweth not God.",
+        "For God is love."
+      ],
+      "ideas": [
+        {
+          "id": "love",
+          "label": "He that loveth not knoweth not God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "loveth",
+              "not",
+              "knoweth",
+              "not",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "god",
+          "label": "For God is love",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "is",
+              "love"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-john-4-19",
+      "reference": "1 John 4:19",
+      "text": "We love him, because he first loved us.",
+      "bookId": "1-john",
+      "book": "1 John",
+      "section": "general",
+      "topics": [
+        "love"
+      ],
+      "clues": [
+        "A 1 John line: we love him, because he first loved us.",
+        "He first loved us."
+      ],
+      "ideas": [
+        {
+          "id": "love",
+          "label": "We love him, because he first loved us",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "we",
+              "love",
+              "him",
+              "because",
+              "he",
+              "first",
+              "loved",
+              "us"
+            ]
+          ]
+        },
+        {
+          "id": "first",
+          "label": "He first loved us",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "first",
+              "loved",
+              "us"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-john-5-13",
+      "reference": "1 John 5:13",
+      "text": "These things have I written unto you that believe on the name of the Son of God; that ye may know that ye have eternal life, and that ye may believe on the name of the Son of God.",
+      "bookId": "1-john",
+      "book": "1 John",
+      "section": "general",
+      "topics": [
+        "salvation",
+        "faith",
+        "scripture"
+      ],
+      "clues": [
+        "A 1 John line: that ye may know that ye have eternal life.",
+        "Unto you that believe on the name of the Son of God."
+      ],
+      "ideas": [
+        {
+          "id": "know",
+          "label": "That ye may know that ye have eternal life",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "know",
+              "that",
+              "ye",
+              "have",
+              "eternal",
+              "life"
+            ]
+          ]
+        },
+        {
+          "id": "believe",
+          "label": "Unto you that believe on the name of the Son of God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "believe",
+              "on",
+              "the",
+              "name",
+              "of",
+              "the",
+              "son"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-john-1-6",
+      "reference": "2 John 1:6",
+      "text": "And this is love, that we walk after his commandments. This is the commandment, That, as ye have heard from the beginning, ye should walk in it.",
+      "bookId": "2-john",
+      "book": "2 John",
+      "section": "general",
+      "topics": [
+        "love",
+        "wisdom"
+      ],
+      "clues": [
+        "A 2 John line: this is love, that we walk after his commandments.",
+        "Walk after his commandments."
+      ],
+      "ideas": [
+        {
+          "id": "love",
+          "label": "This is love, that we walk after his commandments",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "this",
+              "is",
+              "love",
+              "that",
+              "we",
+              "walk"
+            ]
+          ]
+        },
+        {
+          "id": "commandments",
+          "label": "Walk after his commandments",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "walk",
+              "after",
+              "his",
+              "commandments"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-john-1-9",
+      "reference": "2 John 1:9",
+      "text": "Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.",
+      "bookId": "2-john",
+      "book": "2 John",
+      "section": "general",
+      "topics": [
+        "christ",
+        "scripture"
+      ],
+      "clues": [
+        "A 2 John line: he that abideth in the doctrine of Christ.",
+        "He hath both the Father and the Son."
+      ],
+      "ideas": [
+        {
+          "id": "abideth",
+          "label": "He that abideth in the doctrine of Christ",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "abideth",
+              "in",
+              "the",
+              "doctrine",
+              "of",
+              "christ"
+            ]
+          ]
+        },
+        {
+          "id": "both",
+          "label": "He hath both the Father and the Son",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "both",
+              "the",
+              "father",
+              "and",
+              "the",
+              "son"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3-john-1-2",
+      "reference": "3 John 1:2",
+      "text": "Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth.",
+      "bookId": "3-john",
+      "book": "3 John",
+      "section": "general",
+      "topics": [
+        "prayer",
+        "love"
+      ],
+      "clues": [
+        "A 3 John line: i wish above all things that thou mayest prosper and be in health.",
+        "Even as thy soul prospereth."
+      ],
+      "ideas": [
+        {
+          "id": "wish",
+          "label": "I wish above all things that thou mayest prosper and be in health",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "prosper",
+              "and",
+              "be",
+              "in",
+              "health"
+            ]
+          ]
+        },
+        {
+          "id": "soul",
+          "label": "Even as thy soul prospereth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thy",
+              "soul",
+              "prospereth"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3-john-1-4",
+      "reference": "3 John 1:4",
+      "text": "I have no greater joy than to hear that my children walk in truth.",
+      "bookId": "3-john",
+      "book": "3 John",
+      "section": "general",
+      "topics": [
+        "church",
+        "love"
+      ],
+      "clues": [
+        "A 3 John line: i have no greater joy than to hear that my children walk in truth.",
+        "That my children walk in truth."
+      ],
+      "ideas": [
+        {
+          "id": "joy",
+          "label": "I have no greater joy than to hear that my children walk in truth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "no",
+              "greater",
+              "joy"
+            ]
+          ]
+        },
+        {
+          "id": "truth",
+          "label": "That my children walk in truth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "walk",
+              "in",
+              "truth"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jude-1-3",
+      "reference": "Jude 1:3",
+      "text": "Beloved, when I gave all diligence to write unto you of the common salvation, it was needful for me to write unto you, and exhort you that ye should earnestly contend for the faith which was once delivered unto the saints.",
+      "bookId": "jude",
+      "book": "Jude",
+      "section": "general",
+      "topics": [
+        "faith",
+        "church"
+      ],
+      "clues": [
+        "A Jude line: earnestly contend for the faith.",
+        "The faith which was once delivered unto the saints."
+      ],
+      "ideas": [
+        {
+          "id": "contend",
+          "label": "Earnestly contend for the faith",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "earnestly",
+              "contend",
+              "for",
+              "the",
+              "faith"
+            ]
+          ]
+        },
+        {
+          "id": "once",
+          "label": "The faith which was once delivered unto the saints",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "once",
+              "delivered",
+              "unto",
+              "the",
+              "saints"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jude-1-24",
+      "reference": "Jude 1:24",
+      "text": "Now unto him that is able to keep you from falling, and to present you faultless before the presence of his glory with exceeding joy,",
+      "bookId": "jude",
+      "book": "Jude",
+      "section": "general",
+      "topics": [
+        "salvation",
+        "eternity",
+        "character"
+      ],
+      "clues": [
+        "A Jude line: unto him that is able to keep you from falling.",
+        "To present you faultless before the presence of his glory with exceeding joy."
+      ],
+      "ideas": [
+        {
+          "id": "keep",
+          "label": "Unto him that is able to keep you from falling",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "able",
+              "to",
+              "keep",
+              "you",
+              "from",
+              "falling"
+            ]
+          ]
+        },
+        {
+          "id": "joy",
+          "label": "To present you faultless before the presence of his glory with exceeding joy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "present",
+              "you",
+              "faultless"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

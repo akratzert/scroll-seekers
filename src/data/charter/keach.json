@@ -1,0 +1,6853 @@
+{
+  "id": "keach",
+  "name": "The River Questions",
+  "translation": "public-domain",
+  "source": "Keach's Catechism (the Baptist Catechism), public domain. Copied from the historical text as printed on reformedreader.org. A website copyright notice covers the site, not this 17th-century catechism. Parenthetical proof citations are omitted from the line to memorize.",
+  "verses": [
+    {
+      "id": "charter-keach-1",
+      "reference": "Keach's Catechism 1",
+      "text": "God is the first and best of beings.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-1-1",
+          "label": "God First Best",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "first",
+              "best"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Who is the first and best of beings?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-2",
+      "reference": "Keach's Catechism 2",
+      "text": "Man's chief end is to glorify God and to enjoy Him forever.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-2-1",
+          "label": "Man Chief End",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "man",
+              "chief",
+              "end"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-2-2",
+          "label": "Glorify God Enjoy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "glorify",
+              "god",
+              "enjoy"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the chief end of man?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-3",
+      "reference": "Keach's Catechism 3",
+      "text": "The light of nature in man, and the works of God, plainly declare that there is a God; but His Word and Spirit only, do effectually reveal Him unto us for our salvation.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-3-1",
+          "label": "Light Nature Man Works",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "light",
+              "nature",
+              "man",
+              "works"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-3-2",
+          "label": "God Plainly Declare God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "plainly",
+              "declare",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-3-3",
+          "label": "Word Spirit Effectually Reveal",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "word",
+              "spirit",
+              "effectually",
+              "reveal"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How do we know there is a God?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-4",
+      "reference": "Keach's Catechism 4",
+      "text": "The Scriptures of the Old and New Testaments, being given by divine inspiration, are the Word of God, the only infallible rule of faith and practice.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-4-1",
+          "label": "Scriptures Old New Testaments",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "scriptures",
+              "old",
+              "new",
+              "testaments"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-4-2",
+          "label": "Being Given Divine Inspiration",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "being",
+              "given",
+              "divine",
+              "inspiration"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-4-3",
+          "label": "Word God Infallible Rule",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "word",
+              "god",
+              "infallible",
+              "rule"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the Word of God?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-5",
+      "reference": "Keach's Catechism 5",
+      "text": "The Bible evidences itself to be God's Word by the heavenliness of its doctrine, the unity of its parts, its power to convert sinners and to edify saints; but the Spirit of God only, bearing witness by and with the Scriptures in our hearts, is able fully to persuade us that the Bible is the Word of God.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-5-1",
+          "label": "Bible Evidences Itself God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "bible",
+              "evidences",
+              "itself",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-5-2",
+          "label": "Word Heavenliness Doctrine Unity",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "word",
+              "heavenliness",
+              "doctrine",
+              "unity"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-5-3",
+          "label": "Parts Power Convert Sinners",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "parts",
+              "power",
+              "convert",
+              "sinners"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How do we know that the Bible is the Word of God?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-6",
+      "reference": "Keach's Catechism 6",
+      "text": "All men are not only permitted, but commanded and exhorted, to read, hear, and understand the Scriptures.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-6-1",
+          "label": "Men Permitted Commanded Exhorted",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "men",
+              "permitted",
+              "commanded",
+              "exhorted"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-6-2",
+          "label": "Read Hear Understand Scriptures",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "read",
+              "hear",
+              "understand",
+              "scriptures"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "May all men make use of the Scriptures?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-7",
+      "reference": "Keach's Catechism 7",
+      "text": "The Scriptures principally teach what man is to believe concerning God and what duty God requires of man.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-7-1",
+          "label": "Scriptures Principally Teach Man",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "scriptures",
+              "principally",
+              "teach",
+              "man"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-7-2",
+          "label": "Believe Concerning God Duty",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "believe",
+              "concerning",
+              "god",
+              "duty"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-7-3",
+          "label": "God Requires Man",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "requires",
+              "man"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What do the Scriptures principally teach?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-8",
+      "reference": "Keach's Catechism 8",
+      "text": "God is a Spirit, infinite, eternal, and unchangeable in His being, wisdom, power, holiness, justice, goodness and truth.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-8-1",
+          "label": "God Spirit Infinite Eternal",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "spirit",
+              "infinite",
+              "eternal"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-8-2",
+          "label": "Unchangeable Being Wisdom Power",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "unchangeable",
+              "being",
+              "wisdom",
+              "power"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-8-3",
+          "label": "Holiness Justice Goodness Truth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holiness",
+              "justice",
+              "goodness",
+              "truth"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is God?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-9",
+      "reference": "Keach's Catechism 9",
+      "text": "There is but one only, the living and true God.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-9-1",
+          "label": "One Living True",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "living",
+              "true"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Are there more gods than one?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-10",
+      "reference": "Keach's Catechism 10",
+      "text": "There are three persons in the Godhead, the Father, the Son, and the Holy Spirit; and these three are one God, the same in essence, equal in power and glory.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-10-1",
+          "label": "Three Persons Godhead Father",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "three",
+              "persons",
+              "godhead",
+              "father"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-10-2",
+          "label": "Son Holy Spirit These",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "son",
+              "holy",
+              "spirit",
+              "these"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-10-3",
+          "label": "Three One God Same",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "three",
+              "one",
+              "god",
+              "same"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-001",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How many persons are there in the Godhead?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-11",
+      "reference": "Keach's Catechism 11",
+      "text": "The decrees of God are His eternal purpose, according to the counsel of His will, whereby for His own glory, He has fore-ordained whatsoever comes to pass",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-11-1",
+          "label": "Decrees God Eternal Purpose",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "decrees",
+              "god",
+              "eternal",
+              "purpose"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-11-2",
+          "label": "According Counsel Whereby Glory",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "according",
+              "counsel",
+              "whereby",
+              "glory"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-11-3",
+          "label": "Fore Ordained Whatsoever Comes",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fore",
+              "ordained",
+              "whatsoever",
+              "comes"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What are the decrees of God?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-12",
+      "reference": "Keach's Catechism 12",
+      "text": "God executes His decrees in the works of creation and providence.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-12-1",
+          "label": "God Executes Decrees",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "executes",
+              "decrees"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-12-2",
+          "label": "Works Creation Providence",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "works",
+              "creation",
+              "providence"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How does God execute His decrees?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-13",
+      "reference": "Keach's Catechism 13",
+      "text": "The work of creation is God's making all things of nothing, by the Word of His power, in the space of six days, and all very good.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-13-1",
+          "label": "Work Creation God Making",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "work",
+              "creation",
+              "god",
+              "making"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-13-2",
+          "label": "Things Nothing Word Power",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "things",
+              "nothing",
+              "word",
+              "power"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-13-3",
+          "label": "Space Six Days Very",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "space",
+              "six",
+              "days",
+              "very"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the work of creation?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-14",
+      "reference": "Keach's Catechism 14",
+      "text": "God created man male and female, after His own image, in knowledge, righteousness, and holiness, with dominion over the creatures.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-14-1",
+          "label": "God Created Man Male",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "created",
+              "man",
+              "male"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-14-2",
+          "label": "Female After Image Knowledge",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "female",
+              "after",
+              "image",
+              "knowledge"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-14-3",
+          "label": "Righteousness Holiness Dominion Over",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "righteousness",
+              "holiness",
+              "dominion",
+              "over"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How did God create man?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-15",
+      "reference": "Keach's Catechism 15",
+      "text": "God's works of providence are His most holy, wise, and powerful preserving and governing all His creatures, and all their actions.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-15-1",
+          "label": "God Works Providence Most",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "works",
+              "providence",
+              "most"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-15-2",
+          "label": "Holy Wise Powerful Preserving",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holy",
+              "wise",
+              "powerful",
+              "preserving"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-15-3",
+          "label": "Governing Creatures Actions",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "governing",
+              "creatures",
+              "actions"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What are God's works of providence?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-16",
+      "reference": "Keach's Catechism 16",
+      "text": "When God had created man, He entered into a covenant of works with him, upon condition of perfect obedience, forbidding him to eat of the tree of the knowledge of good and evil, upon pain of death.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-16-1",
+          "label": "God Created Man Entered",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "created",
+              "man",
+              "entered"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-16-2",
+          "label": "Covenant Works Condition Perfect",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "covenant",
+              "works",
+              "condition",
+              "perfect"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-16-3",
+          "label": "Obedience Forbidding Eat Tree",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "obedience",
+              "forbidding",
+              "eat",
+              "tree"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What special act of providence did God exercise towards man, in the estate wherein he was created?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-17",
+      "reference": "Keach's Catechism 17",
+      "text": "Our first parents, being left to the freedom of their own will, fell from the estate wherein they were created, by sinning against God.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-17-1",
+          "label": "First Parents Being Left",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "first",
+              "parents",
+              "being",
+              "left"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-17-2",
+          "label": "Freedom Fell Estate Wherein",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "freedom",
+              "fell",
+              "estate",
+              "wherein"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-17-3",
+          "label": "Created Sinning Against God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "created",
+              "sinning",
+              "against",
+              "god"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Did our first parents continue in the estate wherein they were created?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-18",
+      "reference": "Keach's Catechism 18",
+      "text": "Sin is any want of conformity unto, or transgression of, the law of God.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-18-1",
+          "label": "Sin Want Conformity",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sin",
+              "want",
+              "conformity"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-18-2",
+          "label": "Unto Transgression Law",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "unto",
+              "transgression",
+              "law"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is sin?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-19",
+      "reference": "Keach's Catechism 19",
+      "text": "The sin whereby our first parents fell from the estate wherein they were created, was their eating the forbidden fruit.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-19-1",
+          "label": "Sin Whereby First Parents",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sin",
+              "whereby",
+              "first",
+              "parents"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-19-2",
+          "label": "Fell Estate Wherein Created",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fell",
+              "estate",
+              "wherein",
+              "created"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-19-3",
+          "label": "Eating Forbidden Fruit",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "eating",
+              "forbidden",
+              "fruit"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What was the sin whereby our first parents fell from the estate wherein they were created?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-20",
+      "reference": "Keach's Catechism 20",
+      "text": "The covenant being made with Adam, not only for himself but for his posterity, all mankind, descending from him by ordinary generation, sinned in him, and fell with him in his first transgression.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-20-1",
+          "label": "Covenant Being Made Adam",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "covenant",
+              "being",
+              "made",
+              "adam"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-20-2",
+          "label": "Himself Posterity Mankind Descending",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "himself",
+              "posterity",
+              "mankind",
+              "descending"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-20-3",
+          "label": "Ordinary Generation Sinned Fell",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ordinary",
+              "generation",
+              "sinned",
+              "fell"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-011",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Did all mankind fall in Adam's first transgression?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-21",
+      "reference": "Keach's Catechism 21",
+      "text": "The fall brought mankind into an estate of sin and misery.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-21-1",
+          "label": "Fall Brought Mankind",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fall",
+              "brought",
+              "mankind"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-21-2",
+          "label": "Estate Sin Misery",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "estate",
+              "sin",
+              "misery"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Into what estate did the fall bring mankind?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-22",
+      "reference": "Keach's Catechism 22",
+      "text": "The sinfulness of that estate whereunto man fell, consists in the guilt of Adam's first sin, the want of original righteousness, and the corruption of his whole nature, which is commonly called original sin, together with all actual transgressions which proceed from it.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-22-1",
+          "label": "Sinfulness Estate Whereunto Man",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sinfulness",
+              "estate",
+              "whereunto",
+              "man"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-22-2",
+          "label": "Fell Consists Guilt Adam",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fell",
+              "consists",
+              "guilt",
+              "adam"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-22-3",
+          "label": "First Sin Want Original",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "first",
+              "sin",
+              "want",
+              "original"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Wherein consists the sinfulness of that estate whereunto man fell?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-23",
+      "reference": "Keach's Catechism 23",
+      "text": "All mankind, by their fall lost communion with God, are under His wrath and curse, and 80 made liable to all the miseries of this life, to death itself, and to the pains of hell forever.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-23-1",
+          "label": "Mankind Fall Lost Communion",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "mankind",
+              "fall",
+              "lost",
+              "communion"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-23-2",
+          "label": "God Under Wrath Curse",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "under",
+              "wrath",
+              "curse"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-23-3",
+          "label": "Made Liable Miseries Life",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "made",
+              "liable",
+              "miseries",
+              "life"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the misery of that estate whereunto man fell?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-24",
+      "reference": "Keach's Catechism 24",
+      "text": "God, out of His mere good pleasure, from all eternity, having chosen a people to everlasting life, did enter into a covenant of grace, to deliver them out of the estate of sin and misery, and to bring them into an estate of salvation, by a Redeemer.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-24-1",
+          "label": "God Out Mere Good",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "out",
+              "mere",
+              "good"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-24-2",
+          "label": "Pleasure Eternity Having Chosen",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "pleasure",
+              "eternity",
+              "having",
+              "chosen"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-24-3",
+          "label": "People Everlasting Life Enter",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "people",
+              "everlasting",
+              "life",
+              "enter"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Did God leave all mankind to perish in the estate of sin and misery?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-25",
+      "reference": "Keach's Catechism 25",
+      "text": "The only Redeemer of God's elect is the Lord Jesus Christ, who, being the eternal Son of God, became man, and so was and continues to be God and man, in two distinct natures and one person, forever. Q 26. How did Christ, being the Son of God, become man?",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-25-1",
+          "label": "Redeemer God Elect Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "redeemer",
+              "god",
+              "elect",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-25-2",
+          "label": "Jesus Christ Being Eternal",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "jesus",
+              "christ",
+              "being",
+              "eternal"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-25-3",
+          "label": "Son God Became Man",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "son",
+              "god",
+              "became",
+              "man"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Who is the Redeemer of God's elect?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-26",
+      "reference": "Keach's Catechism 26",
+      "text": "Christ, the Son of God became man by taking to himself a true body and a reasonable soul; being conceived by the power of the Holy Spirit in the womb of the Virgin Mary and born of her, yet without sin.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-26-1",
+          "label": "Christ Son God Became",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "son",
+              "god",
+              "became"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-26-2",
+          "label": "Man Taking Himself True",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "man",
+              "taking",
+              "himself",
+              "true"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-26-3",
+          "label": "Body Reasonable Soul Being",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "body",
+              "reasonable",
+              "soul",
+              "being"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How did Christ, being the Son of God, become man?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-27",
+      "reference": "Keach's Catechism 27",
+      "text": "Christ, as our Redeemer, executes the offices of a prophet, of a priest, and of a king, both in His estate of humiliation and exaltation.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-27-1",
+          "label": "Christ Redeemer Executes Offices",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "redeemer",
+              "executes",
+              "offices"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-27-2",
+          "label": "Prophet Priest King Both",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "prophet",
+              "priest",
+              "king",
+              "both"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-27-3",
+          "label": "Estate Humiliation Exaltation",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "estate",
+              "humiliation",
+              "exaltation"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What offices does Christ execute as our Redeemer?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-28",
+      "reference": "Keach's Catechism 28",
+      "text": "Christ executes the office of a prophet, in revealing to us, by this Word and Spirit, the will of God for our salvation.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-28-1",
+          "label": "Christ Executes Office Prophet",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "executes",
+              "office",
+              "prophet"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-28-2",
+          "label": "Revealing Word Spirit God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "revealing",
+              "word",
+              "spirit",
+              "god"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How does Christ execute the office of a prophet?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-29",
+      "reference": "Keach's Catechism 29",
+      "text": "Christ executes the office of a priest, in His once offering up of Himself, a sacrifice to satisfy divine justice, and reconcile us to God, and in making continual intercession for us.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-29-1",
+          "label": "Christ Executes Office Priest",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "executes",
+              "office",
+              "priest"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-29-2",
+          "label": "Once Offering Himself Sacrifice",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "once",
+              "offering",
+              "himself",
+              "sacrifice"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-29-3",
+          "label": "Satisfy Divine Justice Reconcile",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "satisfy",
+              "divine",
+              "justice",
+              "reconcile"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How does Christ execute the office of a priest?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-30",
+      "reference": "Keach's Catechism 30",
+      "text": "Christ executes the office of a king, in subduing us to Himself, in ruling and defending us, and in restraining and conquering all His and our enemies.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-30-1",
+          "label": "Christ Executes Office King",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "executes",
+              "office",
+              "king"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-30-2",
+          "label": "Subduing Himself Ruling Defending",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "subduing",
+              "himself",
+              "ruling",
+              "defending"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-30-3",
+          "label": "Restraining Conquering Enemies",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "restraining",
+              "conquering",
+              "enemies"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-021",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How does Christ execute the office of a king?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-31",
+      "reference": "Keach's Catechism 31",
+      "text": "Christ's humiliation consisted in His being born, and that in a low condition, made under the law, undergoing the miseries of this life, the wrath of God, and the cursed death of the cross, in being buried, and continuing under the power of death for a time.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-31-1",
+          "label": "Christ Humiliation Consisted Being",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "humiliation",
+              "consisted",
+              "being"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-31-2",
+          "label": "Born Low Condition Made",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "born",
+              "low",
+              "condition",
+              "made"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-31-3",
+          "label": "Under Law Undergoing Miseries",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "under",
+              "law",
+              "undergoing",
+              "miseries"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Wherein did Christ's humiliation consist?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-32",
+      "reference": "Keach's Catechism 32",
+      "text": "Christ's exaltation consists in His rising again from the dead on the third day, in ascending up into heaven, in sitting at the right hand of God the Father, and in coming to judge the world at the last day.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-32-1",
+          "label": "Christ Exaltation Consists Rising",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "exaltation",
+              "consists",
+              "rising"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-32-2",
+          "label": "Again Dead Third Day",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "again",
+              "dead",
+              "third",
+              "day"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-32-3",
+          "label": "Ascending Heaven Sitting Right",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ascending",
+              "heaven",
+              "sitting",
+              "right"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Wherein consists Christ's exaltation?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-33",
+      "reference": "Keach's Catechism 33",
+      "text": "We are made partakers of the redemption purchased by Christ, by the effectual application of it to us, by His Holy Spirit.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-33-1",
+          "label": "Made Partakers Redemption Purchased",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "made",
+              "partakers",
+              "redemption",
+              "purchased"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-33-2",
+          "label": "Christ Effectual Application Holy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "effectual",
+              "application",
+              "holy"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How are we made partakers of the redemption purchased by Christ?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-34",
+      "reference": "Keach's Catechism 34",
+      "text": "The Spirit applies to us the redemption purchased by Christ, by working faith in us, and thereby uniting us to Christ in our effectual calling.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-34-1",
+          "label": "Spirit Applies Redemption Purchased",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "spirit",
+              "applies",
+              "redemption",
+              "purchased"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-34-2",
+          "label": "Christ Working Faith Thereby",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "working",
+              "faith",
+              "thereby"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-34-3",
+          "label": "Uniting Christ Effectual Calling",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "uniting",
+              "christ",
+              "effectual",
+              "calling"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How does the Spirit apply to us the redemption purchased by Christ?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-35",
+      "reference": "Keach's Catechism 35",
+      "text": "Effectual calling is the work of God's Spirit, whereby, convincing us of our sin and misery, enlightening our minds in the knowledge of Christ, and renewing our wills, He does persuade and enable us to embrace Jesus Christ, freely offered to us in the Gospel.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-35-1",
+          "label": "Effectual Calling Work God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "effectual",
+              "calling",
+              "work",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-35-2",
+          "label": "Spirit Whereby Convincing Sin",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "spirit",
+              "whereby",
+              "convincing",
+              "sin"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-35-3",
+          "label": "Misery Enlightening Minds Knowledge",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "misery",
+              "enlightening",
+              "minds",
+              "knowledge"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is effectual calling?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-36",
+      "reference": "Keach's Catechism 36",
+      "text": "They that are effectually called, do in this life partake of justification, adoption, sanctification, and the several benefits which in this life do either accompany or flow from them.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-36-1",
+          "label": "Effectually Called Life Partake",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "effectually",
+              "called",
+              "life",
+              "partake"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-36-2",
+          "label": "Justification Adoption Sanctification Several",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "justification",
+              "adoption",
+              "sanctification",
+              "several"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-36-3",
+          "label": "Benefits Life Either Accompany",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "benefits",
+              "life",
+              "either",
+              "accompany"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What benefits do they that are effectually called, partake of in this life?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-37",
+      "reference": "Keach's Catechism 37",
+      "text": "Justification is an act of God's free grace, wherein He pardons all our sins, and accepts us as righteous in His sight, only for the righteousness of Christ imputed to us, and received by faith alone.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-37-1",
+          "label": "Justification Act God Free",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "justification",
+              "act",
+              "god",
+              "free"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-37-2",
+          "label": "Grace Wherein Pardons Sins",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "grace",
+              "wherein",
+              "pardons",
+              "sins"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-37-3",
+          "label": "Accepts Righteous Sight Righteousness",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "accepts",
+              "righteous",
+              "sight",
+              "righteousness"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is justification?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-38",
+      "reference": "Keach's Catechism 38",
+      "text": "Adoption is an act of God's free grace, whereby we are received into the number, and have a right to all the privileges of the sons of God.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-38-1",
+          "label": "Adoption Act God Free",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "adoption",
+              "act",
+              "god",
+              "free"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-38-2",
+          "label": "Grace Whereby Received Number",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "grace",
+              "whereby",
+              "received",
+              "number"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-38-3",
+          "label": "Right Privileges Sons God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "right",
+              "privileges",
+              "sons",
+              "god"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is adoption?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-39",
+      "reference": "Keach's Catechism 39",
+      "text": "Sanctification is a work of God's free grace whereby we are renewed in the whole man after the image of God, and are enabled more and more to die unto sin, and live unto righteousness.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-39-1",
+          "label": "Sanctification Work God Free",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sanctification",
+              "work",
+              "god",
+              "free"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-39-2",
+          "label": "Grace Whereby Renewed Whole",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "grace",
+              "whereby",
+              "renewed",
+              "whole"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-39-3",
+          "label": "Man After Image God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "man",
+              "after",
+              "image",
+              "god"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is sanctification?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-40",
+      "reference": "Keach's Catechism 40",
+      "text": "The benefits which in this life do accompany or flow from justification, adoption, and sanctification, are, assurance of God's love, peace of conscience, joy in the Holy Spirit, increase of grace, and perseverance therein to the end.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-40-1",
+          "label": "Benefits Life Accompany Flow",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "benefits",
+              "life",
+              "accompany",
+              "flow"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-40-2",
+          "label": "Justification Adoption Sanctification Assurance",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "justification",
+              "adoption",
+              "sanctification",
+              "assurance"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-40-3",
+          "label": "God Love Peace Conscience",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "love",
+              "peace",
+              "conscience"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-031",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What are the benefits which in this life do accompany or flow from justification, adoption, and sanctification?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-41",
+      "reference": "Keach's Catechism 41",
+      "text": "The souls of believers are at death made perfect in holiness, and do immediately pass into glory, and their bodies, being still united to Christ, do rest in their graves till the resurrection.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-41-1",
+          "label": "Souls Believers Death Made",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "souls",
+              "believers",
+              "death",
+              "made"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-41-2",
+          "label": "Perfect Holiness Immediately Pass",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "perfect",
+              "holiness",
+              "immediately",
+              "pass"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-41-3",
+          "label": "Glory Bodies Being Still",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "glory",
+              "bodies",
+              "being",
+              "still"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What benefits do believers receive from Christ at death?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-42",
+      "reference": "Keach's Catechism 42",
+      "text": "At the resurrection, believers become raised up in glory, shall be openly acknowledged and acquitted in the day of judgment, and made perfectly blessed in the full enjoyment of God to all eternity.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-42-1",
+          "label": "Resurrection Believers Become Raised",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "resurrection",
+              "believers",
+              "become",
+              "raised"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-42-2",
+          "label": "Glory Openly Acknowledged Acquitted",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "glory",
+              "openly",
+              "acknowledged",
+              "acquitted"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-42-3",
+          "label": "Day Judgment Made Perfectly",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "day",
+              "judgment",
+              "made",
+              "perfectly"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What benefits do believers receive from Christ at the Resurrection?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-43",
+      "reference": "Keach's Catechism 43",
+      "text": "The souls of the wicked shall at death, be cast into the torments of hell, and their bodies lie in their graves till the resurrection and judgement of the great day.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-43-1",
+          "label": "Souls Wicked Death Cast",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "souls",
+              "wicked",
+              "death",
+              "cast"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-43-2",
+          "label": "Torments Hell Bodies Lie",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "torments",
+              "hell",
+              "bodies",
+              "lie"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-43-3",
+          "label": "Graves Till Resurrection Judgement",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "graves",
+              "till",
+              "resurrection",
+              "judgement"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What shall be done to the wicked at death?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-44",
+      "reference": "Keach's Catechism 44",
+      "text": "At the day of judgement, the bodies of the wicked, being raised out of their graves, shall be sentenced, together with their souls, to unspeakable torments with the devil and his angels forever.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-44-1",
+          "label": "Day Judgement Bodies Wicked",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "day",
+              "judgement",
+              "bodies",
+              "wicked"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-44-2",
+          "label": "Being Raised Out Graves",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "being",
+              "raised",
+              "out",
+              "graves"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-44-3",
+          "label": "Sentenced Together Souls Unspeakable",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sentenced",
+              "together",
+              "souls",
+              "unspeakable"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What shall be done to the wicked at the day of judgement?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-45",
+      "reference": "Keach's Catechism 45",
+      "text": "The duty which God requires of man, is obedience to His revealed will.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-45-1",
+          "label": "Duty God Requires",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "duty",
+              "god",
+              "requires"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-45-2",
+          "label": "Man Obedience Revealed",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "man",
+              "obedience",
+              "revealed"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the duty which God requires of man?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-46",
+      "reference": "Keach's Catechism 46",
+      "text": "The rule which God at first revealed to man for his obedience was the moral law.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-46-1",
+          "label": "Rule God First Revealed",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "rule",
+              "god",
+              "first",
+              "revealed"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-46-2",
+          "label": "Man Obedience Moral Law",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "man",
+              "obedience",
+              "moral",
+              "law"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What did God at first reveal to man for the rule of his obedience?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-47",
+      "reference": "Keach's Catechism 47",
+      "text": "The moral law is summarily comprehended in the Ten Commandments.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-47-1",
+          "label": "Moral Law Summarily",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "moral",
+              "law",
+              "summarily"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-47-2",
+          "label": "Comprehended Ten Commandments",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "comprehended",
+              "ten",
+              "commandments"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Where is the moral law summarily comprehended?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-48",
+      "reference": "Keach's Catechism 48",
+      "text": "The sum of the Ten Commandments is, to love the Lord our God, with all our heart, with all our soul, with all our strength, and with all our mind; and our neighbor as ourselves.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-48-1",
+          "label": "Sum Ten Commandments Love",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sum",
+              "ten",
+              "commandments",
+              "love"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-48-2",
+          "label": "Lord God Heart Soul",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "god",
+              "heart",
+              "soul"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-48-3",
+          "label": "Strength Mind Neighbor Ourselves",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "strength",
+              "mind",
+              "neighbor",
+              "ourselves"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the sum of the Ten Commandments?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-49",
+      "reference": "Keach's Catechism 49",
+      "text": "The preface to the Ten Commandments is, \"I am the Lord thy God, which have brought thee out of the land of Egypt, out of the house of bondage.\"",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-49-1",
+          "label": "Preface Ten Commandments Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "preface",
+              "ten",
+              "commandments",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-49-2",
+          "label": "Thy God Brought Thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thy",
+              "god",
+              "brought",
+              "thee"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-49-3",
+          "label": "Out Land Egypt Out",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "out",
+              "land",
+              "egypt",
+              "out"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the preface to the Ten Commandments?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-50",
+      "reference": "Keach's Catechism 50",
+      "text": "The preface to the Ten Commandments teaches us, that because God is the Lord, and our God and Redeemer, therefore we are bound to keep all His commandments.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-50-1",
+          "label": "Preface Ten Commandments Teaches",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "preface",
+              "ten",
+              "commandments",
+              "teaches"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-50-2",
+          "label": "Because God Lord God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "because",
+              "god",
+              "lord",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-50-3",
+          "label": "Redeemer Therefore Bound Keep",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "redeemer",
+              "therefore",
+              "bound",
+              "keep"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-041",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What does the preface to the Ten Commandments teach us?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-51",
+      "reference": "Keach's Catechism 51",
+      "text": "The first commandment is, \"Thou shalt have no other Gods before me.\"",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-51-1",
+          "label": "First Commandment Thou",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "first",
+              "commandment",
+              "thou"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-51-2",
+          "label": "Shalt Other Gods",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "shalt",
+              "other",
+              "gods"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the first commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-52",
+      "reference": "Keach's Catechism 52",
+      "text": "The first commandment requires us to know and acknowledge God to be the only true God, and our God, and to worship and glorify Him accordingly.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-52-1",
+          "label": "First Commandment Requires Know",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "first",
+              "commandment",
+              "requires",
+              "know"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-52-2",
+          "label": "Acknowledge God True God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "acknowledge",
+              "god",
+              "true",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-52-3",
+          "label": "God Worship Glorify Accordingly",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "worship",
+              "glorify",
+              "accordingly"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the first commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-53",
+      "reference": "Keach's Catechism 53",
+      "text": "The first commandment forbids the denying, or not worshipping and glorifying the true God, as God and our God; and the giving that worship and glory to any other, which is due unto Him alone.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-53-1",
+          "label": "First Commandment Forbids Denying",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "first",
+              "commandment",
+              "forbids",
+              "denying"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-53-2",
+          "label": "Worshipping Glorifying True God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "worshipping",
+              "glorifying",
+              "true",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-53-3",
+          "label": "God God Giving Worship",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "god",
+              "giving",
+              "worship"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the first commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-54",
+      "reference": "Keach's Catechism 54",
+      "text": "These words, \"before me\", in the first commandment, teach us, that God, who sees all things, takes notice of, and is much displeased with the sin of having any other God.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-54-1",
+          "label": "These Words Before First",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "these",
+              "words",
+              "before",
+              "first"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-54-2",
+          "label": "Commandment Teach God Sees",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "commandment",
+              "teach",
+              "god",
+              "sees"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-54-3",
+          "label": "Things Takes Notice Much",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "things",
+              "takes",
+              "notice",
+              "much"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What are we especially taught by these words, \"before me,\" in the first commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-55",
+      "reference": "Keach's Catechism 55",
+      "text": "The second commandment is, \"Thou shalt not make unto thee any graven image, or any likeness of any thing that is in heaven above, or that is in the earth beneath, or that is in the water under the earth. Thou shalt not bow down thyself to them, nor serve them; for I the Lord thy God am a jealous God, visiting the iniquity of the fathers upon the children, unto the third and fourth generation of them that hate me: and showing mercy unto thousands of them that love me and keep my commandments.\"",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-55-1",
+          "label": "Second Commandment Thou Shalt",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "second",
+              "commandment",
+              "thou",
+              "shalt"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-55-2",
+          "label": "Make Unto Thee Graven",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "make",
+              "unto",
+              "thee",
+              "graven"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-55-3",
+          "label": "Image Likeness Thing Heaven",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "image",
+              "likeness",
+              "thing",
+              "heaven"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the second commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-56",
+      "reference": "Keach's Catechism 56",
+      "text": "The second commandment requires the receiving, observing, and keeping pure and entire, all such religious worship and ordinances, as God has appointed in His Word.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-56-1",
+          "label": "Second Commandment Requires Receiving",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "second",
+              "commandment",
+              "requires",
+              "receiving"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-56-2",
+          "label": "Observing Keeping Pure Entire",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "observing",
+              "keeping",
+              "pure",
+              "entire"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-56-3",
+          "label": "Religious Worship Ordinances God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "religious",
+              "worship",
+              "ordinances",
+              "god"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the second commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-57",
+      "reference": "Keach's Catechism 57",
+      "text": "The second commandment forbids the worshipping of God by images, or any other way not appointed in His Word.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-57-1",
+          "label": "Second Commandment Forbids Worshipping",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "second",
+              "commandment",
+              "forbids",
+              "worshipping"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-57-2",
+          "label": "God Images Other Way",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "images",
+              "other",
+              "way"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-57-3",
+          "label": "Appointed Word",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "appointed",
+              "word"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the second commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-58",
+      "reference": "Keach's Catechism 58",
+      "text": "The reasons annexed to the second commandment, are, God's sovereignty over us, His propriety in us, and the zeal He has for His own worship.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-58-1",
+          "label": "Reasons Annexed Second Commandment",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "reasons",
+              "annexed",
+              "second",
+              "commandment"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-58-2",
+          "label": "God Sovereignty Over Propriety",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "sovereignty",
+              "over",
+              "propriety"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-58-3",
+          "label": "Zeal Worship",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "zeal",
+              "worship"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What are the reasons annexed to the second commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-59",
+      "reference": "Keach's Catechism 59",
+      "text": "The third commandment is, \"Thou shalt not take the name of the Lord thy God in vain: for the Lord will not hold him guiltless that taketh his name in vain.\"",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-59-1",
+          "label": "Third Commandment Thou Shalt",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "third",
+              "commandment",
+              "thou",
+              "shalt"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-59-2",
+          "label": "Take Name Lord Thy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "take",
+              "name",
+              "lord",
+              "thy"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-59-3",
+          "label": "God Vain Lord Hold",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "vain",
+              "lord",
+              "hold"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the third commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-60",
+      "reference": "Keach's Catechism 60",
+      "text": "The third commandment requires the holy and reverent use of God's names, titles, attributes, ordinances, words, and works.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-60-1",
+          "label": "Third Commandment Requires Holy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "third",
+              "commandment",
+              "requires",
+              "holy"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-60-2",
+          "label": "Reverent Use God Names",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "reverent",
+              "use",
+              "god",
+              "names"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-60-3",
+          "label": "Titles Attributes Ordinances Words",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "titles",
+              "attributes",
+              "ordinances",
+              "words"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-051",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the third commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-61",
+      "reference": "Keach's Catechism 61",
+      "text": "The third commandment forbids all profaning and abusing of any thing whereby God makes Himself known.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-61-1",
+          "label": "Third Commandment Forbids Profaning",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "third",
+              "commandment",
+              "forbids",
+              "profaning"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-61-2",
+          "label": "Abusing Thing Whereby God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "abusing",
+              "thing",
+              "whereby",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-61-3",
+          "label": "Makes Himself Known",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "makes",
+              "himself",
+              "known"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the third commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-62",
+      "reference": "Keach's Catechism 62",
+      "text": "The reason annexed to the third commandment is, that howsoever the breakers of this commandment may escape punishment from men, yet the Lord our God will not suffer them to escape His righteous judgment.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-62-1",
+          "label": "Reason Annexed Third Commandment",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "reason",
+              "annexed",
+              "third",
+              "commandment"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-62-2",
+          "label": "Howsoever Breakers Commandment Escape",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "howsoever",
+              "breakers",
+              "commandment",
+              "escape"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-62-3",
+          "label": "Punishment Men Yet Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "punishment",
+              "men",
+              "yet",
+              "lord"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the reason annexed to the third commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-63",
+      "reference": "Keach's Catechism 63",
+      "text": "The fourth commandment is, \"Remember the Sabbath day to keep it holy. Six days shalt thou labor and do all thy work; but the seventh day is the Sabbath of the Lord thy God: in it thou shalt not do any work, thou, nor thy son, nor thy daughter, thy manservant, nor thy maid servant, nor thy cattle, nor thy stranger that is within thy gates: for in six days the Lord made heaven and earth, the sea, and all that in them is, and rested the seventh day: wherefore the Lord blessed the Sabbath day and hallowed it.\"",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-63-1",
+          "label": "Fourth Commandment Remember Sabbath",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fourth",
+              "commandment",
+              "remember",
+              "sabbath"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-63-2",
+          "label": "Day Keep Holy Six",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "day",
+              "keep",
+              "holy",
+              "six"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-63-3",
+          "label": "Days Shalt Thou Labor",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "days",
+              "shalt",
+              "thou",
+              "labor"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the fourth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-64",
+      "reference": "Keach's Catechism 64",
+      "text": "The fourth commandment requires the keeping holy to God such set times as He has appointed in His Word, expressly one whole day in seven to be a holy Sabbath to Himself.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-64-1",
+          "label": "Fourth Commandment Requires Keeping",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fourth",
+              "commandment",
+              "requires",
+              "keeping"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-64-2",
+          "label": "Holy God Set Times",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holy",
+              "god",
+              "set",
+              "times"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-64-3",
+          "label": "Appointed Word Expressly One",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "appointed",
+              "word",
+              "expressly",
+              "one"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the fourth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-65",
+      "reference": "Keach's Catechism 65",
+      "text": "From the creation of the world to the resurrection of Christ, God appointed the seventh day of the week to be the weekly Sabbath; and the first day of the week ever since, to continue to the end of the world, which is the Christian Sabbath.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-65-1",
+          "label": "Creation World Resurrection Christ",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "creation",
+              "world",
+              "resurrection",
+              "christ"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-65-2",
+          "label": "God Appointed Seventh Day",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "appointed",
+              "seventh",
+              "day"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-65-3",
+          "label": "Week Weekly Sabbath First",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "week",
+              "weekly",
+              "sabbath",
+              "first"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which day of the seven has God appointed to be the weekly Sabbath?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-66",
+      "reference": "Keach's Catechism 66",
+      "text": "The Sabbath is to sanctified by a holy resting all that day, even from such worldly employments and recreations as are lawful on other days, and spending the time in the public and private exercises of God's worship, except so much as is to be taken up in the works of necessity and mercy.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-66-1",
+          "label": "Sabbath Sanctified Holy Resting",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sabbath",
+              "sanctified",
+              "holy",
+              "resting"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-66-2",
+          "label": "Day Even Worldly Employments",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "day",
+              "even",
+              "worldly",
+              "employments"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-66-3",
+          "label": "Recreations Lawful Other Days",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "recreations",
+              "lawful",
+              "other",
+              "days"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How is the Sabbath to be sanctified?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-67",
+      "reference": "Keach's Catechism 67",
+      "text": "The fourth commandment forbids the ommission or careless performance of the duties required, and the profaning the day by idleness, or doing that which is in itself sinful, or by unnecessary thoughts, words, or works, about worldly employments or recreations.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-67-1",
+          "label": "Fourth Commandment Forbids Ommission",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fourth",
+              "commandment",
+              "forbids",
+              "ommission"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-67-2",
+          "label": "Careless Performance Duties Required",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "careless",
+              "performance",
+              "duties",
+              "required"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-67-3",
+          "label": "Profaning Day Idleness Doing",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "profaning",
+              "day",
+              "idleness",
+              "doing"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the fourth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-68",
+      "reference": "Keach's Catechism 68",
+      "text": "The reasons annexed to the fourth commandment are, God's allowing us six days of the week for our own employments, His challenging a special propriety in the seventh, His own example and His blessing the Sabbath day.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-68-1",
+          "label": "Reasons Annexed Fourth Commandment",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "reasons",
+              "annexed",
+              "fourth",
+              "commandment"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-68-2",
+          "label": "God Allowing Six Days",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "allowing",
+              "six",
+              "days"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-68-3",
+          "label": "Week Employments Challenging Special",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "week",
+              "employments",
+              "challenging",
+              "special"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What are the reasons annexed to the fourth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-69",
+      "reference": "Keach's Catechism 69",
+      "text": "The fifth commandment is, \"Honor thy father and thy mother, that thy days may be long upon the land which the Lord thy God giveth thee.\"",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-69-1",
+          "label": "Fifth Commandment Honor Thy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fifth",
+              "commandment",
+              "honor",
+              "thy"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-69-2",
+          "label": "Father Thy Mother Thy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "father",
+              "thy",
+              "mother",
+              "thy"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-69-3",
+          "label": "Days Long Land Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "days",
+              "long",
+              "land",
+              "lord"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the fifth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-70",
+      "reference": "Keach's Catechism 70",
+      "text": "The fifth commandment requires the preserving the honor, and performing the duties, belonging to every one in their several places and relations, as superiors, inferiors, or equals.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-70-1",
+          "label": "Fifth Commandment Requires Preserving",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fifth",
+              "commandment",
+              "requires",
+              "preserving"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-70-2",
+          "label": "Honor Performing Duties Belonging",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "honor",
+              "performing",
+              "duties",
+              "belonging"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-70-3",
+          "label": "Every One Several Places",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "every",
+              "one",
+              "several",
+              "places"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-061",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the fifth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-71",
+      "reference": "Keach's Catechism 71",
+      "text": "The fifth commandment forbids the neglecting of, or doing anything against the honor and duty which belongs to every one in their several places and relations.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-71-1",
+          "label": "Fifth Commandment Forbids Neglecting",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fifth",
+              "commandment",
+              "forbids",
+              "neglecting"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-71-2",
+          "label": "Doing Anything Against Honor",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "doing",
+              "anything",
+              "against",
+              "honor"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-71-3",
+          "label": "Duty Belongs Every One",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "duty",
+              "belongs",
+              "every",
+              "one"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the fifth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-72",
+      "reference": "Keach's Catechism 72",
+      "text": "The reason annexed to the fifth commandment is a promise of long life and prosperity (as far as it shall serve God's glory and their own good), to all such as keep this commandment.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-72-1",
+          "label": "Reason Annexed Fifth Commandment",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "reason",
+              "annexed",
+              "fifth",
+              "commandment"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-72-2",
+          "label": "Promise Long Life Prosperity",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "promise",
+              "long",
+              "life",
+              "prosperity"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-72-3",
+          "label": "Far Serve God Glory",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "far",
+              "serve",
+              "god",
+              "glory"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the reason annexed to the fifth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-73",
+      "reference": "Keach's Catechism 73",
+      "text": "The sixth commandment is, \"Thou shalt not kill.\"",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-73-1",
+          "label": "Sixth Commandment Thou",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sixth",
+              "commandment",
+              "thou"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-73-2",
+          "label": "Shalt Kill",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "shalt",
+              "kill"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the sixth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-74",
+      "reference": "Keach's Catechism 74",
+      "text": "The sixth commandment requires all lawful endeavors to preserve our own life and the life of others.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-74-1",
+          "label": "Sixth Commandment Requires Lawful",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sixth",
+              "commandment",
+              "requires",
+              "lawful"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-74-2",
+          "label": "Endeavors Preserve Life Life",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "endeavors",
+              "preserve",
+              "life",
+              "life"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the sixth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-75",
+      "reference": "Keach's Catechism 75",
+      "text": "The sixth commandment forbids the taking away our own life, or the life of our neighbor unjustly, or whatsoever tends thereto.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-75-1",
+          "label": "Sixth Commandment Forbids Taking",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sixth",
+              "commandment",
+              "forbids",
+              "taking"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-75-2",
+          "label": "Away Life Life Neighbor",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "away",
+              "life",
+              "life",
+              "neighbor"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-75-3",
+          "label": "Unjustly Whatsoever Tends Thereto",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "unjustly",
+              "whatsoever",
+              "tends",
+              "thereto"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the sixth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-76",
+      "reference": "Keach's Catechism 76",
+      "text": "The seventh commandment is, \"Thou shalt not commit adultery.\"",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-76-1",
+          "label": "Seventh Commandment Thou",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "seventh",
+              "commandment",
+              "thou"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-76-2",
+          "label": "Shalt Commit Adultery",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "shalt",
+              "commit",
+              "adultery"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the seventh commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-77",
+      "reference": "Keach's Catechism 77",
+      "text": "The seventh commandment requires the preservation of our own and our neighbor's chastity, in heart, speech, and behavior.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-77-1",
+          "label": "Seventh Commandment Requires Preservation",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "seventh",
+              "commandment",
+              "requires",
+              "preservation"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-77-2",
+          "label": "Neighbor Chastity Heart Speech",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "neighbor",
+              "chastity",
+              "heart",
+              "speech"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the seventh commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-78",
+      "reference": "Keach's Catechism 78",
+      "text": "The seventh commandment forbids all unchaste thoughts, words, and actions.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-78-1",
+          "label": "Seventh Commandment Forbids",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "seventh",
+              "commandment",
+              "forbids"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-78-2",
+          "label": "Unchaste Thoughts Words",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "unchaste",
+              "thoughts",
+              "words"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the seventh commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-79",
+      "reference": "Keach's Catechism 79",
+      "text": "The eighth commandment is, \"Thou shalt not steal.\"",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-79-1",
+          "label": "Eighth Commandment Thou",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "eighth",
+              "commandment",
+              "thou"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-79-2",
+          "label": "Shalt Steal",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "shalt",
+              "steal"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the eighth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-80",
+      "reference": "Keach's Catechism 80",
+      "text": "The eighth commandment requires the lawful procuring and furthering the wealth and outward state of ourselves and others.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-80-1",
+          "label": "Eighth Commandment Requires Lawful",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "eighth",
+              "commandment",
+              "requires",
+              "lawful"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-80-2",
+          "label": "Procuring Furthering Wealth Outward",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "procuring",
+              "furthering",
+              "wealth",
+              "outward"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-80-3",
+          "label": "State Ourselves Others",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "state",
+              "ourselves",
+              "others"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-071",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the eighth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-81",
+      "reference": "Keach's Catechism 81",
+      "text": "The eighth commandment forbids whatsoever does or may unjustly hinder our own or our neighbor's wealth or outward state.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-81-1",
+          "label": "Eighth Commandment Forbids Whatsoever",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "eighth",
+              "commandment",
+              "forbids",
+              "whatsoever"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-81-2",
+          "label": "Unjustly Hinder Neighbor Wealth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "unjustly",
+              "hinder",
+              "neighbor",
+              "wealth"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-81-3",
+          "label": "Outward State",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "outward",
+              "state"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the eighth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-82",
+      "reference": "Keach's Catechism 82",
+      "text": "The ninth commandment is, \"Thou shalt not bear false witness against thy neighbor.\"",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-82-1",
+          "label": "Ninth Commandment Thou Shalt",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ninth",
+              "commandment",
+              "thou",
+              "shalt"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-82-2",
+          "label": "Bear False Witness Against",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "bear",
+              "false",
+              "witness",
+              "against"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-82-3",
+          "label": "Thy Neighbor",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thy",
+              "neighbor"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the ninth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-83",
+      "reference": "Keach's Catechism 83",
+      "text": "The ninth commandment requires the maintaining and promoting of truth between man and man, and of our own and our neighbor's good name, especially in witness bearing.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-83-1",
+          "label": "Ninth Commandment Requires Maintaining",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ninth",
+              "commandment",
+              "requires",
+              "maintaining"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-83-2",
+          "label": "Promoting Truth Between Man",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "promoting",
+              "truth",
+              "between",
+              "man"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-83-3",
+          "label": "Man Neighbor Good Name",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "man",
+              "neighbor",
+              "good",
+              "name"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the ninth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-84",
+      "reference": "Keach's Catechism 84",
+      "text": "The ninth commandment forbids whatsoever is pre- judicial to truth, or injurious to our own, or our neighbor's good name.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-84-1",
+          "label": "Ninth Commandment Forbids Whatsoever",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ninth",
+              "commandment",
+              "forbids",
+              "whatsoever"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-84-2",
+          "label": "Pre Judicial Truth Injurious",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "pre",
+              "judicial",
+              "truth",
+              "injurious"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-84-3",
+          "label": "Neighbor Good Name",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "neighbor",
+              "good",
+              "name"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the ninth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-85",
+      "reference": "Keach's Catechism 85",
+      "text": "The tenth commandment is, \"Thou shalt not covet thy neighbor's house. Thou shalt not covet thy neighbor's wife, nor his man servant, nor his maid servant, nor his ox, nor his ass, nor anything that is thy neighbor's.\"",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-85-1",
+          "label": "Tenth Commandment Thou Shalt",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "tenth",
+              "commandment",
+              "thou",
+              "shalt"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-85-2",
+          "label": "Covet Thy Neighbor House",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "covet",
+              "thy",
+              "neighbor",
+              "house"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-85-3",
+          "label": "Thou Shalt Covet Thy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thou",
+              "shalt",
+              "covet",
+              "thy"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Which is the tenth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-86",
+      "reference": "Keach's Catechism 86",
+      "text": "The tenth commandment requires full contentment with our own condition, with a right and charitable frame of spirit towards our neighbor, and all that is his.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-86-1",
+          "label": "Tenth Commandment Requires Full",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "tenth",
+              "commandment",
+              "requires",
+              "full"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-86-2",
+          "label": "Contentment Condition Right Charitable",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "contentment",
+              "condition",
+              "right",
+              "charitable"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-86-3",
+          "label": "Frame Spirit Towards Neighbor",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "frame",
+              "spirit",
+              "towards",
+              "neighbor"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required in the tenth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-87",
+      "reference": "Keach's Catechism 87",
+      "text": "The tenth commandment forbids all discontentment with our own estate, envying or grieving at the good of our neighbor, and all inordinate motions and affections to anything that is his.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-87-1",
+          "label": "Tenth Commandment Forbids Discontentment",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "tenth",
+              "commandment",
+              "forbids",
+              "discontentment"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-87-2",
+          "label": "Estate Envying Grieving Good",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "estate",
+              "envying",
+              "grieving",
+              "good"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-87-3",
+          "label": "Neighbor Inordinate Motions Affections",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "neighbor",
+              "inordinate",
+              "motions",
+              "affections"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is forbidden in the tenth commandment?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-88",
+      "reference": "Keach's Catechism 88",
+      "text": "No mere man, since the fall, is able in this life, perfectly to keep the commandments of God, but daily breaks them in thought, word, and deed.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-88-1",
+          "label": "Mere Man Since Fall",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "mere",
+              "man",
+              "since",
+              "fall"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-88-2",
+          "label": "Able Life Perfectly Keep",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "able",
+              "life",
+              "perfectly",
+              "keep"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-88-3",
+          "label": "Commandments God Daily Breaks",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "commandments",
+              "god",
+              "daily",
+              "breaks"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Is any man able perfectly to keep the commandments of God?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-89",
+      "reference": "Keach's Catechism 89",
+      "text": "The purpose of the law, since, the fall, is to reveal the perfect righteousness of God, that His people may know his will for their lives and the ungodly, being convicted of their sin, may be restrained therein and brought to Christ for salvation.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-89-1",
+          "label": "Purpose Law Since Fall",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "purpose",
+              "law",
+              "since",
+              "fall"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-89-2",
+          "label": "Reveal Perfect Righteousness God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "reveal",
+              "perfect",
+              "righteousness",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-89-3",
+          "label": "People Know Lives Ungodly",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "people",
+              "know",
+              "lives",
+              "ungodly"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What then is the purpose of the law since the fall?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-90",
+      "reference": "Keach's Catechism 90",
+      "text": "Some sins in themselves and by reason of several aggravations, are more heinous in the sight of God than others.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-90-1",
+          "label": "Some Sins Themselves Reason",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "some",
+              "sins",
+              "themselves",
+              "reason"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-90-2",
+          "label": "Several Aggravations More Heinous",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "several",
+              "aggravations",
+              "more",
+              "heinous"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-90-3",
+          "label": "Sight God Others",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sight",
+              "god",
+              "others"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-081",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Are all transgressions of the law equally heinous?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-91",
+      "reference": "Keach's Catechism 91",
+      "text": "Every sin deserves God's wrath and curse, both in this life, and in that which is to come.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-91-1",
+          "label": "Every Sin Deserves God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "every",
+              "sin",
+              "deserves",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-91-2",
+          "label": "Wrath Curse Both Life",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "wrath",
+              "curse",
+              "both",
+              "life"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What does every sin deserve?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-92",
+      "reference": "Keach's Catechism 92",
+      "text": "To escape the wrath and curse of God due to us for sin, God requires of us faith in Jesus Christ, repentance unto life, with the diligent use of all the outward and ordinary means whereby Christ communicates to us the benefits of redemption.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-92-1",
+          "label": "Escape Wrath Curse God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "escape",
+              "wrath",
+              "curse",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-92-2",
+          "label": "Due Sin God Requires",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "due",
+              "sin",
+              "god",
+              "requires"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-92-3",
+          "label": "Faith Jesus Christ Repentance",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "faith",
+              "jesus",
+              "christ",
+              "repentance"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What does God require of us, that we may escape His wrath and curse, due to us for sin?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-93",
+      "reference": "Keach's Catechism 93",
+      "text": "Faith in Jesus Christ is a saving grace, whereby we receive and rest upon Him alone for salvation, as He is offered to us in the Gospel.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-93-1",
+          "label": "Faith Jesus Christ Saving",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "faith",
+              "jesus",
+              "christ",
+              "saving"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-93-2",
+          "label": "Grace Whereby Receive Rest",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "grace",
+              "whereby",
+              "receive",
+              "rest"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-93-3",
+          "label": "Alone Salvation Offered Gospel",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "alone",
+              "salvation",
+              "offered",
+              "gospel"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is faith in Jesus Christ?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-94",
+      "reference": "Keach's Catechism 94",
+      "text": "Repentance unto life is a saving grace, whereby a sinner, out of a true sense of his sin, and apprehension of the mercy of God in Christ, does, with grief and hatred of his sin, turn from it unto God, with full purpose of, and endeavor after, new obedience.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-94-1",
+          "label": "Repentance Unto Life Saving",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "repentance",
+              "unto",
+              "life",
+              "saving"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-94-2",
+          "label": "Grace Whereby Sinner Out",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "grace",
+              "whereby",
+              "sinner",
+              "out"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-94-3",
+          "label": "True Sense Sin Apprehension",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "true",
+              "sense",
+              "sin",
+              "apprehension"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is repentance unto life?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-95",
+      "reference": "Keach's Catechism 95",
+      "text": "The outward and ordinary means whereby Christ communicates to us the benefits of redemption are His ordinances, especially the Word, Baptism, the Lord's Supper and Prayer; all which are made effectual to the elect for salvation.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-95-1",
+          "label": "Outward Ordinary Means Whereby",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "outward",
+              "ordinary",
+              "means",
+              "whereby"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-95-2",
+          "label": "Christ Communicates Benefits Redemption",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "communicates",
+              "benefits",
+              "redemption"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-95-3",
+          "label": "Ordinances Especially Word Baptism",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ordinances",
+              "especially",
+              "word",
+              "baptism"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What are the outward and ordinary means whereby Christ communicates to us the benefits of redemption?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-96",
+      "reference": "Keach's Catechism 96",
+      "text": "The Spirit of God makes the reading, but especially the preaching of the Word an effectual means of convincing and converting sinners, and of building them up in holiness and comfort, through faith unto salvation.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-96-1",
+          "label": "Spirit God Makes Reading",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "spirit",
+              "god",
+              "makes",
+              "reading"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-96-2",
+          "label": "Especially Preaching Word Effectual",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "especially",
+              "preaching",
+              "word",
+              "effectual"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-96-3",
+          "label": "Means Convincing Converting Sinners",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "means",
+              "convincing",
+              "converting",
+              "sinners"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How is the Word made effectual to salvation?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-97",
+      "reference": "Keach's Catechism 97",
+      "text": "That the Word may become effectual to salvation we must attend thereunto with diligence, preparation and prayer, receive it in faith and love, lay it up in our hearts and practice it in our lives.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-97-1",
+          "label": "Word Become Effectual Salvation",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "word",
+              "become",
+              "effectual",
+              "salvation"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-97-2",
+          "label": "Must Attend Thereunto Diligence",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "must",
+              "attend",
+              "thereunto",
+              "diligence"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-97-3",
+          "label": "Preparation Prayer Receive Faith",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "preparation",
+              "prayer",
+              "receive",
+              "faith"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How is the Word to be read and heard that it may become effectual to salvation?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-98",
+      "reference": "Keach's Catechism 98",
+      "text": "Baptism and the Lord's Supper become effectual means of salvation, not from any virtue in them or in him that administers them, but only by the blessing of Christ and the working of His Spirit in them that by faith receive them.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-98-1",
+          "label": "Baptism Lord Supper Become",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "baptism",
+              "lord",
+              "supper",
+              "become"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-98-2",
+          "label": "Effectual Means Salvation Virtue",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "effectual",
+              "means",
+              "salvation",
+              "virtue"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-98-3",
+          "label": "Administers Blessing Christ Working",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "administers",
+              "blessing",
+              "christ",
+              "working"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How do Baptism and the Lord's Supper become effectual means of salvation?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-99",
+      "reference": "Keach's Catechism 99",
+      "text": "Baptism and the Lord's Supper differ from the other ordinances of God in that they were specially instituted by Christ to represent and apply to believers the benefits of the new covenant by visible and outward signs.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-99-1",
+          "label": "Baptism Lord Supper Differ",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "baptism",
+              "lord",
+              "supper",
+              "differ"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-99-2",
+          "label": "Other Ordinances God Specially",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "other",
+              "ordinances",
+              "god",
+              "specially"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-99-3",
+          "label": "Instituted Christ Represent Apply",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "instituted",
+              "christ",
+              "represent",
+              "apply"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Wherein do Baptism and the Lord's Supper differ from the other ordinances of God?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-100",
+      "reference": "Keach's Catechism 100",
+      "text": "Baptism is an holy ordinance, wherein the washing with water in the name of the Father, the Son and the Holy Spirit, signifies our ingrafting into Christ and partaking of the benefits of the covenant of grace, and our engagement to be the Lord's.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-100-1",
+          "label": "Baptism Holy Ordinance Wherein",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "baptism",
+              "holy",
+              "ordinance",
+              "wherein"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-100-2",
+          "label": "Washing Water Name Father",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "washing",
+              "water",
+              "name",
+              "father"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-100-3",
+          "label": "Son Holy Spirit Signifies",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "son",
+              "holy",
+              "spirit",
+              "signifies"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-091",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is Baptism?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-101",
+      "reference": "Keach's Catechism 101",
+      "text": "Baptism is to be administered to all those who actually profess repentance towards God, faith in, and obedience to our Lord Jesus Christ; and to none other.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-101-1",
+          "label": "Baptism Administered Those Actually",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "baptism",
+              "administered",
+              "those",
+              "actually"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-101-2",
+          "label": "Profess Repentance Towards God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "profess",
+              "repentance",
+              "towards",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-101-3",
+          "label": "Faith Obedience Lord Jesus",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "faith",
+              "obedience",
+              "lord",
+              "jesus"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "To whom is Baptism to be administered?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-102",
+      "reference": "Keach's Catechism 102",
+      "text": "The infants of such as are professing believers are not to be baptized; because there is neither command nor example in the Holy Scriptures, or certain consequence from them, to baptize such.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-102-1",
+          "label": "Infants Professing Believers Baptized",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "infants",
+              "professing",
+              "believers",
+              "baptized"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-102-2",
+          "label": "Because Neither Command Example",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "because",
+              "neither",
+              "command",
+              "example"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-102-3",
+          "label": "Holy Scriptures Certain Consequence",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "holy",
+              "scriptures",
+              "certain",
+              "consequence"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Are the infants of such as are professing believers to be baptized?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-103",
+      "reference": "Keach's Catechism 103",
+      "text": "Baptism is rightly administered by immersion, or dipping the whole body of the person in water, in the name of the Father, and of the Son, and of the Holy Spirit.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-103-1",
+          "label": "Baptism Rightly Administered Immersion",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "baptism",
+              "rightly",
+              "administered",
+              "immersion"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-103-2",
+          "label": "Dipping Whole Body Person",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "dipping",
+              "whole",
+              "body",
+              "person"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-103-3",
+          "label": "Water Name Father Son",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "water",
+              "name",
+              "father",
+              "son"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How is Baptism rightly administered?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-104",
+      "reference": "Keach's Catechism 104",
+      "text": "It is the duty of those who are rightly baptized to give up (join) themselves to some visible and orderly church of Jesus Christ, that they may walk in all the command- ments and ordinances of the Lord blameless.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-104-1",
+          "label": "Duty Those Rightly Baptized",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "duty",
+              "those",
+              "rightly",
+              "baptized"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-104-2",
+          "label": "Give Join Themselves Some",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "give",
+              "join",
+              "themselves",
+              "some"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-104-3",
+          "label": "Visible Orderly Church Jesus",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "visible",
+              "orderly",
+              "church",
+              "jesus"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the duty of those who are rightly baptized?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-105",
+      "reference": "Keach's Catechism 105",
+      "text": "The visible church is the organized society of professing believers, in all ages and places, wherein the Gospel is truly preached and the ordinances of Baptism and the Lord's Supper rightly administered.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-105-1",
+          "label": "Visible Church Organized Society",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "visible",
+              "church",
+              "organized",
+              "society"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-105-2",
+          "label": "Professing Believers Ages Places",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "professing",
+              "believers",
+              "ages",
+              "places"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-105-3",
+          "label": "Wherein Gospel Truly Preached",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "wherein",
+              "gospel",
+              "truly",
+              "preached"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the visible church?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-106",
+      "reference": "Keach's Catechism 106",
+      "text": "The invisible church is the whole number of the elect, that have been, are, or shall be gathered into one under Christ the head.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-106-1",
+          "label": "Invisible Church Whole Number",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "invisible",
+              "church",
+              "whole",
+              "number"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-106-2",
+          "label": "Elect Gathered One Under",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "elect",
+              "gathered",
+              "one",
+              "under"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-106-3",
+          "label": "Christ Head",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "head"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the invisible church?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-107",
+      "reference": "Keach's Catechism 107",
+      "text": "The Lord's Supper is a holy ordinance, wherein, by giving and receiving bread and wine, according to Christ's appointment, His death is showed forth, and the worthy receivers are, not after a corporeal and carnal manner, but by faith, made partakers of His body and blood, with all His benefits, to their spiritual nourishment, and growth in grace.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-107-1",
+          "label": "Lord Supper Holy Ordinance",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "supper",
+              "holy",
+              "ordinance"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-107-2",
+          "label": "Wherein Giving Receiving Bread",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "wherein",
+              "giving",
+              "receiving",
+              "bread"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-107-3",
+          "label": "Wine According Christ Appointment",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "wine",
+              "according",
+              "christ",
+              "appointment"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is the Lord's Supper?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-108",
+      "reference": "Keach's Catechism 108",
+      "text": "It is required of them that would worthily (that is, suitably) partake of the Lord's Supper, that they examine themselves, of their knowledge to discern the Lord's body; of their faith to feed upon Him; of their repentance, love, and new obedience: lest, coming unworthily, they eat and drink judgment to themselves.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-108-1",
+          "label": "Required Worthily Suitably Partake",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "required",
+              "worthily",
+              "suitably",
+              "partake"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-108-2",
+          "label": "Lord Supper Examine Themselves",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "supper",
+              "examine",
+              "themselves"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-108-3",
+          "label": "Knowledge Discern Lord Body",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "knowledge",
+              "discern",
+              "lord",
+              "body"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is required to the worthy receiving of the Lord's Supper?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-109",
+      "reference": "Keach's Catechism 109",
+      "text": "Prayer is an offering up of our desires to God, for things agreeable to His will, in the name of Christ, with confession of our sins and thankful acknowledgment of His mercies.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-109-1",
+          "label": "Prayer Offering Desires God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "prayer",
+              "offering",
+              "desires",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-109-2",
+          "label": "Things Agreeable Name Christ",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "things",
+              "agreeable",
+              "name",
+              "christ"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-109-3",
+          "label": "Confession Sins Thankful Acknowledgment",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "confession",
+              "sins",
+              "thankful",
+              "acknowledgment"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What is Prayer?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-110",
+      "reference": "Keach's Catechism 110",
+      "text": "The whole Word of God is of use to direct us in prayer, but the special rule of direction is that prayer, which Christ taught His disciples, commonly called the Lord's Prayer.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-110-1",
+          "label": "Whole Word God Use",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whole",
+              "word",
+              "god",
+              "use"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-110-2",
+          "label": "Direct Prayer Special Rule",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "direct",
+              "prayer",
+              "special",
+              "rule"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-110-3",
+          "label": "Direction Prayer Christ Taught",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "direction",
+              "prayer",
+              "christ",
+              "taught"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-101",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What rule has God given for our direction in prayer?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-111",
+      "reference": "Keach's Catechism 111",
+      "text": "The preface of the Lord's Prayer, which is, \"Our Father, which art in heaven,\" teaches us to draw near to God, with all holy reverence and confidence, as children to a father, able and ready to help us, and that we should pray with and for others.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-111-1",
+          "label": "Preface Lord Prayer Father",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "preface",
+              "lord",
+              "prayer",
+              "father"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-111-2",
+          "label": "Art Heaven Teaches Draw",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "art",
+              "heaven",
+              "teaches",
+              "draw"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-111-3",
+          "label": "Near God Holy Reverence",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "near",
+              "god",
+              "holy",
+              "reverence"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-111",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What does the preface of the Lord's Prayer teach us?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-112",
+      "reference": "Keach's Catechism 112",
+      "text": "In the first petition, which is \"Hallowed be thy name,\" we pray that God would enable us and others to glorify Him in all that whereby He makes Himself known, and that He would dispose all things to His own glory.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-112-1",
+          "label": "First Petition Hallowed Thy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "first",
+              "petition",
+              "hallowed",
+              "thy"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-112-2",
+          "label": "Name Pray God Enable",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "name",
+              "pray",
+              "god",
+              "enable"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-112-3",
+          "label": "Others Glorify Whereby Makes",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "others",
+              "glorify",
+              "whereby",
+              "makes"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-111",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What do we pray for in the first petition?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-113",
+      "reference": "Keach's Catechism 113",
+      "text": "In the second petition, which is \"Thy kingdom come,\" we pray that satan's kingdom may be destroyed, and that the kingdom of grace may be advanced; ourselves and others brought into it, and kept in it, and that the kingdom of glory may be hastened.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-113-1",
+          "label": "Second Petition Thy Kingdom",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "second",
+              "petition",
+              "thy",
+              "kingdom"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-113-2",
+          "label": "Come Pray Satan Kingdom",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "come",
+              "pray",
+              "satan",
+              "kingdom"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-113-3",
+          "label": "Destroyed Kingdom Grace Advanced",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "destroyed",
+              "kingdom",
+              "grace",
+              "advanced"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-111",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What do we pray for in the second petition?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-114",
+      "reference": "Keach's Catechism 114",
+      "text": "In the third petition, which is, \"Thy will be done in earth as it is in heaven,\" we pray that God by His grace, would make us able and willing to know, obey, and submit to His will in all things, as the angels do in heaven.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-114-1",
+          "label": "Third Petition Thy Done",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "third",
+              "petition",
+              "thy",
+              "done"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-114-2",
+          "label": "Earth Heaven Pray God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "earth",
+              "heaven",
+              "pray",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-114-3",
+          "label": "Grace Make Able Willing",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "grace",
+              "make",
+              "able",
+              "willing"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-111",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What do we pray for in the third petition?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-115",
+      "reference": "Keach's Catechism 115",
+      "text": "In the fourth petition, which is, \"Give us this day our daily bread,\" we pray that of God's free gift, we may receive a competent portion of the good things of this life and enjoy His blessing with them.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-115-1",
+          "label": "Fourth Petition Give Day",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fourth",
+              "petition",
+              "give",
+              "day"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-115-2",
+          "label": "Daily Bread Pray God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "daily",
+              "bread",
+              "pray",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-115-3",
+          "label": "Free Gift Receive Competent",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "free",
+              "gift",
+              "receive",
+              "competent"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-111",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What do we pray for in the fourth petition?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-116",
+      "reference": "Keach's Catechism 116",
+      "text": "In the fifth petition, which is, \"And forgive us our debts, as we forgive our debtors,\" we pray that God, for Christ's sake, would freely pardon all our sins; which we are the rather encouraged to ask, because by His grace we are enabled from the heart to forgive others.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-116-1",
+          "label": "Fifth Petition Forgive Debts",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fifth",
+              "petition",
+              "forgive",
+              "debts"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-116-2",
+          "label": "Forgive Debtors Pray God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "forgive",
+              "debtors",
+              "pray",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-116-3",
+          "label": "Christ Sake Freely Pardon",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "sake",
+              "freely",
+              "pardon"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-111",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What do we pray for in the fifth petition?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-117",
+      "reference": "Keach's Catechism 117",
+      "text": "In the sixth petition, which is, \"And lead us not into temptation, but deliver us from evil,\" we pray that God would either keep us from being tempted to sin, or support and deliver us when we are tempted.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-117-1",
+          "label": "Sixth Petition Lead Temptation",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sixth",
+              "petition",
+              "lead",
+              "temptation"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-117-2",
+          "label": "Deliver Evil Pray God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "deliver",
+              "evil",
+              "pray",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-117-3",
+          "label": "Either Keep Being Tempted",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "either",
+              "keep",
+              "being",
+              "tempted"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-111",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What do we pray for in the sixth petition?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-keach-118",
+      "reference": "Keach's Catechism 118",
+      "text": "The conclusion of the Lord's Prayer, which is, \"For thine is the kingdom, and the power, and the glory, forever, Amen,\" teaches us to take our encouragement in prayer from God only, and in our prayers to praise Him, ascribing kingdom, power, and glory to Him; and in testimony of our desire, and assurance to be heard, we say, AMEN.",
+      "clues": [
+        "The question is cut above the door. Recall the answer."
+      ],
+      "ideas": [
+        {
+          "id": "charter-keach-118-1",
+          "label": "Conclusion Lord Prayer Thine",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "conclusion",
+              "lord",
+              "prayer",
+              "thine"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-118-2",
+          "label": "Kingdom Power Glory Forever",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "kingdom",
+              "power",
+              "glory",
+              "forever"
+            ]
+          ]
+        },
+        {
+          "id": "charter-keach-118-3",
+          "label": "Amen Teaches Take Encouragement",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "amen",
+              "teaches",
+              "take",
+              "encouragement"
+            ]
+          ]
+        }
+      ],
+      "bookId": "keach",
+      "book": "Keach's Catechism",
+      "section": "keach-111",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "What does the conclusion of the Lord's Prayer teach us?",
+      "portion": false,
+      "collection": "charter"
+    }
+  ]
+}

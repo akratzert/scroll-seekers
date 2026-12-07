@@ -1,0 +1,1164 @@
+{
+  "id": "kjv-wisdom",
+  "name": "Gardens of the Scribes",
+  "translation": "KJV",
+  "source": "King James Version, public domain. Wording copied from the public-domain KJV JSON corpus at github.com/thiagobodruk/bible (cross-checked earlier against bible-api.com). No verse text was generated. A stray space before punctuation in that corpus was removed; the words were not changed.",
+  "verses": [
+    {
+      "id": "job-1-21",
+      "reference": "Job 1:21",
+      "text": "And said, Naked came I out of my mother's womb, and naked shall I return thither: the LORD gave, and the LORD hath taken away; blessed be the name of the LORD.",
+      "bookId": "job",
+      "book": "Job",
+      "section": "wisdom",
+      "topics": [
+        "character",
+        "faith"
+      ],
+      "clues": [
+        "A Job line: the Lord gave, and the Lord hath taken away.",
+        "Blessed be the name of the Lord."
+      ],
+      "ideas": [
+        {
+          "id": "gave",
+          "label": "The Lord gave, and the Lord hath taken away",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "gave"
+            ]
+          ]
+        },
+        {
+          "id": "blessed",
+          "label": "Blessed be the name of the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "blessed",
+              "be",
+              "the",
+              "name"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "job-19-25",
+      "reference": "Job 19:25",
+      "text": "For I know that my redeemer liveth, and that he shall stand at the latter day upon the earth:",
+      "bookId": "job",
+      "book": "Job",
+      "section": "wisdom",
+      "topics": [
+        "christ",
+        "eternity",
+        "faith"
+      ],
+      "clues": [
+        "A Job line: i know that my redeemer liveth.",
+        "He shall stand at the latter day upon the earth."
+      ],
+      "ideas": [
+        {
+          "id": "redeemer",
+          "label": "I know that my redeemer liveth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "my",
+              "redeemer",
+              "liveth"
+            ]
+          ]
+        },
+        {
+          "id": "stand",
+          "label": "He shall stand at the latter day upon the earth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "stand",
+              "at",
+              "the",
+              "latter",
+              "day"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "job-23-10",
+      "reference": "Job 23:10",
+      "text": "But he knoweth the way that I take: when he hath tried me, I shall come forth as gold.",
+      "bookId": "job",
+      "book": "Job",
+      "section": "wisdom",
+      "topics": [
+        "faith",
+        "character"
+      ],
+      "clues": [
+        "A Job line: he knoweth the way that I take.",
+        "When he has tried me, I shall come forth as gold."
+      ],
+      "ideas": [
+        {
+          "id": "way",
+          "label": "He knoweth the way that I take",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "knoweth",
+              "the",
+              "way"
+            ]
+          ]
+        },
+        {
+          "id": "gold",
+          "label": "When he has tried me, I shall come forth as gold",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "come",
+              "forth",
+              "as",
+              "gold"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "job-42-2",
+      "reference": "Job 42:2",
+      "text": "I know that thou canst do every thing, and that no thought can be withholden from thee.",
+      "bookId": "job",
+      "book": "Job",
+      "section": "wisdom",
+      "topics": [
+        "character",
+        "faith"
+      ],
+      "clues": [
+        "A Job line: i know that thou canst do every thing.",
+        "No thought of thine can be hindered."
+      ],
+      "ideas": [
+        {
+          "id": "canst",
+          "label": "I know that thou canst do every thing",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thou",
+              "canst",
+              "do",
+              "every",
+              "thing"
+            ]
+          ]
+        },
+        {
+          "id": "purpose",
+          "label": "No thought of thine can be hindered",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "no",
+              "thought",
+              "can",
+              "be",
+              "withholden"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psalm-1-2",
+      "reference": "Psalm 1:2",
+      "text": "But his delight is in the law of the LORD; and in his law doth he meditate day and night.",
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": [
+        "wisdom",
+        "scripture"
+      ],
+      "clues": [
+        "A Psalm line: his delight is in the law of the Lord.",
+        "In his law doth he meditate day and night."
+      ],
+      "ideas": [
+        {
+          "id": "delight",
+          "label": "His delight is in the law of the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "delight",
+              "is",
+              "in",
+              "the",
+              "law"
+            ]
+          ]
+        },
+        {
+          "id": "meditate",
+          "label": "In his law doth he meditate day and night",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "meditate",
+              "day",
+              "and",
+              "night"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psalm-19-1",
+      "reference": "Psalm 19:1",
+      "text": "The heavens declare the glory of God; and the firmament sheweth his handywork.",
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": [
+        "creation",
+        "character"
+      ],
+      "clues": [
+        "A Psalm line: the heavens declare the glory of God.",
+        "The firmament sheweth his handywork."
+      ],
+      "ideas": [
+        {
+          "id": "heavens",
+          "label": "The heavens declare the glory of God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "heavens",
+              "declare",
+              "the",
+              "glory"
+            ]
+          ]
+        },
+        {
+          "id": "firmament",
+          "label": "The firmament sheweth his handywork",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "firmament",
+              "sheweth"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psalm-27-1",
+      "reference": "Psalm 27:1",
+      "text": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?",
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": [
+        "courage",
+        "faith"
+      ],
+      "clues": [
+        "A Psalm line: the Lord is my light and my salvation.",
+        "Whom shall I fear."
+      ],
+      "ideas": [
+        {
+          "id": "light",
+          "label": "The Lord is my light and my salvation",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "is",
+              "my",
+              "light"
+            ]
+          ]
+        },
+        {
+          "id": "fear",
+          "label": "Whom shall I fear",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whom",
+              "shall",
+              "i",
+              "fear"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psalm-34-8",
+      "reference": "Psalm 34:8",
+      "text": "O taste and see that the LORD is good: blessed is the man that trusteth in him.",
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": [
+        "character",
+        "faith"
+      ],
+      "clues": [
+        "A Psalm line: o taste and see that the Lord is good.",
+        "Blessed is the man that trusteth in him."
+      ],
+      "ideas": [
+        {
+          "id": "taste",
+          "label": "O taste and see that the Lord is good",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "taste",
+              "and",
+              "see"
+            ]
+          ]
+        },
+        {
+          "id": "trust",
+          "label": "Blessed is the man that trusteth in him",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "trusteth",
+              "in",
+              "him"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psalm-37-4",
+      "reference": "Psalm 37:4",
+      "text": "Delight thyself also in the LORD; and he shall give thee the desires of thine heart.",
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": [
+        "prayer",
+        "faith"
+      ],
+      "clues": [
+        "A Psalm line: delight thyself also in the Lord.",
+        "He shall give thee the desires of thine heart."
+      ],
+      "ideas": [
+        {
+          "id": "delight",
+          "label": "Delight thyself also in the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "delight",
+              "thyself"
+            ]
+          ]
+        },
+        {
+          "id": "desires",
+          "label": "He shall give thee the desires of thine heart",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "desires",
+              "of",
+              "thine",
+              "heart"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psalm-51-10",
+      "reference": "Psalm 51:10",
+      "text": "Create in me a clean heart, O God; and renew a right spirit within me.",
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": [
+        "repentance",
+        "prayer"
+      ],
+      "clues": [
+        "A Psalm line: create in me a clean heart.",
+        "Renew a right spirit within me."
+      ],
+      "ideas": [
+        {
+          "id": "clean",
+          "label": "Create in me a clean heart",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "create",
+              "in",
+              "me",
+              "a",
+              "clean",
+              "heart"
+            ]
+          ]
+        },
+        {
+          "id": "spirit",
+          "label": "Renew a right spirit within me",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "renew",
+              "a",
+              "right",
+              "spirit"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psalm-103-12",
+      "reference": "Psalm 103:12",
+      "text": "As far as the east is from the west, so far hath he removed our transgressions from us.",
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": [
+        "repentance",
+        "love",
+        "grace"
+      ],
+      "clues": [
+        "A Psalm line: as far as the east is from the west.",
+        "So far hath he removed our transgressions."
+      ],
+      "ideas": [
+        {
+          "id": "east",
+          "label": "As far as the east is from the west",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "east",
+              "from",
+              "the",
+              "west"
+            ]
+          ]
+        },
+        {
+          "id": "transgressions",
+          "label": "So far hath he removed our transgressions",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "removed",
+              "our",
+              "transgressions"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psalm-121-1",
+      "reference": "Psalm 121:1",
+      "text": "I will lift up mine eyes unto the hills, from whence cometh my help.",
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": [
+        "courage",
+        "faith"
+      ],
+      "clues": [
+        "A Psalm line: i will lift up mine eyes unto the hills.",
+        "From whence cometh my help."
+      ],
+      "ideas": [
+        {
+          "id": "hills",
+          "label": "I will lift up mine eyes unto the hills",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lift",
+              "up",
+              "mine",
+              "eyes"
+            ]
+          ]
+        },
+        {
+          "id": "help",
+          "label": "From whence cometh my help",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whence",
+              "cometh",
+              "my",
+              "help"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psalm-121-2",
+      "reference": "Psalm 121:2",
+      "text": "My help cometh from the LORD, which made heaven and earth.",
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": [
+        "faith",
+        "character"
+      ],
+      "clues": [
+        "A Psalm line: my help cometh from the Lord.",
+        "Which made heaven and earth."
+      ],
+      "ideas": [
+        {
+          "id": "help",
+          "label": "My help cometh from the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "help",
+              "cometh",
+              "from",
+              "the",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "made",
+          "label": "Which made heaven and earth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "made",
+              "heaven",
+              "and",
+              "earth"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psalm-139-14",
+      "reference": "Psalm 139:14",
+      "text": "I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works; and that my soul knoweth right well.",
+      "bookId": "psalm",
+      "book": "Psalm",
+      "section": "wisdom",
+      "topics": [
+        "creation",
+        "character"
+      ],
+      "clues": [
+        "A Psalm line: i am fearfully and wonderfully made.",
+        "Marvellous are thy works."
+      ],
+      "ideas": [
+        {
+          "id": "wonderfully",
+          "label": "I am fearfully and wonderfully made",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fearfully",
+              "and",
+              "wonderfully",
+              "made"
+            ]
+          ]
+        },
+        {
+          "id": "praise",
+          "label": "Marvellous are thy works",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "marvellous",
+              "are",
+              "thy",
+              "works"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proverbs-1-7",
+      "reference": "Proverbs 1:7",
+      "text": "The fear of the LORD is the beginning of knowledge: but fools despise wisdom and instruction.",
+      "bookId": "proverbs",
+      "book": "Proverbs",
+      "section": "wisdom",
+      "topics": [
+        "wisdom",
+        "character"
+      ],
+      "clues": [
+        "A Proverbs line: the fear of the Lord is the beginning of knowledge.",
+        "Fools despise wisdom and instruction."
+      ],
+      "ideas": [
+        {
+          "id": "fear",
+          "label": "The fear of the Lord is the beginning of knowledge",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fear",
+              "of",
+              "the",
+              "lord",
+              "is",
+              "the",
+              "beginning"
+            ]
+          ]
+        },
+        {
+          "id": "fools",
+          "label": "Fools despise wisdom and instruction",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fools",
+              "despise",
+              "wisdom"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proverbs-4-23",
+      "reference": "Proverbs 4:23",
+      "text": "Keep thy heart with all diligence; for out of it are the issues of life.",
+      "bookId": "proverbs",
+      "book": "Proverbs",
+      "section": "wisdom",
+      "topics": [
+        "wisdom"
+      ],
+      "clues": [
+        "A Proverbs line: keep thy heart with all diligence.",
+        "Out of it are the issues of life."
+      ],
+      "ideas": [
+        {
+          "id": "heart",
+          "label": "Keep thy heart with all diligence",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "keep",
+              "thy",
+              "heart"
+            ]
+          ]
+        },
+        {
+          "id": "issues",
+          "label": "Out of it are the issues of life",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "issues",
+              "of",
+              "life"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proverbs-9-10",
+      "reference": "Proverbs 9:10",
+      "text": "The fear of the LORD is the beginning of wisdom: and the knowledge of the holy is understanding.",
+      "bookId": "proverbs",
+      "book": "Proverbs",
+      "section": "wisdom",
+      "topics": [
+        "wisdom",
+        "character"
+      ],
+      "clues": [
+        "A Proverbs line: the fear of the Lord is the beginning of wisdom.",
+        "The knowledge of the holy is understanding."
+      ],
+      "ideas": [
+        {
+          "id": "fear",
+          "label": "The fear of the Lord is the beginning of wisdom",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fear",
+              "of",
+              "the",
+              "lord",
+              "is",
+              "the",
+              "beginning",
+              "of",
+              "wisdom"
+            ]
+          ]
+        },
+        {
+          "id": "knowledge",
+          "label": "The knowledge of the holy is understanding",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "knowledge",
+              "of",
+              "the",
+              "holy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proverbs-16-3",
+      "reference": "Proverbs 16:3",
+      "text": "Commit thy works unto the LORD, and thy thoughts shall be established.",
+      "bookId": "proverbs",
+      "book": "Proverbs",
+      "section": "wisdom",
+      "topics": [
+        "faith",
+        "wisdom"
+      ],
+      "clues": [
+        "A Proverbs line: commit thy works unto the Lord.",
+        "Thy thoughts shall be established."
+      ],
+      "ideas": [
+        {
+          "id": "commit",
+          "label": "Commit thy works unto the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "commit",
+              "thy",
+              "works"
+            ]
+          ]
+        },
+        {
+          "id": "thoughts",
+          "label": "Thy thoughts shall be established",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thoughts",
+              "shall",
+              "be",
+              "established"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proverbs-18-10",
+      "reference": "Proverbs 18:10",
+      "text": "The name of the LORD is a strong tower: the righteous runneth into it, and is safe.",
+      "bookId": "proverbs",
+      "book": "Proverbs",
+      "section": "wisdom",
+      "topics": [
+        "courage",
+        "character"
+      ],
+      "clues": [
+        "A Proverbs line: the name of the Lord is a strong tower.",
+        "The righteous runneth into it, and is safe."
+      ],
+      "ideas": [
+        {
+          "id": "tower",
+          "label": "The name of the Lord is a strong tower",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "name",
+              "of",
+              "the",
+              "lord",
+              "is",
+              "a",
+              "strong",
+              "tower"
+            ]
+          ]
+        },
+        {
+          "id": "safe",
+          "label": "The righteous runneth into it, and is safe",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "is",
+              "safe"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecclesiastes-3-1",
+      "reference": "Ecclesiastes 3:1",
+      "text": "To every thing there is a season, and a time to every purpose under the heaven:",
+      "bookId": "ecclesiastes",
+      "book": "Ecclesiastes",
+      "section": "wisdom",
+      "topics": [
+        "wisdom"
+      ],
+      "clues": [
+        "A Ecclesiastes line: to every thing there is a season.",
+        "And a time to every purpose under the heaven."
+      ],
+      "ideas": [
+        {
+          "id": "season",
+          "label": "To every thing there is a season",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "to",
+              "every",
+              "thing",
+              "there",
+              "is",
+              "a",
+              "season"
+            ]
+          ]
+        },
+        {
+          "id": "purpose",
+          "label": "And a time to every purpose under the heaven",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "time",
+              "to",
+              "every",
+              "purpose"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecclesiastes-3-11",
+      "reference": "Ecclesiastes 3:11",
+      "text": "He hath made every thing beautiful in his time: also he hath set the world in their heart, so that no man can find out the work that God maketh from the beginning to the end.",
+      "bookId": "ecclesiastes",
+      "book": "Ecclesiastes",
+      "section": "wisdom",
+      "topics": [
+        "creation",
+        "eternity",
+        "character"
+      ],
+      "clues": [
+        "A Ecclesiastes line: he hath made every thing beautiful in his time.",
+        "He hath set the world in their heart."
+      ],
+      "ideas": [
+        {
+          "id": "beautiful",
+          "label": "He hath made every thing beautiful in his time",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "made",
+              "every",
+              "thing",
+              "beautiful"
+            ]
+          ]
+        },
+        {
+          "id": "world",
+          "label": "He hath set the world in their heart",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "set",
+              "the",
+              "world",
+              "in",
+              "their",
+              "heart"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecclesiastes-12-13",
+      "reference": "Ecclesiastes 12:13",
+      "text": "Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man.",
+      "bookId": "ecclesiastes",
+      "book": "Ecclesiastes",
+      "section": "wisdom",
+      "topics": [
+        "wisdom",
+        "character"
+      ],
+      "clues": [
+        "A Ecclesiastes line: fear God, and keep his commandments.",
+        "This is the whole duty of man."
+      ],
+      "ideas": [
+        {
+          "id": "fear",
+          "label": "Fear God, and keep his commandments",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fear",
+              "god",
+              "and",
+              "keep",
+              "his",
+              "commandments"
+            ]
+          ]
+        },
+        {
+          "id": "whole",
+          "label": "This is the whole duty of man",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whole",
+              "duty",
+              "of",
+              "man"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "song-of-solomon-2-1",
+      "reference": "Song of Solomon 2:1",
+      "text": "I am the rose of Sharon, and the lily of the valleys.",
+      "bookId": "song-of-solomon",
+      "book": "Song of Solomon",
+      "section": "wisdom",
+      "topics": [
+        "love",
+        "christ"
+      ],
+      "clues": [
+        "A Song of Solomon line: i am the rose of Sharon.",
+        "And the lily of the valleys."
+      ],
+      "ideas": [
+        {
+          "id": "rose",
+          "label": "I am the rose of Sharon",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "rose",
+              "of",
+              "sharon"
+            ]
+          ]
+        },
+        {
+          "id": "lily",
+          "label": "And the lily of the valleys",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lily",
+              "of",
+              "the",
+              "valleys"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "song-of-solomon-2-4",
+      "reference": "Song of Solomon 2:4",
+      "text": "He brought me to the banqueting house, and his banner over me was love.",
+      "bookId": "song-of-solomon",
+      "book": "Song of Solomon",
+      "section": "wisdom",
+      "topics": [
+        "love"
+      ],
+      "clues": [
+        "A Song of Solomon line: his banner over me was love.",
+        "He brought me to the banqueting house."
+      ],
+      "ideas": [
+        {
+          "id": "banner",
+          "label": "His banner over me was love",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "banner",
+              "over",
+              "me",
+              "was",
+              "love"
+            ]
+          ]
+        },
+        {
+          "id": "banqueting",
+          "label": "He brought me to the banqueting house",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "banqueting",
+              "house"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "song-of-solomon-8-7",
+      "reference": "Song of Solomon 8:7",
+      "text": "Many waters cannot quench love, neither can the floods drown it: if a man would give all the substance of his house for love, it would utterly be contemned.",
+      "bookId": "song-of-solomon",
+      "book": "Song of Solomon",
+      "section": "wisdom",
+      "topics": [
+        "love"
+      ],
+      "clues": [
+        "A Song of Solomon line: many waters cannot quench love.",
+        "Neither can the floods drown it."
+      ],
+      "ideas": [
+        {
+          "id": "waters",
+          "label": "Many waters cannot quench love",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "many",
+              "waters",
+              "cannot",
+              "quench",
+              "love"
+            ]
+          ]
+        },
+        {
+          "id": "drown",
+          "label": "Neither can the floods drown it",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "floods",
+              "drown",
+              "it"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

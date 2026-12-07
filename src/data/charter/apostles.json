@@ -1,0 +1,372 @@
+{
+  "id": "apostles",
+  "name": "The Old Shore",
+  "translation": "public-domain",
+  "source": "Apostles' Creed from the 1662 Book of Common Prayer, transcribed on Wikisource from the 1892 manuscript edition of Morning Prayer. Manuscript u/v and i/j, ligatures, and the scribal mark in Communion are printed in the traditional form. Wording is not paraphrased. This is not the 1979 prayer book.",
+  "verses": [
+    {
+      "id": "charter-apostles-1",
+      "reference": "Apostles' Creed · 1",
+      "text": "I believe in God, the Father Almighty, Maker of heaven and earth:",
+      "clues": [
+        "A memorizable line of the Apostles' Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-apostles-1-1",
+          "label": "Believe God Father",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "believe",
+              "god",
+              "father"
+            ]
+          ]
+        },
+        {
+          "id": "charter-apostles-1-2",
+          "label": "Almighty Maker Heaven",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "almighty",
+              "maker",
+              "heaven"
+            ]
+          ]
+        }
+      ],
+      "bookId": "apostles",
+      "book": "Apostles' Creed",
+      "section": "apostles-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "How does the Apostles' Creed begin?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-apostles-2",
+      "reference": "Apostles' Creed · 2",
+      "text": "And in Jesus Christ his only Son our Lord, Who was conceived by the Holy Ghost, Born of the Virgin Mary, Suffered under Pontius Pilate, Was crucified, dead and buried.",
+      "clues": [
+        "A memorizable line of the Apostles' Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-apostles-2-1",
+          "label": "Jesus Christ Son Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "jesus",
+              "christ",
+              "son",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "charter-apostles-2-2",
+          "label": "Conceived Holy Ghost Born",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "conceived",
+              "holy",
+              "ghost",
+              "born"
+            ]
+          ]
+        },
+        {
+          "id": "charter-apostles-2-3",
+          "label": "Virgin Mary Suffered Under",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "virgin",
+              "mary",
+              "suffered",
+              "under"
+            ]
+          ]
+        }
+      ],
+      "bookId": "apostles",
+      "book": "Apostles' Creed",
+      "section": "apostles-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Apostles' Creed, what line follows “Almighty, Maker of heaven and earth:”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-apostles-3",
+      "reference": "Apostles' Creed · 3",
+      "text": "He descended into Hell, The third day he rose again from the dead.",
+      "clues": [
+        "A memorizable line of the Apostles' Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-apostles-3-1",
+          "label": "Descended Hell Third",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "descended",
+              "hell",
+              "third"
+            ]
+          ]
+        },
+        {
+          "id": "charter-apostles-3-2",
+          "label": "Day Rose Again",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "day",
+              "rose",
+              "again"
+            ]
+          ]
+        }
+      ],
+      "bookId": "apostles",
+      "book": "Apostles' Creed",
+      "section": "apostles-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Apostles' Creed, what line follows “Pilate, Was crucified, dead and buried.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-apostles-4",
+      "reference": "Apostles' Creed · 4",
+      "text": "He ascended into Heaven, And sitteth on the right hand of God the Father Almighty.",
+      "clues": [
+        "A memorizable line of the Apostles' Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-apostles-4-1",
+          "label": "Ascended Heaven Sitteth Right",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ascended",
+              "heaven",
+              "sitteth",
+              "right"
+            ]
+          ]
+        },
+        {
+          "id": "charter-apostles-4-2",
+          "label": "Hand God Father Almighty",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "hand",
+              "god",
+              "father",
+              "almighty"
+            ]
+          ]
+        }
+      ],
+      "bookId": "apostles",
+      "book": "Apostles' Creed",
+      "section": "apostles-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Apostles' Creed, what line follows “he rose again from the dead.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-apostles-5",
+      "reference": "Apostles' Creed · 5",
+      "text": "From thence he shall come to judge the quick and the dead.",
+      "clues": [
+        "A memorizable line of the Apostles' Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-apostles-5-1",
+          "label": "Thence Come Judge",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thence",
+              "come",
+              "judge"
+            ]
+          ]
+        },
+        {
+          "id": "charter-apostles-5-2",
+          "label": "Quick Dead",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "quick",
+              "dead"
+            ]
+          ]
+        }
+      ],
+      "bookId": "apostles",
+      "book": "Apostles' Creed",
+      "section": "apostles-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Apostles' Creed, what line follows “hand of God the Father Almighty.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-apostles-6",
+      "reference": "Apostles' Creed · 6",
+      "text": "I believe in the Holy Ghost, The holy Catholick Church, The Communion of Saints, the forgiveness of sins, The resurrection of the body, And the life everlasting. Amen.",
+      "clues": [
+        "A memorizable line of the Apostles' Creed."
+      ],
+      "ideas": [
+        {
+          "id": "charter-apostles-6-1",
+          "label": "Believe Holy Ghost Holy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "believe",
+              "holy",
+              "ghost",
+              "holy"
+            ]
+          ]
+        },
+        {
+          "id": "charter-apostles-6-2",
+          "label": "Catholick Church Communion Saints",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "catholick",
+              "church",
+              "communion",
+              "saints"
+            ]
+          ]
+        },
+        {
+          "id": "charter-apostles-6-3",
+          "label": "Forgiveness Sins Resurrection Body",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "forgiveness",
+              "sins",
+              "resurrection",
+              "body"
+            ]
+          ]
+        }
+      ],
+      "bookId": "apostles",
+      "book": "Apostles' Creed",
+      "section": "apostles-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "In the Apostles' Creed, what line follows “judge the quick and the dead.”?",
+      "portion": false,
+      "collection": "charter"
+    },
+    {
+      "id": "charter-apostles-portion",
+      "reference": "Apostles' Creed",
+      "text": "I believe in God, the Father Almighty, Maker of heaven and earth: And in Jesus Christ his only Son our Lord, Who was conceived by the Holy Ghost, Born of the Virgin Mary, Suffered under Pontius Pilate, Was crucified, dead and buried. He descended into Hell, The third day he rose again from the dead. He ascended into Heaven, And sitteth on the right hand of God the Father Almighty. From thence he shall come to judge the quick and the dead. I believe in the Holy Ghost, The holy Catholick Church, The Communion of Saints, the forgiveness of sins, The resurrection of the body, And the life everlasting. Amen.",
+      "clues": [
+        "The whole Apostles' Creed, as one portion."
+      ],
+      "ideas": [
+        {
+          "id": "charter-apostles-portion-1",
+          "label": "Believe God Father Almighty",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "believe",
+              "god",
+              "father",
+              "almighty"
+            ]
+          ]
+        },
+        {
+          "id": "charter-apostles-portion-2",
+          "label": "Maker Heaven Earth Jesus",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "maker",
+              "heaven",
+              "earth",
+              "jesus"
+            ]
+          ]
+        },
+        {
+          "id": "charter-apostles-portion-3",
+          "label": "Christ Son Lord Conceived",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "son",
+              "lord",
+              "conceived"
+            ]
+          ]
+        }
+      ],
+      "bookId": "apostles",
+      "book": "Apostles' Creed",
+      "section": "apostles-lines",
+      "topics": [
+        "charter"
+      ],
+      "prompt": "Recite the Apostles' Creed.",
+      "portion": true,
+      "collection": "charter"
+    }
+  ]
+}

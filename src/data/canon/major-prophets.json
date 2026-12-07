@@ -1,0 +1,1001 @@
+{
+  "id": "kjv-major-prophets",
+  "name": "The Great Watchtowers",
+  "translation": "KJV",
+  "source": "King James Version, public domain. Wording copied from the public-domain KJV JSON corpus at github.com/thiagobodruk/bible (cross-checked earlier against bible-api.com). No verse text was generated. A stray space before punctuation in that corpus was removed; the words were not changed.",
+  "verses": [
+    {
+      "id": "isaiah-7-14",
+      "reference": "Isaiah 7:14",
+      "text": "Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.",
+      "bookId": "isaiah",
+      "book": "Isaiah",
+      "section": "major-prophets",
+      "topics": [
+        "christ",
+        "israel"
+      ],
+      "clues": [
+        "A Isaiah line: a virgin shall conceive and bear a son.",
+        "And shall call his name Immanuel."
+      ],
+      "ideas": [
+        {
+          "id": "virgin",
+          "label": "A virgin shall conceive and bear a son",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "virgin",
+              "shall",
+              "conceive"
+            ]
+          ]
+        },
+        {
+          "id": "immanuel",
+          "label": "And shall call his name Immanuel",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "call",
+              "his",
+              "name",
+              "immanuel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isaiah-9-6",
+      "reference": "Isaiah 9:6",
+      "text": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+      "bookId": "isaiah",
+      "book": "Isaiah",
+      "section": "major-prophets",
+      "topics": [
+        "christ",
+        "eternity"
+      ],
+      "clues": [
+        "A Isaiah line: unto us a child is born.",
+        "His name shall be called Wonderful, Counsellor, the mighty God, the Prince of Peace."
+      ],
+      "ideas": [
+        {
+          "id": "child",
+          "label": "Unto us a child is born",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "unto",
+              "us",
+              "a",
+              "child",
+              "is",
+              "born"
+            ]
+          ]
+        },
+        {
+          "id": "prince",
+          "label": "His name shall be called Wonderful, Counsellor, the mighty God, the Prince of Peace",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "prince",
+              "of",
+              "peace"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isaiah-26-3",
+      "reference": "Isaiah 26:3",
+      "text": "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.",
+      "bookId": "isaiah",
+      "book": "Isaiah",
+      "section": "major-prophets",
+      "topics": [
+        "courage",
+        "faith"
+      ],
+      "clues": [
+        "A Isaiah line: thou wilt keep him in perfect peace.",
+        "Whose mind is stayed on thee."
+      ],
+      "ideas": [
+        {
+          "id": "peace",
+          "label": "Thou wilt keep him in perfect peace",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "perfect",
+              "peace"
+            ]
+          ]
+        },
+        {
+          "id": "mind",
+          "label": "Whose mind is stayed on thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "mind",
+              "is",
+              "stayed",
+              "on",
+              "thee"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isaiah-40-8",
+      "reference": "Isaiah 40:8",
+      "text": "The grass withereth, the flower fadeth: but the word of our God shall stand for ever.",
+      "bookId": "isaiah",
+      "book": "Isaiah",
+      "section": "major-prophets",
+      "topics": [
+        "scripture",
+        "character"
+      ],
+      "clues": [
+        "A Isaiah line: the grass withereth, the flower fadeth.",
+        "The word of our God shall stand for ever."
+      ],
+      "ideas": [
+        {
+          "id": "grass",
+          "label": "The grass withereth, the flower fadeth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "grass",
+              "withereth"
+            ]
+          ]
+        },
+        {
+          "id": "word",
+          "label": "The word of our God shall stand for ever",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "word",
+              "of",
+              "our",
+              "god",
+              "shall",
+              "stand"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isaiah-53-5",
+      "reference": "Isaiah 53:5",
+      "text": "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.",
+      "bookId": "isaiah",
+      "book": "Isaiah",
+      "section": "major-prophets",
+      "topics": [
+        "christ",
+        "salvation",
+        "repentance"
+      ],
+      "clues": [
+        "A Isaiah line: he was wounded for our transgressions.",
+        "With his stripes we are healed."
+      ],
+      "ideas": [
+        {
+          "id": "wounded",
+          "label": "He was wounded for our transgressions",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "wounded",
+              "for",
+              "our",
+              "transgressions"
+            ]
+          ]
+        },
+        {
+          "id": "healed",
+          "label": "With his stripes we are healed",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "with",
+              "his",
+              "stripes",
+              "we",
+              "are",
+              "healed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isaiah-53-6",
+      "reference": "Isaiah 53:6",
+      "text": "All we like sheep have gone astray; we have turned every one to his own way; and the LORD hath laid on him the iniquity of us all.",
+      "bookId": "isaiah",
+      "book": "Isaiah",
+      "section": "major-prophets",
+      "topics": [
+        "repentance",
+        "salvation",
+        "christ"
+      ],
+      "clues": [
+        "A Isaiah line: all we like sheep have gone astray.",
+        "The Lord hath laid on him the iniquity of us all."
+      ],
+      "ideas": [
+        {
+          "id": "sheep",
+          "label": "All we like sheep have gone astray",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "all",
+              "we",
+              "like",
+              "sheep"
+            ]
+          ]
+        },
+        {
+          "id": "laid",
+          "label": "The Lord hath laid on him the iniquity of us all",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "laid",
+              "on",
+              "him",
+              "the",
+              "iniquity"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isaiah-55-8",
+      "reference": "Isaiah 55:8",
+      "text": "For my thoughts are not your thoughts, neither are your ways my ways, saith the LORD.",
+      "bookId": "isaiah",
+      "book": "Isaiah",
+      "section": "major-prophets",
+      "topics": [
+        "character",
+        "wisdom"
+      ],
+      "clues": [
+        "A Isaiah line: my thoughts are not your thoughts.",
+        "Neither are your ways my ways."
+      ],
+      "ideas": [
+        {
+          "id": "thoughts",
+          "label": "My thoughts are not your thoughts",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "my",
+              "thoughts",
+              "are",
+              "not",
+              "your",
+              "thoughts"
+            ]
+          ]
+        },
+        {
+          "id": "ways",
+          "label": "Neither are your ways my ways",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "your",
+              "ways",
+              "my",
+              "ways"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jeremiah-17-7",
+      "reference": "Jeremiah 17:7",
+      "text": "Blessed is the man that trusteth in the LORD, and whose hope the LORD is.",
+      "bookId": "jeremiah",
+      "book": "Jeremiah",
+      "section": "major-prophets",
+      "topics": [
+        "faith",
+        "character"
+      ],
+      "clues": [
+        "A Jeremiah line: blessed is the man that trusteth in the Lord.",
+        "Whose hope the Lord is."
+      ],
+      "ideas": [
+        {
+          "id": "trusteth",
+          "label": "Blessed is the man that trusteth in the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "trusteth",
+              "in",
+              "the",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "hope",
+          "label": "Whose hope the Lord is",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whose",
+              "hope",
+              "the",
+              "lord",
+              "is"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jeremiah-31-3",
+      "reference": "Jeremiah 31:3",
+      "text": "The LORD hath appeared of old unto me, saying, Yea, I have loved thee with an everlasting love: therefore with lovingkindness have I drawn thee.",
+      "bookId": "jeremiah",
+      "book": "Jeremiah",
+      "section": "major-prophets",
+      "topics": [
+        "love",
+        "israel"
+      ],
+      "clues": [
+        "A Jeremiah line: i have loved thee with an everlasting love.",
+        "Therefore with lovingkindness have I drawn thee."
+      ],
+      "ideas": [
+        {
+          "id": "loved",
+          "label": "I have loved thee with an everlasting love",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "loved",
+              "thee",
+              "with",
+              "an",
+              "everlasting",
+              "love"
+            ]
+          ]
+        },
+        {
+          "id": "drawn",
+          "label": "Therefore with lovingkindness have I drawn thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lovingkindness",
+              "have",
+              "i",
+              "drawn",
+              "thee"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jeremiah-32-17",
+      "reference": "Jeremiah 32:17",
+      "text": "Ah Lord GOD! behold, thou hast made the heaven and the earth by thy great power and stretched out arm, and there is nothing too hard for thee:",
+      "bookId": "jeremiah",
+      "book": "Jeremiah",
+      "section": "major-prophets",
+      "topics": [
+        "character",
+        "creation",
+        "faith"
+      ],
+      "clues": [
+        "A Jeremiah line: thou hast made the heaven and the earth.",
+        "There is nothing too hard for thee."
+      ],
+      "ideas": [
+        {
+          "id": "made",
+          "label": "Thou hast made the heaven and the earth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "made",
+              "the",
+              "heaven",
+              "and",
+              "the",
+              "earth"
+            ]
+          ]
+        },
+        {
+          "id": "hard",
+          "label": "There is nothing too hard for thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "nothing",
+              "too",
+              "hard",
+              "for",
+              "thee"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jeremiah-33-3",
+      "reference": "Jeremiah 33:3",
+      "text": "Call unto me, and I will answer thee, and shew thee great and mighty things, which thou knowest not.",
+      "bookId": "jeremiah",
+      "book": "Jeremiah",
+      "section": "major-prophets",
+      "topics": [
+        "prayer",
+        "character"
+      ],
+      "clues": [
+        "A Jeremiah line: call unto me, and I will answer thee.",
+        "And shew thee great and mighty things."
+      ],
+      "ideas": [
+        {
+          "id": "call",
+          "label": "Call unto me, and I will answer thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "call",
+              "unto",
+              "me",
+              "and",
+              "i",
+              "will",
+              "answer"
+            ]
+          ]
+        },
+        {
+          "id": "great",
+          "label": "And shew thee great and mighty things",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "great",
+              "and",
+              "mighty",
+              "things"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-22",
+      "reference": "Lamentations 3:22",
+      "text": "It is of the LORD's mercies that we are not consumed, because his compassions fail not.",
+      "bookId": "lamentations",
+      "book": "Lamentations",
+      "section": "major-prophets",
+      "topics": [
+        "love",
+        "character",
+        "grace"
+      ],
+      "clues": [
+        "A Lamentations line: it is of the Lord's mercies that we are not consumed.",
+        "His compassions fail not."
+      ],
+      "ideas": [
+        {
+          "id": "mercies",
+          "label": "It is of the Lord's mercies that we are not consumed",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "mercies"
+            ]
+          ]
+        },
+        {
+          "id": "fail",
+          "label": "His compassions fail not",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "compassions",
+              "fail",
+              "not"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-23",
+      "reference": "Lamentations 3:23",
+      "text": "They are new every morning: great is thy faithfulness.",
+      "bookId": "lamentations",
+      "book": "Lamentations",
+      "section": "major-prophets",
+      "topics": [
+        "character",
+        "faith"
+      ],
+      "clues": [
+        "A Lamentations line: they are new every morning.",
+        "Great is thy faithfulness."
+      ],
+      "ideas": [
+        {
+          "id": "new",
+          "label": "They are new every morning",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "new",
+              "every",
+              "morning"
+            ]
+          ]
+        },
+        {
+          "id": "faithfulness",
+          "label": "Great is thy faithfulness",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "great",
+              "is",
+              "thy",
+              "faithfulness"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lamentations-3-25",
+      "reference": "Lamentations 3:25",
+      "text": "The LORD is good unto them that wait for him, to the soul that seeketh him.",
+      "bookId": "lamentations",
+      "book": "Lamentations",
+      "section": "major-prophets",
+      "topics": [
+        "faith",
+        "courage"
+      ],
+      "clues": [
+        "A Lamentations line: the Lord is good unto them that wait for him.",
+        "To the soul that seeketh him."
+      ],
+      "ideas": [
+        {
+          "id": "good",
+          "label": "The Lord is good unto them that wait for him",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "is",
+              "good",
+              "unto",
+              "them",
+              "that",
+              "wait"
+            ]
+          ]
+        },
+        {
+          "id": "soul",
+          "label": "To the soul that seeketh him",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "soul",
+              "that",
+              "seeketh",
+              "him"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ezekiel-18-32",
+      "reference": "Ezekiel 18:32",
+      "text": "For I have no pleasure in the death of him that dieth, saith the Lord GOD: wherefore turn yourselves, and live ye.",
+      "bookId": "ezekiel",
+      "book": "Ezekiel",
+      "section": "major-prophets",
+      "topics": [
+        "repentance",
+        "character"
+      ],
+      "clues": [
+        "A Ezekiel line: i have no pleasure in the death of him that dieth.",
+        "Turn yourselves, and live."
+      ],
+      "ideas": [
+        {
+          "id": "pleasure",
+          "label": "I have no pleasure in the death of him that dieth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "no",
+              "pleasure",
+              "in",
+              "the",
+              "death"
+            ]
+          ]
+        },
+        {
+          "id": "turn",
+          "label": "Turn yourselves, and live",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "turn",
+              "yourselves",
+              "and",
+              "live"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ezekiel-36-26",
+      "reference": "Ezekiel 36:26",
+      "text": "A new heart also will I give you, and a new spirit will I put within you: and I will take away the stony heart out of your flesh, and I will give you an heart of flesh.",
+      "bookId": "ezekiel",
+      "book": "Ezekiel",
+      "section": "major-prophets",
+      "topics": [
+        "spirit",
+        "repentance",
+        "israel"
+      ],
+      "clues": [
+        "A Ezekiel line: a new heart also will I give you.",
+        "A new spirit will I put within you."
+      ],
+      "ideas": [
+        {
+          "id": "heart",
+          "label": "A new heart also will I give you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "new",
+              "heart"
+            ]
+          ]
+        },
+        {
+          "id": "spirit",
+          "label": "A new spirit will I put within you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "new",
+              "spirit",
+              "will",
+              "i",
+              "put",
+              "within",
+              "you"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ezekiel-37-5",
+      "reference": "Ezekiel 37:5",
+      "text": "Thus saith the Lord GOD unto these bones; Behold, I will cause breath to enter into you, and ye shall live:",
+      "bookId": "ezekiel",
+      "book": "Ezekiel",
+      "section": "major-prophets",
+      "topics": [
+        "spirit",
+        "israel"
+      ],
+      "clues": [
+        "A Ezekiel line: i will cause breath to enter into you.",
+        "And ye shall live."
+      ],
+      "ideas": [
+        {
+          "id": "breath",
+          "label": "I will cause breath to enter into you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "cause",
+              "breath",
+              "to",
+              "enter"
+            ]
+          ]
+        },
+        {
+          "id": "live",
+          "label": "And ye shall live",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ye",
+              "shall",
+              "live"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daniel-2-20",
+      "reference": "Daniel 2:20",
+      "text": "Daniel answered and said, Blessed be the name of God for ever and ever: for wisdom and might are his:",
+      "bookId": "daniel",
+      "book": "Daniel",
+      "section": "major-prophets",
+      "topics": [
+        "character",
+        "wisdom"
+      ],
+      "clues": [
+        "A Daniel line: blessed be the name of God for ever and ever.",
+        "Wisdom and might are his."
+      ],
+      "ideas": [
+        {
+          "id": "blessed",
+          "label": "Blessed be the name of God for ever and ever",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "blessed",
+              "be",
+              "the",
+              "name",
+              "of",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "wisdom",
+          "label": "Wisdom and might are his",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "wisdom",
+              "and",
+              "might",
+              "are",
+              "his"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daniel-3-17",
+      "reference": "Daniel 3:17",
+      "text": "If it be so, our God whom we serve is able to deliver us from the burning fiery furnace, and he will deliver us out of thine hand, O king.",
+      "bookId": "daniel",
+      "book": "Daniel",
+      "section": "major-prophets",
+      "topics": [
+        "faith",
+        "courage"
+      ],
+      "clues": [
+        "A Daniel line: our God is able to deliver us.",
+        "To deliver us from the burning fiery furnace."
+      ],
+      "ideas": [
+        {
+          "id": "able",
+          "label": "Our God is able to deliver us",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "our",
+              "god",
+              "whom",
+              "we",
+              "serve",
+              "is",
+              "able"
+            ]
+          ]
+        },
+        {
+          "id": "furnace",
+          "label": "To deliver us from the burning fiery furnace",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "burning",
+              "fiery",
+              "furnace"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daniel-3-18",
+      "reference": "Daniel 3:18",
+      "text": "But if not, be it known unto thee, O king, that we will not serve thy gods, nor worship the golden image which thou hast set up.",
+      "bookId": "daniel",
+      "book": "Daniel",
+      "section": "major-prophets",
+      "topics": [
+        "faith",
+        "courage"
+      ],
+      "clues": [
+        "A Daniel line: but if not, we will not serve thy gods.",
+        "We will not worship the golden image."
+      ],
+      "ideas": [
+        {
+          "id": "not",
+          "label": "But if not, we will not serve thy gods",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "but",
+              "if",
+              "not"
+            ]
+          ]
+        },
+        {
+          "id": "worship",
+          "label": "We will not worship the golden image",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "nor",
+              "worship",
+              "the",
+              "golden",
+              "image"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daniel-6-26",
+      "reference": "Daniel 6:26",
+      "text": "I make a decree, That in every dominion of my kingdom men tremble and fear before the God of Daniel: for he is the living God, and stedfast for ever, and his kingdom that which shall not be destroyed, and his dominion shall be even unto the end.",
+      "bookId": "daniel",
+      "book": "Daniel",
+      "section": "major-prophets",
+      "topics": [
+        "character",
+        "eternity"
+      ],
+      "clues": [
+        "A Daniel line: he is the living God, and stedfast for ever.",
+        "His kingdom shall not be destroyed."
+      ],
+      "ideas": [
+        {
+          "id": "stedfast",
+          "label": "He is the living God, and stedfast for ever",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "living",
+              "god",
+              "and",
+              "stedfast"
+            ]
+          ]
+        },
+        {
+          "id": "kingdom",
+          "label": "His kingdom shall not be destroyed",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "kingdom",
+              "that",
+              "which",
+              "shall",
+              "not",
+              "be",
+              "destroyed"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1544 @@
+{
+  "id": "kjv-minor-prophets",
+  "name": "The Twelve Lamps",
+  "translation": "KJV",
+  "source": "King James Version, public domain. Wording copied from the public-domain KJV JSON corpus at github.com/thiagobodruk/bible (cross-checked earlier against bible-api.com). No verse text was generated. A stray space before punctuation in that corpus was removed; the words were not changed.",
+  "verses": [
+    {
+      "id": "hosea-6-3",
+      "reference": "Hosea 6:3",
+      "text": "Then shall we know, if we follow on to know the LORD: his going forth is prepared as the morning; and he shall come unto us as the rain, as the latter and former rain unto the earth.",
+      "bookId": "hosea",
+      "book": "Hosea",
+      "section": "minor-prophets",
+      "topics": [
+        "faith",
+        "character"
+      ],
+      "clues": [
+        "A Hosea line: then shall we know, if we follow on to know the Lord.",
+        "He shall come unto us as the rain."
+      ],
+      "ideas": [
+        {
+          "id": "know",
+          "label": "Then shall we know, if we follow on to know the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "follow",
+              "on",
+              "to",
+              "know",
+              "the",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "rain",
+          "label": "He shall come unto us as the rain",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "come",
+              "unto",
+              "us",
+              "as",
+              "the",
+              "rain"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hosea-6-6",
+      "reference": "Hosea 6:6",
+      "text": "For I desired mercy, and not sacrifice; and the knowledge of God more than burnt offerings.",
+      "bookId": "hosea",
+      "book": "Hosea",
+      "section": "minor-prophets",
+      "topics": [
+        "repentance",
+        "love",
+        "character"
+      ],
+      "clues": [
+        "A Hosea line: i desired mercy, and not sacrifice.",
+        "The knowledge of God more than burnt offerings."
+      ],
+      "ideas": [
+        {
+          "id": "mercy",
+          "label": "I desired mercy, and not sacrifice",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "desired",
+              "mercy",
+              "and",
+              "not",
+              "sacrifice"
+            ]
+          ]
+        },
+        {
+          "id": "knowledge",
+          "label": "The knowledge of God more than burnt offerings",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "knowledge",
+              "of",
+              "god"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hosea-14-4",
+      "reference": "Hosea 14:4",
+      "text": "I will heal their backsliding, I will love them freely: for mine anger is turned away from him.",
+      "bookId": "hosea",
+      "book": "Hosea",
+      "section": "minor-prophets",
+      "topics": [
+        "love",
+        "repentance",
+        "israel"
+      ],
+      "clues": [
+        "A Hosea line: i will heal their backsliding.",
+        "I will love them freely."
+      ],
+      "ideas": [
+        {
+          "id": "heal",
+          "label": "I will heal their backsliding",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "will",
+              "heal",
+              "their",
+              "backsliding"
+            ]
+          ]
+        },
+        {
+          "id": "love",
+          "label": "I will love them freely",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "love",
+              "them",
+              "freely"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "joel-2-13",
+      "reference": "Joel 2:13",
+      "text": "And rend your heart, and not your garments, and turn unto the LORD your God: for he is gracious and merciful, slow to anger, and of great kindness, and repenteth him of the evil.",
+      "bookId": "joel",
+      "book": "Joel",
+      "section": "minor-prophets",
+      "topics": [
+        "repentance",
+        "character"
+      ],
+      "clues": [
+        "A Joel line: rend your heart, and not your garments.",
+        "He is gracious and merciful, slow to anger."
+      ],
+      "ideas": [
+        {
+          "id": "heart",
+          "label": "Rend your heart, and not your garments",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "rend",
+              "your",
+              "heart"
+            ]
+          ]
+        },
+        {
+          "id": "gracious",
+          "label": "He is gracious and merciful, slow to anger",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "gracious",
+              "and",
+              "merciful"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "joel-2-28",
+      "reference": "Joel 2:28",
+      "text": "And it shall come to pass afterward, that I will pour out my spirit upon all flesh; and your sons and your daughters shall prophesy, your old men shall dream dreams, your young men shall see visions:",
+      "bookId": "joel",
+      "book": "Joel",
+      "section": "minor-prophets",
+      "topics": [
+        "spirit",
+        "israel"
+      ],
+      "clues": [
+        "A Joel line: i will pour out my spirit upon all flesh.",
+        "Your sons and your daughters shall prophesy."
+      ],
+      "ideas": [
+        {
+          "id": "pour",
+          "label": "I will pour out my spirit upon all flesh",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "pour",
+              "out",
+              "my",
+              "spirit"
+            ]
+          ]
+        },
+        {
+          "id": "prophesy",
+          "label": "Your sons and your daughters shall prophesy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sons",
+              "and",
+              "your",
+              "daughters",
+              "shall",
+              "prophesy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "joel-2-32",
+      "reference": "Joel 2:32",
+      "text": "And it shall come to pass, that whosoever shall call on the name of the LORD shall be delivered: for in mount Zion and in Jerusalem shall be deliverance, as the LORD hath said, and in the remnant whom the LORD shall call.",
+      "bookId": "joel",
+      "book": "Joel",
+      "section": "minor-prophets",
+      "topics": [
+        "salvation"
+      ],
+      "clues": [
+        "A Joel line: whosoever shall call on the name of the Lord shall be delivered.",
+        "On the name of the Lord."
+      ],
+      "ideas": [
+        {
+          "id": "call",
+          "label": "Whosoever shall call on the name of the Lord shall be delivered",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whosoever",
+              "shall",
+              "call"
+            ]
+          ]
+        },
+        {
+          "id": "name",
+          "label": "On the name of the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "name",
+              "of",
+              "the",
+              "lord"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amos-3-2",
+      "reference": "Amos 3:2",
+      "text": "You only have I known of all the families of the earth: therefore I will punish you for all your iniquities.",
+      "bookId": "amos",
+      "book": "Amos",
+      "section": "minor-prophets",
+      "topics": [
+        "israel",
+        "character"
+      ],
+      "clues": [
+        "A Amos line: you only have I known of all the families of the earth.",
+        "Therefore I will punish you."
+      ],
+      "ideas": [
+        {
+          "id": "known",
+          "label": "You only have I known of all the families of the earth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "you",
+              "only",
+              "have",
+              "i",
+              "known"
+            ]
+          ]
+        },
+        {
+          "id": "punish",
+          "label": "Therefore I will punish you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "will",
+              "punish",
+              "you"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amos-5-4",
+      "reference": "Amos 5:4",
+      "text": "For thus saith the LORD unto the house of Israel, Seek ye me, and ye shall live:",
+      "bookId": "amos",
+      "book": "Amos",
+      "section": "minor-prophets",
+      "topics": [
+        "repentance",
+        "israel"
+      ],
+      "clues": [
+        "A Amos line: seek ye me, and ye shall live.",
+        "And ye shall live."
+      ],
+      "ideas": [
+        {
+          "id": "seek",
+          "label": "Seek ye me, and ye shall live",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "seek",
+              "ye",
+              "me"
+            ]
+          ]
+        },
+        {
+          "id": "live",
+          "label": "And ye shall live",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ye",
+              "shall",
+              "live"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amos-5-24",
+      "reference": "Amos 5:24",
+      "text": "But let judgment run down as waters, and righteousness as a mighty stream.",
+      "bookId": "amos",
+      "book": "Amos",
+      "section": "minor-prophets",
+      "topics": [
+        "wisdom",
+        "character"
+      ],
+      "clues": [
+        "A Amos line: let judgment run down as waters.",
+        "And righteousness as a mighty stream."
+      ],
+      "ideas": [
+        {
+          "id": "judgment",
+          "label": "Let judgment run down as waters",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "judgment",
+              "run",
+              "down",
+              "as",
+              "waters"
+            ]
+          ]
+        },
+        {
+          "id": "righteousness",
+          "label": "And righteousness as a mighty stream",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "righteousness",
+              "as",
+              "a",
+              "mighty",
+              "stream"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obadiah-1-15",
+      "reference": "Obadiah 1:15",
+      "text": "For the day of the LORD is near upon all the heathen: as thou hast done, it shall be done unto thee: thy reward shall return upon thine own head.",
+      "bookId": "obadiah",
+      "book": "Obadiah",
+      "section": "minor-prophets",
+      "topics": [
+        "eternity",
+        "character"
+      ],
+      "clues": [
+        "A Obadiah line: the day of the Lord is near.",
+        "As thou hast done, it shall be done unto thee."
+      ],
+      "ideas": [
+        {
+          "id": "day",
+          "label": "The day of the Lord is near",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "day",
+              "of",
+              "the",
+              "lord",
+              "is",
+              "near"
+            ]
+          ]
+        },
+        {
+          "id": "done",
+          "label": "As thou hast done, it shall be done unto thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "as",
+              "thou",
+              "hast",
+              "done"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obadiah-1-17",
+      "reference": "Obadiah 1:17",
+      "text": "But upon mount Zion shall be deliverance, and there shall be holiness; and the house of Jacob shall possess their possessions.",
+      "bookId": "obadiah",
+      "book": "Obadiah",
+      "section": "minor-prophets",
+      "topics": [
+        "israel",
+        "salvation"
+      ],
+      "clues": [
+        "A Obadiah line: upon mount Zion shall be deliverance.",
+        "And there shall be holiness."
+      ],
+      "ideas": [
+        {
+          "id": "zion",
+          "label": "Upon mount Zion shall be deliverance",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "mount",
+              "zion",
+              "shall",
+              "be",
+              "deliverance"
+            ]
+          ]
+        },
+        {
+          "id": "holiness",
+          "label": "And there shall be holiness",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "there",
+              "shall",
+              "be",
+              "holiness"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jonah-2-2",
+      "reference": "Jonah 2:2",
+      "text": "And said, I cried by reason of mine affliction unto the LORD, and he heard me; out of the belly of hell cried I, and thou heardest my voice.",
+      "bookId": "jonah",
+      "book": "Jonah",
+      "section": "minor-prophets",
+      "topics": [
+        "prayer",
+        "salvation"
+      ],
+      "clues": [
+        "A Jonah line: i cried by reason of mine affliction unto the Lord.",
+        "And he heard me."
+      ],
+      "ideas": [
+        {
+          "id": "cried",
+          "label": "I cried by reason of mine affliction unto the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "cried"
+            ]
+          ]
+        },
+        {
+          "id": "heard",
+          "label": "And he heard me",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "he",
+              "heard",
+              "me"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jonah-2-9",
+      "reference": "Jonah 2:9",
+      "text": "But I will sacrifice unto thee with the voice of thanksgiving; I will pay that that I have vowed. Salvation is of the LORD.",
+      "bookId": "jonah",
+      "book": "Jonah",
+      "section": "minor-prophets",
+      "topics": [
+        "salvation",
+        "character"
+      ],
+      "clues": [
+        "A Jonah line: salvation is of the Lord.",
+        "I will pay that that I have vowed."
+      ],
+      "ideas": [
+        {
+          "id": "salvation",
+          "label": "Salvation is of the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "salvation",
+              "is",
+              "of",
+              "the",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "pay",
+          "label": "I will pay that that I have vowed",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "will",
+              "pay"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jonah-4-2",
+      "reference": "Jonah 4:2",
+      "text": "And he prayed unto the LORD, and said, I pray thee, O LORD, was not this my saying, when I was yet in my country? Therefore I fled before unto Tarshish: for I knew that thou art a gracious God, and merciful, slow to anger, and of great kindness, and repentest thee of the evil.",
+      "bookId": "jonah",
+      "book": "Jonah",
+      "section": "minor-prophets",
+      "topics": [
+        "character",
+        "repentance"
+      ],
+      "clues": [
+        "A Jonah line: thou art a gracious God, and merciful.",
+        "Slow to anger, and of great kindness."
+      ],
+      "ideas": [
+        {
+          "id": "gracious",
+          "label": "Thou art a gracious God, and merciful",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "gracious",
+              "god",
+              "and",
+              "merciful"
+            ]
+          ]
+        },
+        {
+          "id": "kindness",
+          "label": "Slow to anger, and of great kindness",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "slow",
+              "to",
+              "anger",
+              "and",
+              "of",
+              "great",
+              "kindness"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "micah-5-2",
+      "reference": "Micah 5:2",
+      "text": "But thou, Beth-lehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting.",
+      "bookId": "micah",
+      "book": "Micah",
+      "section": "minor-prophets",
+      "topics": [
+        "christ",
+        "israel",
+        "eternity"
+      ],
+      "clues": [
+        "A Micah line: out of Bethlehem shall he come forth.",
+        "A ruler in Israel, from of old, from everlasting."
+      ],
+      "ideas": [
+        {
+          "id": "bethlehem",
+          "label": "Out of Bethlehem shall he come forth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "beth",
+              "lehem",
+              "ephratah"
+            ]
+          ]
+        },
+        {
+          "id": "ruler",
+          "label": "A ruler in Israel, from of old, from everlasting",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ruler",
+              "in",
+              "israel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "micah-7-7",
+      "reference": "Micah 7:7",
+      "text": "Therefore I will look unto the LORD; I will wait for the God of my salvation: my God will hear me.",
+      "bookId": "micah",
+      "book": "Micah",
+      "section": "minor-prophets",
+      "topics": [
+        "faith",
+        "courage"
+      ],
+      "clues": [
+        "A Micah line: i will look unto the Lord.",
+        "My God will hear me."
+      ],
+      "ideas": [
+        {
+          "id": "look",
+          "label": "I will look unto the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "will",
+              "look",
+              "unto",
+              "the",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "hear",
+          "label": "My God will hear me",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "will",
+              "hear",
+              "me"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "micah-7-18",
+      "reference": "Micah 7:18",
+      "text": "Who is a God like unto thee, that pardoneth iniquity, and passeth by the transgression of the remnant of his heritage? he retaineth not his anger for ever, because he delighteth in mercy.",
+      "bookId": "micah",
+      "book": "Micah",
+      "section": "minor-prophets",
+      "topics": [
+        "character",
+        "repentance",
+        "love"
+      ],
+      "clues": [
+        "A Micah line: who is a God like unto thee, that pardoneth iniquity.",
+        "He delighteth in mercy."
+      ],
+      "ideas": [
+        {
+          "id": "pardoneth",
+          "label": "Who is a God like unto thee, that pardoneth iniquity",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "pardoneth",
+              "iniquity"
+            ]
+          ]
+        },
+        {
+          "id": "mercy",
+          "label": "He delighteth in mercy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "delighteth",
+              "in",
+              "mercy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nahum-1-3",
+      "reference": "Nahum 1:3",
+      "text": "The LORD is slow to anger, and great in power, and will not at all acquit the wicked: the LORD hath his way in the whirlwind and in the storm, and the clouds are the dust of his feet.",
+      "bookId": "nahum",
+      "book": "Nahum",
+      "section": "minor-prophets",
+      "topics": [
+        "character"
+      ],
+      "clues": [
+        "A Nahum line: the Lord is slow to anger, and great in power.",
+        "And will not at all acquit the wicked."
+      ],
+      "ideas": [
+        {
+          "id": "slow",
+          "label": "The Lord is slow to anger, and great in power",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "slow",
+              "to",
+              "anger"
+            ]
+          ]
+        },
+        {
+          "id": "guilty",
+          "label": "And will not at all acquit the wicked",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "at",
+              "all",
+              "acquit"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nahum-1-7",
+      "reference": "Nahum 1:7",
+      "text": "The LORD is good, a strong hold in the day of trouble; and he knoweth them that trust in him.",
+      "bookId": "nahum",
+      "book": "Nahum",
+      "section": "minor-prophets",
+      "topics": [
+        "character",
+        "courage"
+      ],
+      "clues": [
+        "A Nahum line: the Lord is good, a strong hold in the day of trouble.",
+        "He knoweth them that trust in him."
+      ],
+      "ideas": [
+        {
+          "id": "good",
+          "label": "The Lord is good, a strong hold in the day of trouble",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "is",
+              "good",
+              "a",
+              "strong",
+              "hold"
+            ]
+          ]
+        },
+        {
+          "id": "trust",
+          "label": "He knoweth them that trust in him",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "knoweth",
+              "them",
+              "that",
+              "trust"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "habakkuk-2-4",
+      "reference": "Habakkuk 2:4",
+      "text": "Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.",
+      "bookId": "habakkuk",
+      "book": "Habakkuk",
+      "section": "minor-prophets",
+      "topics": [
+        "faith"
+      ],
+      "clues": [
+        "A Habakkuk line: the just shall live by his faith.",
+        "His soul which is lifted up is not upright."
+      ],
+      "ideas": [
+        {
+          "id": "just",
+          "label": "The just shall live by his faith",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "just",
+              "shall",
+              "live",
+              "by",
+              "his",
+              "faith"
+            ]
+          ]
+        },
+        {
+          "id": "lifted",
+          "label": "His soul which is lifted up is not upright",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lifted",
+              "up",
+              "is",
+              "not",
+              "upright"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "habakkuk-2-14",
+      "reference": "Habakkuk 2:14",
+      "text": "For the earth shall be filled with the knowledge of the glory of the LORD, as the waters cover the sea.",
+      "bookId": "habakkuk",
+      "book": "Habakkuk",
+      "section": "minor-prophets",
+      "topics": [
+        "character",
+        "eternity"
+      ],
+      "clues": [
+        "A Habakkuk line: the earth shall be filled with the knowledge of the glory of the Lord.",
+        "As the waters cover the sea."
+      ],
+      "ideas": [
+        {
+          "id": "filled",
+          "label": "The earth shall be filled with the knowledge of the glory of the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "earth",
+              "shall",
+              "be",
+              "filled"
+            ]
+          ]
+        },
+        {
+          "id": "waters",
+          "label": "As the waters cover the sea",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "waters",
+              "cover",
+              "the",
+              "sea"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "habakkuk-3-18",
+      "reference": "Habakkuk 3:18",
+      "text": "Yet I will rejoice in the LORD, I will joy in the God of my salvation.",
+      "bookId": "habakkuk",
+      "book": "Habakkuk",
+      "section": "minor-prophets",
+      "topics": [
+        "faith",
+        "courage"
+      ],
+      "clues": [
+        "A Habakkuk line: yet I will rejoice in the Lord.",
+        "I will joy in the God of my salvation."
+      ],
+      "ideas": [
+        {
+          "id": "rejoice",
+          "label": "Yet I will rejoice in the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "will",
+              "rejoice",
+              "in",
+              "the",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "salvation",
+          "label": "I will joy in the God of my salvation",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "of",
+              "my",
+              "salvation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zephaniah-3-17",
+      "reference": "Zephaniah 3:17",
+      "text": "The LORD thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing.",
+      "bookId": "zephaniah",
+      "book": "Zephaniah",
+      "section": "minor-prophets",
+      "topics": [
+        "love",
+        "courage",
+        "israel"
+      ],
+      "clues": [
+        "A Zephaniah line: the Lord thy God in the midst of thee is mighty.",
+        "He will rejoice over thee with joy."
+      ],
+      "ideas": [
+        {
+          "id": "midst",
+          "label": "The Lord thy God in the midst of thee is mighty",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "thy",
+              "god",
+              "in",
+              "the",
+              "midst"
+            ]
+          ]
+        },
+        {
+          "id": "rejoice",
+          "label": "He will rejoice over thee with joy",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "rejoice",
+              "over",
+              "thee",
+              "with",
+              "joy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zephaniah-3-9",
+      "reference": "Zephaniah 3:9",
+      "text": "For then will I turn to the people a pure language, that they may all call upon the name of the LORD, to serve him with one consent.",
+      "bookId": "zephaniah",
+      "book": "Zephaniah",
+      "section": "minor-prophets",
+      "topics": [
+        "israel",
+        "prayer"
+      ],
+      "clues": [
+        "A Zephaniah line: i will turn to the people a pure language.",
+        "That they may call upon the name of the Lord."
+      ],
+      "ideas": [
+        {
+          "id": "pure",
+          "label": "I will turn to the people a pure language",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "pure",
+              "language"
+            ]
+          ]
+        },
+        {
+          "id": "call",
+          "label": "That they may call upon the name of the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "call",
+              "upon",
+              "the",
+              "name"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zephaniah-3-14",
+      "reference": "Zephaniah 3:14",
+      "text": "Sing, O daughter of Zion; shout, O Israel; be glad and rejoice with all the heart, O daughter of Jerusalem.",
+      "bookId": "zephaniah",
+      "book": "Zephaniah",
+      "section": "minor-prophets",
+      "topics": [
+        "israel",
+        "courage"
+      ],
+      "clues": [
+        "A Zephaniah line: sing, O daughter of Zion.",
+        "Be glad and rejoice, O Israel."
+      ],
+      "ideas": [
+        {
+          "id": "sing",
+          "label": "Sing, O daughter of Zion",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sing",
+              "o",
+              "daughter",
+              "of",
+              "zion"
+            ]
+          ]
+        },
+        {
+          "id": "rejoice",
+          "label": "Be glad and rejoice, O Israel",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "rejoice",
+              "with",
+              "all",
+              "the",
+              "heart"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "haggai-1-5",
+      "reference": "Haggai 1:5",
+      "text": "Now therefore thus saith the LORD of hosts; Consider your ways.",
+      "bookId": "haggai",
+      "book": "Haggai",
+      "section": "minor-prophets",
+      "topics": [
+        "wisdom",
+        "repentance"
+      ],
+      "clues": [
+        "A Haggai line: consider your ways.",
+        "Thus saith the Lord of hosts."
+      ],
+      "ideas": [
+        {
+          "id": "consider",
+          "label": "Consider your ways",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "consider",
+              "your",
+              "ways"
+            ]
+          ]
+        },
+        {
+          "id": "saith",
+          "label": "Thus saith the Lord of hosts",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "saith",
+              "the",
+              "lord",
+              "of",
+              "hosts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "haggai-2-4",
+      "reference": "Haggai 2:4",
+      "text": "Yet now be strong, O Zerubbabel, saith the LORD; and be strong, O Joshua, son of Josedech, the high priest; and be strong, all ye people of the land, saith the LORD, and work: for I am with you, saith the LORD of hosts:",
+      "bookId": "haggai",
+      "book": "Haggai",
+      "section": "minor-prophets",
+      "topics": [
+        "courage",
+        "character"
+      ],
+      "clues": [
+        "A Haggai line: be strong and work, for I am with you.",
+        "I am with you, saith the Lord."
+      ],
+      "ideas": [
+        {
+          "id": "strong",
+          "label": "Be strong and work, for I am with you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "be",
+              "strong",
+              "and",
+              "work"
+            ]
+          ]
+        },
+        {
+          "id": "with",
+          "label": "I am with you, saith the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "am",
+              "with",
+              "you"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zechariah-1-3",
+      "reference": "Zechariah 1:3",
+      "text": "Therefore say thou unto them, Thus saith the LORD of hosts; Turn ye unto me, saith the LORD of hosts, and I will turn unto you, saith the LORD of hosts.",
+      "bookId": "zechariah",
+      "book": "Zechariah",
+      "section": "minor-prophets",
+      "topics": [
+        "repentance",
+        "character"
+      ],
+      "clues": [
+        "A Zechariah line: turn ye unto me, and I will turn unto you.",
+        "Saith the Lord of hosts."
+      ],
+      "ideas": [
+        {
+          "id": "turn",
+          "label": "Turn ye unto me, and I will turn unto you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "turn",
+              "ye",
+              "unto",
+              "me"
+            ]
+          ]
+        },
+        {
+          "id": "saith",
+          "label": "Saith the Lord of hosts",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "saith",
+              "the",
+              "lord",
+              "of",
+              "hosts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zechariah-4-6",
+      "reference": "Zechariah 4:6",
+      "text": "Then he answered and spake unto me, saying, This is the word of the LORD unto Zerubbabel, saying, Not by might, nor by power, but by my spirit, saith the LORD of hosts.",
+      "bookId": "zechariah",
+      "book": "Zechariah",
+      "section": "minor-prophets",
+      "topics": [
+        "spirit",
+        "courage"
+      ],
+      "clues": [
+        "A Zechariah line: not by might, nor by power.",
+        "But by my spirit, saith the Lord."
+      ],
+      "ideas": [
+        {
+          "id": "might",
+          "label": "Not by might, nor by power",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "by",
+              "might",
+              "nor",
+              "by",
+              "power"
+            ]
+          ]
+        },
+        {
+          "id": "spirit",
+          "label": "But by my spirit, saith the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "by",
+              "my",
+              "spirit"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zechariah-9-9",
+      "reference": "Zechariah 9:9",
+      "text": "Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.",
+      "bookId": "zechariah",
+      "book": "Zechariah",
+      "section": "minor-prophets",
+      "topics": [
+        "christ",
+        "israel"
+      ],
+      "clues": [
+        "A Zechariah line: thy King cometh unto thee.",
+        "Just, and having salvation; lowly, and riding upon an ass."
+      ],
+      "ideas": [
+        {
+          "id": "king",
+          "label": "Thy King cometh unto thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thy",
+              "king",
+              "cometh"
+            ]
+          ]
+        },
+        {
+          "id": "lowly",
+          "label": "Just, and having salvation; lowly, and riding upon an ass",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lowly",
+              "and",
+              "riding",
+              "upon",
+              "an",
+              "ass"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "malachi-3-6",
+      "reference": "Malachi 3:6",
+      "text": "For I am the LORD, I change not; therefore ye sons of Jacob are not consumed.",
+      "bookId": "malachi",
+      "book": "Malachi",
+      "section": "minor-prophets",
+      "topics": [
+        "character",
+        "israel"
+      ],
+      "clues": [
+        "A Malachi line: i am the Lord, I change not.",
+        "Therefore ye sons of Jacob are not consumed."
+      ],
+      "ideas": [
+        {
+          "id": "change",
+          "label": "I am the Lord, I change not",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "am",
+              "the",
+              "lord",
+              "i",
+              "change",
+              "not"
+            ]
+          ]
+        },
+        {
+          "id": "consumed",
+          "label": "Therefore ye sons of Jacob are not consumed",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "consumed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "malachi-3-10",
+      "reference": "Malachi 3:10",
+      "text": "Bring ye all the tithes into the storehouse, that there may be meat in mine house, and prove me now herewith, saith the LORD of hosts, if I will not open you the windows of heaven, and pour you out a blessing, that there shall not be room enough to receive it.",
+      "bookId": "malachi",
+      "book": "Malachi",
+      "section": "minor-prophets",
+      "topics": [
+        "faith",
+        "character"
+      ],
+      "clues": [
+        "A Malachi line: bring ye all the tithes into the storehouse.",
+        "And prove me, if I will not open the windows of heaven."
+      ],
+      "ideas": [
+        {
+          "id": "tithes",
+          "label": "Bring ye all the tithes into the storehouse",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "bring",
+              "ye",
+              "all",
+              "the",
+              "tithes"
+            ]
+          ]
+        },
+        {
+          "id": "blessing",
+          "label": "And prove me, if I will not open the windows of heaven",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "windows",
+              "of",
+              "heaven"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "malachi-4-2",
+      "reference": "Malachi 4:2",
+      "text": "But unto you that fear my name shall the Sun of righteousness arise with healing in his wings; and ye shall go forth, and grow up as calves of the stall.",
+      "bookId": "malachi",
+      "book": "Malachi",
+      "section": "minor-prophets",
+      "topics": [
+        "christ",
+        "eternity"
+      ],
+      "clues": [
+        "A Malachi line: the Sun of righteousness shall arise.",
+        "With healing in his wings."
+      ],
+      "ideas": [
+        {
+          "id": "sun",
+          "label": "The Sun of righteousness shall arise",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sun",
+              "of",
+              "righteousness"
+            ]
+          ]
+        },
+        {
+          "id": "healing",
+          "label": "With healing in his wings",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "healing",
+              "in",
+              "his",
+              "wings"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

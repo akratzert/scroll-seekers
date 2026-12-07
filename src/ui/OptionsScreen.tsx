@@ -1,0 +1,242 @@
+import { useMemo, useState } from "react";
+import { atlas, atlasStops } from "../data/atlas.ts";
+import { charterAtlas } from "../data/charter.ts";
+import { isEntitled } from "../game/access.ts";
+import { selectionState, type Selection } from "../game/selection.ts";
+import type { Verse } from "../scoring/types.ts";
+
+type Props = {
+  verses: Verse[];
+  charter: Verse[];
+  selection: Selection;
+  fullVersion: boolean;
+  showDeuterocanon: boolean;
+  onBack: () => void;
+  onToggle: (verseId: string, on: boolean) => void;
+  onToggleMany: (verseIds: string[], on: boolean) => void;
+  onSelectAll: () => void;
+  onShowDeuterocanon: (on: boolean) => void;
+  onUpgrade: () => void;
+};
+
+export function OptionsScreen({ verses, charter, selection, fullVersion, showDeuterocanon, onBack, onToggle, onToggleMany, onSelectAll, onShowDeuterocanon, onUpgrade }: Props) {
+  const [query, setQuery] = useState("");
+  const [topic, setTopic] = useState<string | null>(null);
+  const needle = query.trim().toLowerCase();
+  const visible = useMemo(
+    () =>
+      verses.filter((verse) => {
+        if (topic && !verse.topics.includes(topic)) return false;
+        if (!needle) return true;
+        const haystack = `${verse.reference} ${verse.book} ${verse.text} ${verse.topics.join(" ")}`.toLowerCase();
+        return haystack.includes(needle);
+      }),
+    [verses, needle, topic],
+  );
+  const selectedCount = verses.filter((verse) => selectionState(selection, [verse.id]) === "all").length;
+  const shrineName = new Map(atlas.shrines.map((shrine) => [shrine.id, shrine.name]));
+  const editableIds = (ids: string[], source: Verse[]) =>
+    ids.filter((id) => {
+      const verse = source.find((item) => item.id === id);
+      return verse ? isEntitled(verse, fullVersion) : false;
+    });
+
+  return (
+    <div className="road-screen" data-screen="options">
+      <div className="screen-top">
+        <button type="button" className="btn btn-ghost" onClick={onBack}>Back</button>
+        <p className="seed-chip">{selectedCount} of {verses.length} selected</p>
+      </div>
+      <p className="kicker">Options</p>
+      <h1>Verses on the road</h1>
+      <p className="lede">
+        Runs only draw from the verses you leave checked. A book, a region, or a shrine with none of its verses checked cannot be started.
+      </p>
+      <label className="options-head">
+        <input
+          type="checkbox"
+          checked={showDeuterocanon}
+          onChange={() => onShowDeuterocanon(!showDeuterocanon)}
+        />
+        <span>
+          <strong>Show Deuterocanonical books</strong>
+          <span className="quiet">
+            Off unless you turn it on, so a Protestant shelf is not surprised. Catholic and Orthodox players can show The Hidden Archive. Those books are part of the full expedition.
+          </span>
+        </span>
+      </label>
+      {!fullVersion && (
+        <button type="button" className="btn btn-ghost" onClick={onUpgrade}>Unlock the full expedition</button>
+      )}
+      <div className="puzzle-actions">
+        <button type="button" className="btn btn-primary" onClick={onSelectAll}>Select all</button>
+        <button type="button" className="btn btn-ghost" onClick={onSelectAll}>Reset to defaults</button>
+      </div>
+      <label className="recall-label" htmlFor="verse-search">Search</label>
+      <input
+        id="verse-search"
+        className="search-input"
+        value={query}
+        placeholder="Reference, book, or a word from the verse"
+        onChange={(event) => setQuery(event.target.value)}
+      />
+      <div className="topic-bar" aria-label="Topics">
+        <button type="button" className={topic === null ? "chip is-on" : "chip"} onClick={() => setTopic(null)}>All topics</button>
+        {atlas.shrines.map((shrine) => {
+          const ids = verses.filter((verse) => verse.topics.includes(shrine.id)).map((verse) => verse.id);
+          const state = selectionState(selection, ids);
+          return (
+            <span key={shrine.id} className="topic-pair">
+              <button type="button" className={topic === shrine.id ? "chip is-on" : "chip"} onClick={() => setTopic(shrine.id)}>
+                {shrine.subject}
+              </button>
+              <button
+                type="button"
+                className="mini"
+                onClick={() => {
+                  const editable = editableIds(ids, verses);
+                  if (editable.length === 0) return;
+                  onToggleMany(editable, state !== "all");
+                }}
+                aria-label={state === "all" ? `Deselect ${shrine.subject}` : `Select ${shrine.subject}`}
+              >
+                {state === "all" ? "All on" : state === "some" ? "Some" : "All off"}
+              </button>
+            </span>
+          );
+        })}
+      </div>
+      {atlasStops(showDeuterocanon).map((section) => {
+        const sectionVerses = visible.filter((verse) => verse.section === section.id);
+        if (sectionVerses.length === 0) return null;
+        const sectionIds = verses.filter((verse) => verse.section === section.id).map((verse) => verse.id);
+        const sectionState = selectionState(selection, sectionIds);
+        return (
+          <section key={section.id} className="options-section">
+            <header className="options-head">
+              <label>
+                <input
+                  type="checkbox"
+                  checked={sectionState === "all"}
+                  ref={(element) => {
+                    if (element) element.indeterminate = sectionState === "some";
+                  }}
+                  onChange={() => {
+                    const editable = editableIds(sectionIds, verses);
+                    if (editable.length) onToggleMany(editable, sectionState !== "all");
+                  }}
+                  disabled={editableIds(sectionIds, verses).length === 0}
+                />
+                <span>
+                  <span className="kicker">{section.canon}</span>
+                  <strong>{section.name}</strong>
+                </span>
+              </label>
+            </header>
+            {section.books.map((book) => {
+              const bookVerses = sectionVerses.filter((verse) => verse.bookId === book.id);
+              if (bookVerses.length === 0) return null;
+              const bookIds = verses.filter((verse) => verse.bookId === book.id).map((verse) => verse.id);
+              const bookState = selectionState(selection, bookIds);
+              return (
+                <div key={book.id} className="options-book">
+                  <label className="options-head">
+                    <input
+                      type="checkbox"
+                      checked={bookState === "all"}
+                      ref={(element) => {
+                        if (element) element.indeterminate = bookState === "some";
+                      }}
+                      onChange={() => {
+                        const editable = editableIds(bookIds, verses);
+                        if (editable.length) onToggleMany(editable, bookState !== "all");
+                      }}
+                      disabled={editableIds(bookIds, verses).length === 0}
+                    />
+                    <strong>{book.name}</strong>
+                  </label>
+                  <ul className="options-verses">
+                    {bookVerses.map((verse) => {
+                      const on = selectionState(selection, [verse.id]) === "all";
+                      const locked = !isEntitled(verse, fullVersion);
+                      return (
+                        <li key={verse.id}>
+                          <label>
+                            <input type="checkbox" checked={on} disabled={locked} onChange={() => !locked && onToggle(verse.id, !on)} />
+                            <span>
+                              <strong>{verse.reference}</strong>
+                              {locked && <span className="tag">Full version</span>}
+                              <span className="quiet">{verse.prompt ?? verse.text}</span>
+                              <span className="tag-row">
+                                {verse.topics.map((id) => (
+                                  <span key={id} className="tag">{shrineName.get(id) ?? id}</span>
+                                ))}
+                              </span>
+                            </span>
+                          </label>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+              );
+            })}
+          </section>
+        );
+      })}
+      <section className="options-section">
+        <header className="options-head">
+          <span>
+            <span className="kicker">{charterAtlas.mode.kicker}</span>
+            <strong>{charterAtlas.mode.name}</strong>
+          </span>
+        </header>
+        {charterAtlas.documents.map((document) => {
+          const docVerses = charter.filter((item) => item.bookId === document.id && !item.portion);
+          return (
+            <div key={document.id} className="options-book">
+              <p><strong>{document.name}</strong> <span className="quiet">{document.work}</span></p>
+              {document.sections.map((section) => {
+                const sectionVerses = docVerses.filter((item) => item.section === section.id);
+                if (sectionVerses.length === 0) return null;
+                return (
+                  <div key={section.id}>
+                    <p className="quiet">{section.name}</p>
+                    <ul className="options-verses">
+                      {sectionVerses.slice(0, 4).map((verse) => {
+                        const on = selectionState(selection, [verse.id]) === "all";
+                        const locked = !isEntitled(verse, fullVersion);
+                        return (
+                          <li key={verse.id}>
+                            <label>
+                              <input type="checkbox" checked={on} disabled={locked} onChange={() => !locked && onToggle(verse.id, !on)} />
+                              <span>
+                                <strong>{verse.reference}</strong>
+                                {locked && <span className="tag">Full version</span>}
+                                <span className="quiet">{verse.prompt}</span>
+                              </span>
+                            </label>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                    {sectionVerses.length > 4 && (
+                      <button
+                        type="button"
+                        className="mini"
+                        disabled={!fullVersion}
+                        onClick={() => onToggleMany(sectionVerses.map((verse) => verse.id), selectionState(selection, sectionVerses.map((verse) => verse.id)) !== "all")}
+                      >
+                        {section.name}: {sectionVerses.length} lines
+                      </button>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          );
+        })}
+      </section>
+    </div>
+  );
+}

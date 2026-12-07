@@ -1,0 +1,1363 @@
+{
+  "id": "kjv-gospels",
+  "name": "The Four Porches",
+  "translation": "KJV",
+  "source": "King James Version, public domain. Wording copied from the public-domain KJV JSON corpus at github.com/thiagobodruk/bible (cross-checked earlier against bible-api.com). No verse text was generated. A stray space before punctuation in that corpus was removed; the words were not changed.",
+  "verses": [
+    {
+      "id": "matthew-1-21",
+      "reference": "Matthew 1:21",
+      "text": "And she shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins.",
+      "bookId": "matthew",
+      "book": "Matthew",
+      "section": "gospels",
+      "topics": [
+        "christ",
+        "salvation"
+      ],
+      "clues": [
+        "A Matthew line: thou shalt call his name Jesus.",
+        "He shall save his people from their sins."
+      ],
+      "ideas": [
+        {
+          "id": "jesus",
+          "label": "Thou shalt call his name Jesus",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "call",
+              "his",
+              "name",
+              "jesus"
+            ]
+          ]
+        },
+        {
+          "id": "save",
+          "label": "He shall save his people from their sins",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "save",
+              "his",
+              "people",
+              "from",
+              "their",
+              "sins"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matthew-4-4",
+      "reference": "Matthew 4:4",
+      "text": "But he answered and said, It is written, Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God.",
+      "bookId": "matthew",
+      "book": "Matthew",
+      "section": "gospels",
+      "topics": [
+        "scripture",
+        "christ"
+      ],
+      "clues": [
+        "A Matthew line: it is written.",
+        "Man shall live by every word that proceedeth out of the mouth of God."
+      ],
+      "ideas": [
+        {
+          "id": "written",
+          "label": "It is written",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "it",
+              "is",
+              "written"
+            ]
+          ]
+        },
+        {
+          "id": "word",
+          "label": "Man shall live by every word that proceedeth out of the mouth of God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "every",
+              "word",
+              "that",
+              "proceedeth"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matthew-5-14",
+      "reference": "Matthew 5:14",
+      "text": "Ye are the light of the world. A city that is set on an hill cannot be hid.",
+      "bookId": "matthew",
+      "book": "Matthew",
+      "section": "gospels",
+      "topics": [
+        "church",
+        "courage"
+      ],
+      "clues": [
+        "A Matthew line: ye are the light of the world.",
+        "A city that is set on an hill cannot be hid."
+      ],
+      "ideas": [
+        {
+          "id": "light",
+          "label": "Ye are the light of the world",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ye",
+              "are",
+              "the",
+              "light",
+              "of",
+              "the",
+              "world"
+            ]
+          ]
+        },
+        {
+          "id": "city",
+          "label": "A city that is set on an hill cannot be hid",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "city",
+              "that",
+              "is",
+              "set",
+              "on",
+              "an",
+              "hill"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matthew-6-9",
+      "reference": "Matthew 6:9",
+      "text": "After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name.",
+      "bookId": "matthew",
+      "book": "Matthew",
+      "section": "gospels",
+      "topics": [
+        "prayer"
+      ],
+      "clues": [
+        "A Matthew line: our Father which art in heaven.",
+        "Hallowed be thy name."
+      ],
+      "ideas": [
+        {
+          "id": "father",
+          "label": "Our Father which art in heaven",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "our",
+              "father",
+              "which",
+              "art",
+              "in",
+              "heaven"
+            ]
+          ]
+        },
+        {
+          "id": "hallowed",
+          "label": "Hallowed be thy name",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "hallowed",
+              "be",
+              "thy",
+              "name"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matthew-7-7",
+      "reference": "Matthew 7:7",
+      "text": "Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you:",
+      "bookId": "matthew",
+      "book": "Matthew",
+      "section": "gospels",
+      "topics": [
+        "prayer",
+        "faith"
+      ],
+      "clues": [
+        "A Matthew line: ask, and it shall be given you.",
+        "Seek, and ye shall find."
+      ],
+      "ideas": [
+        {
+          "id": "ask",
+          "label": "Ask, and it shall be given you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ask",
+              "and",
+              "it",
+              "shall",
+              "be",
+              "given"
+            ]
+          ]
+        },
+        {
+          "id": "seek",
+          "label": "Seek, and ye shall find",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "seek",
+              "and",
+              "ye",
+              "shall",
+              "find"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matthew-16-18",
+      "reference": "Matthew 16:18",
+      "text": "And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it.",
+      "bookId": "matthew",
+      "book": "Matthew",
+      "section": "gospels",
+      "topics": [
+        "church",
+        "christ"
+      ],
+      "clues": [
+        "A Matthew line: upon this rock I will build my church.",
+        "The gates of hell shall not prevail against it."
+      ],
+      "ideas": [
+        {
+          "id": "church",
+          "label": "Upon this rock I will build my church",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "will",
+              "build",
+              "my",
+              "church"
+            ]
+          ]
+        },
+        {
+          "id": "gates",
+          "label": "The gates of hell shall not prevail against it",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "gates",
+              "of",
+              "hell",
+              "shall",
+              "not",
+              "prevail"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matthew-22-37",
+      "reference": "Matthew 22:37",
+      "text": "Jesus said unto him, Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind.",
+      "bookId": "matthew",
+      "book": "Matthew",
+      "section": "gospels",
+      "topics": [
+        "love",
+        "wisdom"
+      ],
+      "clues": [
+        "A Matthew line: thou shalt love the Lord thy God.",
+        "With all thy heart, and with all thy soul, and with all thy mind."
+      ],
+      "ideas": [
+        {
+          "id": "love",
+          "label": "Thou shalt love the Lord thy God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "love",
+              "the",
+              "lord",
+              "thy",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "heart",
+          "label": "With all thy heart, and with all thy soul, and with all thy mind",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "all",
+              "thy",
+              "heart"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matthew-24-30",
+      "reference": "Matthew 24:30",
+      "text": "And then shall appear the sign of the Son of man in heaven: and then shall all the tribes of the earth mourn, and they shall see the Son of man coming in the clouds of heaven with power and great glory.",
+      "bookId": "matthew",
+      "book": "Matthew",
+      "section": "gospels",
+      "topics": [
+        "eternity",
+        "christ"
+      ],
+      "clues": [
+        "A Matthew line: they shall see the Son of man coming.",
+        "Coming in the clouds of heaven with power and great glory."
+      ],
+      "ideas": [
+        {
+          "id": "coming",
+          "label": "They shall see the Son of man coming",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "son",
+              "of",
+              "man",
+              "coming"
+            ]
+          ]
+        },
+        {
+          "id": "clouds",
+          "label": "Coming in the clouds of heaven with power and great glory",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "clouds",
+              "of",
+              "heaven"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matthew-28-18",
+      "reference": "Matthew 28:18",
+      "text": "And Jesus came and spake unto them, saying, All power is given unto me in heaven and in earth.",
+      "bookId": "matthew",
+      "book": "Matthew",
+      "section": "gospels",
+      "topics": [
+        "christ",
+        "church"
+      ],
+      "clues": [
+        "A Matthew line: all power is given unto me in heaven and in earth.",
+        "In heaven and in earth."
+      ],
+      "ideas": [
+        {
+          "id": "power",
+          "label": "All power is given unto me in heaven and in earth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "all",
+              "power",
+              "is",
+              "given",
+              "unto",
+              "me"
+            ]
+          ]
+        },
+        {
+          "id": "heaven",
+          "label": "In heaven and in earth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "heaven",
+              "and",
+              "in",
+              "earth"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mark-1-15",
+      "reference": "Mark 1:15",
+      "text": "And saying, The time is fulfilled, and the kingdom of God is at hand: repent ye, and believe the gospel.",
+      "bookId": "mark",
+      "book": "Mark",
+      "section": "gospels",
+      "topics": [
+        "repentance",
+        "faith",
+        "christ"
+      ],
+      "clues": [
+        "A Mark line: the time is fulfilled, and the kingdom of God is at hand.",
+        "Repent ye, and believe the gospel."
+      ],
+      "ideas": [
+        {
+          "id": "time",
+          "label": "The time is fulfilled, and the kingdom of God is at hand",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "kingdom",
+              "of",
+              "god",
+              "is",
+              "at",
+              "hand"
+            ]
+          ]
+        },
+        {
+          "id": "repent",
+          "label": "Repent ye, and believe the gospel",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "repent",
+              "ye",
+              "and",
+              "believe",
+              "the",
+              "gospel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mark-8-34",
+      "reference": "Mark 8:34",
+      "text": "And when he had called the people unto him with his disciples also, he said unto them, Whosoever will come after me, let him deny himself, and take up his cross, and follow me.",
+      "bookId": "mark",
+      "book": "Mark",
+      "section": "gospels",
+      "topics": [
+        "faith",
+        "christ"
+      ],
+      "clues": [
+        "A Mark line: let him deny himself, and take up his cross.",
+        "And follow me."
+      ],
+      "ideas": [
+        {
+          "id": "deny",
+          "label": "Let him deny himself, and take up his cross",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "deny",
+              "himself",
+              "and",
+              "take",
+              "up",
+              "his",
+              "cross"
+            ]
+          ]
+        },
+        {
+          "id": "follow",
+          "label": "And follow me",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "follow",
+              "me"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mark-10-45",
+      "reference": "Mark 10:45",
+      "text": "For even the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many.",
+      "bookId": "mark",
+      "book": "Mark",
+      "section": "gospels",
+      "topics": [
+        "christ",
+        "salvation"
+      ],
+      "clues": [
+        "A Mark line: the Son of man came not to be ministered unto, but to minister.",
+        "To give his life a ransom for many."
+      ],
+      "ideas": [
+        {
+          "id": "serve",
+          "label": "The Son of man came not to be ministered unto, but to minister",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "to",
+              "be",
+              "ministered",
+              "unto"
+            ]
+          ]
+        },
+        {
+          "id": "ransom",
+          "label": "To give his life a ransom for many",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ransom",
+              "for",
+              "many"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mark-16-15",
+      "reference": "Mark 16:15",
+      "text": "And he said unto them, Go ye into all the world, and preach the gospel to every creature.",
+      "bookId": "mark",
+      "book": "Mark",
+      "section": "gospels",
+      "topics": [
+        "church",
+        "salvation"
+      ],
+      "clues": [
+        "A Mark line: go ye into all the world, and preach the gospel.",
+        "Preach the gospel to every creature."
+      ],
+      "ideas": [
+        {
+          "id": "go",
+          "label": "Go ye into all the world, and preach the gospel",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "go",
+              "ye",
+              "into",
+              "all",
+              "the",
+              "world"
+            ]
+          ]
+        },
+        {
+          "id": "creature",
+          "label": "Preach the gospel to every creature",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "preach",
+              "the",
+              "gospel",
+              "to",
+              "every",
+              "creature"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luke-1-37",
+      "reference": "Luke 1:37",
+      "text": "For with God nothing shall be impossible.",
+      "bookId": "luke",
+      "book": "Luke",
+      "section": "gospels",
+      "topics": [
+        "faith",
+        "character"
+      ],
+      "clues": [
+        "A Luke line: with God nothing shall be impossible.",
+        "With God."
+      ],
+      "ideas": [
+        {
+          "id": "nothing",
+          "label": "With God nothing shall be impossible",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "with",
+              "god",
+              "nothing",
+              "shall",
+              "be",
+              "impossible"
+            ]
+          ]
+        },
+        {
+          "id": "god",
+          "label": "With God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "with",
+              "god"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luke-2-11",
+      "reference": "Luke 2:11",
+      "text": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+      "bookId": "luke",
+      "book": "Luke",
+      "section": "gospels",
+      "topics": [
+        "christ",
+        "salvation"
+      ],
+      "clues": [
+        "A Luke line: unto you is born this day a Saviour.",
+        "Which is Christ the Lord."
+      ],
+      "ideas": [
+        {
+          "id": "born",
+          "label": "Unto you is born this day a Saviour",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "unto",
+              "you",
+              "is",
+              "born",
+              "this",
+              "day"
+            ]
+          ]
+        },
+        {
+          "id": "christ",
+          "label": "Which is Christ the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "the",
+              "lord"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luke-6-31",
+      "reference": "Luke 6:31",
+      "text": "And as ye would that men should do to you, do ye also to them likewise.",
+      "bookId": "luke",
+      "book": "Luke",
+      "section": "gospels",
+      "topics": [
+        "love",
+        "wisdom"
+      ],
+      "clues": [
+        "A Luke line: as ye would that men should do to you, do ye also to them.",
+        "Do ye also to them likewise."
+      ],
+      "ideas": [
+        {
+          "id": "do",
+          "label": "As ye would that men should do to you, do ye also to them",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "as",
+              "ye",
+              "would",
+              "that",
+              "men",
+              "should",
+              "do",
+              "to",
+              "you"
+            ]
+          ]
+        },
+        {
+          "id": "likewise",
+          "label": "Do ye also to them likewise",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "do",
+              "ye",
+              "also",
+              "to",
+              "them"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luke-11-9",
+      "reference": "Luke 11:9",
+      "text": "And I say unto you, Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you.",
+      "bookId": "luke",
+      "book": "Luke",
+      "section": "gospels",
+      "topics": [
+        "prayer",
+        "faith"
+      ],
+      "clues": [
+        "A Luke line: ask, and it shall be given you.",
+        "Knock, and it shall be opened unto you."
+      ],
+      "ideas": [
+        {
+          "id": "ask",
+          "label": "Ask, and it shall be given you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ask",
+              "and",
+              "it",
+              "shall",
+              "be",
+              "given",
+              "you"
+            ]
+          ]
+        },
+        {
+          "id": "knock",
+          "label": "Knock, and it shall be opened unto you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "knock",
+              "and",
+              "it",
+              "shall",
+              "be",
+              "opened"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luke-19-10",
+      "reference": "Luke 19:10",
+      "text": "For the Son of man is come to seek and to save that which was lost.",
+      "bookId": "luke",
+      "book": "Luke",
+      "section": "gospels",
+      "topics": [
+        "christ",
+        "salvation"
+      ],
+      "clues": [
+        "A Luke line: the Son of man is come to seek and to save that which was lost.",
+        "That which was lost."
+      ],
+      "ideas": [
+        {
+          "id": "seek",
+          "label": "The Son of man is come to seek and to save that which was lost",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "seek",
+              "and",
+              "to",
+              "save"
+            ]
+          ]
+        },
+        {
+          "id": "lost",
+          "label": "That which was lost",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "which",
+              "was",
+              "lost"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luke-24-6",
+      "reference": "Luke 24:6",
+      "text": "He is not here, but is risen: remember how he spake unto you when he was yet in Galilee,",
+      "bookId": "luke",
+      "book": "Luke",
+      "section": "gospels",
+      "topics": [
+        "christ",
+        "eternity"
+      ],
+      "clues": [
+        "A Luke line: he is not here, but is risen.",
+        "Remember how he spake unto you."
+      ],
+      "ideas": [
+        {
+          "id": "risen",
+          "label": "He is not here, but is risen",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "he",
+              "is",
+              "not",
+              "here",
+              "but",
+              "is",
+              "risen"
+            ]
+          ]
+        },
+        {
+          "id": "remember",
+          "label": "Remember how he spake unto you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "remember",
+              "how",
+              "he",
+              "spake"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "john-1-12",
+      "reference": "John 1:12",
+      "text": "But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name:",
+      "bookId": "john",
+      "book": "John",
+      "section": "gospels",
+      "topics": [
+        "salvation",
+        "christ",
+        "faith"
+      ],
+      "clues": [
+        "A John line: as many as received him.",
+        "To them gave he power to become the sons of God."
+      ],
+      "ideas": [
+        {
+          "id": "received",
+          "label": "As many as received him",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "as",
+              "many",
+              "as",
+              "received",
+              "him"
+            ]
+          ]
+        },
+        {
+          "id": "sons",
+          "label": "To them gave he power to become the sons of God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "power",
+              "to",
+              "become",
+              "the",
+              "sons",
+              "of",
+              "god"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "john-1-14",
+      "reference": "John 1:14",
+      "text": "And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.",
+      "bookId": "john",
+      "book": "John",
+      "section": "gospels",
+      "topics": [
+        "christ",
+        "grace"
+      ],
+      "clues": [
+        "A John line: the Word was made flesh, and dwelt among us.",
+        "Full of grace and truth."
+      ],
+      "ideas": [
+        {
+          "id": "word",
+          "label": "The Word was made flesh, and dwelt among us",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "word",
+              "was",
+              "made",
+              "flesh"
+            ]
+          ]
+        },
+        {
+          "id": "grace",
+          "label": "Full of grace and truth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "full",
+              "of",
+              "grace",
+              "and",
+              "truth"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "john-8-32",
+      "reference": "John 8:32",
+      "text": "And ye shall know the truth, and the truth shall make you free.",
+      "bookId": "john",
+      "book": "John",
+      "section": "gospels",
+      "topics": [
+        "scripture",
+        "christ",
+        "wisdom"
+      ],
+      "clues": [
+        "A John line: ye shall know the truth.",
+        "And the truth shall make you free."
+      ],
+      "ideas": [
+        {
+          "id": "truth",
+          "label": "Ye shall know the truth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "know",
+              "the",
+              "truth"
+            ]
+          ]
+        },
+        {
+          "id": "free",
+          "label": "And the truth shall make you free",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "truth",
+              "shall",
+              "make",
+              "you",
+              "free"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "john-10-10",
+      "reference": "John 10:10",
+      "text": "The thief cometh not, but for to steal, and to kill, and to destroy: I am come that they might have life, and that they might have it more abundantly.",
+      "bookId": "john",
+      "book": "John",
+      "section": "gospels",
+      "topics": [
+        "christ",
+        "salvation"
+      ],
+      "clues": [
+        "A John line: i am come that they might have life.",
+        "And that they might have it more abundantly."
+      ],
+      "ideas": [
+        {
+          "id": "life",
+          "label": "I am come that they might have life",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "am",
+              "come",
+              "that",
+              "they",
+              "might",
+              "have",
+              "life"
+            ]
+          ]
+        },
+        {
+          "id": "abundantly",
+          "label": "And that they might have it more abundantly",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "more",
+              "abundantly"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "john-11-25",
+      "reference": "John 11:25",
+      "text": "Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live:",
+      "bookId": "john",
+      "book": "John",
+      "section": "gospels",
+      "topics": [
+        "christ",
+        "eternity",
+        "faith"
+      ],
+      "clues": [
+        "A John line: i am the resurrection, and the life.",
+        "He that believeth in me, though he were dead, yet shall he live."
+      ],
+      "ideas": [
+        {
+          "id": "resurrection",
+          "label": "I am the resurrection, and the life",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "am",
+              "the",
+              "resurrection",
+              "and",
+              "the",
+              "life"
+            ]
+          ]
+        },
+        {
+          "id": "believeth",
+          "label": "He that believeth in me, though he were dead, yet shall he live",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "though",
+              "he",
+              "were",
+              "dead",
+              "yet",
+              "shall",
+              "he",
+              "live"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "john-14-3",
+      "reference": "John 14:3",
+      "text": "And if I go and prepare a place for you, I will come again, and receive you unto myself; that where I am, there ye may be also.",
+      "bookId": "john",
+      "book": "John",
+      "section": "gospels",
+      "topics": [
+        "eternity",
+        "christ"
+      ],
+      "clues": [
+        "A John line: i will come again, and receive you unto myself.",
+        "That where I am, there ye may be also."
+      ],
+      "ideas": [
+        {
+          "id": "come",
+          "label": "I will come again, and receive you unto myself",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "will",
+              "come",
+              "again"
+            ]
+          ]
+        },
+        {
+          "id": "where",
+          "label": "That where I am, there ye may be also",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "where",
+              "i",
+              "am",
+              "there",
+              "ye",
+              "may",
+              "be",
+              "also"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "john-14-27",
+      "reference": "John 14:27",
+      "text": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.",
+      "bookId": "john",
+      "book": "John",
+      "section": "gospels",
+      "topics": [
+        "courage",
+        "christ"
+      ],
+      "clues": [
+        "A John line: peace I leave with you, my peace I give unto you.",
+        "Let not your heart be troubled, neither let it be afraid."
+      ],
+      "ideas": [
+        {
+          "id": "peace",
+          "label": "Peace I leave with you, my peace I give unto you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "peace",
+              "i",
+              "leave",
+              "with",
+              "you"
+            ]
+          ]
+        },
+        {
+          "id": "afraid",
+          "label": "Let not your heart be troubled, neither let it be afraid",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "neither",
+              "let",
+              "it",
+              "be",
+              "afraid"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "john-15-13",
+      "reference": "John 15:13",
+      "text": "Greater love hath no man than this, that a man lay down his life for his friends.",
+      "bookId": "john",
+      "book": "John",
+      "section": "gospels",
+      "topics": [
+        "love",
+        "christ"
+      ],
+      "clues": [
+        "A John line: greater love hath no man than this.",
+        "That a man lay down his life for his friends."
+      ],
+      "ideas": [
+        {
+          "id": "love",
+          "label": "Greater love hath no man than this",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "greater",
+              "love",
+              "hath",
+              "no",
+              "man"
+            ]
+          ]
+        },
+        {
+          "id": "lay",
+          "label": "That a man lay down his life for his friends",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lay",
+              "down",
+              "his",
+              "life",
+              "for",
+              "his",
+              "friends"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "john-17-17",
+      "reference": "John 17:17",
+      "text": "Sanctify them through thy truth: thy word is truth.",
+      "bookId": "john",
+      "book": "John",
+      "section": "gospels",
+      "topics": [
+        "scripture",
+        "prayer"
+      ],
+      "clues": [
+        "A John line: sanctify them through thy truth.",
+        "Thy word is truth."
+      ],
+      "ideas": [
+        {
+          "id": "sanctify",
+          "label": "Sanctify them through thy truth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "sanctify",
+              "them",
+              "through",
+              "thy",
+              "truth"
+            ]
+          ]
+        },
+        {
+          "id": "word",
+          "label": "Thy word is truth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "thy",
+              "word",
+              "is",
+              "truth"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

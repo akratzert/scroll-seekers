@@ -1,0 +1,2417 @@
+{
+  "id": "kjv-pauline",
+  "name": "The Letter Cloister",
+  "translation": "KJV",
+  "source": "King James Version, public domain. Wording copied from the public-domain KJV JSON corpus at github.com/thiagobodruk/bible (cross-checked earlier against bible-api.com). No verse text was generated. A stray space before punctuation in that corpus was removed; the words were not changed.",
+  "verses": [
+    {
+      "id": "romans-1-16",
+      "reference": "Romans 1:16",
+      "text": "For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek.",
+      "bookId": "romans",
+      "book": "Romans",
+      "section": "pauline",
+      "topics": [
+        "salvation",
+        "faith",
+        "courage"
+      ],
+      "clues": [
+        "A Romans line: i am not ashamed of the gospel of Christ.",
+        "It is the power of God unto salvation."
+      ],
+      "ideas": [
+        {
+          "id": "ashamed",
+          "label": "I am not ashamed of the gospel of Christ",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "ashamed",
+              "of",
+              "the",
+              "gospel"
+            ]
+          ]
+        },
+        {
+          "id": "power",
+          "label": "It is the power of God unto salvation",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "power",
+              "of",
+              "god",
+              "unto",
+              "salvation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "romans-5-1",
+      "reference": "Romans 5:1",
+      "text": "Therefore being justified by faith, we have peace with God through our Lord Jesus Christ:",
+      "bookId": "romans",
+      "book": "Romans",
+      "section": "pauline",
+      "topics": [
+        "salvation",
+        "faith",
+        "grace"
+      ],
+      "clues": [
+        "A Romans line: being justified by faith, we have peace with God.",
+        "We have peace with God through our Lord Jesus Christ."
+      ],
+      "ideas": [
+        {
+          "id": "justified",
+          "label": "Being justified by faith, we have peace with God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "justified",
+              "by",
+              "faith"
+            ]
+          ]
+        },
+        {
+          "id": "peace",
+          "label": "We have peace with God through our Lord Jesus Christ",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "peace",
+              "with",
+              "god"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "romans-8-1",
+      "reference": "Romans 8:1",
+      "text": "There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.",
+      "bookId": "romans",
+      "book": "Romans",
+      "section": "pauline",
+      "topics": [
+        "salvation",
+        "christ",
+        "grace"
+      ],
+      "clues": [
+        "A Romans line: there is therefore now no condemnation.",
+        "To them which are in Christ Jesus."
+      ],
+      "ideas": [
+        {
+          "id": "condemnation",
+          "label": "There is therefore now no condemnation",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "no",
+              "condemnation"
+            ]
+          ]
+        },
+        {
+          "id": "christ",
+          "label": "To them which are in Christ Jesus",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "in",
+              "christ",
+              "jesus"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "romans-8-39",
+      "reference": "Romans 8:39",
+      "text": "Nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord.",
+      "bookId": "romans",
+      "book": "Romans",
+      "section": "pauline",
+      "topics": [
+        "love",
+        "eternity",
+        "faith"
+      ],
+      "clues": [
+        "A Romans line: nothing shall be able to separate us from the love of God.",
+        "Which is in Christ Jesus our Lord."
+      ],
+      "ideas": [
+        {
+          "id": "separate",
+          "label": "Nothing shall be able to separate us from the love of God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "separate",
+              "us",
+              "from",
+              "the",
+              "love",
+              "of",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "christ",
+          "label": "Which is in Christ Jesus our Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "jesus",
+              "our",
+              "lord"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "romans-10-9",
+      "reference": "Romans 10:9",
+      "text": "That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.",
+      "bookId": "romans",
+      "book": "Romans",
+      "section": "pauline",
+      "topics": [
+        "salvation",
+        "faith",
+        "christ"
+      ],
+      "clues": [
+        "A Romans line: if thou shalt confess with thy mouth the Lord Jesus.",
+        "And believe that God hath raised him from the dead, thou shalt be saved."
+      ],
+      "ideas": [
+        {
+          "id": "confess",
+          "label": "If thou shalt confess with thy mouth the Lord Jesus",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "confess",
+              "with",
+              "thy",
+              "mouth"
+            ]
+          ]
+        },
+        {
+          "id": "believe",
+          "label": "And believe that God hath raised him from the dead, thou shalt be saved",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "believe",
+              "in",
+              "thine",
+              "heart"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "romans-10-13",
+      "reference": "Romans 10:13",
+      "text": "For whosoever shall call upon the name of the Lord shall be saved.",
+      "bookId": "romans",
+      "book": "Romans",
+      "section": "pauline",
+      "topics": [
+        "salvation"
+      ],
+      "clues": [
+        "A Romans line: whosoever shall call upon the name of the Lord shall be saved.",
+        "Shall be saved."
+      ],
+      "ideas": [
+        {
+          "id": "call",
+          "label": "Whosoever shall call upon the name of the Lord shall be saved",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "whosoever",
+              "shall",
+              "call"
+            ]
+          ]
+        },
+        {
+          "id": "saved",
+          "label": "Shall be saved",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "shall",
+              "be",
+              "saved"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "romans-12-1",
+      "reference": "Romans 12:1",
+      "text": "I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.",
+      "bookId": "romans",
+      "book": "Romans",
+      "section": "pauline",
+      "topics": [
+        "church",
+        "repentance"
+      ],
+      "clues": [
+        "A Romans line: present your bodies a living sacrifice.",
+        "Which is your reasonable service."
+      ],
+      "ideas": [
+        {
+          "id": "present",
+          "label": "Present your bodies a living sacrifice",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "present",
+              "your",
+              "bodies"
+            ]
+          ]
+        },
+        {
+          "id": "reasonable",
+          "label": "Which is your reasonable service",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "reasonable",
+              "service"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "romans-12-2",
+      "reference": "Romans 12:2",
+      "text": "And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what is that good, and acceptable, and perfect, will of God.",
+      "bookId": "romans",
+      "book": "Romans",
+      "section": "pauline",
+      "topics": [
+        "wisdom",
+        "repentance"
+      ],
+      "clues": [
+        "A Romans line: be not conformed to this world.",
+        "But be ye transformed by the renewing of your mind."
+      ],
+      "ideas": [
+        {
+          "id": "conformed",
+          "label": "Be not conformed to this world",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "be",
+              "not",
+              "conformed"
+            ]
+          ]
+        },
+        {
+          "id": "transformed",
+          "label": "But be ye transformed by the renewing of your mind",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "transformed",
+              "by",
+              "the",
+              "renewing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-1-18",
+      "reference": "1 Corinthians 1:18",
+      "text": "For the preaching of the cross is to them that perish foolishness; but unto us which are saved it is the power of God.",
+      "bookId": "1-corinthians",
+      "book": "1 Corinthians",
+      "section": "pauline",
+      "topics": [
+        "salvation",
+        "christ"
+      ],
+      "clues": [
+        "A 1 Corinthians line: the preaching of the cross is to them that perish foolishness.",
+        "But unto us which are saved it is the power of God."
+      ],
+      "ideas": [
+        {
+          "id": "cross",
+          "label": "The preaching of the cross is to them that perish foolishness",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "preaching",
+              "of",
+              "the",
+              "cross"
+            ]
+          ]
+        },
+        {
+          "id": "power",
+          "label": "But unto us which are saved it is the power of God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "power",
+              "of",
+              "god"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-6-19",
+      "reference": "1 Corinthians 6:19",
+      "text": "What? know ye not that your body is the temple of the Holy Ghost which is in you, which ye have of God, and ye are not your own?",
+      "bookId": "1-corinthians",
+      "book": "1 Corinthians",
+      "section": "pauline",
+      "topics": [
+        "spirit",
+        "church"
+      ],
+      "clues": [
+        "A 1 Corinthians line: your body is the temple of the Holy Ghost.",
+        "Ye are not your own."
+      ],
+      "ideas": [
+        {
+          "id": "temple",
+          "label": "Your body is the temple of the Holy Ghost",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "temple",
+              "of",
+              "the",
+              "holy",
+              "ghost"
+            ]
+          ]
+        },
+        {
+          "id": "own",
+          "label": "Ye are not your own",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "ye",
+              "are",
+              "not",
+              "your",
+              "own"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-10-13",
+      "reference": "1 Corinthians 10:13",
+      "text": "There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it.",
+      "bookId": "1-corinthians",
+      "book": "1 Corinthians",
+      "section": "pauline",
+      "topics": [
+        "courage",
+        "faith",
+        "character"
+      ],
+      "clues": [
+        "A 1 Corinthians line: there hath no temptation taken you but such as is common.",
+        "God will with the temptation also make a way to escape."
+      ],
+      "ideas": [
+        {
+          "id": "temptation",
+          "label": "There hath no temptation taken you but such as is common",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "no",
+              "temptation",
+              "taken",
+              "you"
+            ]
+          ]
+        },
+        {
+          "id": "escape",
+          "label": "God will with the temptation also make a way to escape",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "way",
+              "to",
+              "escape"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-13-13",
+      "reference": "1 Corinthians 13:13",
+      "text": "And now abideth faith, hope, charity, these three; but the greatest of these is charity.",
+      "bookId": "1-corinthians",
+      "book": "1 Corinthians",
+      "section": "pauline",
+      "topics": [
+        "love",
+        "faith"
+      ],
+      "clues": [
+        "A 1 Corinthians line: and now abideth faith, hope, charity, these three.",
+        "The greatest of these is charity."
+      ],
+      "ideas": [
+        {
+          "id": "abide",
+          "label": "And now abideth faith, hope, charity, these three",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "faith",
+              "hope",
+              "charity"
+            ]
+          ]
+        },
+        {
+          "id": "greatest",
+          "label": "The greatest of these is charity",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "greatest",
+              "of",
+              "these",
+              "is",
+              "charity"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-15-3",
+      "reference": "1 Corinthians 15:3",
+      "text": "For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures;",
+      "bookId": "1-corinthians",
+      "book": "1 Corinthians",
+      "section": "pauline",
+      "topics": [
+        "christ",
+        "salvation",
+        "scripture"
+      ],
+      "clues": [
+        "A 1 Corinthians line: christ died for our sins according to the scriptures.",
+        "According to the scriptures."
+      ],
+      "ideas": [
+        {
+          "id": "died",
+          "label": "Christ died for our sins according to the scriptures",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "christ",
+              "died",
+              "for",
+              "our",
+              "sins"
+            ]
+          ]
+        },
+        {
+          "id": "scriptures",
+          "label": "According to the scriptures",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "according",
+              "to",
+              "the",
+              "scriptures"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-corinthians-15-22",
+      "reference": "1 Corinthians 15:22",
+      "text": "For as in Adam all die, even so in Christ shall all be made alive.",
+      "bookId": "1-corinthians",
+      "book": "1 Corinthians",
+      "section": "pauline",
+      "topics": [
+        "christ",
+        "eternity",
+        "salvation"
+      ],
+      "clues": [
+        "A 1 Corinthians line: in Adam all die.",
+        "In Christ shall all be made alive."
+      ],
+      "ideas": [
+        {
+          "id": "adam",
+          "label": "In Adam all die",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "in",
+              "adam",
+              "all",
+              "die"
+            ]
+          ]
+        },
+        {
+          "id": "christ",
+          "label": "In Christ shall all be made alive",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "in",
+              "christ",
+              "shall",
+              "all",
+              "be",
+              "made",
+              "alive"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-corinthians-1-3",
+      "reference": "2 Corinthians 1:3",
+      "text": "Blessed be God, even the Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort;",
+      "bookId": "2-corinthians",
+      "book": "2 Corinthians",
+      "section": "pauline",
+      "topics": [
+        "character",
+        "love",
+        "courage"
+      ],
+      "clues": [
+        "A 2 Corinthians line: the Father of mercies, and the God of all comfort.",
+        "The Father of mercies."
+      ],
+      "ideas": [
+        {
+          "id": "comfort",
+          "label": "The Father of mercies, and the God of all comfort",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "of",
+              "all",
+              "comfort"
+            ]
+          ]
+        },
+        {
+          "id": "mercies",
+          "label": "The Father of mercies",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "father",
+              "of",
+              "mercies"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-corinthians-5-21",
+      "reference": "2 Corinthians 5:21",
+      "text": "For he hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him.",
+      "bookId": "2-corinthians",
+      "book": "2 Corinthians",
+      "section": "pauline",
+      "topics": [
+        "christ",
+        "salvation",
+        "grace"
+      ],
+      "clues": [
+        "A 2 Corinthians line: he hath made him to be sin for us.",
+        "That we might be made the righteousness of God in him."
+      ],
+      "ideas": [
+        {
+          "id": "sin",
+          "label": "He hath made him to be sin for us",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "made",
+              "him",
+              "to",
+              "be",
+              "sin",
+              "for",
+              "us"
+            ]
+          ]
+        },
+        {
+          "id": "righteousness",
+          "label": "That we might be made the righteousness of God in him",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "righteousness",
+              "of",
+              "god",
+              "in",
+              "him"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-corinthians-12-9",
+      "reference": "2 Corinthians 12:9",
+      "text": "And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me.",
+      "bookId": "2-corinthians",
+      "book": "2 Corinthians",
+      "section": "pauline",
+      "topics": [
+        "grace",
+        "courage"
+      ],
+      "clues": [
+        "A 2 Corinthians line: my grace is sufficient for thee.",
+        "My strength is made perfect in weakness."
+      ],
+      "ideas": [
+        {
+          "id": "grace",
+          "label": "My grace is sufficient for thee",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "my",
+              "grace",
+              "is",
+              "sufficient"
+            ]
+          ]
+        },
+        {
+          "id": "strength",
+          "label": "My strength is made perfect in weakness",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "strength",
+              "is",
+              "made",
+              "perfect",
+              "in",
+              "weakness"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galatians-2-20",
+      "reference": "Galatians 2:20",
+      "text": "I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me: and the life which I now live in the flesh I live by the faith of the Son of God, who loved me, and gave himself for me.",
+      "bookId": "galatians",
+      "book": "Galatians",
+      "section": "pauline",
+      "topics": [
+        "christ",
+        "faith",
+        "salvation"
+      ],
+      "clues": [
+        "A Galatians line: i am crucified with Christ.",
+        "I live by the faith of the Son of God, who loved me."
+      ],
+      "ideas": [
+        {
+          "id": "crucified",
+          "label": "I am crucified with Christ",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "am",
+              "crucified",
+              "with",
+              "christ"
+            ]
+          ]
+        },
+        {
+          "id": "faith",
+          "label": "I live by the faith of the Son of God, who loved me",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "faith",
+              "of",
+              "the",
+              "son",
+              "of",
+              "god"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galatians-3-26",
+      "reference": "Galatians 3:26",
+      "text": "For ye are all the children of God by faith in Christ Jesus.",
+      "bookId": "galatians",
+      "book": "Galatians",
+      "section": "pauline",
+      "topics": [
+        "faith",
+        "salvation",
+        "church"
+      ],
+      "clues": [
+        "A Galatians line: ye are all the children of God by faith.",
+        "By faith in Christ Jesus."
+      ],
+      "ideas": [
+        {
+          "id": "children",
+          "label": "Ye are all the children of God by faith",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "children",
+              "of",
+              "god",
+              "by",
+              "faith"
+            ]
+          ]
+        },
+        {
+          "id": "christ",
+          "label": "By faith in Christ Jesus",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "faith",
+              "in",
+              "christ",
+              "jesus"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galatians-5-1",
+      "reference": "Galatians 5:1",
+      "text": "Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage.",
+      "bookId": "galatians",
+      "book": "Galatians",
+      "section": "pauline",
+      "topics": [
+        "grace",
+        "courage"
+      ],
+      "clues": [
+        "A Galatians line: stand fast therefore in the liberty wherewith Christ hath made us free.",
+        "Be not entangled again with the yoke of bondage."
+      ],
+      "ideas": [
+        {
+          "id": "liberty",
+          "label": "Stand fast therefore in the liberty wherewith Christ hath made us free",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "liberty",
+              "wherewith",
+              "christ",
+              "hath",
+              "made",
+              "us",
+              "free"
+            ]
+          ]
+        },
+        {
+          "id": "yoke",
+          "label": "Be not entangled again with the yoke of bondage",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "yoke",
+              "of",
+              "bondage"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galatians-5-22",
+      "reference": "Galatians 5:22",
+      "text": "But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith,",
+      "bookId": "galatians",
+      "book": "Galatians",
+      "section": "pauline",
+      "topics": [
+        "spirit",
+        "love"
+      ],
+      "clues": [
+        "A Galatians line: the fruit of the Spirit is love, joy, peace.",
+        "Love, joy, peace, longsuffering, gentleness, goodness, faith."
+      ],
+      "ideas": [
+        {
+          "id": "fruit",
+          "label": "The fruit of the Spirit is love, joy, peace",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fruit",
+              "of",
+              "the",
+              "spirit",
+              "is",
+              "love"
+            ]
+          ]
+        },
+        {
+          "id": "peace",
+          "label": "Love, joy, peace, longsuffering, gentleness, goodness, faith",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "joy",
+              "peace"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galatians-6-9",
+      "reference": "Galatians 6:9",
+      "text": "And let us not be weary in well doing: for in due season we shall reap, if we faint not.",
+      "bookId": "galatians",
+      "book": "Galatians",
+      "section": "pauline",
+      "topics": [
+        "courage",
+        "faith"
+      ],
+      "clues": [
+        "A Galatians line: let us not be weary in well doing.",
+        "In due season we shall reap, if we faint not."
+      ],
+      "ideas": [
+        {
+          "id": "weary",
+          "label": "Let us not be weary in well doing",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "be",
+              "weary",
+              "in",
+              "well",
+              "doing"
+            ]
+          ]
+        },
+        {
+          "id": "reap",
+          "label": "In due season we shall reap, if we faint not",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "we",
+              "shall",
+              "reap"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ephesians-1-7",
+      "reference": "Ephesians 1:7",
+      "text": "In whom we have redemption through his blood, the forgiveness of sins, according to the riches of his grace;",
+      "bookId": "ephesians",
+      "book": "Ephesians",
+      "section": "pauline",
+      "topics": [
+        "salvation",
+        "grace",
+        "christ"
+      ],
+      "clues": [
+        "A Ephesians line: we have redemption through his blood.",
+        "The forgiveness of sins, according to the riches of his grace."
+      ],
+      "ideas": [
+        {
+          "id": "redemption",
+          "label": "We have redemption through his blood",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "redemption",
+              "through",
+              "his",
+              "blood"
+            ]
+          ]
+        },
+        {
+          "id": "forgiveness",
+          "label": "The forgiveness of sins, according to the riches of his grace",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "forgiveness",
+              "of",
+              "sins"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ephesians-2-10",
+      "reference": "Ephesians 2:10",
+      "text": "For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.",
+      "bookId": "ephesians",
+      "book": "Ephesians",
+      "section": "pauline",
+      "topics": [
+        "grace",
+        "church"
+      ],
+      "clues": [
+        "A Ephesians line: we are his workmanship, created in Christ Jesus.",
+        "Unto good works, which God hath before ordained."
+      ],
+      "ideas": [
+        {
+          "id": "workmanship",
+          "label": "We are his workmanship, created in Christ Jesus",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "we",
+              "are",
+              "his",
+              "workmanship"
+            ]
+          ]
+        },
+        {
+          "id": "works",
+          "label": "Unto good works, which God hath before ordained",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "unto",
+              "good",
+              "works"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ephesians-4-32",
+      "reference": "Ephesians 4:32",
+      "text": "And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ's sake hath forgiven you.",
+      "bookId": "ephesians",
+      "book": "Ephesians",
+      "section": "pauline",
+      "topics": [
+        "love",
+        "church",
+        "grace"
+      ],
+      "clues": [
+        "A Ephesians line: be ye kind one to another, tenderhearted.",
+        "Forgiving one another, even as God for Christ's sake hath forgiven you."
+      ],
+      "ideas": [
+        {
+          "id": "kind",
+          "label": "Be ye kind one to another, tenderhearted",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "be",
+              "ye",
+              "kind",
+              "one",
+              "to",
+              "another"
+            ]
+          ]
+        },
+        {
+          "id": "forgiving",
+          "label": "Forgiving one another, even as God for Christ's sake hath forgiven you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "forgiving",
+              "one",
+              "another"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ephesians-6-10",
+      "reference": "Ephesians 6:10",
+      "text": "Finally, my brethren, be strong in the Lord, and in the power of his might.",
+      "bookId": "ephesians",
+      "book": "Ephesians",
+      "section": "pauline",
+      "topics": [
+        "courage",
+        "faith"
+      ],
+      "clues": [
+        "A Ephesians line: be strong in the Lord, and in the power of his might.",
+        "In the power of his might."
+      ],
+      "ideas": [
+        {
+          "id": "strong",
+          "label": "Be strong in the Lord, and in the power of his might",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "be",
+              "strong",
+              "in",
+              "the",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "might",
+          "label": "In the power of his might",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "power",
+              "of",
+              "his",
+              "might"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philippians-1-6",
+      "reference": "Philippians 1:6",
+      "text": "Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ:",
+      "bookId": "philippians",
+      "book": "Philippians",
+      "section": "pauline",
+      "topics": [
+        "faith",
+        "character",
+        "salvation"
+      ],
+      "clues": [
+        "A Philippians line: he which hath begun a good work in you will perform it.",
+        "Until the day of Jesus Christ."
+      ],
+      "ideas": [
+        {
+          "id": "begun",
+          "label": "He which hath begun a good work in you will perform it",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "begun",
+              "a",
+              "good",
+              "work",
+              "in",
+              "you"
+            ]
+          ]
+        },
+        {
+          "id": "day",
+          "label": "Until the day of Jesus Christ",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "day",
+              "of",
+              "jesus",
+              "christ"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philippians-2-10",
+      "reference": "Philippians 2:10",
+      "text": "That at the name of Jesus every knee should bow, of things in heaven, and things in earth, and things under the earth;",
+      "bookId": "philippians",
+      "book": "Philippians",
+      "section": "pauline",
+      "topics": [
+        "christ",
+        "eternity"
+      ],
+      "clues": [
+        "A Philippians line: at the name of Jesus every knee should bow.",
+        "Of things in heaven, and things in earth."
+      ],
+      "ideas": [
+        {
+          "id": "bow",
+          "label": "At the name of Jesus every knee should bow",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "at",
+              "the",
+              "name",
+              "of",
+              "jesus",
+              "every",
+              "knee"
+            ]
+          ]
+        },
+        {
+          "id": "heaven",
+          "label": "Of things in heaven, and things in earth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "things",
+              "in",
+              "heaven"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philippians-4-6",
+      "reference": "Philippians 4:6",
+      "text": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.",
+      "bookId": "philippians",
+      "book": "Philippians",
+      "section": "pauline",
+      "topics": [
+        "prayer",
+        "courage"
+      ],
+      "clues": [
+        "A Philippians line: be careful for nothing.",
+        "In every thing by prayer and supplication let your requests be made known."
+      ],
+      "ideas": [
+        {
+          "id": "careful",
+          "label": "Be careful for nothing",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "be",
+              "careful",
+              "for",
+              "nothing"
+            ]
+          ]
+        },
+        {
+          "id": "requests",
+          "label": "In every thing by prayer and supplication let your requests be made known",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "by",
+              "prayer",
+              "and",
+              "supplication"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philippians-4-7",
+      "reference": "Philippians 4:7",
+      "text": "And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.",
+      "bookId": "philippians",
+      "book": "Philippians",
+      "section": "pauline",
+      "topics": [
+        "prayer",
+        "courage"
+      ],
+      "clues": [
+        "A Philippians line: the peace of God, which passeth all understanding, shall keep your hearts.",
+        "Shall keep your hearts and minds through Christ Jesus."
+      ],
+      "ideas": [
+        {
+          "id": "peace",
+          "label": "The peace of God, which passeth all understanding, shall keep your hearts",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "peace",
+              "of",
+              "god",
+              "which",
+              "passeth",
+              "all",
+              "understanding"
+            ]
+          ]
+        },
+        {
+          "id": "minds",
+          "label": "Shall keep your hearts and minds through Christ Jesus",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "hearts",
+              "and",
+              "minds"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philippians-4-19",
+      "reference": "Philippians 4:19",
+      "text": "But my God shall supply all your need according to his riches in glory by Christ Jesus.",
+      "bookId": "philippians",
+      "book": "Philippians",
+      "section": "pauline",
+      "topics": [
+        "faith",
+        "character",
+        "grace"
+      ],
+      "clues": [
+        "A Philippians line: my God shall supply all your need.",
+        "According to his riches in glory by Christ Jesus."
+      ],
+      "ideas": [
+        {
+          "id": "supply",
+          "label": "My God shall supply all your need",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "god",
+              "shall",
+              "supply",
+              "all",
+              "your",
+              "need"
+            ]
+          ]
+        },
+        {
+          "id": "riches",
+          "label": "According to his riches in glory by Christ Jesus",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "riches",
+              "in",
+              "glory"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "colossians-1-16",
+      "reference": "Colossians 1:16",
+      "text": "For by him were all things created, that are in heaven, and that are in earth, visible and invisible, whether they be thrones, or dominions, or principalities, or powers: all things were created by him, and for him:",
+      "bookId": "colossians",
+      "book": "Colossians",
+      "section": "pauline",
+      "topics": [
+        "creation",
+        "christ"
+      ],
+      "clues": [
+        "A Colossians line: by him were all things created.",
+        "All things were created by him, and for him."
+      ],
+      "ideas": [
+        {
+          "id": "created",
+          "label": "By him were all things created",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "by",
+              "him",
+              "were",
+              "all",
+              "things",
+              "created"
+            ]
+          ]
+        },
+        {
+          "id": "for",
+          "label": "All things were created by him, and for him",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "created",
+              "by",
+              "him",
+              "and",
+              "for",
+              "him"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "colossians-3-2",
+      "reference": "Colossians 3:2",
+      "text": "Set your affection on things above, not on things on the earth.",
+      "bookId": "colossians",
+      "book": "Colossians",
+      "section": "pauline",
+      "topics": [
+        "wisdom",
+        "eternity"
+      ],
+      "clues": [
+        "A Colossians line: set your affection on things above.",
+        "Not on things on the earth."
+      ],
+      "ideas": [
+        {
+          "id": "affection",
+          "label": "Set your affection on things above",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "set",
+              "your",
+              "affection",
+              "on",
+              "things",
+              "above"
+            ]
+          ]
+        },
+        {
+          "id": "earth",
+          "label": "Not on things on the earth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "on",
+              "things",
+              "on",
+              "the",
+              "earth"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "colossians-3-23",
+      "reference": "Colossians 3:23",
+      "text": "And whatsoever ye do, do it heartily, as to the Lord, and not unto men;",
+      "bookId": "colossians",
+      "book": "Colossians",
+      "section": "pauline",
+      "topics": [
+        "wisdom",
+        "faith"
+      ],
+      "clues": [
+        "A Colossians line: whatsoever ye do, do it heartily, as to the Lord.",
+        "And not unto men."
+      ],
+      "ideas": [
+        {
+          "id": "heartily",
+          "label": "Whatsoever ye do, do it heartily, as to the Lord",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "do",
+              "it",
+              "heartily",
+              "as",
+              "to",
+              "the",
+              "lord"
+            ]
+          ]
+        },
+        {
+          "id": "men",
+          "label": "And not unto men",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "unto",
+              "men"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-thessalonians-4-16",
+      "reference": "1 Thessalonians 4:16",
+      "text": "For the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God: and the dead in Christ shall rise first:",
+      "bookId": "1-thessalonians",
+      "book": "1 Thessalonians",
+      "section": "pauline",
+      "topics": [
+        "eternity",
+        "christ"
+      ],
+      "clues": [
+        "A 1 Thessalonians line: the Lord himself shall descend from heaven.",
+        "With the trump of God."
+      ],
+      "ideas": [
+        {
+          "id": "descend",
+          "label": "The Lord himself shall descend from heaven",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "himself",
+              "shall",
+              "descend"
+            ]
+          ]
+        },
+        {
+          "id": "trump",
+          "label": "With the trump of God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "trump",
+              "of",
+              "god"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-thessalonians-5-16",
+      "reference": "1 Thessalonians 5:16",
+      "text": "Rejoice evermore.",
+      "bookId": "1-thessalonians",
+      "book": "1 Thessalonians",
+      "section": "pauline",
+      "topics": [
+        "prayer",
+        "courage"
+      ],
+      "clues": [
+        "A 1 Thessalonians line: rejoice evermore.",
+        "Rejoice evermore."
+      ],
+      "ideas": [
+        {
+          "id": "rejoice",
+          "label": "Rejoice evermore",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "rejoice",
+              "evermore"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-thessalonians-5-17",
+      "reference": "1 Thessalonians 5:17",
+      "text": "Pray without ceasing.",
+      "bookId": "1-thessalonians",
+      "book": "1 Thessalonians",
+      "section": "pauline",
+      "topics": [
+        "prayer"
+      ],
+      "clues": [
+        "A 1 Thessalonians line: pray without ceasing.",
+        "Pray without ceasing."
+      ],
+      "ideas": [
+        {
+          "id": "pray",
+          "label": "Pray without ceasing",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "pray",
+              "without",
+              "ceasing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-thessalonians-5-18",
+      "reference": "1 Thessalonians 5:18",
+      "text": "In every thing give thanks: for this is the will of God in Christ Jesus concerning you.",
+      "bookId": "1-thessalonians",
+      "book": "1 Thessalonians",
+      "section": "pauline",
+      "topics": [
+        "prayer",
+        "faith"
+      ],
+      "clues": [
+        "A 1 Thessalonians line: in every thing give thanks.",
+        "For this is the will of God in Christ Jesus."
+      ],
+      "ideas": [
+        {
+          "id": "thanks",
+          "label": "In every thing give thanks",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "in",
+              "every",
+              "thing",
+              "give",
+              "thanks"
+            ]
+          ]
+        },
+        {
+          "id": "will",
+          "label": "For this is the will of God in Christ Jesus",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "will",
+              "of",
+              "god",
+              "in",
+              "christ",
+              "jesus"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-thessalonians-3-3",
+      "reference": "2 Thessalonians 3:3",
+      "text": "But the Lord is faithful, who shall stablish you, and keep you from evil.",
+      "bookId": "2-thessalonians",
+      "book": "2 Thessalonians",
+      "section": "pauline",
+      "topics": [
+        "character",
+        "courage"
+      ],
+      "clues": [
+        "A 2 Thessalonians line: the Lord is faithful, who shall stablish you.",
+        "And keep you from evil."
+      ],
+      "ideas": [
+        {
+          "id": "faithful",
+          "label": "The Lord is faithful, who shall stablish you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "lord",
+              "is",
+              "faithful"
+            ]
+          ]
+        },
+        {
+          "id": "evil",
+          "label": "And keep you from evil",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "keep",
+              "you",
+              "from",
+              "evil"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-thessalonians-3-13",
+      "reference": "2 Thessalonians 3:13",
+      "text": "But ye, brethren, be not weary in well doing.",
+      "bookId": "2-thessalonians",
+      "book": "2 Thessalonians",
+      "section": "pauline",
+      "topics": [
+        "courage",
+        "wisdom"
+      ],
+      "clues": [
+        "A 2 Thessalonians line: be not weary in well doing.",
+        "Be not weary in well doing."
+      ],
+      "ideas": [
+        {
+          "id": "weary",
+          "label": "Be not weary in well doing",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "be",
+              "not",
+              "weary",
+              "in",
+              "well",
+              "doing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-thessalonians-2-16",
+      "reference": "2 Thessalonians 2:16",
+      "text": "Now our Lord Jesus Christ himself, and God, even our Father, which hath loved us, and hath given us everlasting consolation and good hope through grace,",
+      "bookId": "2-thessalonians",
+      "book": "2 Thessalonians",
+      "section": "pauline",
+      "topics": [
+        "love",
+        "eternity",
+        "grace"
+      ],
+      "clues": [
+        "A 2 Thessalonians line: god, even our Father, which hath loved us.",
+        "Everlasting consolation and good hope through grace."
+      ],
+      "ideas": [
+        {
+          "id": "loved",
+          "label": "God, even our Father, which hath loved us",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "which",
+              "hath",
+              "loved",
+              "us"
+            ]
+          ]
+        },
+        {
+          "id": "comfort",
+          "label": "Everlasting consolation and good hope through grace",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "everlasting",
+              "consolation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-timothy-1-15",
+      "reference": "1 Timothy 1:15",
+      "text": "This is a faithful saying, and worthy of all acceptation, that Christ Jesus came into the world to save sinners; of whom I am chief.",
+      "bookId": "1-timothy",
+      "book": "1 Timothy",
+      "section": "pauline",
+      "topics": [
+        "salvation",
+        "christ"
+      ],
+      "clues": [
+        "A 1 Timothy line: this is a faithful saying, and worthy of all acceptation.",
+        "Christ Jesus came into the world to save sinners."
+      ],
+      "ideas": [
+        {
+          "id": "faithful",
+          "label": "This is a faithful saying, and worthy of all acceptation",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "faithful",
+              "saying"
+            ]
+          ]
+        },
+        {
+          "id": "sinners",
+          "label": "Christ Jesus came into the world to save sinners",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "came",
+              "into",
+              "the",
+              "world",
+              "to",
+              "save",
+              "sinners"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-timothy-2-5",
+      "reference": "1 Timothy 2:5",
+      "text": "For there is one God, and one mediator between God and men, the man Christ Jesus;",
+      "bookId": "1-timothy",
+      "book": "1 Timothy",
+      "section": "pauline",
+      "topics": [
+        "christ",
+        "salvation"
+      ],
+      "clues": [
+        "A 1 Timothy line: there is one God, and one mediator.",
+        "The man Christ Jesus."
+      ],
+      "ideas": [
+        {
+          "id": "one",
+          "label": "There is one God, and one mediator",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "one",
+              "god",
+              "and",
+              "one",
+              "mediator"
+            ]
+          ]
+        },
+        {
+          "id": "mediator",
+          "label": "The man Christ Jesus",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "man",
+              "christ",
+              "jesus"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-timothy-4-12",
+      "reference": "1 Timothy 4:12",
+      "text": "Let no man despise thy youth; but be thou an example of the believers, in word, in conversation, in charity, in spirit, in faith, in purity.",
+      "bookId": "1-timothy",
+      "book": "1 Timothy",
+      "section": "pauline",
+      "topics": [
+        "courage",
+        "church"
+      ],
+      "clues": [
+        "A 1 Timothy line: let no man despise thy youth.",
+        "Be thou an example of the believers."
+      ],
+      "ideas": [
+        {
+          "id": "youth",
+          "label": "Let no man despise thy youth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "let",
+              "no",
+              "man",
+              "despise",
+              "thy",
+              "youth"
+            ]
+          ]
+        },
+        {
+          "id": "example",
+          "label": "Be thou an example of the believers",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "example",
+              "of",
+              "the",
+              "believers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-timothy-1-7",
+      "reference": "2 Timothy 1:7",
+      "text": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.",
+      "bookId": "2-timothy",
+      "book": "2 Timothy",
+      "section": "pauline",
+      "topics": [
+        "courage",
+        "spirit"
+      ],
+      "clues": [
+        "A 2 Timothy line: god hath not given us the spirit of fear.",
+        "But of power, and of love, and of a sound mind."
+      ],
+      "ideas": [
+        {
+          "id": "fear",
+          "label": "God hath not given us the spirit of fear",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "given",
+              "us",
+              "the",
+              "spirit",
+              "of",
+              "fear"
+            ]
+          ]
+        },
+        {
+          "id": "power",
+          "label": "But of power, and of love, and of a sound mind",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "power",
+              "and",
+              "of",
+              "love",
+              "and",
+              "of",
+              "a",
+              "sound",
+              "mind"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-timothy-2-15",
+      "reference": "2 Timothy 2:15",
+      "text": "Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.",
+      "bookId": "2-timothy",
+      "book": "2 Timothy",
+      "section": "pauline",
+      "topics": [
+        "scripture",
+        "wisdom"
+      ],
+      "clues": [
+        "A 2 Timothy line: study to shew thyself approved unto God.",
+        "Rightly dividing the word of truth."
+      ],
+      "ideas": [
+        {
+          "id": "study",
+          "label": "Study to shew thyself approved unto God",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "study",
+              "to",
+              "shew",
+              "thyself",
+              "approved"
+            ]
+          ]
+        },
+        {
+          "id": "word",
+          "label": "Rightly dividing the word of truth",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "rightly",
+              "dividing",
+              "the",
+              "word",
+              "of",
+              "truth"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-timothy-4-7",
+      "reference": "2 Timothy 4:7",
+      "text": "I have fought a good fight, I have finished my course, I have kept the faith:",
+      "bookId": "2-timothy",
+      "book": "2 Timothy",
+      "section": "pauline",
+      "topics": [
+        "faith",
+        "courage"
+      ],
+      "clues": [
+        "A 2 Timothy line: i have fought a good fight.",
+        "I have kept the faith."
+      ],
+      "ideas": [
+        {
+          "id": "fought",
+          "label": "I have fought a good fight",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "fought",
+              "a",
+              "good",
+              "fight"
+            ]
+          ]
+        },
+        {
+          "id": "faith",
+          "label": "I have kept the faith",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "have",
+              "kept",
+              "the",
+              "faith"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titus-2-11",
+      "reference": "Titus 2:11",
+      "text": "For the grace of God that bringeth salvation hath appeared to all men,",
+      "bookId": "titus",
+      "book": "Titus",
+      "section": "pauline",
+      "topics": [
+        "grace",
+        "salvation"
+      ],
+      "clues": [
+        "A Titus line: the grace of God that bringeth salvation hath appeared to all men.",
+        "Hath appeared to all men."
+      ],
+      "ideas": [
+        {
+          "id": "grace",
+          "label": "The grace of God that bringeth salvation hath appeared to all men",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "grace",
+              "of",
+              "god",
+              "that",
+              "bringeth",
+              "salvation"
+            ]
+          ]
+        },
+        {
+          "id": "appeared",
+          "label": "Hath appeared to all men",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "appeared",
+              "to",
+              "all",
+              "men"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titus-2-13",
+      "reference": "Titus 2:13",
+      "text": "Looking for that blessed hope, and the glorious appearing of the great God and our Saviour Jesus Christ;",
+      "bookId": "titus",
+      "book": "Titus",
+      "section": "pauline",
+      "topics": [
+        "eternity",
+        "christ"
+      ],
+      "clues": [
+        "A Titus line: looking for that blessed hope.",
+        "The glorious appearing of the great God and our Saviour Jesus Christ."
+      ],
+      "ideas": [
+        {
+          "id": "hope",
+          "label": "Looking for that blessed hope",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "looking",
+              "for",
+              "that",
+              "blessed",
+              "hope"
+            ]
+          ]
+        },
+        {
+          "id": "appearing",
+          "label": "The glorious appearing of the great God and our Saviour Jesus Christ",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "glorious",
+              "appearing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titus-3-5",
+      "reference": "Titus 3:5",
+      "text": "Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost;",
+      "bookId": "titus",
+      "book": "Titus",
+      "section": "pauline",
+      "topics": [
+        "salvation",
+        "grace",
+        "spirit"
+      ],
+      "clues": [
+        "A Titus line: not by works of righteousness which we have done.",
+        "But according to his mercy he saved us."
+      ],
+      "ideas": [
+        {
+          "id": "works",
+          "label": "Not by works of righteousness which we have done",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "not",
+              "by",
+              "works",
+              "of",
+              "righteousness"
+            ]
+          ]
+        },
+        {
+          "id": "mercy",
+          "label": "But according to his mercy he saved us",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "according",
+              "to",
+              "his",
+              "mercy",
+              "he",
+              "saved",
+              "us"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philemon-1-4",
+      "reference": "Philemon 1:4",
+      "text": "I thank my God, making mention of thee always in my prayers,",
+      "bookId": "philemon",
+      "book": "Philemon",
+      "section": "pauline",
+      "topics": [
+        "prayer",
+        "love"
+      ],
+      "clues": [
+        "A Philemon line: i thank my God, making mention of thee always in my prayers.",
+        "Always in my prayers."
+      ],
+      "ideas": [
+        {
+          "id": "thank",
+          "label": "I thank my God, making mention of thee always in my prayers",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "i",
+              "thank",
+              "my",
+              "god"
+            ]
+          ]
+        },
+        {
+          "id": "prayers",
+          "label": "Always in my prayers",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "in",
+              "my",
+              "prayers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philemon-1-6",
+      "reference": "Philemon 1:6",
+      "text": "That the communication of thy faith may become effectual by the acknowledging of every good thing which is in you in Christ Jesus.",
+      "bookId": "philemon",
+      "book": "Philemon",
+      "section": "pauline",
+      "topics": [
+        "faith",
+        "church"
+      ],
+      "clues": [
+        "A Philemon line: the communication of thy faith may become effectual.",
+        "By the acknowledging of every good thing which is in you."
+      ],
+      "ideas": [
+        {
+          "id": "faith",
+          "label": "The communication of thy faith may become effectual",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "communication",
+              "of",
+              "thy",
+              "faith"
+            ]
+          ]
+        },
+        {
+          "id": "good",
+          "label": "By the acknowledging of every good thing which is in you",
+          "weight": 1,
+          "required": true,
+          "phrases": [
+            [
+              "every",
+              "good",
+              "thing"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

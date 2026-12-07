@@ -1,0 +1,20 @@
+export type ContentPack = {
+  id: string;
+  name: string;
+  roomNames: string[];
+  descriptionTemplates: string[];
+  materials: string[];
+  lights: string[];
+  details: string[];
+  inscriptions: string[];
+  questIntros: string[];
+  bossIntros: string[];
+  crackedLines: string[];
+  sideNotes: string[];
+  entranceLines: string[];
+  wordLockHints: string[];
+  fillGapHints: string[];
+  firstLetterHints: string[];
+  referenceHints: string[];
+  bossHints: string[];
+};

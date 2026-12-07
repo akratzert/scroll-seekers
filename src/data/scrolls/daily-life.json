@@ -1,0 +1,318 @@
+{
+  "id": "daily-life",
+  "name": "Coins, customs, and daily life",
+  "scrolls": [
+    {
+      "id": "herodian-lamps",
+      "title": "Herodian lamps",
+      "reference": "Matthew 5:15",
+      "note": "The ordinary lamp of Jesus' Galilee was a small wheel-made clay bowl with a nozzle. They are found in houses by the dozen. 'Lighting a lamp' in the Gospels is this object, not a tall standing lamp from a later cathedral.",
+      "sources": "Israel Antiquities Authority; common nozzle lamps from first-century Judea.",
+      "free": true
+    },
+    {
+      "id": "stone-vessels",
+      "title": "Stone water jars",
+      "reference": "John 2:6",
+      "note": "Jewish law treated stone vessels as resistant to ritual impurity, and chalk jars and cups are common in first-century Judea and Galilee. John mentions stone water jars at Cana. The fashion is well documented; the wedding is not an archaeological layer.",
+      "sources": "Many first-century Judean sites; chalk vessels in the Israel Museum.",
+      "free": true
+    },
+    {
+      "id": "mikvaot",
+      "title": "Ritual baths",
+      "reference": "Mark 7:3",
+      "note": "Stepped plastered pools, fed so that they hold enough water for immersion, are found beside homes and near the temple. They match the Jewish concern for washing that the Gospels assume. A pool's measurements can be checked; a person's motive cannot.",
+      "sources": "Jerusalem, Qumran, Sepphoris, and many other sites; stepped mikvaot.",
+      "free": false
+    },
+    {
+      "id": "ossuaries",
+      "title": "Bone boxes",
+      "reference": "Matthew 23:27",
+      "note": "In the first centuries BC and AD, many Jerusalem families gathered bones into limestone boxes after the body had decayed. The practice is Jewish and local, not Roman. It is the background of tombs in the Gospels, not a relic of one tomb.",
+      "sources": "Jerusalem necropolis; ossuaries in the Israel Museum.",
+      "free": false
+    },
+    {
+      "id": "tyrian-shekel",
+      "title": "The Tyrian shekel",
+      "reference": "Matthew 17:24",
+      "note": "The temple tax was paid in good silver, and Tyrian shekels were the coins usually accepted. They carry a pagan god, which troubled some Jews, yet they were the standard. The coin explains the tax story; it is not a coin from Peter's fish.",
+      "sources": "Israel Museum coin collection; Tyrian silver shekels.",
+      "free": false
+    },
+    {
+      "id": "prutah",
+      "title": "The widow's coins",
+      "reference": "Mark 12:42",
+      "note": "The mites of the KJV were tiny bronze coins, prutot, the small change of Judea. They are among the most common coins archaeologists find. Two of them were a very small gift, which is the point of the story.",
+      "sources": "Israel Museum; Judean prutot of the Hasmoneans and Herod.",
+      "free": true
+    },
+    {
+      "id": "tiberius-denarius",
+      "title": "A tribute penny",
+      "reference": "Matthew 22:19",
+      "note": "Jesus asked to see the tax coin, and the KJV calls it a penny. A silver denarius of Tiberius is the coin often suggested, because it was common in that reign. The Gospels do not name the emperor on the coin, so the identification is likely rather than certain.",
+      "sources": "Standard Roman imperial coin catalogs; denarii of Tiberius.",
+      "free": false
+    },
+    {
+      "id": "pilate-coins",
+      "title": "Pilate's coins",
+      "reference": "Luke 23:1",
+      "note": "Pilate issued small bronze coins with Roman symbols such as a simpulum or lituus, and dates by Tiberius's regnal years. They are ordinary pocket change. They show his administration in metal, beside the one stone that spells his name.",
+      "sources": "Israel Museum; bronze coins of Pontius Pilate.",
+      "free": true
+    },
+    {
+      "id": "herod-coins",
+      "title": "Herod's coins",
+      "reference": "Matthew 2:1",
+      "note": "Herod's bronze coins are common and usually avoid a human portrait, a caution in a Jewish kingdom. His son's coins are different. Coin legends are how archaeologists separate the Herods the Gospels also have to distinguish.",
+      "sources": "Israel Museum; coins of Herod the Great.",
+      "free": false
+    },
+    {
+      "id": "first-revolt-coins",
+      "title": "Coins of the revolt",
+      "reference": "Luke 21:20",
+      "note": "Rebels minted coins dated 'year two' or 'year three' of the freedom of Zion. They turn up in destruction layers of AD 70. They date those layers more tightly than pottery alone.",
+      "sources": "Israel Museum; silver and bronze of the first Jewish revolt, AD 66–70.",
+      "free": false
+    },
+    {
+      "id": "bar-kokhba-coins",
+      "title": "Coins of a second revolt",
+      "reference": "Matthew 24:2",
+      "note": "In the 130s, rebels overstruck Roman coins with Hebrew slogans about the freedom of Israel. Some show the temple facade as a hope, not as a building they still possessed. They are evidence of the later revolt, not of Jesus' generation.",
+      "sources": "Israel Museum; Bar Kokhba coins, often overstruck on Roman issues.",
+      "free": false
+    },
+    {
+      "id": "scroll-jars",
+      "title": "Jars that held scrolls",
+      "reference": "Jeremiah 32:14",
+      "note": "Some Dead Sea Scrolls were stored in tall clay jars with lids. Not every jar at Qumran held a scroll, and not every scroll was in a jar. The jars are real storage, and the romantic picture of one jar per book is too neat.",
+      "sources": "Qumran; the cylindrical jars associated with the Dead Sea Scrolls.",
+      "free": false
+    },
+    {
+      "id": "qumran-inkwells",
+      "title": "Inkwells at Qumran",
+      "reference": "Jeremiah 36:18",
+      "note": "A small settlement at Qumran produced several inkwells, more than a farm of that size would need. That fits a community that wrote. It does not tell us which scribe copied which scroll.",
+      "sources": "Qumran excavations; bronze and clay inkwells from the site.",
+      "free": false
+    },
+    {
+      "id": "masada-lots",
+      "title": "Lots at Masada",
+      "reference": "Acts 1:26",
+      "note": "Broken sherds at Masada were used as labels and perhaps as lots, including a set of names. Josephus says the last defenders cast lots. The sherds show the practice of writing names on pottery; they do not certify his speech.",
+      "sources": "Masada excavations; ostraca used as lots or tags.",
+      "free": false
+    },
+    {
+      "id": "ein-gedi",
+      "title": "The Ein Gedi synagogue",
+      "reference": "Song of Solomon 1:14",
+      "note": "A late antique synagogue at Ein Gedi has a mosaic inscription that curses anyone who reveals the community's secret and lists the generations of the world. The town grew dates and balsam beside the Dead Sea. The mosaic is centuries after David, and the oasis is the same landscape.",
+      "sources": "Ein Gedi synagogue mosaic; Israel Nature and Parks Authority.",
+      "free": false
+    },
+    {
+      "id": "beit-alpha",
+      "title": "A synagogue zodiac",
+      "reference": "Genesis 1:14",
+      "note": "The sixth-century synagogue at Beit Alpha has a mosaic zodiac with the sun god's chariot in the center and biblical scenes nearby. Jews in Galilee could use the zodiac as a calendar decoration. It is not idolatry by itself, and it is not from the Bible's own period.",
+      "sources": "Beit Alpha synagogue, Israel.",
+      "free": false
+    },
+    {
+      "id": "dura",
+      "title": "Dura-Europos synagogue",
+      "reference": "Exodus 20:4",
+      "note": "A third-century synagogue on the Euphrates was painted with biblical scenes: Moses, the exodus, Ezekiel's valley. It stood in a Roman garrison town. The paintings show one community's art, not a rule for every synagogue.",
+      "sources": "Damascus and the Yale University recovery of the Dura synagogue paintings.",
+      "free": false
+    },
+    {
+      "id": "gamla-synagogue",
+      "title": "The synagogue at Gamla",
+      "reference": "Luke 4:16",
+      "note": "Gamla, a Jewish town destroyed in the first revolt, has an assembly room with benches around the walls, often identified as a synagogue. It was in use before AD 70. It is one of the clearer early examples, and 'synagogue' could mean a meeting place as well as a purpose-built hall.",
+      "sources": "Gamla excavations, Golan; the first-century assembly room.",
+      "free": false
+    },
+    {
+      "id": "migdal-synagogue",
+      "title": "Magdala's synagogue room",
+      "reference": "Luke 4:16",
+      "note": "Besides the carved stone, Magdala has the room itself: benches and columns of a synagogue beside the lake. It dates to the early Roman period. Galilee was not without places to read Scripture.",
+      "sources": "Magdala, the first-century synagogue hall.",
+      "free": true
+    },
+    {
+      "id": "rehov-apiary",
+      "title": "An Iron Age apiary",
+      "reference": "Judges 14:8",
+      "note": "Rows of clay beehives at Tel Rehov are the oldest known industrial apiary in the region, from the monarchic period. Honey in the Bible is often date syrup, and bees were also kept. The hives show real beekeeping, not Samson's riddle by itself.",
+      "sources": "Tel Rehov excavations, Hebrew University; the beehive complex.",
+      "free": false
+    },
+    {
+      "id": "tel-rehob-market",
+      "title": "A market street",
+      "reference": "1 Kings 20:34",
+      "note": "Tel Rehov's dense houses and workshops show an Israelite town that traded and crafted, not only a fort. The apiary is the famous part. Ordinary rooms are the better picture of daily life.",
+      "sources": "Tel Rehov; the commercial buildings of the Iron Age city.",
+      "free": false
+    },
+    {
+      "id": "ashkelon-dog",
+      "title": "A Phoenician-style cemetery",
+      "reference": "Judges 1:18",
+      "note": "Ashkelon, a Philistine and later coastal city, has a strange Persian-period cemetery of hundreds of dogs. No one is sure of the rite. It is a reminder that archaeology often finds a custom the texts never explain.",
+      "sources": "Leon Levy expedition to Ashkelon; the dog cemetery and the later Persian period.",
+      "free": false
+    },
+    {
+      "id": "philistine-gath",
+      "title": "Gath",
+      "reference": "1 Samuel 17:4",
+      "note": "Tell es-Safi is Philistine Gath, Goliath's city, confirmed by an inscription and by the site's location. A siege trench from the ninth century may be Hazael's attack. Goliath's height is a story; the city is a dig.",
+      "sources": "Tell es-Safi excavations, Bar-Ilan University.",
+      "free": false
+    },
+    {
+      "id": "ashdod",
+      "title": "Ashdod",
+      "reference": "1 Samuel 5:1",
+      "note": "Ashdod is one of the five Philistine cities, and its early Iron Age layers have the distinctive Philistine pottery. The ark story is not carved there. The pottery marks a people the Bible treats as neighbors and rivals.",
+      "sources": "Ashdod excavations; Philistine pottery and the later city.",
+      "free": false
+    },
+    {
+      "id": "ekron-olive",
+      "title": "Olive presses at Ekron",
+      "reference": "Micah 6:15",
+      "note": "Ekron in the seventh century BC was an enormous olive-oil producer, with more than a hundred presses. It was a Philistine city under Assyrian influence. The presses explain a region's wealth better than a single battle story.",
+      "sources": "Tel Miqne-Ekron; the seventh-century olive-oil factory.",
+      "free": false
+    },
+    {
+      "id": "timna",
+      "title": "Copper in the Arabah",
+      "reference": "Deuteronomy 8:9",
+      "note": "Timna's mines and a small Egyptian temple show copper working in the Arabah. Nearby Faynan was an even larger copper district. Linking any one furnace to Solomon is a hypothesis; the industry itself is not.",
+      "sources": "Timna Valley, Israel; Egyptian mining temples and the later debate about Edomite copper.",
+      "free": false
+    },
+    {
+      "id": "kadesh",
+      "title": "Kadesh Barnea",
+      "reference": "Numbers 13:26",
+      "note": "The fort at Tell el-Qudeirat is the best candidate for Kadesh Barnea, with a spring in the wilderness. The standing fort is from the monarchic period, later than the wilderness stories. The oasis is the geographical anchor; the earlier camps are harder to see.",
+      "sources": "Tell el-Qudeirat excavations in Sinai.",
+      "free": false
+    },
+    {
+      "id": "shephelah-hides",
+      "title": "Hiding systems",
+      "reference": "Judges 6:2",
+      "note": "Judean hills are full of hiding caves and tunnels, some from the revolts against Rome and some perhaps earlier. They show people who expected a search. Dating each tunnel is technical work, and a cave is not automatically Bar Kokhba's.",
+      "sources": "Many Shephelah sites; underground hides of the Bar Kokhba period and earlier refuge caves.",
+      "free": false
+    },
+    {
+      "id": "dead-sea-salt",
+      "title": "Salt of the Dead Sea",
+      "reference": "Genesis 19:26",
+      "note": "The Dead Sea has always produced salt and bitumen. Genesis uses the region as the setting of Sodom, whose exact city is still unidentified. The salt is obvious; the five cities are not a solved map.",
+      "sources": "Dead Sea works and the archaeological survey of the western shore.",
+      "free": false
+    },
+    {
+      "id": "qumran-cemeteries",
+      "title": "The Qumran cemetery",
+      "reference": "Matthew 23:29",
+      "note": "Hundreds of simple graves lie near Qumran, mostly oriented north-south, with few grave goods. That fits a strict community, and a few graves complicate any single rule. Cemeteries are evidence of burial custom, not of each person's beliefs.",
+      "sources": "Qumran cemetery excavations, de Vaux and later re-examinations.",
+      "free": false
+    },
+    {
+      "id": "enn-gedi-balsam",
+      "title": "Balsam and dates",
+      "reference": "Song of Solomon 1:14",
+      "note": "Ein Gedi grew dates and, according to ancient writers, the famous balsam perfume. Archaeology has found the irrigation and the later synagogue, not a labeled balsam vat from Solomon's time. The oasis economy is the sturdy fact.",
+      "sources": "Ein Gedi excavations and ancient descriptions of the balsam industry.",
+      "free": false
+    },
+    {
+      "id": "magdala-harbor",
+      "title": "A harbor on the lake",
+      "reference": "Matthew 4:18",
+      "note": "Magdala had a pier and mooring stones on the Sea of Galilee. Fishing towns needed a place to tie boats. The Galilee boat and this harbor belong to the same working lake.",
+      "sources": "Magdala excavations; the first-century port installations.",
+      "free": true
+    },
+    {
+      "id": "tabgha",
+      "title": "A mosaic of loaves",
+      "reference": "Mark 6:41",
+      "note": "A Byzantine church at Tabgha has a mosaic of a basket of loaves and two fish, marking a traditional place of the feeding miracle. The mosaic is centuries after Jesus. It shows memory and pilgrimage, not the original picnic ground measured by science.",
+      "sources": "Church of the Multiplication, Tabgha; the fifth-century mosaic.",
+      "free": false
+    },
+    {
+      "id": "mount-of-olives-tombs",
+      "title": "Tombs on the Mount of Olives",
+      "reference": "Luke 22:39",
+      "note": "The slope east of Jerusalem is a vast Jewish cemetery, used in the Second Temple period and long after. Jesus and the disciples crossed it on the way to Bethany and Gethsemane. The famous monuments are family tombs, not the garden of the prayer.",
+      "sources": "Mount of Olives necropolis, including the tomb of Benei Hezir.",
+      "free": false
+    },
+    {
+      "id": "gethsemane-olives",
+      "title": "Ancient olives",
+      "reference": "Matthew 26:36",
+      "note": "Gethsemane means 'oil press,' and the traditional garden still has very old olive trees. Studies of their age do not reach back to the first century with certainty; trees are cut and regrow. The place-name and the slope toward the Kidron are the historical part.",
+      "sources": "Gethsemane, the olive trees and the basilica; botanical studies of the trees' age.",
+      "free": false
+    },
+    {
+      "id": "bethany-tomb",
+      "title": "A tomb at Bethany",
+      "reference": "John 11:1",
+      "note": "Bethany is a village on the eastern slope, and a tomb there has been shown as Lazarus's since late antiquity. The identification is traditional. The village's location, a Sabbath day's walk from Jerusalem, fits the Gospels.",
+      "sources": "Bethany (al-Eizariya); the traditional tomb of Lazarus and the village's first-century setting.",
+      "free": false
+    },
+    {
+      "id": "emmelaus-debate",
+      "title": "The road to Emmaus",
+      "reference": "Luke 24:13",
+      "note": "Luke's Emmaus has several proposed sites, and manuscripts even disagree about the distance from Jerusalem. Archaeology can describe each candidate. It cannot yet point to one village and close the question.",
+      "sources": "Candidates include Nicopolis, Abu Ghosh, and others; the text's distance is itself variant.",
+      "free": false
+    },
+    {
+      "id": "dead-sea-scroll-jars-cave1",
+      "title": "Cave 1's jars",
+      "reference": "Isaiah 40:8",
+      "note": "The first Dead Sea cave held tall jars, linen wrappings, and the Great Isaiah Scroll. The Bedouin find and the later excavation do not agree on every detail of who removed what. The manuscripts' existence and their ancient date are not the disputed part.",
+      "sources": "American Schools of Oriental Research and the Israel Museum; Cave 1 jars.",
+      "free": false
+    },
+    {
+      "id": "what-a-layer-proves",
+      "title": "What a layer can prove",
+      "reference": "John 20:1",
+      "note": "A burn layer, a coin, and a wall can show that a city suffered at a certain time. They rarely show why a person said a sentence, or that a miracle occurred. Scroll Seekers keeps that limit on purpose: finds illuminate the world of Scripture, and they do not replace it.",
+      "sources": "Any standard archaeological method text; the difference between a destruction layer and a narrative.",
+      "free": false
+    }
+  ]
+}
