@@ -1,7 +1,7 @@
 import type { AwardEvent } from "../game/awards.ts";
 import type { ScrollEntry } from "../game/scrolls.ts";
 import { useI18n } from "../i18n/context.tsx";
-import { rarityLine } from "../i18n/messages.ts";
+import { fill, rarityLine } from "../i18n/messages.ts";
 import { treasureCopy } from "../i18n/names.ts";
 import type { TreasureDef } from "../game/treasures.ts";
 import { ScrollGlyph, TreasureIcon } from "./TreasureIcon.tsx";
@@ -17,6 +17,7 @@ type Props = {
 };
 
 export function FindOverlay({ notice, onClose }: Props) {
+  const { t } = useI18n();
   const rarity = notice.type === "treasure" ? notice.treasure.rarity : null;
   return (
     <div className="find-shade" role="presentation">
@@ -30,7 +31,7 @@ export function FindOverlay({ notice, onClose }: Props) {
         {notice.type === "treasure" && <TreasureBody treasure={notice.treasure} />}
         {notice.type === "scroll" && <ScrollBody scroll={notice.scroll} where={notice.where} />}
         <button type="button" className="btn btn-primary" onClick={onClose}>
-          Carry it onward
+          {t("find.carry")}
         </button>
       </div>
     </div>
@@ -38,26 +39,27 @@ export function FindOverlay({ notice, onClose }: Props) {
 }
 
 function AwardBody({ event }: { event: AwardEvent }) {
+  const { t } = useI18n();
   const title =
     event.kind === "relic"
-      ? "A relic for the hall"
+      ? t("find.relicTitle")
       : event.kind === "restored"
-        ? "The lamp burns again"
+        ? t("find.restoredTitle")
         : event.kind === "dimmed"
-          ? "The lamp burned low"
+          ? t("find.dimmedTitle")
           : event.kind === "trophy"
-            ? "A seal for the road"
-            : "A mark on the journey";
+            ? t("find.trophyTitle")
+            : t("find.badgeTitle");
   return (
     <>
-      <p className="kicker">Relic hall</p>
+      <p className="kicker">{t("find.relicKicker")}</p>
       <h2 id="find-title">{title}</h2>
       <p className="find-name">{event.name}</p>
-      {event.kind === "relic" && <p>You remembered this line cleanly, more than once, without a hint. It has a place now.</p>}
-      {event.kind === "restored" && <p>A clean review lit it again. Nothing was thrown away.</p>}
-      {event.kind === "dimmed" && <p>A cracked door was missed more than once. Review the line and the light returns.</p>}
-      {event.kind === "trophy" && <p>Every line on that road has been opened at least once.</p>}
-      {event.kind === "badge" && <p>A quiet mark for the distance you have walked.</p>}
+      {event.kind === "relic" && <p>{t("find.relicBody")}</p>}
+      {event.kind === "restored" && <p>{t("find.restoredBody")}</p>}
+      {event.kind === "dimmed" && <p>{t("find.dimmedBody")}</p>}
+      {event.kind === "trophy" && <p>{t("find.trophyBody")}</p>}
+      {event.kind === "badge" && <p>{t("find.badgeBody")}</p>}
     </>
   );
 }
@@ -80,15 +82,16 @@ function TreasureBody({ treasure }: { treasure: TreasureDef }) {
 }
 
 function ScrollBody({ scroll, where }: { scroll: ScrollEntry; where: string }) {
+  const { t } = useI18n();
   return (
     <>
-      <p className="kicker">Archaeology scroll</p>
+      <p className="kicker">{t("find.scrollKicker")}</p>
       <ScrollGlyph open />
       <h2 id="find-title">{scroll.title}</h2>
       <p className="quiet">{where}</p>
       <p>{scroll.note}</p>
       <p className="quiet">{scroll.reference}</p>
-      <p className="source-line">Sources: {scroll.sources}</p>
+      <p className="source-line">{fill(t("find.sources"), { sources: scroll.sources })}</p>
     </>
   );
 }

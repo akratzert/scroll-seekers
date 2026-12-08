@@ -1,3 +1,5 @@
+import { useI18n } from "../i18n/context.tsx";
+
 export function ClayLamp({ className = "" }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 64 48" aria-hidden="true">
@@ -11,8 +13,9 @@ export function ClayLamp({ className = "" }: { className?: string }) {
 }
 
 export function StoneDoor({ open, cracked }: { open: boolean; cracked: boolean }) {
+  const { t } = useI18n();
   return (
-    <svg className="door-svg" viewBox="0 0 220 280" role="img" aria-label={open ? "An open stone door" : "A sealed stone door"}>
+    <svg className="door-svg" viewBox="0 0 220 280" role="img" aria-label={open ? t("map.doorOpen") : t("map.doorSealed")}>
       <rect x="18" y="36" width="184" height="220" rx="92" fill="#e7d3b4" stroke="#6e543c" strokeWidth="3" />
       <rect x="34" y="78" width="152" height="164" rx="8" fill="#f6ecda" stroke="#8a6a4b" strokeWidth="2" />
       <g className={open ? "door-leaf is-open" : "door-leaf"}>

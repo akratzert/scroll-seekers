@@ -1,4 +1,5 @@
 import { getActiveLocale } from "../i18n/active.ts";
+import { translate, type MessageKey } from "../i18n/messages.ts";
 import { capTier, scoreVerse } from "../scoring/score.ts";
 import type { IdeaResult, ScoreResult, Tier, Verse } from "../scoring/types.ts";
 
@@ -19,34 +20,12 @@ export type FeedbackView = {
 };
 
 export function tierCopy(tier: Tier, contradicted: boolean): { headline: string; detail: string } {
-  if (tier === "perfect") {
-    return {
-      headline: "Word for word",
-      detail: "The carving and your answer agree. A pure seal is pressed into the wax.",
-    };
-  }
-  if (tier === "meaning") {
-    return {
-      headline: "The meaning holds",
-      detail: "The door recognizes the sense of the verse. The King James wording is here to keep.",
-    };
-  }
-  if (tier === "almost") {
-    return {
-      headline: "Almost",
-      detail: "The shape is right, and a key idea is still dark.",
-    };
-  }
-  if (contradicted) {
-    return {
-      headline: "That reverses the verse",
-      detail: "A key idea was turned around, so the door stays shut.",
-    };
-  }
-  return {
-    headline: "Not yet",
-    detail: "The door stays shut. Read the carving, then try again.",
-  };
+  const t = (key: MessageKey) => translate(getActiveLocale(), key);
+  if (tier === "perfect") return { headline: t("score.word"), detail: t("score.perfectDetail") };
+  if (tier === "meaning") return { headline: t("door.meaning"), detail: t("score.meaningDetail") };
+  if (tier === "almost") return { headline: t("door.almost"), detail: t("score.almostDetail") };
+  if (contradicted) return { headline: t("door.reversed"), detail: t("score.reversedDetail") };
+  return { headline: t("door.notYet"), detail: t("score.missDetail") };
 }
 
 export function fromScore(verse: Verse, result: ScoreResult, peeked: boolean): FeedbackView {
@@ -61,7 +40,7 @@ export function fromScore(verse: Verse, result: ScoreResult, peeked: boolean): F
     opensDoor: tier === "perfect" || tier === "meaning",
     headline: copy.headline,
     detail: peeked && tier === "meaning" && result.tier === "perfect"
-      ? "The letters were already uncovered, so this opens as meaning rather than a pure seal."
+      ? translate(getActiveLocale(), "score.peeked")
       : copy.detail,
     ideas: result.ideas,
     meaningScore: result.meaningScore,

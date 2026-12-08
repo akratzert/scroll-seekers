@@ -1,8 +1,21 @@
 import { extraCatalogs } from "./catalogs.ts";
+import chromeDe from "./chrome/de.json";
+import chromeEn from "./chrome/en.json";
+import chromeEs from "./chrome/es.json";
+import chromeFa from "./chrome/fa.json";
+import chromeFr from "./chrome/fr.json";
+import chromeHe from "./chrome/he.json";
+import chromeJa from "./chrome/ja.json";
+import chromeKo from "./chrome/ko.json";
+import chromePt from "./chrome/pt.json";
+import chromeRu from "./chrome/ru.json";
+import chromeTl from "./chrome/tl.json";
+import chromeZhHans from "./chrome/zh-Hans.json";
+import chromeZh from "./chrome/zh.json";
 import type { Locale } from "./detect.ts";
 import type { TreasureRarity } from "../game/treasures.ts";
 
-const en = {
+const enBase = {
   "title.kicker": "A family expedition",
   "title.store": "Scripture Memory",
   "title.tagline": "The Word of God shall be your light to guide you to priceless treasures of wisdom and knowledge of the truth.",
@@ -128,7 +141,9 @@ const en = {
   "relic.seal": "Seal of",
 } as const;
 
-const es: Record<keyof typeof en, string> = {
+const en = { ...enBase, ...chromeEn } as const;
+
+const esBase = {
   "title.kicker": "Una expedición en familia",
   "title.store": "Memoria de la Escritura",
   "title.tagline": "La Palabra de Dios será tu luz para guiarte a tesoros inestimables de sabiduría y conocimiento de la verdad.",
@@ -254,9 +269,25 @@ const es: Record<keyof typeof en, string> = {
   "relic.seal": "Sello de",
 };
 
+const es: Record<keyof typeof en, string> = { ...esBase, ...chromeEs };
+
 export type MessageKey = keyof typeof en;
 
-const catalogs: Record<Locale, Partial<Record<MessageKey, string>>> = { en, es, ...extraCatalogs };
+const catalogs: Record<Locale, Partial<Record<MessageKey, string>>> = {
+  en,
+  es,
+  pt: { ...extraCatalogs.pt, ...chromePt },
+  tl: { ...extraCatalogs.tl, ...chromeTl },
+  zh: { ...extraCatalogs.zh, ...chromeZh },
+  "zh-Hans": { ...extraCatalogs["zh-Hans"], ...chromeZhHans },
+  de: { ...extraCatalogs.de, ...chromeDe },
+  ru: { ...extraCatalogs.ru, ...chromeRu },
+  fr: { ...extraCatalogs.fr, ...chromeFr },
+  he: { ...extraCatalogs.he, ...chromeHe },
+  fa: { ...extraCatalogs.fa, ...chromeFa },
+  ko: { ...extraCatalogs.ko, ...chromeKo },
+  ja: { ...extraCatalogs.ja, ...chromeJa },
+};
 
 export function translate(locale: Locale, key: MessageKey): string {
   return catalogs[locale][key] ?? en[key];

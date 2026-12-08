@@ -104,14 +104,14 @@ export function MapScreen({ run, onOpenLink, onWalk, onProgress, onTitle, onAban
                 >
                   <span className="map-room-kind">
                     {room.kind === "entrance"
-                      ? "Entrance"
+                      ? t("map.entrance")
                       : room.kind === "sanctum"
-                        ? "Sanctum"
+                        ? t("map.sanctumRoom")
                         : room.kind === "alcove"
-                          ? "Alcove"
+                          ? t("map.alcove")
                           : door?.solved
-                            ? "Open"
-                            : "Sealed"}
+                            ? t("map.open")
+                            : t("map.sealedShort")}
                   </span>
                   <span className="map-room-name">{room.name}</span>
                   {room.id === run.position && <ClayLamp className="map-lamp" />}
@@ -148,9 +148,9 @@ export function MapScreen({ run, onOpenLink, onWalk, onProgress, onTitle, onAban
             {outgoing.length === 0 && <p>{t("map.noDoor")}</p>}
           </div>
           <div className="legend">
-            <span>Gold edge: you are here</span>
-            <span>Green line: a door you have opened</span>
-            <span>Alcove: optional</span>
+            <span>{t("map.gold")}</span>
+            <span>{t("map.green")}</span>
+            <span>{t("map.alcoveNote")}</span>
           </div>
           <div className="puzzle-actions">
             <button type="button" className="btn btn-ghost" onClick={onProgress}>

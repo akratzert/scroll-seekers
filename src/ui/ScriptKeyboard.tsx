@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useI18n } from "../i18n/context.tsx";
 import type { HardScript } from "../scoring/scripts.ts";
 
 const GREEK = ["α","β","γ","δ","ε","ζ","η","θ","ι","κ","λ","μ","ν","ξ","ο","π","ρ","σ","ς","τ","υ","φ","χ","ψ","ω"];
@@ -22,6 +23,7 @@ type Props = {
 
 /** On-screen letters for a phone that has no Greek or Hebrew keyboard. */
 export function ScriptKeyboard({ script, onInsert, onBackspace }: Props) {
+  const { t } = useI18n();
   const [polytonic, setPolytonic] = useState(script === "greek");
   const [vowels, setVowels] = useState(false);
   const [upper, setUpper] = useState(false);
@@ -33,21 +35,21 @@ export function ScriptKeyboard({ script, onInsert, onBackspace }: Props) {
       <div className="script-keys-row">
         {script === "greek" && (
           <button type="button" className={polytonic ? "key is-on" : "key"} onClick={() => setPolytonic((on) => !on)}>
-            {polytonic ? "Polytonic" : "Plain"}
+            {polytonic ? t("keys.polytonic") : t("keys.plain")}
           </button>
         )}
         {script === "hebrew" && (
           <button type="button" className={vowels ? "key is-on" : "key"} onClick={() => setVowels((on) => !on)}>
-            {vowels ? "Vowels on" : "Vowels"}
+            {vowels ? t("keys.vowelsOn") : t("keys.vowels")}
           </button>
         )}
         {script === "greek" && (
           <button type="button" className={upper ? "key is-on" : "key"} onClick={() => setUpper((on) => !on)}>
-            Capitals
+            {t("keys.capitals")}
           </button>
         )}
-        <button type="button" className="key" onClick={() => onInsert(" ")}>space</button>
-        <button type="button" className="key" onClick={onBackspace}>delete</button>
+        <button type="button" className="key" onClick={() => onInsert(" ")}>{t("keys.space")}</button>
+        <button type="button" className="key" onClick={onBackspace}>{t("keys.delete")}</button>
       </div>
       <div className="script-keys-grid">
         {letters.map((letter) => (
@@ -59,7 +61,7 @@ export function ScriptKeyboard({ script, onInsert, onBackspace }: Props) {
       {script === "greek" && polytonic && (
         <div className="script-keys-row">
           {MARKS.map((mark) => (
-            <button key={mark.char} type="button" className="key" onClick={() => onInsert(mark.char)} aria-label="Add a Greek mark">
+            <button key={mark.char} type="button" className="key" onClick={() => onInsert(mark.char)} aria-label={t("keys.greekMark")}>
               {mark.label}
             </button>
           ))}
@@ -68,7 +70,7 @@ export function ScriptKeyboard({ script, onInsert, onBackspace }: Props) {
       {script === "hebrew" && vowels && (
         <div className="script-keys-row">
           {NIQQUD.filter((mark, index, all) => all.indexOf(mark) === index).map((mark) => (
-            <button key={mark} type="button" className="key" onClick={() => onInsert(mark)} aria-label="Add a vowel">
+            <button key={mark} type="button" className="key" onClick={() => onInsert(mark)} aria-label={t("keys.vowel")}>
               {"א" + mark}
             </button>
           ))}

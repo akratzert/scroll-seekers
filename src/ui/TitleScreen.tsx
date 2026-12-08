@@ -1,5 +1,6 @@
 import { useRef, useState } from "react";
 import { useI18n } from "../i18n/context.tsx";
+import { fill } from "../i18n/messages.ts";
 import type { Progress } from "../game/mastery.ts";
 import type { Run } from "../game/types.ts";
 
@@ -39,11 +40,8 @@ export function TitleScreen({ progress, run, packNote, verseCount, selectedCount
       <p className="tagline">{t("title.tagline")}</p>
       <div className="title-grid">
         <section className="panel">
-          <h2>Begin</h2>
-          <p>
-            The rooms are different each time you enter. A seed lets you walk the same ruins again, as long as your
-            verse shelf is the same.
-          </p>
+          <h2>{t("title.begin")}</h2>
+          <p>{t("title.rooms")}</p>
           <div className="puzzle-actions">
             <button type="button" className="btn btn-primary" onClick={onModes}>
               {t("title.choose")}
@@ -64,7 +62,7 @@ export function TitleScreen({ progress, run, packNote, verseCount, selectedCount
               onStart(seed);
             }}
           >
-            <label htmlFor="seed">Replay a seed</label>
+            <label htmlFor="seed">{t("title.seed")}</label>
             <div className="seed-row">
               <input
                 id="seed"
@@ -76,33 +74,30 @@ export function TitleScreen({ progress, run, packNote, verseCount, selectedCount
                 spellCheck={false}
               />
               <button type="submit" className="btn btn-ghost" disabled={selectedCount === 0}>
-                Enter
+                {t("title.enter")}
               </button>
             </div>
           </form>
         </section>
         <section className="panel">
-          <h2>How a door decides</h2>
-          <p>
-            Typed doors open when the meaning is intact. You may use today’s words. <em>You are</em> is the same as{" "}
-            <em>thou art</em>. Leaving out a key idea keeps the door almost shut. Saying the opposite keeps it shut.
-          </p>
-          <p>After every try, the King James line is shown. The exact line earns a pure seal. It is a gift, not a rule.</p>
+          <h2>{t("title.how")}</h2>
+          <p>{t("title.howBody")}</p>
+          <p>{t("title.after")}</p>
           <button type="button" className="btn btn-ghost" onClick={() => dialog.current?.showModal()}>
-            Read the full rule
+            {t("title.rule")}
           </button>
           <p className="quiet">
-            {selectedCount} of {verseCount} verses selected. {practiced} practiced.
-            {progress.doorsOpened > 0 ? ` ${progress.doorsOpened} doors opened.` : ""}
+            {fill(t("title.count"), { selected: String(selectedCount), total: String(verseCount), practiced: String(practiced) })}
+            {progress.doorsOpened > 0 ? ` ${fill(t("title.doors"), { n: String(progress.doorsOpened) })}` : ""}
           </p>
           <button type="button" className="btn btn-ghost" onClick={onProgress}>
-            Verse shelf
+            {t("title.shelf")}
           </button>
           <button type="button" className="btn btn-ghost" onClick={onProfile}>
-            Profile
+            {t("title.profile")}
           </button>
           <button type="button" className="btn btn-ghost" onClick={onRelics}>
-            Relic hall
+            {t("title.relics")}
           </button>
           {packNote && <p className="pack-note">{packNote}</p>}
         </section>
@@ -110,23 +105,12 @@ export function TitleScreen({ progress, run, packNote, verseCount, selectedCount
       <footer className="site-footer">{t("title.footer")}</footer>
       </div>
       <dialog ref={dialog} className="rules-dialog">
-        <h2>How the seals listen</h2>
-        <p>
-          Free answers — the first-letter doors, the sanctum, and practice — are judged by key ideas, not by a
-          word-for-word match. Case, punctuation, and extra spaces do not matter. Contractions are expanded, so don’t
-          is do not. Archaic words are read in modern ones: thou, thee, and ye are you; thy and thine are your; unto is
-          to; loveth is loves.
-        </p>
-        <p>
-          Each verse carries a handful of key ideas, with other ways of saying them. Small typos still count. If every
-          idea is present, the door opens. If one is missing, the seal names it and you may try again. If an idea is
-          reversed — shall perish, where the verse says shall not perish — the door stays shut.
-        </p>
-        <p>
-          Word-order doors and fill-the-gap doors are puzzles of the carving itself. A gap accepts the King James word,
-          its old or modern twin, or a close typo. Reference doors ask you to match a saying to its name.
-        </p>
-        <p>The King James text is never invented. It is read from the verse pack, and it is shown after you try.</p>
+        <h2>{t("title.rulesTitle")}</h2>
+        <p>{t("rules.ideas")}</p>
+        <p>{t("rules.missing")}</p>
+        <p>{t("rules.puzzles")}</p>
+        <p>{t("rules.stored")}</p>
+        <p>{t("rules.hard")}</p>
         <form method="dialog">
           <button
             type="button"
@@ -138,7 +122,7 @@ export function TitleScreen({ progress, run, packNote, verseCount, selectedCount
               else node.removeAttribute("open");
             }}
           >
-            Back to the gate
+            {t("title.rulesBack")}
           </button>
         </form>
       </dialog>

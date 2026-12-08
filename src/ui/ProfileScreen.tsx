@@ -23,7 +23,7 @@ export function ProfileScreen({ progress, awards, treasures, scrolls, onBack, on
   const foundScrolls = new Set(scrolls.found);
   const treasureCount = Object.values(treasures.counts).reduce((sum, count) => sum + count, 0);
   const kinds = Object.keys(treasures.counts).length;
-  const { locale } = useI18n();
+  const { locale, t } = useI18n();
   useEscape(() => {
     if (reading) setReading(null);
     else onBack();
@@ -31,19 +31,19 @@ export function ProfileScreen({ progress, awards, treasures, scrolls, onBack, on
   return (
     <div className="road-screen" data-screen="profile">
       <div className="screen-top">
-        <button type="button" className="btn btn-ghost" onClick={onBack}>Back</button>
-        <button type="button" className="btn btn-ghost" onClick={onRelics}>Relic hall</button>
+        <button type="button" className="btn btn-ghost" onClick={onBack}>{t("common.back")}</button>
+        <button type="button" className="btn btn-ghost" onClick={onRelics}>{t("profile.relics")}</button>
       </div>
-      <p className="kicker">Profile</p>
-      <h1>What you carry</h1>
+      <p className="kicker">{t("profile.kicker")}</p>
+      <h1>{t("profile.title")}</h1>
       <ul className="stat-row">
-        <li><strong>{earnedCount(awards)}</strong><span>Lines memorized</span></li>
-        <li><strong>{earnedCount(awards)}</strong><span>Relics</span></li>
-        <li><strong>{progress.runsCompleted}</strong><span>Runs finished</span></li>
-        <li><strong>{awards.streak}</strong><span>Day streak</span></li>
+        <li><strong>{earnedCount(awards)}</strong><span>{t("profile.lines")}</span></li>
+        <li><strong>{earnedCount(awards)}</strong><span>{t("profile.relicCount")}</span></li>
+        <li><strong>{progress.runsCompleted}</strong><span>{t("profile.runs")}</span></li>
+        <li><strong>{awards.streak}</strong><span>{t("profile.streak")}</span></li>
       </ul>
       <section>
-        <h2>Treasures</h2>
+        <h2>{t("profile.treasures")}</h2>
         <p className="quiet">{kinds} kinds, {treasureCount} finds. The pearl, the blossom, the Jordan stone, and the jar of manna can be found only once.</p>
         <ul className="collection-grid">
           {treasureCatalog.map((treasure) => {
@@ -55,7 +55,7 @@ export function ProfileScreen({ progress, awards, treasures, scrolls, onBack, on
               <li
                 key={treasure.id}
                 className={found ? `collection-card rarity-frame rarity-${treasure.rarity}` : "collection-card is-silhouette"}
-                aria-label={found ? `${copy.name}, ${rarityLabel}` : "Undiscovered treasure"}
+                aria-label={found ? `${copy.name}, ${rarityLabel}` : t("profile.undiscovered")}
               >
                 <TreasureIcon id={treasure.id} muted={!found} />
                 {found ? (
@@ -65,7 +65,7 @@ export function ProfileScreen({ progress, awards, treasures, scrolls, onBack, on
                     <span className="shelf-excerpt">{treasure.reference}</span>
                   </>
                 ) : (
-                  <span className="quiet">Still buried</span>
+                  <span className="quiet">{t("profile.buried")}</span>
                 )}
               </li>
             );
@@ -73,7 +73,7 @@ export function ProfileScreen({ progress, awards, treasures, scrolls, onBack, on
         </ul>
       </section>
       <section data-screen="scroll-library">
-        <h2>Scroll library</h2>
+        <h2>{t("profile.library")}</h2>
         <p className="quiet">{foundScrolls.size} of {scrollCatalog.length} field notes. A new one turns up about every few expeditions, and never twice.</p>
         {scrollPacks.map((pack) => (
           <div key={pack.id}>
@@ -90,7 +90,7 @@ export function ProfileScreen({ progress, awards, treasures, scrolls, onBack, on
                       onClick={() => found && setReading(scroll)}
                     >
                       <ScrollGlyph open={found} />
-                      {found ? <strong>{scroll.title}</strong> : <span className="quiet">Unread</span>}
+                      {found ? <strong>{scroll.title}</strong> : <span className="quiet">{t("profile.unread")}</span>}
                     </button>
                   </li>
                 );
@@ -105,7 +105,7 @@ export function ProfileScreen({ progress, awards, treasures, scrolls, onBack, on
           <h2>{reading.title}</h2>
           <p>{reading.note}</p>
           <p className="source-line">Sources: {reading.sources}</p>
-          <button type="button" className="btn btn-ghost" onClick={() => setReading(null)}>Close the scroll</button>
+          <button type="button" className="btn btn-ghost" onClick={() => setReading(null)}>{t("profile.closeScroll")}</button>
         </article>
       )}
     </div>

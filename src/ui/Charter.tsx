@@ -1,15 +1,25 @@
 import { useState } from "react";
 import { charterAtlas, charterSection } from "../data/charter.ts";
-import { charterGate, LOCKED_NOTE } from "../game/access.ts";
+import { charterGate } from "../game/access.ts";
 import type { Progress } from "../game/mastery.ts";
-import { masteryLabel } from "../game/mastery.ts";
-import { UNAVAILABLE_NOTE, type Selection } from "../game/selection.ts";
+import { masteryLabel, type VerseRecord } from "../game/mastery.ts";
+import type { Selection } from "../game/selection.ts";
+import type { MessageKey } from "../i18n/messages.ts";
 import type { Verse } from "../scoring/types.ts";
 import type { ExpeditionScope } from "../game/types.ts";
 import { useI18n } from "../i18n/context.tsx";
 import { placeName } from "../i18n/names.ts";
 import { verseInEnglish } from "../i18n/present.ts";
 import { useEscape } from "./useEscape.ts";
+
+function masteryKey(record: VerseRecord | undefined): MessageKey {
+  const label = masteryLabel(record);
+  if (label === "Learning") return "mastery.learning";
+  if (label === "Familiar") return "mastery.familiar";
+  if (label === "Steady") return "mastery.steady";
+  if (label === "Kept") return "mastery.kept";
+  return "door.notYet";
+}
 
 type Props = {
   items: Verse[];
@@ -62,9 +72,9 @@ export function CharterScreen({ items, progress, selection, fullVersion, onBack,
                     <strong>{section.name}</strong>
                     <span className="quiet">
                       {sectionGate.gate === "locked"
-                        ? LOCKED_NOTE
+                        ? t("options.unlock")
                         : sectionGate.gate === "unavailable"
-                          ? UNAVAILABLE_NOTE
+                          ? t("lock.none")
                           : `${opened} of ${sectionMembers.length} opened`}
                     </span>
                   </button>
@@ -84,7 +94,7 @@ export function CharterScreen({ items, progress, selection, fullVersion, onBack,
                 <span className="atlas-index">{index + 1}</span>
                 <span>
                   <strong>{item.reference}</strong>
-                  <span className="quiet">{masteryLabel(progress.verses[item.id])}</span>
+                  <span className="quiet">{t(masteryKey(progress.verses[item.id]))}</span>
                   <span className="shelf-excerpt">{item.prompt}</span>
                 </span>
               </li>
@@ -105,17 +115,17 @@ export function CharterScreen({ items, progress, selection, fullVersion, onBack,
                 }, seed);
               }}
             >
-              <label htmlFor="charter-seed">Seed, or leave it blank</label>
+              <label htmlFor="charter-seed">{t("seed.blank")}</label>
               <div className="seed-row">
-                <input id="charter-seed" value={seed} onChange={(event) => setSeed(event.target.value)} placeholder="optional seed" />
-                <button type="submit" className="btn btn-primary">Begin this path</button>
+                <input id="charter-seed" value={seed} onChange={(event) => setSeed(event.target.value)} placeholder={t("seed.optional")} />
+                <button type="submit" className="btn btn-primary">{t("common.beginPath")}</button>
               </div>
             </form>
           ) : (
-            <p className="pack-note">{gate.gate === "locked" ? LOCKED_NOTE : UNAVAILABLE_NOTE}</p>
+            <p className="pack-note">{gate.gate === "locked" ? t("options.unlock") : t("lock.none")}</p>
           )}
           {gate.gate === "locked" && (
-            <button type="button" className="btn btn-primary" onClick={onUpgrade}>Unlock the full expedition</button>
+            <button type="button" className="btn btn-primary" onClick={onUpgrade}>{t("options.unlock")}</button>
           )}
         </section>
       )}

@@ -25,7 +25,7 @@ export function DoorScreen({ run, link, catalog, onBack, onAttempt, onOpen, onAd
   const destination = run.rooms.find((room) => room.id === link.to);
   const showReference = link.puzzle.kind !== "reference-match";
   const heading = link.role === "boss" ? t("door.sanctum") : showReference ? link.verse.reference : t("door.nameCarvings");
-  const hardHelp = "Write the line word for word. Marks and final letters are folded. The translation is a hint.";
+  const hardHelp = t("puzzle.hardHelp");
 
   return (
     <div className="door-screen">
@@ -46,7 +46,7 @@ export function DoorScreen({ run, link, catalog, onBack, onAttempt, onOpen, onAd
           <p className="clue">{link.clue}</p>
           {link.attempts > 0 && (
             <p className="attempt-count">
-              {link.attempts} {link.attempts === 1 ? "attempt" : "attempts"} on this door
+              {fill(t(link.attempts === 1 ? "puzzle.attemptOne" : "puzzle.attemptMany"), { n: String(link.attempts) })}
             </p>
           )}
         </aside>
@@ -75,8 +75,8 @@ export function DoorScreen({ run, link, catalog, onBack, onAttempt, onOpen, onAd
               verse={link.verse}
               initialPeeked={link.peeked}
               offerScaffold
-              help={link.verse.script ? hardHelp : "The first letters are still on the stone. Write the verse in the old words or in your own. The door is listening for the meaning."}
-              submitLabel="Try the seal"
+              help={link.verse.script ? hardHelp : t("puzzle.firstHelp")}
+              submitLabel={t("puzzle.trySeal")}
               onGraded={(view) => grade(view, link.verse.id)}
             />
           )}
@@ -93,8 +93,8 @@ export function DoorScreen({ run, link, catalog, onBack, onAttempt, onOpen, onAd
               verse={link.verse}
               initialPeeked={link.peeked}
               offerScaffold={false}
-              help={link.verse.script ? hardHelp : "The question is cut above the door. Speak the answer in the old words or in your own. Meaning opens it."}
-              submitLabel="Try the seal"
+              help={link.verse.script ? hardHelp : t("puzzle.answerHelp")}
+              submitLabel={t("puzzle.trySeal")}
               onGraded={(view) => grade(view, link.verse.id)}
             />
           )}

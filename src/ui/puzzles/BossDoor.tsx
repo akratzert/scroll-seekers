@@ -1,4 +1,6 @@
 import { useState } from "react";
+import { useI18n } from "../../i18n/context.tsx";
+import { fill } from "../../i18n/messages.ts";
 import type { Tier, Verse } from "../../scoring/types.ts";
 import { Recall } from "./Recall.tsx";
 import type { FeedbackView } from "../feedback.ts";
@@ -14,6 +16,7 @@ export function BossDoor({ verses, initialPeeked, onSeal, onOpen }: Props) {
   const [step, setStep] = useState(0);
   const [tiers, setTiers] = useState<Tier[]>([]);
   const [pending, setPending] = useState<Tier | null>(null);
+  const { t } = useI18n();
   const verse = verses[step] ?? verses[0]!;
   const last = step + 1 >= verses.length;
 
@@ -33,7 +36,7 @@ export function BossDoor({ verses, initialPeeked, onSeal, onOpen }: Props) {
   return (
     <div className="boss-seals">
       <p className="kicker">
-        Seal {Math.min(step + 1, verses.length)} of {verses.length}
+        {fill(t("puzzle.sealCount"), { n: String(Math.min(step + 1, verses.length)), total: String(verses.length) })}
       </p>
       <Recall
         key={verse.id}
@@ -42,10 +45,12 @@ export function BossDoor({ verses, initialPeeked, onSeal, onOpen }: Props) {
         offerScaffold={false}
         help={
           verse.prompt
-            ? "The question is on the stone. Speak the answer. Meaning opens the seal, and the stored words earn a pure seal."
-            : "No letters are left on the stone unless you ask for them. Meaning opens the seal. The exact King James line earns a pure seal."
+            ? t("puzzle.answerHelp")
+            : verse.script
+              ? t("puzzle.hardHelp")
+              : t("puzzle.firstHelp")
         }
-        submitLabel="Speak the seal"
+        submitLabel={t("puzzle.trySeal")}
         onGraded={(view) => {
           onSeal(verse.id, view);
           setPending(view.opensDoor ? view.tier : null);
@@ -53,7 +58,7 @@ export function BossDoor({ verses, initialPeeked, onSeal, onOpen }: Props) {
       />
       {pending && (
         <button type="button" className={last ? "btn btn-gold" : "btn btn-primary"} onClick={advance}>
-          {last ? "Open the sanctum" : "Next seal"}
+          {last ? t("puzzle.openSanctum") : t("puzzle.nextSeal")}
         </button>
       )}
     </div>

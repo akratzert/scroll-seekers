@@ -1,4 +1,5 @@
 import { useRef, useState } from "react";
+import { useI18n } from "../../i18n/context.tsx";
 import { normalize } from "../../scoring/normalize.ts";
 import type { WordChip } from "../../game/types.ts";
 import { tierCopy, type FeedbackView } from "../feedback.ts";
@@ -17,6 +18,7 @@ export function WordLock({ bank, solution, reference, kjv, initialPeeked, onGrad
   const [pool, setPool] = useState(bank);
   const [placed, setPlaced] = useState<WordChip[]>([]);
   const [peeked, setPeeked] = useState(initialPeeked);
+  const { t } = useI18n();
   const [view, setView] = useState<FeedbackView | null>(null);
   const suppressClick = useRef(false);
 
@@ -86,24 +88,24 @@ export function WordLock({ bank, solution, reference, kjv, initialPeeked, onGrad
 
   return (
     <div className="puzzle">
-      <p className="puzzle-help">Tap a word to set it on the lintel, or drag it. Tap a placed word to lift it back.</p>
+      <p className="puzzle-help">{t("puzzle.lockHelp")}</p>
       <div
         className="lintel"
         data-zone="lintel"
-        aria-label="Words in your order"
+        aria-label={t("puzzle.wordsOrder")}
         onDragOver={(event) => event.preventDefault()}
         onDrop={(event) => {
           event.preventDefault();
           move(event.dataTransfer.getData("text/plain"), true);
         }}
       >
-        {placed.length === 0 && <span className="lintel-empty">The lintel is clear.</span>}
+        {placed.length === 0 && <span className="lintel-empty">{t("puzzle.lintelEmpty")}</span>}
         {placed.map((word) => chip(word, false))}
       </div>
       <div
         className="chip-tray"
         data-zone="tray"
-        aria-label="Remaining words"
+        aria-label={t("puzzle.wordsLeft")}
         onDragOver={(event) => event.preventDefault()}
         onDrop={(event) => {
           event.preventDefault();
@@ -114,7 +116,7 @@ export function WordLock({ bank, solution, reference, kjv, initialPeeked, onGrad
       </div>
       <div className="puzzle-actions">
         <button type="button" className="btn btn-primary" onClick={submit} disabled={placed.length === 0}>
-          Try this order
+          {t("puzzle.tryOrder")}
         </button>
         <button
           type="button"
@@ -124,11 +126,11 @@ export function WordLock({ bank, solution, reference, kjv, initialPeeked, onGrad
             setPool(bank);
           }}
         >
-          Start over
+          {t("puzzle.startOver")}
         </button>
         {!peeked && (
           <button type="button" className="btn btn-ghost" onClick={() => setPeeked(true)}>
-            Show the carving
+            {t("puzzle.showCarving")}
           </button>
         )}
       </div>

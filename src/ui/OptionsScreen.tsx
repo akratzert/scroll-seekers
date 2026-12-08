@@ -3,6 +3,7 @@ import { atlas, atlasStops } from "../data/atlas.ts";
 import { useI18n } from "../i18n/context.tsx";
 import { LOCALE_CHOICES, type Locale } from "../i18n/detect.ts";
 import type { HardMode } from "../game/settings.ts";
+import { fill } from "../i18n/messages.ts";
 import { placeName } from "../i18n/names.ts";
 import { charterAtlas } from "../data/charter.ts";
 import { isEntitled } from "../game/access.ts";
@@ -52,14 +53,12 @@ export function OptionsScreen({ verses, charter, selection, fullVersion, showDeu
     <div className="road-screen" data-screen="options">
       <div className="screen-top">
         <button type="button" className="btn btn-ghost" onClick={onBack}>{t("options.back")}</button>
-        <p className="seed-chip">{selectedCount} of {verses.length} selected</p>
+        <p className="seed-chip">{fill(t("options.selected"), { n: String(selectedCount), total: String(verses.length) })}</p>
       </div>
       <p className="kicker">{t("options.kicker")}</p>
       <h1>{t("options.title")}</h1>
-      <label className="options-head" htmlFor="language">
-        <span>
-          <strong>{t("options.language")}</strong>
-        </span>
+      <label className="options-head options-control" htmlFor="language">
+        <strong>{t("options.language")}</strong>
         <select
           id="language"
           value={locale}
@@ -70,11 +69,8 @@ export function OptionsScreen({ verses, charter, selection, fullVersion, showDeu
           ))}
         </select>
       </label>
-      <label className="options-head" htmlFor="hard-mode">
-        <span>
-          <strong>{t("options.hard")}</strong>
-          <span className="quiet">{t("options.hardNote")}</span>
-        </span>
+      <label className="options-head options-control" htmlFor="hard-mode">
+        <strong>{t("options.hard")}</strong>
         <select
           id="hard-mode"
           value={hardMode}
@@ -84,6 +80,7 @@ export function OptionsScreen({ verses, charter, selection, fullVersion, showDeu
           <option value="original">{t("options.hardOriginal")}</option>
           <option value="latin">{t("options.hardLatin")}</option>
         </select>
+        <span className="quiet">{t("options.hardNote")}</span>
       </label>
       <p className="lede">{t("options.lede")}</p>
       <label className="options-head">
@@ -112,7 +109,7 @@ export function OptionsScreen({ verses, charter, selection, fullVersion, showDeu
         placeholder={t("options.searchPlaceholder")}
         onChange={(event) => setQuery(event.target.value)}
       />
-      <div className="topic-bar" aria-label="Topics">
+      <div className="topic-bar" aria-label={t("options.topics")}>
         <button type="button" className={topic === null ? "chip is-on" : "chip"} onClick={() => setTopic(null)}>{t("options.allTopics")}</button>
         {atlas.shrines.map((shrine) => {
           const ids = verses.filter((verse) => verse.topics.includes(shrine.id)).map((verse) => verse.id);
@@ -130,9 +127,9 @@ export function OptionsScreen({ verses, charter, selection, fullVersion, showDeu
                   if (editable.length === 0) return;
                   onToggleMany(editable, state !== "all");
                 }}
-                aria-label={state === "all" ? `Deselect ${shrine.subject}` : `Select ${shrine.subject}`}
+                aria-label={fill(t(state === "all" ? "options.deselect" : "options.select"), { name: shrine.subject })}
               >
-                {state === "all" ? "All on" : state === "some" ? "Some" : "All off"}
+                {state === "all" ? t("options.allOn") : state === "some" ? t("options.some") : t("options.allOff")}
               </button>
             </span>
           );
@@ -197,7 +194,7 @@ export function OptionsScreen({ verses, charter, selection, fullVersion, showDeu
                             <input type="checkbox" checked={on} disabled={locked} onChange={() => !locked && onToggle(verse.id, !on)} />
                             <span>
                               <strong>{verse.reference}</strong>
-                              {locked && <span className="tag">Full version</span>}
+                              {locked && <span className="tag">{t("options.fullTag")}</span>}
                               <span className="quiet">{verse.prompt ?? verse.text}</span>
                               <span className="tag-row">
                                 {verse.topics.map((id) => (
@@ -244,7 +241,7 @@ export function OptionsScreen({ verses, charter, selection, fullVersion, showDeu
                               <input type="checkbox" checked={on} disabled={locked} onChange={() => !locked && onToggle(verse.id, !on)} />
                               <span>
                                 <strong>{verse.reference}</strong>
-                                {locked && <span className="tag">Full version</span>}
+                                {locked && <span className="tag">{t("options.fullTag")}</span>}
                                 <span className="quiet">{verse.prompt}</span>
                               </span>
                             </label>

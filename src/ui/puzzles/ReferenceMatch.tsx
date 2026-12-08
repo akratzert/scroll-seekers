@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useI18n } from "../../i18n/context.tsx";
 import type { ReferenceCard } from "../../game/types.ts";
 import type { Verse } from "../../scoring/types.ts";
 import type { FeedbackView } from "../feedback.ts";
@@ -14,6 +15,7 @@ type Props = {
 export function ReferenceMatch({ cards, references, verses, onGraded }: Props) {
   const [choices, setChoices] = useState<Record<string, string>>({});
   const [view, setView] = useState<FeedbackView | null>(null);
+  const { t } = useI18n();
   const byReference = new Map(verses.map((verse) => [verse.reference, verse]));
 
   function submit() {
@@ -48,20 +50,20 @@ export function ReferenceMatch({ cards, references, verses, onGraded }: Props) {
         submit();
       }}
     >
-      <p className="puzzle-help">Match each carving to the reference cut for it.</p>
+      <p className="puzzle-help">{t("puzzle.matchHelp")}</p>
       <ul className="match-list">
         {cards.map((card) => (
           <li key={card.verseId} className="match-card">
             <p>{card.snippet}</p>
             <label>
-              Reference
+              {t("options.search")}
               <select
                 value={choices[card.verseId] ?? ""}
                 onChange={(event) =>
                   setChoices((current) => ({ ...current, [card.verseId]: event.target.value }))
                 }
               >
-                <option value="">Choose</option>
+                <option value="">{t("puzzle.choose")}</option>
                 {references.map((reference) => (
                   <option key={reference} value={reference}>
                     {reference}
@@ -74,7 +76,7 @@ export function ReferenceMatch({ cards, references, verses, onGraded }: Props) {
       </ul>
       <div className="puzzle-actions">
         <button type="submit" className="btn btn-primary">
-          Match the names
+          {t("puzzle.match")}
         </button>
       </div>
       {view && <FeedbackPanel view={view} />}

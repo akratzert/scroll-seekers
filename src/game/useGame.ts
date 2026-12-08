@@ -30,6 +30,7 @@ import {
   saveTreasures,
 } from "./storage.ts";
 import { getActiveLocale } from "../i18n/active.ts";
+import { translate } from "../i18n/messages.ts";
 import { setActiveHard } from "../i18n/active.ts";
 import { localizeContent } from "../i18n/flavor.ts";
 import { presentVerse } from "../i18n/present.ts";
@@ -323,7 +324,12 @@ export function useGame() {
     scrollsRef.current = nextLibrary;
     setScrollLibrary(nextLibrary);
     saveScrollLibrary(nextLibrary);
-    pushNotices([{ type: "scroll", scroll, where: becauseFinished ? "The sanctum chest held a field note." : "Tucked beside the door." }]);
+    const locale = getActiveLocale();
+    pushNotices([{
+      type: "scroll",
+      scroll,
+      where: becauseFinished ? translate(locale, "find.scrollChest") : translate(locale, "find.scrollDoor"),
+    }]);
     return { ...run, scrollClaimed: true };
   }
 

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useI18n } from "../../i18n/context.tsx";
 import { displayWords } from "../../scoring/normalize.ts";
 import type { Verse } from "../../scoring/types.ts";
 import { scoreAttempt, type FeedbackView } from "../feedback.ts";
@@ -22,6 +23,7 @@ export function Recall({ verse, initialPeeked, offerScaffold, help, submitLabel,
   const [letters, setLetters] = useState(false);
   const [hint, setHint] = useState(false);
   const [view, setView] = useState<FeedbackView | null>(null);
+  const { t } = useI18n();
   const hard = verse.script === "greek" || verse.script === "hebrew" || verse.script === "latin";
 
   function submit() {
@@ -55,7 +57,7 @@ export function Recall({ verse, initialPeeked, offerScaffold, help, submitLabel,
       )}
       <label className="recall-label" htmlFor={`recall-${verse.id}`}>
         {verse.reference}
-        {hard && <span className="tag hard-badge">Hard Mode</span>}
+        {hard && <span className="tag hard-badge">{t("options.hard")}</span>}
       </label>
       <textarea
         id={`recall-${verse.id}`}
@@ -65,7 +67,7 @@ export function Recall({ verse, initialPeeked, offerScaffold, help, submitLabel,
         value={value}
         rows={5}
         spellCheck={false}
-        placeholder={hard ? "Write the line word for word." : verse.prompt ? "Write the answer. Today's words are welcome." : "Write it as you remember it. Today's words are welcome."}
+        placeholder={hard ? t("puzzle.placeholderHard") : verse.prompt ? t("puzzle.placeholderAnswer") : t("puzzle.placeholderRemember")}
         onChange={(event) => setValue(event.target.value)}
       />
       {verse.script && verse.script !== "latin" && (
@@ -88,7 +90,7 @@ export function Recall({ verse, initialPeeked, offerScaffold, help, submitLabel,
               setPeeked(true);
             }}
           >
-            Uncover one word
+            {t("puzzle.uncover")}
           </button>
         )}
         {verse.hintText && (
@@ -100,7 +102,7 @@ export function Recall({ verse, initialPeeked, offerScaffold, help, submitLabel,
               setPeeked(true);
             }}
           >
-            {hint ? "Hide the translation" : "Show the translation"}
+            {hint ? t("puzzle.hideHint") : t("puzzle.showHint")}
           </button>
         )}
         {!offerScaffold && !letters && (
@@ -112,7 +114,7 @@ export function Recall({ verse, initialPeeked, offerScaffold, help, submitLabel,
               setPeeked(true);
             }}
           >
-            Show first letters
+            {t("practice.letters")}
           </button>
         )}
       </div>

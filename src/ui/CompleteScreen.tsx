@@ -1,4 +1,6 @@
 import type { Run } from "../game/types.ts";
+import { useI18n } from "../i18n/context.tsx";
+import { fill } from "../i18n/messages.ts";
 
 type Props = {
   run: Run;
@@ -8,34 +10,34 @@ type Props = {
 };
 
 export function CompleteScreen({ run, onMap, onAgain, onProgress }: Props) {
+  const { t } = useI18n();
   const sideOpen = run.links.some((link) => link.role === "side" && !link.solved);
+  const seals = run.pureSeals > 0
+    ? fill(t("complete.seals"), { n: String(run.pureSeals), word: run.pureSeals === 1 ? t("complete.seal") : t("complete.sealsWord") })
+    : "";
   return (
     <div className="complete-screen">
-      <p className="kicker">Expedition {run.seed}</p>
-      <h1>The roof is open</h1>
-      <p className="lede">
-        Daylight falls on the last table. You carried {run.lampOil} measures of lamp oil
-        {run.pureSeals > 0 ? ` and ${run.pureSeals} pure ${run.pureSeals === 1 ? "seal" : "seals"}` : ""}. The King
-        James lines are still on the shelf when you want them.
-      </p>
+      <p className="kicker">{fill(t("door.expedition"), { seed: run.seed })}</p>
+      <h1>{t("complete.title")}</h1>
+      <p className="lede">{fill(t("complete.lede"), { oil: String(run.lampOil), seals })}</p>
       <ul className="result-list">
         {run.links.map((link) => (
           <li key={link.id}>
-            <span>{link.role === "boss" ? "Sanctum" : link.verse.reference}</span>
-            <span>{link.solved ? (link.bestTier ?? "opened") : "still sealed"}</span>
+            <span>{link.role === "boss" ? t("map.sanctumRoom") : link.verse.reference}</span>
+            <span>{link.solved ? (link.bestTier ?? t("complete.opened")) : t("complete.sealed")}</span>
           </li>
         ))}
       </ul>
-      {sideOpen && <p>An alcove is still quiet, if you want to walk back and open it.</p>}
+      {sideOpen && <p>{t("complete.alcove")}</p>}
       <div className="puzzle-actions">
         <button type="button" className="btn btn-primary" onClick={onMap}>
-          Walk the map
+          {t("complete.map")}
         </button>
         <button type="button" className="btn btn-gold" onClick={onAgain}>
-          New expedition
+          {t("complete.again")}
         </button>
         <button type="button" className="btn btn-ghost" onClick={onProgress}>
-          Verse shelf
+          {t("title.shelf")}
         </button>
       </div>
     </div>

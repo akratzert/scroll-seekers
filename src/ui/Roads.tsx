@@ -1,20 +1,29 @@
 import { useState } from "react";
 import { atlas, atlasStops, findBook, findSection, shrineById } from "../data/atlas.ts";
 import { charterAtlas } from "../data/charter.ts";
-import { bibleGate, LOCKED_NOTE, shrineGate } from "../game/access.ts";
+import { bibleGate, shrineGate } from "../game/access.ts";
 import type { Progress } from "../game/mastery.ts";
-import { masteryLabel } from "../game/mastery.ts";
+import { masteryLabel, type VerseRecord } from "../game/mastery.ts";
 import {
   selectionState,
-  UNAVAILABLE_NOTE,
   type Selection,
 } from "../game/selection.ts";
 import { displayWords } from "../scoring/normalize.ts";
 import type { Verse } from "../scoring/types.ts";
 import type { ExpeditionScope } from "../game/types.ts";
 import { useI18n } from "../i18n/context.tsx";
+import { fill, type MessageKey } from "../i18n/messages.ts";
 import { placeName } from "../i18n/names.ts";
 import { useEscape } from "./useEscape.ts";
+
+function masteryKey(record: VerseRecord | undefined): MessageKey {
+  const label = masteryLabel(record);
+  if (label === "Learning") return "mastery.learning";
+  if (label === "Familiar") return "mastery.familiar";
+  if (label === "Steady") return "mastery.steady";
+  if (label === "Kept") return "mastery.kept";
+  return "door.notYet";
+}
 
 type RoadProps = {
   verses: Verse[];
@@ -64,7 +73,7 @@ export function ModeScreen({ onRoad, onShrines, onCharter, onWander, onTitle, on
       <p className="kicker">{t("modes.kicker")}</p>
       <h1>{t("modes.title")}</h1>
       <p className="lede">
-        {selectedCount} of {total} verses are on your list. Paths with none of their verses selected stay shut.
+        {fill(t("modes.selected"), { selected: String(selectedCount), total: String(total) })}
       </p>
       <div className="mode-grid">
         <button type="button" className="mode-card" onClick={onRoad}>
@@ -76,19 +85,19 @@ export function ModeScreen({ onRoad, onShrines, onCharter, onWander, onTitle, on
           <p className="kicker">{atlas.shrinesMode.kicker}</p>
           <h2>{placeName(locale, "mode", "shrines", atlas.shrinesMode.name)}</h2>
           <p>{atlas.shrinesMode.blurb}</p>
-          {!fullVersion && <span className="quiet">Part of the full expedition</span>}
+          {!fullVersion && <span className="quiet">{t("modes.full")}</span>}
         </button>
         <button type="button" className="mode-card" onClick={onCharter} data-screen="charter-card">
           <p className="kicker">{charterAtlas.mode.kicker}</p>
           <h2>{placeName(locale, "mode", "charter", charterAtlas.mode.name)}</h2>
           <p>{charterAtlas.mode.blurb}</p>
-          {!fullVersion && <span className="quiet">Part of the full expedition</span>}
+          {!fullVersion && <span className="quiet">{t("modes.full")}</span>}
         </button>
       </div>
       <button type="button" className="btn btn-ghost" onClick={onWander} disabled={selectedCount === 0}>
         {t("modes.wander")}
       </button>
-      {selectedCount === 0 && <p className="pack-note">{UNAVAILABLE_NOTE}</p>}
+      {selectedCount === 0 && <p className="pack-note">{t("lock.none")}</p>}
     </div>
   );
 }
@@ -133,8 +142,8 @@ export function AtlasScreen({ verses, progress, selection, fullVersion, showDeut
                     {gate.gate === "open"
                       ? `${stats.opened} of ${stats.total} opened · ${section.books.length} books`
                       : gate.gate === "locked"
-                        ? LOCKED_NOTE
-                        : UNAVAILABLE_NOTE}
+                        ? t("options.unlock")
+                        : t("lock.none")}
                   </span>
                 </span>
               </button>
@@ -182,8 +191,8 @@ export function SectionScreen({ verses, progress, selection, fullVersion, sectio
                   {gate.gate === "open"
                     ? `${stats.opened} of ${stats.total} verses opened`
                     : gate.gate === "locked"
-                      ? LOCKED_NOTE
-                      : UNAVAILABLE_NOTE}
+                      ? t("options.unlock")
+                      : t("lock.none")}
                 </span>
                 {gate.gate === "open" && <Meter value={stats.average} />}
               </button>
@@ -221,8 +230,8 @@ export function BookScreen({ verses, progress, selection, fullVersion, bookId, o
         {open
           ? `${pool.length} verses on this path. ${stats.opened} opened so far. A run draws only from the ones you left selected.`
           : gate.gate === "locked"
-            ? LOCKED_NOTE
-            : UNAVAILABLE_NOTE}
+            ? t("options.unlock")
+            : t("lock.none")}
       </p>
       <ol className="verse-path">
         {members.map((verse, index) => {
@@ -233,7 +242,7 @@ export function BookScreen({ verses, progress, selection, fullVersion, bookId, o
               <span className="atlas-index">{index + 1}</span>
               <span>
                 <strong>{verse.reference}</strong>
-                <span className="quiet">{on ? masteryLabel(record) : "Turned off in Options"}</span>
+                <span className="quiet">{on ? t(masteryKey(record)) : t("shelf.off")}</span>
                 <span className="shelf-excerpt">{displayWords(verse.text).slice(0, 14).join(" ")}</span>
               </span>
             </li>
@@ -258,15 +267,15 @@ export function BookScreen({ verses, progress, selection, fullVersion, bookId, o
             );
           }}
         >
-          <label htmlFor="book-seed">Seed for this book, or leave it blank</label>
+          <label htmlFor="book-seed">{t("seed.book")}</label>
           <div className="seed-row">
-            <input id="book-seed" value={seed} onChange={(event) => setSeed(event.target.value)} placeholder="optional seed" />
+            <input id="book-seed" value={seed} onChange={(event) => setSeed(event.target.value)} placeholder={t("seed.optional")} />
             <button type="submit" className="btn btn-primary">{t("common.beginPath")}</button>
           </div>
         </form>
       )}
       {gate.gate === "locked" && (
-        <button type="button" className="btn btn-primary" onClick={onUpgrade}>Unlock the full expedition</button>
+        <button type="button" className="btn btn-primary" onClick={onUpgrade}>{t("options.unlock")}</button>
       )}
     </div>
   );
@@ -283,7 +292,7 @@ export function ShrinesScreen({ verses, progress, selection, fullVersion, onMode
   const gate = shrine ? shrineGate(members, selection, fullVersion) : undefined;
   const pool = gate?.pool ?? [];
   const open = gate?.gate === "open";
-  const { locale } = useI18n();
+  const { locale, t } = useI18n();
   useEscape(() => {
     if (picked) setPicked(null);
     else onModes();
@@ -291,8 +300,8 @@ export function ShrinesScreen({ verses, progress, selection, fullVersion, onMode
   return (
     <div className="road-screen">
       <div className="screen-top">
-        <button type="button" className="btn btn-ghost" onClick={onModes}>Roads</button>
-        <button type="button" className="btn btn-ghost" onClick={onOptions}>Options</button>
+        <button type="button" className="btn btn-ghost" onClick={onModes}>{t("common.roads")}</button>
+        <button type="button" className="btn btn-ghost" onClick={onOptions}>{t("common.options")}</button>
       </div>
       <p className="kicker">{atlas.shrinesMode.kicker}</p>
       <h1>{placeName(locale, "mode", "shrines", atlas.shrinesMode.name)}</h1>
@@ -317,8 +326,8 @@ export function ShrinesScreen({ verses, progress, selection, fullVersion, onMode
                   {itemGate.gate === "open"
                     ? `${stats.opened} of ${stats.total} opened`
                     : itemGate.gate === "locked"
-                      ? LOCKED_NOTE
-                      : UNAVAILABLE_NOTE}
+                      ? t("options.unlock")
+                      : t("lock.none")}
                 </span>
               </button>
             </li>
@@ -346,14 +355,14 @@ export function ShrinesScreen({ verses, progress, selection, fullVersion, onMode
                 );
               }}
             >
-              <label htmlFor="shrine-seed">Seed, or leave it blank</label>
+              <label htmlFor="shrine-seed">{t("seed.blank")}</label>
               <div className="seed-row">
-                <input id="shrine-seed" value={seed} onChange={(event) => setSeed(event.target.value)} placeholder="optional seed" />
+                <input id="shrine-seed" value={seed} onChange={(event) => setSeed(event.target.value)} placeholder={t("seed.optional")} />
                 <button type="submit" className="btn btn-primary">Enter {placeName(locale, "shrine", shrine.id, shrine.name)}</button>
               </div>
             </form>
           ) : (
-            <p className="pack-note">{gate?.gate === "locked" ? LOCKED_NOTE : UNAVAILABLE_NOTE}</p>
+            <p className="pack-note">{gate?.gate === "locked" ? t("options.unlock") : t("lock.none")}</p>
           )}
         </section>
       )}

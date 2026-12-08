@@ -432,7 +432,7 @@ describe("Scroll Seekers UI", () => {
     await clickButton(user, "Relic hall");
     expect(heading("Lamps and seals")).toBeInTheDocument();
     expect(screen.getByText("Lamp of John 3:16")).toBeInTheDocument();
-    expect(screen.getByText("first line")).toBeInTheDocument();
+    expect(screen.getByText("First lamp")).toBeInTheDocument();
     await clickButton(user, "Back");
     expect(heading("Scroll Seekers")).toBeInTheDocument();
 

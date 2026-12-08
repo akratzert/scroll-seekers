@@ -1,4 +1,6 @@
 import { useState } from "react";
+import { useI18n } from "../../i18n/context.tsx";
+import { fill } from "../../i18n/messages.ts";
 import { acceptsGap, wordsMatch } from "../../scoring/score.ts";
 import type { FeedbackView } from "../feedback.ts";
 import { FeedbackPanel } from "../FeedbackPanel.tsx";
@@ -17,6 +19,7 @@ export function FillGaps({ tokens, reference, kjv, initialPeeked, onGraded }: Pr
   const [answers, setAnswers] = useState<Record<number, string>>({});
   const [peeked, setPeeked] = useState(initialPeeked);
   const [view, setView] = useState<FeedbackView | null>(null);
+  const { t } = useI18n();
   const blankIndexes = tokens.flatMap((token, index) => (token.blank ? [index] : []));
 
   function submit() {
@@ -33,16 +36,16 @@ export function FillGaps({ tokens, reference, kjv, initialPeeked, onGraded }: Pr
     const tier = allAccepted ? (allExact && !peeked ? "perfect" : "meaning") : right * 2 >= checks.length ? "almost" : "miss";
     const notes = checks
       .filter((check) => !check.accepted)
-      .map((check) => `“${check.given.trim() || "…"}” — the carving says “${check.expected}”.`);
-    const headline = tier === "perfect" ? "Word for word" : tier === "meaning" ? "The gaps hold" : tier === "almost" ? "Almost" : "Not yet";
+      .map((check) => fill(t("puzzle.gapNote"), { given: check.given.trim() || "…", expected: check.expected }));
+    const headline = tier === "perfect" ? t("score.word") : tier === "meaning" ? t("puzzle.gapsHold") : tier === "almost" ? t("door.almost") : t("door.notYet");
     const detail =
       tier === "perfect"
-        ? "Every worn word is back, in the old form or its modern twin. A pure seal is yours."
+        ? t("puzzle.gapsPerfect")
         : tier === "meaning"
-          ? "The gaps accept what you wrote. The King James words are below."
+          ? t("puzzle.gapsMeaning")
           : tier === "almost"
-            ? "Some words are home. The ones that differ are listed here."
-            : "The gaps are still mostly dark. The carving is below.";
+            ? t("puzzle.gapsAlmost")
+            : t("puzzle.gapsMiss");
     const next: FeedbackView = {
       tier,
       opensDoor: tier === "perfect" || tier === "meaning",
@@ -67,14 +70,14 @@ export function FillGaps({ tokens, reference, kjv, initialPeeked, onGraded }: Pr
         submit();
       }}
     >
-      <p className="puzzle-help">Restore the missing words. Thee and you, believeth and believes, and a small slip in spelling all fit.</p>
+      <p className="puzzle-help">{t("puzzle.fillHelp")}</p>
       <p className="gap-line">
         {tokens.map((token, index) =>
           token.blank ? (
             <input
               key={index}
               className="gap-input"
-              aria-label={`Missing word ${blankIndexes.indexOf(index) + 1}`}
+              aria-label={fill(t("puzzle.missingWord"), { n: String(blankIndexes.indexOf(index) + 1) })}
               value={answers[index] ?? ""}
               style={{ width: `${Math.max(7, token.text.length + 1)}ch` }}
               spellCheck={false}
@@ -91,11 +94,11 @@ export function FillGaps({ tokens, reference, kjv, initialPeeked, onGraded }: Pr
       </p>
       <div className="puzzle-actions">
         <button type="submit" className="btn btn-primary">
-          Set the words
+          {t("puzzle.setWords")}
         </button>
         {!peeked && (
           <button type="button" className="btn btn-ghost" onClick={() => setPeeked(true)}>
-            Show the carving
+            {t("puzzle.showCarving")}
           </button>
         )}
       </div>
